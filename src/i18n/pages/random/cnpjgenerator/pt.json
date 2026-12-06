@@ -1,0 +1,45 @@
+{
+  "seo": {
+    "title": "Gerador de CNPJ Válido para Testes - Tap to Tool",
+    "description": "Gere números de CNPJ válidos instantaneamente para testes de formulários e sistemas. 100% gratuito e direto no navegador.",
+    "keywords": "gerador de cnpj, cnpj valido, criar cnpj para teste, gerador de cnpj com pontuacao"
+  },
+  "schema": {
+    "app_name": "Gerador de CNPJ",
+    "app_description": "Ferramenta online e gratuita para gerar números de CNPJ válidos para testes de software.",
+    "howto_name": "Como gerar um CNPJ válido",
+    "howto_description": "Passo a passo simples para gerar números de CNPJ formatados ou apenas com números para testes.",
+    "breadcrumb_home": "Página Inicial",
+    "breadcrumb_current": "Gerador de CNPJ"
+  },
+  "ui": {
+    "price_currency": "BRL",
+    "titulo_pagina": "Gerador de CNPJ Válido",
+    "rotulo_pontuacao": "Incluir pontuação (formatação)",
+    "rotulo_quantidade": "Quantidade de CNPJs:",
+    "rotulo_saida": "CNPJs gerados",
+    "botao_gerar": "Gerar CNPJ",
+    "botao_copiar": "Copiar CNPJs",
+    "mensagem_copiado": "Copiado com sucesso!",
+    "mensagem_vazio": "Gere ao menos um CNPJ para copiar.",
+    "placeholder_saida": "Clique em Gerar CNPJ para começar..."
+  },
+  "content": {
+    "h1_seo": "Gerador de CNPJ Válido",
+    "intro_text": "Precisa testar um formulário ou sistema que valida CNPJ? Use nosso gerador online gratuito para criar números de CNPJ válidos com cálculo correto dos dígitos verificadores.",
+    "usage_title": "Como usar o Gerador de CNPJ",
+    "step_1": "Escolha se deseja o CNPJ com pontuação (formato padrão) ou apenas com números.",
+    "step_2": "Defina quantos CNPJs deseja gerar e clique no botão para criar os números instantaneamente.",
+    "why_use_title": "Por que usar nosso gerador de CNPJ?",
+    "why_use_intro": "Nossa ferramenta foi desenvolvida para desenvolvedores, testadores e analistas que precisam de dados fictícios válidos.",
+    "benefit_1_title": "100% Gratuito",
+    "benefit_1_text": "Utilize quantas vezes precisar sem nenhum custo ou limite de uso diário.",
+    "benefit_2_title": "Privacidade Garantida",
+    "benefit_2_text": "Tudo roda diretamente no seu navegador. Nenhum dado é enviado ou armazenado em servidores.",
+    "benefit_3_title": "Validação Correta",
+    "benefit_3_text": "Todos os números gerados passam pelo algoritmo oficial de cálculo de dígitos verificadores da Receita Federal.",
+    "benefit_4_title": "Praticidade",
+    "benefit_4_text": "Copie os resultados gerados com apenas um clique para usar em seus testes.",
+    "footer_text": "Tap to Tool - Ferramentas rápidas e gratuitas direto no navegador."
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "seo": {
+    "title": "Generatore di Curriculum Online Gratuito e Facile - Tap to Tool",
+    "description": "Crea il tuo curriculum professionale rapidamente compilando un semplice modulo. 100% gratuito, direttamente nel browser, senza registrazione e senza invio di dati.",
+    "keywords": "generatore di curriculum, creare curriculum online, curriculum gratis, fare curriculum pdf, generatore di cv"
+  },
+  "schema": {
+    "app_name": "Generatore di Curriculum",
+    "app_description": "Strumento online gratuito per creare e formattare curriculum professionali direttamente nel browser.",
+    "howto_name": "Come creare un curriculum online",
+    "howto_description": "Inserisci i tuoi dati nei campi del modulo, visualizza il risultato in tempo reale e salva il tuo curriculum in PDF.",
+    "breadcrumb_home": "Home Page",
+    "breadcrumb_current": "Generatore di Curriculum"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "rotulo_nome": "Nome Completo",
+    "placeholder_nome": "Es: Mario Rossi",
+    "rotulo_cargo": "Posizione Desiderata",
+    "placeholder_cargo": "Es: Sviluppatore Front-end",
+    "rotulo_email": "E-mail",
+    "placeholder_email": "esempio@email.com",
+    "rotulo_telefone": "Telefono",
+    "placeholder_telefone": "+39 333 1234567",
+    "rotulo_local": "Località",
+    "placeholder_local": "Milano, MI",
+    "rotulo_resumo": "Profilo Professionale",
+    "placeholder_resumo": "Breve descrizione del tuo percorso e dei tuoi obiettivi...",
+    "rotulo_experiencia": "Esperienza Professionale",
+    "placeholder_experiencia": "Azienda, ruolo, periodo e principali attività...",
+    "rotulo_formacao": "Formazione Accademica",
+    "placeholder_formacao": "Corso, istituto e anno di conseguimento...",
+    "rotulo_habilidades": "Competenze",
+    "placeholder_habilidades": "JavaScript, HTML, CSS, Gestione Progetti...",
+    "botao_gerar": "Aggiorna Curriculum",
+    "botao_imprimir": "Salva in PDF / Stampa",
+    "titulo_preview": "Anteprima del Curriculum",
+    "paste_text": "Clicca per incollare il tuo testo",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Prova a incollare con CTRL + V oppure verifica se è consentito che visualizziamo la tua area di trasferimento",
+    "tooltip_copy": "Copia il testo",
+    "tooltip_delete": "Cancella il testo"
+  },
+  "content": {
+    "h1_seo": "Generatore di Curriculum Online e Gratuito",
+    "intro_text": "Crea il tuo curriculum professionale in modo rapido e pratico. Compila i campi sottostanti con le tue informazioni e genera un documento formattato pronto per essere salvato in PDF.",
+    "usage_title": "Come usare il Generatore di Curriculum",
+    "step_1": "Inserisci i tuoi dati personali, le esperienze, la formazione e le competenze nei campi del modulo.",
+    "step_2": "Visualizza il risultato istantaneamente sullo schermo e clicca sul pulsante per salvare in PDF o stampare.",
+    "why_use_title": "Perché usare il nostro Generatore di Curriculum?",
+    "why_use_intro": "Il nostro strumento è stato sviluppato per facilitare la creazione di un documento pulito e diretto al punto.",
+    "benefit_1_title": "100% Gratuito",
+    "benefit_1_text": "Nessun costo nascosto, nessuna necessità di creare account e nessun abbonamento.",
+    "benefit_2_title": "Privacy Totale",
+    "benefit_2_text": "I tuoi dati personali non lasciano il tuo computer. Tutto viene elaborato localmente nel tuo browser.",
+    "benefit_3_title": "Pronto per PDF",
+    "benefit_3_text": "Utilizza la funzione di stampa nativa del tuo browser per generare un file PDF pulito e professionale.",
+    "benefit_4_title": "Rapido e Semplice",
+    "benefit_4_text": "Senza fronzoli inutili. Un layout classico ed elegante focalizzato su ciò che i recruiter vogliono vedere.",
+    "footer_text": "Questo strumento funziona interamente sul tuo dispositivo. Nessun dato personale viene raccolto o archiviato su server."
+  }
+}

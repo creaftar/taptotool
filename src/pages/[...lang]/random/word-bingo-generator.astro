@@ -1,0 +1,236 @@
+---
+import ToolLayout from "@/layout/ToolLayout.astro";
+import '@/assets/styles/pages/random/word-bingo-generator.css';
+import '@/assets/styles/addons/copytext.css';
+
+export async function getStaticPaths() {
+  return [
+    { params: { lang: undefined } }, // /random/word-bingo-generator (en, padrão)
+    { params: { lang: 'pt' } },
+    { params: { lang: 'es' } },
+    { params: { lang: 'fr' } },
+    { params: { lang: 'it' } },
+    { params: { lang: 'de' } },
+    { params: { lang: 'ru' } },
+    { params: { lang: 'id' } },
+    { params: { lang: 'hi' } },
+    { params: { lang: 'zh' } },
+  ];
+}
+
+import pt from "@/i18n/pages/random/wordbingogenerator/pt.json";
+import en from "@/i18n/pages/random/wordbingogenerator/en.json";
+import es from "@/i18n/pages/random/wordbingogenerator/es.json";
+import fr from "@/i18n/pages/random/wordbingogenerator/fr.json";
+import it from "@/i18n/pages/random/wordbingogenerator/it.json";
+import de from "@/i18n/pages/random/wordbingogenerator/de.json";
+import ru from "@/i18n/pages/random/wordbingogenerator/ru.json";
+import id from "@/i18n/pages/random/wordbingogenerator/id.json";
+import hi from "@/i18n/pages/random/wordbingogenerator/hi.json";
+import zh from "@/i18n/pages/random/wordbingogenerator/zh.json";
+
+const locales = { pt, en, es, fr, it, de, ru, id, hi, zh };
+
+const { lang: paramLang } = Astro.params;
+const lang = (paramLang === 'en' || !paramLang) ? 'en' : paramLang;
+
+const d = locales[lang as keyof typeof locales] || locales.en;
+
+const urlPath = lang === 'en' ? '' : `/${lang}`;
+const currentUrl = `https://taptotool.com${urlPath}/random/word-bingo-generator/`;
+---
+
+<ToolLayout
+  title={d.seo.title}
+  description={d.seo.description}
+  keywords={d.seo.keywords}
+  lang={lang}
+  canonical={currentUrl}
+>
+<script type="application/ld+json" slot="ld-json" set:html={JSON.stringify({
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": `${currentUrl}#software`,
+      "name": d.schema.app_name,
+      "alternateName": en.schema.app_name,
+      "url": currentUrl,
+      "applicationCategory": "UtilityApplication",
+      "operatingSystem": "Any",
+      "inLanguage": lang,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": d.ui.price_currency || "USD",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": { "@id": "https://taptotool.com/#organization" },
+      "description": d.schema.app_description
+    },
+    {
+      "@type": "HowTo",
+      "@id": `${currentUrl}#howto`,
+      "name": d.schema.howto_name,
+      "description": d.schema.howto_description,
+      "mainEntityOfPage": { "@id": `${currentUrl}#webpage` },
+      "totalTime": "PT1M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": d.content.step_1,
+          "text": d.content.step_1
+        },
+        {
+          "@type": "HowToStep",
+          "name": d.content.step_2,
+          "text": d.content.step_2
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": `${currentUrl}#webpage`,
+      "url": currentUrl,
+      "name": d.seo.title,
+      "isPartOf": { "@id": "https://taptotool.com/#website" },
+      "description": d.seo.description,
+      "breadcrumb": { "@id": `${currentUrl}#breadcrumb` },
+      "inLanguage": lang,
+      "mainEntity": { "@id": `${currentUrl}#software` }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": `${currentUrl}#breadcrumb`,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": d.schema.breadcrumb_home,
+          "item": "https://taptotool.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": d.schema.breadcrumb_current,
+          "item": currentUrl
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://taptotool.com/#website",
+      "url": "https://taptotool.com/",
+      "name": "Tap to Tool",
+      "publisher": { "@id": "https://taptotool.com/#organization" },
+      "inLanguage": lang
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://taptotool.com/#organization",
+      "name": "Tap to Tool",
+      "url": "https://taptotool.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://taptotool.com/web-app-manifest-512x512.png",
+        "width": "512",
+        "height": "512"
+      },
+      "sameAs": [
+        "https://www.youtube.com/@TaptoTool",
+        "https://www.youtube.com/@TaptoTool-English"
+      ]
+    }
+  ]
+})}>
+</script>
+
+  <div id="gbp-app" data-i18n={JSON.stringify(d.ui)}>
+    <div class="gbp-grupo">
+      <label for="gbp-palavras">{d.ui.rotulo_palavras}</label>
+      <div class="tt-area-wrap">
+        <textarea id="gbp-palavras" placeholder={d.ui.placeholder_palavras} rows="6"></textarea>
+        <div id="container-paste-text" data-tt-paste>
+          <i class="fa-regular fa-clipboard"></i>
+          <p>{d.ui.paste_text}</p>
+          <p id="ctrlv">{d.ui.paste_shortcut}</p>
+        </div>
+        <div id="container-bloco-error" data-tt-erro>
+          <p>{d.ui.error_clipboard}</p>
+        </div>
+        <div class="container-icones-text" id="container-icones-textID" data-tt-icones>
+          <button type="button" id="btn-copiar-areatext" data-tt-copiar title={d.ui.tooltip_copy} aria-label={d.ui.tooltip_copy}>
+            <i class="fa-solid fa-copy"></i>
+          </button>
+          <button type="button" id="btn-exlcuir-areatext" data-tt-apagar title={d.ui.tooltip_delete} aria-label={d.ui.tooltip_delete}>
+            <i class="fa-solid fa-trash"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="gbp-controles-linha">
+      <div class="gbp-grupo">
+        <label for="gbp-tamanho">{d.ui.rotulo_tamanho}</label>
+        <select id="gbp-tamanho">
+          <option value="3">{d.ui.opcao_3x3}</option>
+          <option value="4">{d.ui.opcao_4x4}</option>
+          <option value="5" selected>{d.ui.opcao_5x5}</option>
+        </select>
+      </div>
+
+      <div class="gbp-grupo">
+        <label for="gbp-quantidade">{d.ui.rotulo_quantidade}</label>
+        <input id="gbp-quantidade" type="number" min="1" value="1">
+      </div>
+    </div>
+
+    <div class="gbp-grupo-checkbox">
+      <input id="gbp-espaco-livre" type="checkbox" checked>
+      <label for="gbp-espaco-livre">{d.ui.rotulo_espaco_livre}</label>
+    </div>
+
+    <div class="gbp-botoes">
+      <button id="gbp-gerar" type="button"><i class="fa-solid fa-dice" aria-hidden="true"></i> <span>{d.ui.botao_gerar}</span></button>
+      <button id="gbp-imprimir" type="button"><i class="fa-solid fa-print" aria-hidden="true"></i> <span>{d.ui.botao_imprimir}</span></button>
+    </div>
+
+    <p id="gbp-erro" role="alert" hidden></p>
+
+    <div id="gbp-resultado" aria-live="polite"></div>
+  </div>
+
+  <article id="description-area" slot="SEO">
+      <header>
+          <h1>{d.content.h1_seo}</h1>
+          <p>{d.content.intro_text}</p>
+      </header>
+      <section>
+          <h2>{d.content.usage_title}</h2>
+          <ol>
+              <li>{d.content.step_1}</li>
+              <li>{d.content.step_2}</li>
+          </ol>
+      </section>
+      <section>
+          <h2>{d.content.why_use_title}</h2>
+          <p>{d.content.why_use_intro}</p>
+          <ul>
+              <li><span class="title-list">{d.content.benefit_1_title}</span><p>- {d.content.benefit_1_text}</p></li>
+              <li><span class="title-list">{d.content.benefit_2_title}</span><p>- {d.content.benefit_2_text}</p></li>
+              <li><span class="title-list">{d.content.benefit_3_title}</span><p>- {d.content.benefit_3_text}</p></li>
+              <li><span class="title-list">{d.content.benefit_4_title}</span><p>- {d.content.benefit_4_text}</p></li>
+          </ul>
+      </section>
+      <footer>
+          <div class="share-buttons">
+              <p>{d.content.footer_text}</p>
+          </div>
+      </footer>
+  </article>
+
+  <script>
+    import '@/assets/scripts/imports/wordbingogenerator.js';
+  </script>
+</ToolLayout>

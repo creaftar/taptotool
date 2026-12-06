@@ -3,8 +3,11 @@ html{
     scroll-behavior: smooth;
 }
 
+nav#navMenu {
+    border: none;
+}
 #bloco0{
-    display: none;
+    visibility: hidden;
 }
 
 #container-conteudo{

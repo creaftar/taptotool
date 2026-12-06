@@ -151,3 +151,24 @@
 .fa-capsules:before {
     content: "\f46b";
 }
+.fa-key:before {
+    content: "\f084";
+}
+.fa-dice:before {
+    content: "\f522";
+}
+.fa-lock:before {
+    content: "\f023";
+}
+.fa-file-pdf:before {
+    content: "\f1c1";
+}
+.fa-table-cells:before {
+    content: "\f00a";
+}
+.fa-address-card:before {
+    content: "\f2bb";
+}
+.fa-calendar-days:before {
+    content: "\f073";
+}

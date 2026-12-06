@@ -81,6 +81,13 @@ const getActiveId = (idPagina: string) => (paginaCerta === idPagina ? "opcaoAtiv
       </a>
     </div>
 
+    <div class="opcaoAside" data-pagina="resume-builder" id={getActiveId("resume-builder")}>
+      <a href={`${urlPrefix}/text/resume-builder/`} aria-label={d.aside.resumebuilder}>
+        <i class="fa-solid fa-file-lines aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.resumebuilder}</p>
+      </a>
+    </div>
+
     <hr class="hr-aside">
 
     <div class="opcaoAside" data-pagina="alarm-clock" id={getActiveId("alarm-clock")}>
@@ -119,6 +126,41 @@ const getActiveId = (idPagina: string) => (paginaCerta === idPagina ? "opcaoAtiv
         <p class="aside-text-icon">{d.aside.name_picker_wheel}</p>
       </a>
     </div>
+
+    <div class="opcaoAside" data-pagina="dice" id={getActiveId("dice")}>
+      <a href={`${urlPrefix}/random/dice/`} aria-label={d.aside.dice}>
+        <i class="fa-solid fa-dice aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.dice}</p>
+      </a>
+    </div>
+
+    <div class="opcaoAside" data-pagina="sort-list" id={getActiveId("sort-list")}>
+      <a href={`${urlPrefix}/random/sort-list/`} aria-label={d.aside.sortlist}>
+        <i class="fa-solid fa-bars aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.sortlist}</p>
+      </a>
+    </div>
+
+    <div class="opcaoAside" data-pagina="word-bingo-generator" id={getActiveId("word-bingo-generator")}>
+      <a href={`${urlPrefix}/random/word-bingo-generator/`} aria-label={d.aside.wordbingogenerator}>
+        <i class="fa-solid fa-table-cells aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.wordbingogenerator}</p>
+      </a>
+    </div>
+
+    <div class="opcaoAside" data-pagina="cnpj-generator" id={getActiveId("cnpj-generator")}>
+      <a href={`${urlPrefix}/random/cnpj-generator/`} aria-label={d.aside.cnpjgenerator}>
+        <i class="fa-solid fa-address-card aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.cnpjgenerator}</p>
+      </a>
+    </div>
+
+    <div class="opcaoAside" data-pagina="name-generator" id={getActiveId("name-generator")}>
+      <a href={`${urlPrefix}/random/name-generator/`} aria-label={d.aside.namegenerator}>
+        <i class="fa-solid fa-address-card aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.namegenerator}</p>
+      </a>
+    </div>
     
     <hr class="hr-aside">
     
@@ -126,6 +168,13 @@ const getActiveId = (idPagina: string) => (paginaCerta === idPagina ? "opcaoAtiv
       <a href={`${urlPrefix}/encrypt/qrcode-generator/`} aria-label={d.aside.qrcode}>
         <i class="fa-solid fa-qrcode aside-icon"></i>
         <p class="aside-text-icon">{d.aside.qrcode}</p>
+      </a>
+    </div>
+
+    <div class="opcaoAside" data-pagina="password-generator" id={getActiveId("password-generator")}>
+      <a href={`${urlPrefix}/encrypt/password-generator/`} aria-label={d.aside.passwordgenerator}>
+        <i class="fa-solid fa-lock aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.passwordgenerator}</p>
       </a>
     </div>
     
@@ -136,6 +185,31 @@ const getActiveId = (idPagina: string) => (paginaCerta === idPagina ? "opcaoAtiv
       <a href={`${urlPrefix}/performance/click-counter/`} aria-label={d.aside.click_counter}>
         <i class="fa-solid fa-hand-point-up aside-icon"></i>
         <p class="aside-text-icon">{d.aside.click_counter}</p>
+      </a>
+    </div>
+
+    <hr class="hr-aside">
+
+    <div class="opcaoAside" data-pagina="png-to-pdf" id={getActiveId("png-to-pdf")}>
+      <a href={`${urlPrefix}/converter/png-to-pdf/`} aria-label={d.aside.pngtopdf}>
+        <i class="fa-solid fa-file-pdf aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.pngtopdf}</p>
+      </a>
+    </div>
+
+    <div class="opcaoAside" data-pagina="link-generator" id={getActiveId("link-generator")}>
+      <a href={`${urlPrefix}/converter/link-generator/`} aria-label={d.aside.linkgenerator}>
+        <i class="fa-solid fa-link aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.linkgenerator}</p>
+      </a>
+    </div>
+
+    <hr class="hr-aside">
+
+    <div class="opcaoAside" data-pagina="day-counter" id={getActiveId("day-counter")}>
+      <a href={`${urlPrefix}/date/day-counter/`} aria-label={d.aside.daycounter}>
+        <i class="fa-solid fa-calendar-days aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.daycounter}</p>
       </a>
     </div>
     

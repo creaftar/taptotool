@@ -1,0 +1,45 @@
+{
+  "seo": {
+    "title": "Gültiger CNPJ-Generator für Tests - Tap to Tool",
+    "description": "Erzeugen Sie sofort gültige CNPJ-Nummern für Formular- und Systemtests. 100% kostenlos und direkt im Browser.",
+    "keywords": "cnpj generator, gültiger cnpj, cnpj für tests erstellen, cnpj generator mit formatierung"
+  },
+  "schema": {
+    "app_name": "CNPJ-Generator",
+    "app_description": "Kostenloses Online-Tool zur Erzeugung gültiger CNPJ-Nummern für Softwaretests.",
+    "howto_name": "Wie man einen gültigen CNPJ generiert",
+    "howto_description": "Einfache Schritt-für-Schritt-Anleitung zur Erstellung formatierter oder reiner CNPJ-Nummern für Testzwecke.",
+    "breadcrumb_home": "Startseite",
+    "breadcrumb_current": "CNPJ-Generator"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_pagina": "Gültiger CNPJ-Generator",
+    "rotulo_pontuacao": "Formatierung einbeziehen (Punkte/Striche)",
+    "rotulo_quantidade": "Anzahl der CNPJs:",
+    "rotulo_saida": "Generierte CNPJs",
+    "botao_gerar": "CNPJ generieren",
+    "botao_copiar": "CNPJs kopieren",
+    "mensagem_copiado": "Erfolgreich kopiert!",
+    "mensagem_vazio": "Generieren Sie mindestens einen CNPJ zum Kopieren.",
+    "placeholder_saida": "Klicken Sie auf 'CNPJ generieren', um zu beginnen..."
+  },
+  "content": {
+    "h1_seo": "Gültiger CNPJ-Generator",
+    "intro_text": "Müssen Sie ein Formular oder System testen, das CNPJ validiert? Nutzen Sie unseren kostenlosen Online-Generator, um gültige CNPJ-Nummern mit korrekt berechneten Prüfziffern zu erstellen.",
+    "usage_title": "Wie man den CNPJ-Generator verwendet",
+    "step_1": "Wählen Sie aus, ob der CNPJ mit Formatierung (Standard) oder nur als reine Zahlenfolge generiert werden soll.",
+    "step_2": "Legen Sie die Anzahl der zu generierenden CNPJs fest und klicken Sie auf die Schaltfläche, um die Nummern sofort zu erstellen.",
+    "why_use_title": "Warum unser CNPJ-Generator?",
+    "why_use_intro": "Unser Tool wurde für Entwickler, Tester und Analysten entwickelt, die valide Testdaten benötigen.",
+    "benefit_1_title": "100% Kostenlos",
+    "benefit_1_text": "Nutzen Sie das Tool so oft Sie möchten, ohne Kosten oder tägliche Nutzungslimits.",
+    "benefit_2_title": "Datenschutz garantiert",
+    "benefit_2_text": "Alles läuft direkt in Ihrem Browser. Es werden keine Daten an Server gesendet oder dort gespeichert.",
+    "benefit_3_title": "Korrekte Validierung",
+    "benefit_3_text": "Alle generierten Nummern durchlaufen den offiziellen Algorithmus zur Berechnung der Prüfziffern der brasilianischen Steuerbehörde (Receita Federal).",
+    "benefit_4_title": "Praktisch",
+    "benefit_4_text": "Kopieren Sie die generierten Ergebnisse mit nur einem Klick für Ihre Tests.",
+    "footer_text": "Tap to Tool - Schnelle und kostenlose Tools direkt im Browser."
+  }
+}

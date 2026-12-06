@@ -1,0 +1,54 @@
+{
+  "seo": {
+    "title": "Générateur de Bingo de mots en ligne gratuit - Tap to Tool",
+    "description": "Créez des cartons de bingo personnalisés avec vos propres mots en ligne. Saisissez votre liste, choisissez la taille et imprimez instantanément. 100% gratuit.",
+    "keywords": "générateur de bingo, bingo de mots, carton de bingo personnalisé, créer bingo en ligne, bingo scolaire"
+  },
+  "schema": {
+    "app_name": "Générateur de Bingo de mots",
+    "app_description": "Outil en ligne gratuit pour créer et imprimer des cartons de bingo personnalisés à partir d'une liste de mots.",
+    "howto_name": "Comment créer des cartons de bingo de mots",
+    "howto_description": "Étapes simples pour générer des cartons de bingo aléatoires directement dans votre navigateur.",
+    "breadcrumb_home": "Accueil",
+    "breadcrumb_current": "Générateur de Bingo de mots"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "rotulo_palavras": "Liste de mots (un par ligne) :",
+    "placeholder_palavras": "Saisissez ou collez vos mots ici...\nExemple :\nPomme\nBanane\nRaisin\nOrange\nPoire",
+    "rotulo_tamanho": "Taille du carton :",
+    "opcao_3x3": "3x3 (9 cases)",
+    "opcao_4x4": "4x4 (16 cases)",
+    "opcao_5x5": "5x5 (25 cases)",
+    "rotulo_quantidade": "Nombre de cartons :",
+    "rotulo_espaco_livre": "Inclure une case centrale « Libre »",
+    "botao_gerar": "Générer les cartons de bingo",
+    "botao_imprimir": "Imprimer les cartons",
+    "erro_palavras_insuficientes": "Vous avez besoin d'au moins {min} mots pour générer un carton {tamanho} (avec une case libre, {min_livre} sont nécessaires).",
+    "cartela_titulo": "Carton de Bingo",
+    "espaco_livre_texto": "LIBRE",
+    "paste_text": "Cliquez pour coller votre texte",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Essayez de coller avec CTRL + V ou vérifiez si l'accès au presse-papiers est autorisé",
+    "tooltip_copy": "Copier le texte",
+    "tooltip_delete": "Effacer le texte"
+  },
+  "content": {
+    "h1_seo": "Générateur de Bingo de mots en ligne",
+    "intro_text": "Créez des cartons de bingo personnalisés rapidement et facilement. Saisissez votre liste de mots, choisissez le format du carton et générez autant de combinaisons aléatoires que nécessaire pour vos cours, fêtes ou événements.",
+    "usage_title": "Comment utiliser le générateur de bingo",
+    "step_1": "Collez ou saisissez votre liste de mots dans le champ de texte, en mettant un mot par ligne.",
+    "step_2": "Choisissez la taille de la grille, le nombre de cartons souhaités et cliquez sur « Générer les cartons de bingo ».",
+    "why_use_title": "Pourquoi utiliser notre générateur de bingo ?",
+    "why_use_intro": "Notre outil est conçu pour être rapide, pratique et sécurisé pour les enseignants, les parents et les organisateurs d'événements.",
+    "benefit_1_title": "100% Gratuit",
+    "benefit_1_text": "Aucun coût caché, aucun abonnement et aucune limite d'utilisation pour créer vos cartons.",
+    "benefit_2_title": "Confidentialité totale",
+    "benefit_2_text": "Tout est traité directement dans votre navigateur. Vos listes de mots ne sont jamais envoyées sur un serveur.",
+    "benefit_3_title": "Prêt à imprimer",
+    "benefit_3_text": "Générez plusieurs cartons uniques en un seul clic et imprimez-les directement depuis votre navigateur.",
+    "benefit_4_title": "Facile à personnaliser",
+    "benefit_4_text": "Choisissez entre les tailles 3x3, 4x4 ou 5x5 et ajoutez éventuellement une case libre au centre.",
+    "footer_text": "Outil fonctionnant à 100% dans le navigateur. Aucune donnée n'est enregistrée ou partagée."
+  }
+}

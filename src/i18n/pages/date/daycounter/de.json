@@ -1,0 +1,47 @@
+{
+  "seo": {
+    "title": "Tage zwischen zwei Daten berechnen - Tap to Tool",
+    "description": "Berechnen Sie schnell und einfach die Anzahl der Tage, Wochen und Jahre zwischen zwei Daten. Kostenloses Online-Tool, direkt im Browser.",
+    "keywords": "tage zählen, datumsdifferenz berechnen, tage zwischen zwei daten, wie viele tage sind es noch, zeitraum berechnen, tage rechner"
+  },
+  "schema": {
+    "app_name": "Tagezähler zwischen zwei Daten",
+    "app_description": "Kostenloses Online-Tool zur Berechnung der Differenz in Tagen, Wochen und Jahren zwischen zwei Daten direkt in Ihrem Browser.",
+    "howto_name": "Wie man Tage zwischen zwei Daten berechnet",
+    "howto_description": "Eine einfache Schritt-für-Schritt-Anleitung, um den exakten Zeitraum zwischen einem Start- und Enddatum zu ermitteln.",
+    "breadcrumb_home": "Startseite",
+    "breadcrumb_current": "Tagezähler"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_ferramenta": "Tage zwischen zwei Daten berechnen",
+    "subtitulo_ferramenta": "Berechnen Sie einfach und schnell die exakte Differenz in Tagen, Wochen und Jahren zwischen zwei Daten.",
+    "rotulo_data_inicio": "Startdatum",
+    "rotulo_data_fim": "Enddatum",
+    "rotulo_incluir_fim": "Enddatum in die Zählung einbeziehen",
+    "rotulo_resultado": "Ergebnis",
+    "unidade_dias": "Tage",
+    "detalhes_semanas": "Ca. {semanas} Wochen",
+    "detalhes_anos": "Ca. {anos} Jahre",
+    "erro_data_vazia": "Bitte geben Sie beide Daten ein.",
+    "erro_data_posterior": "Das Startdatum darf nicht nach dem Enddatum liegen."
+  },
+  "content": {
+    "h1_seo": "Tagezähler zwischen zwei Daten",
+    "intro_text": "Möchten Sie genau wissen, wie viele Tage, Wochen oder Jahre es bis zu einem Ereignis sind oder wie viel Zeit seit einem bestimmten Datum vergangen ist? Nutzen Sie unseren kostenlosen Rechner, um es in Sekunden herauszufinden.",
+    "usage_title": "So verwenden Sie den Tagezähler",
+    "step_1": "Wählen Sie das Startdatum im ersten Feld aus oder geben Sie es ein.",
+    "step_2": "Wählen Sie das Enddatum im zweiten Feld aus oder geben Sie es ein, um die Anzahl sofort zu sehen.",
+    "why_use_title": "Warum dieses Tool nutzen?",
+    "why_use_intro": "Unser Datumsrechner wurde entwickelt, um schnell, privat und von jedem Gerät aus zugänglich zu sein.",
+    "benefit_1_title": "100% Privat",
+    "benefit_1_text": "Keine Datumsangaben oder persönlichen Informationen werden an externe Server gesendet.",
+    "benefit_2_title": "Schnell und präzise",
+    "benefit_2_text": "Sofortige Berechnungen basierend auf dem Kalender Ihres eigenen Geräts.",
+    "benefit_3_title": "Völlig kostenlos",
+    "benefit_3_text": "Keine Registrierung, kein Abonnement und keine versteckten Kosten.",
+    "benefit_4_title": "Keine Installation",
+    "benefit_4_text": "Funktioniert direkt in Ihrem Browser, egal ob auf dem Computer oder Smartphone.",
+    "footer_text": "Tap to Tool - Kostenlose Tools, die direkt in Ihrem Browser laufen."
+  }
+}

@@ -9,7 +9,8 @@
 	--fundo-body-FILL: rgb(246, 246, 246);
 	--hover: rgba(230, 230, 230, 0.60);
 	
-	--destaque: #f1a2c9;
+	--bg-destaque: rgba(var(--padrao), 1);
+	--cor-destaque: var(--fundo-card);
 
 	--opacidade-fraca: 0.3;
 	--opacidade-media: 0.4;
@@ -36,7 +37,9 @@
 	--fundo-body-FILL: rgb(15, 15, 15);
 	--hover: #3a3a3a;
 
-	--destaque: #f1a2c9;
+	--bg-destaque: rgb(63, 63, 116);
+	--cor-destaque: rgba(var(--padrao), 1);
+
 	--divAtiva: #a58b8ba2;
 
 	--opacidade-fraca: 0.1;

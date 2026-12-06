@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "Sichere Passwörter generieren - Tap to Tool",
+    "description": "Erstellen Sie sofort zufällige, starke und sichere Passwörter. Passen Sie Länge und Zeichen an. 100% privat und direkt in Ihrem Browser.",
+    "keywords": "passwort generator, sicheres passwort erstellen, zufallspasswort, passwort sicherheit, passwort generieren"
+  },
+  "schema": {
+    "app_name": "Passwort-Generator",
+    "app_description": "Kostenloses Tool zum Erstellen zufälliger und sicherer Passwörter, ohne Daten an Server zu senden.",
+    "howto_name": "Wie man ein starkes Passwort generiert",
+    "howto_description": "Folgen Sie diesen einfachen Schritten, um Ihr individuelles und sicheres Passwort zu erstellen.",
+    "breadcrumb_home": "Startseite",
+    "breadcrumb_current": "Passwort-Generator"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo": "Passwort-Generator",
+    "label_tamanho": "Passwortlänge",
+    "placeholder_tamanho": "12",
+    "label_maiusculas": "Großbuchstaben",
+    "label_minusculas": "Kleinbuchstaben",
+    "label_numeros": "Zahlen",
+    "label_simbolos": "Symbole",
+    "label_acentos": "Akzentzeichen einschließen",
+    "btn_gerar": "Passwort generieren",
+    "btn_copiar": "Kopieren",
+    "btn_copiado": "Kopiert!",
+    "msg_erro_selecao": "Bitte wählen Sie mindestens einen Zeichentyp aus!",
+    "msg_limite_tamanho": "Die Länge muss zwischen 6 und 64 liegen.",
+    "label_resultado": "Generiertes Passwort",
+    "label_copiar": "Passwort kopieren",
+    "label_gerar": "Neues Passwort generieren"
+  },
+  "content": {
+    "h1_seo": "Starke und zufällige Passwörter generieren",
+    "intro_text": "Erstellen Sie komplexe und sichere Passwörter, um Ihre Online-Konten schnell, kostenlos und absolut privat zu schützen.",
+    "usage_title": "So verwenden Sie den Generator",
+    "step_1": "Legen Sie die gewünschte Passwortlänge fest (zwischen 6 und 64 Zeichen).",
+    "step_2": "Wählen Sie die Zeichentypen aus, die enthalten sein sollen (Großbuchstaben, Kleinbuchstaben, Zahlen, Symbole und optional Akzentzeichen).",
+    "why_use_title": "Warum starke Passwörter verwenden?",
+    "why_use_intro": "Einfache oder vorhersehbare Passwörter sind anfällig für Brute-Force- und Wörterbuchangriffe.",
+    "benefit_1_title": "Maximale Sicherheit",
+    "benefit_1_text": "Echte Zufälligkeit macht das Passwort praktisch unmöglich zu erraten.",
+    "benefit_2_title": "Volle Privatsphäre",
+    "benefit_2_text": "Das Passwort wird lokal in Ihrem Browser generiert; keine Daten verlassen Ihren Computer.",
+    "benefit_3_title": "Anpassbarkeit",
+    "benefit_3_text": "Passen Sie das Passwort an die spezifischen Anforderungen jeder Website oder App an.",
+    "benefit_4_title": "Schnelligkeit",
+    "benefit_4_text": "Generieren Sie komplexe Kombinationen in Millisekunden mit nur einem Klick.",
+    "footer_text": "Denken Sie daran: Geben Sie Ihre Passwörter niemals an Dritte weiter und verwenden Sie einen vertrauenswürdigen Passwort-Manager."
+  }
+}

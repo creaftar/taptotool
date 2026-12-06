@@ -1,0 +1,216 @@
+---
+import ToolLayout from "@/layout/ToolLayout.astro";
+import '@/assets/styles/pages/random/name-generator.css';
+
+export async function getStaticPaths() {
+  return [
+    { params: { lang: undefined } }, // /random/name-generator (en, padrão)
+    { params: { lang: 'pt' } },
+    { params: { lang: 'es' } },
+    { params: { lang: 'fr' } },
+    { params: { lang: 'it' } },
+    { params: { lang: 'de' } },
+    { params: { lang: 'ru' } },
+    { params: { lang: 'id' } },
+    { params: { lang: 'hi' } },
+    { params: { lang: 'zh' } },
+  ];
+}
+
+import pt from "@/i18n/pages/random/namegenerator/pt.json";
+import en from "@/i18n/pages/random/namegenerator/en.json";
+import es from "@/i18n/pages/random/namegenerator/es.json";
+import fr from "@/i18n/pages/random/namegenerator/fr.json";
+import it from "@/i18n/pages/random/namegenerator/it.json";
+import de from "@/i18n/pages/random/namegenerator/de.json";
+import ru from "@/i18n/pages/random/namegenerator/ru.json";
+import id from "@/i18n/pages/random/namegenerator/id.json";
+import hi from "@/i18n/pages/random/namegenerator/hi.json";
+import zh from "@/i18n/pages/random/namegenerator/zh.json";
+
+const locales = { pt, en, es, fr, it, de, ru, id, hi, zh };
+
+const { lang: paramLang } = Astro.params;
+const lang = (paramLang === 'en' || !paramLang) ? 'en' : paramLang;
+
+const d = locales[lang as keyof typeof locales] || locales.en;
+
+const urlPath = lang === 'en' ? '' : `/${lang}`;
+const currentUrl = `https://taptotool.com${urlPath}/random/name-generator/`;
+---
+
+<ToolLayout
+  title={d.seo.title}
+  description={d.seo.description}
+  keywords={d.seo.keywords}
+  lang={lang}
+  canonical={currentUrl}
+>
+<script type="application/ld+json" slot="ld-json" set:html={JSON.stringify({
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": `${currentUrl}#software`,
+      "name": d.schema.app_name,
+      "alternateName": en.schema.app_name,
+      "url": currentUrl,
+      "applicationCategory": "UtilityApplication",
+      "operatingSystem": "Any",
+      "inLanguage": lang,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": d.ui.price_currency || "USD",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": { "@id": "https://taptotool.com/#organization" },
+      "description": d.schema.app_description
+    },
+    {
+      "@type": "HowTo",
+      "@id": `${currentUrl}#howto`,
+      "name": d.schema.howto_name,
+      "description": d.schema.howto_description,
+      "mainEntityOfPage": { "@id": `${currentUrl}#webpage` },
+      "totalTime": "PT1M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": d.content.step_1,
+          "text": d.content.step_1
+        },
+        {
+          "@type": "HowToStep",
+          "name": d.content.step_2,
+          "text": d.content.step_2
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": `${currentUrl}#webpage`,
+      "url": currentUrl,
+      "name": d.seo.title,
+      "isPartOf": { "@id": "https://taptotool.com/#website" },
+      "description": d.seo.description,
+      "breadcrumb": { "@id": `${currentUrl}#breadcrumb` },
+      "inLanguage": lang,
+      "mainEntity": { "@id": `${currentUrl}#software` }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": `${currentUrl}#breadcrumb`,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": d.schema.breadcrumb_home,
+          "item": "https://taptotool.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": d.schema.breadcrumb_current,
+          "item": currentUrl
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://taptotool.com/#website",
+      "url": "https://taptotool.com/",
+      "name": "Tap to Tool",
+      "publisher": { "@id": "https://taptotool.com/#organization" },
+      "inLanguage": lang
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://taptotool.com/#organization",
+      "name": "Tap to Tool",
+      "url": "https://taptotool.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://taptotool.com/web-app-manifest-512x512.png",
+        "width": "512",
+        "height": "512"
+      },
+      "sameAs": [
+        "https://www.youtube.com/@TaptoTool",
+        "https://www.youtube.com/@TaptoTool-English"
+      ]
+    }
+  ]
+})}>
+</script>
+
+  <div id="gn-app" data-i18n={JSON.stringify(d.ui)}>
+    <div class="gn-topo-ferramenta" hidden>{d.ui.titulo_ferramenta}</div>
+    <div class="gn-grupo-campos">
+      <div class="gn-campo">
+        <label for="gn-tipo">{d.ui.rotulo_tipo}</label>
+        <select id="gn-tipo">
+          <option value="masculino">{d.ui.opcao_masculino}</option>
+          <option value="feminino">{d.ui.opcao_feminino}</option>
+          <option value="sobrenome">{d.ui.opcao_sobrenome}</option>
+          <option value="fantasia">{d.ui.opcao_fantasia}</option>
+          <option value="completo">{d.ui.opcao_completo}</option>
+        </select>
+      </div>
+      <div class="gn-campo">
+        <label for="gn-quantidade">{d.ui.rotulo_quantidade}</label>
+        <input id="gn-quantidade" type="number" min="1" max="50" value="10">
+      </div>
+    </div>
+    <div class="gn-acoes">
+      <button id="gn-gerar" type="button">
+        <i class="fa-solid fa-dice" aria-hidden="true"></i>
+        {d.ui.botao_gerar}
+      </button>
+      <button id="gn-copiar-todos" type="button" class="gn-secundario">
+        <i class="fa-solid fa-copy" aria-hidden="true"></i>
+        {d.ui.botao_copiar_todos}
+      </button>
+    </div>
+    <div id="gn-aviso" role="alert" hidden></div>
+    <div class="gn-container-resultado">
+      <div id="gn-resultado" aria-live="polite">
+        <p class="gn-placeholder">{d.ui.placeholder_resultado}</p>
+      </div>
+    </div>
+  </div>
+
+  <article id="description-area" slot="SEO">
+      <header>
+          <h1>{d.content.h1_seo}</h1>
+          <p>{d.content.intro_text}</p>
+      </header>
+      <section>
+          <h2>{d.content.usage_title}</h2>
+          <ol>
+              <li>{d.content.step_1}</li>
+              <li>{d.content.step_2}</li>
+          </ol>
+      </section>
+      <section>
+          <h2>{d.content.why_use_title}</h2>
+          <p>{d.content.why_use_intro}</p>
+          <ul>
+              <li><span class="title-list">{d.content.benefit_1_title}</span><p>- {d.content.benefit_1_text}</p></li>
+              <li><span class="title-list">{d.content.benefit_2_title}</span><p>- {d.content.benefit_2_text}</p></li>
+              <li><span class="title-list">{d.content.benefit_3_title}</span><p>- {d.content.benefit_3_text}</p></li>
+              <li><span class="title-list">{d.content.benefit_4_title}</span><p>- {d.content.benefit_4_text}</p></li>
+          </ul>
+      </section>
+      <footer>
+          <div class="share-buttons">
+              <p>{d.content.footer_text}</p>
+          </div>
+      </footer>
+  </article>
+
+  <script>
+    import '@/assets/scripts/imports/namegenerator.js';
+  </script>
+</ToolLayout>

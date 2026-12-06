@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "强力安全密码生成器 - Tap to Tool",
+    "description": "立即创建随机、强力且安全的密码。自定义长度、符号和特殊字符。100%隐私保护，完全在您的浏览器中运行。",
+    "keywords": "密码生成器, 创建强密码, 随机密码, 数字安全, 密码设置"
+  },
+  "schema": {
+    "app_name": "密码生成器",
+    "app_description": "免费工具，用于创建随机且安全的密码，无需将数据发送到服务器。",
+    "howto_name": "如何生成强密码",
+    "howto_description": "按照简单的步骤创建您的个性化安全密码。",
+    "breadcrumb_home": "首页",
+    "breadcrumb_current": "密码生成器"
+  },
+  "ui": {
+    "price_currency": "CNY",
+    "titulo": "密码生成器",
+    "label_tamanho": "密码长度",
+    "placeholder_tamanho": "12",
+    "label_maiusculas": "大写字母",
+    "label_minusculas": "小写字母",
+    "label_numeros": "数字",
+    "label_simbolos": "符号",
+    "label_acentos": "包含特殊字符",
+    "btn_gerar": "生成密码",
+    "btn_copiar": "复制",
+    "btn_copiado": "已复制！",
+    "msg_erro_selecao": "请至少选择一种字符类型！",
+    "msg_limite_tamanho": "长度必须在 6 到 64 之间。",
+    "label_resultado": "生成的密码",
+    "label_copiar": "复制密码",
+    "label_gerar": "生成新密码"
+  },
+  "content": {
+    "h1_seo": "强力随机密码生成器",
+    "intro_text": "创建复杂且安全的密码，以快速、免费且完全私密的方式保护您的在线账户。",
+    "usage_title": "如何使用生成器",
+    "step_1": "设置所需的密码长度（6 到 64 个字符之间）。",
+    "step_2": "选择您想要包含的字符类型（大写、小写、数字、符号以及可选的特殊字符）。",
+    "why_use_title": "为什么要使用强密码？",
+    "why_use_intro": "简单或可预测的密码容易受到暴力破解和字典攻击。",
+    "benefit_1_title": "最高安全性",
+    "benefit_1_text": "真正的随机性使密码几乎无法被猜测。",
+    "benefit_2_title": "完全隐私",
+    "benefit_2_text": "密码在您的浏览器中本地生成；没有任何数据会离开您的计算机。",
+    "benefit_3_title": "高度自定义",
+    "benefit_3_text": "调整密码以满足每个网站或应用程序的具体要求。",
+    "benefit_4_title": "快速高效",
+    "benefit_4_text": "只需点击一下，即可在毫秒内生成复杂的组合。",
+    "footer_text": "请记住：切勿与任何人分享您的密码，并使用可靠的密码管理器。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "seo": {
+    "title": "Convertir PNG en PDF en ligne et gratuitement - Tap to Tool",
+    "description": "Convertissez plusieurs images PNG en PDF avec fond blanc et aperçu détaillé directement dans votre navigateur. Cliquez sur l'aperçu pour télécharger, sans inscription.",
+    "keywords": "convertir png en pdf, plusieurs images png en pdf, transformer png en pdf, convertisseur png pdf en ligne, png avec fond blanc en pdf"
+  },
+  "schema": {
+    "app_name": "Convertir PNG en PDF",
+    "app_description": "Outil en ligne pour convertir plusieurs images PNG en fichiers PDF directement dans le navigateur avec aperçu détaillé et téléchargement en un clic.",
+    "howto_name": "Comment convertir PNG en PDF",
+    "howto_description": "Étapes simples pour transformer plusieurs images PNG en un document PDF avec fond blanc.",
+    "breadcrumb_home": "Accueil",
+    "breadcrumb_current": "Convertir PNG en PDF"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_principal": "Convertir PNG en PDF",
+    "instrucao_colagem": "Choisir des fichiers",
+    "legenda_drop": "Ou déposez les fichiers ici",
+    "texto_preview": "Cliquez sur l'image pour convertir et télécharger le PDF",
+    "texto_contador_paginas": "Page 1 sur 1",
+    "mensagem_sucesso": "PDF généré et téléchargé avec succès !",
+    "mensagem_erro_formato": "Veuillez insérer ou sélectionner des images PNG valides.",
+    "mensagem_vazio": "Ajoutez au moins une image pour voir l'aperçu."
+  },
+  "content": {
+    "h1_seo": "Convertir PNG en PDF en ligne",
+    "intro_text": "Transformez plusieurs images PNG en fichiers PDF instantanément avec un aperçu détaillé, un fond blanc et un téléchargement direct en cliquant sur l'aperçu. Tout est traité sur votre appareil, garantissant une confidentialité totale.",
+    "usage_title": "Comment utiliser le convertisseur PNG en PDF",
+    "step_1": "Sélectionnez plusieurs fichiers PNG ou collez vos images dans la zone indiquée.",
+    "step_2": "Visualisez l'aperçu avec fond blanc et compteur de pages, cliquez sur l'aperçu pour convertir et télécharger votre fichier PDF prêt en quelques secondes.",
+    "why_use_title": "Pourquoi utiliser Tap to Tool ?",
+    "why_use_intro": "Notre outil a été conçu pour offrir praticité et sécurité.",
+    "benefit_1_title": "100% dans le navigateur",
+    "benefit_1_text": "Vos fichiers ne quittent jamais votre ordinateur ou votre téléphone.",
+    "benefit_2_title": "Sans inscription",
+    "benefit_2_text": "Utilisez-le autant de fois que vous le souhaitez, sans créer de compte ni vous connecter.",
+    "benefit_3_title": "Totalement gratuit",
+    "benefit_3_text": "Sans frais cachés, abonnements ou limites restrictives.",
+    "benefit_4_title": "Rapide et léger",
+    "benefit_4_text": "Pas d'attente sur des serveurs ou de lenteur liée à internet.",
+    "footer_text": "Tap to Tool - Outils gratuits qui fonctionnent directement dans votre navigateur."
+  }
+}

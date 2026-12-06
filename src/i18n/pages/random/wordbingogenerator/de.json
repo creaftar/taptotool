@@ -1,0 +1,54 @@
+{
+  "seo": {
+    "title": "Kostenloser Online Wort-Bingo-Generator - Tap to Tool",
+    "description": "Erstellen Sie individuelle Wort-Bingo-Karten online. Geben Sie Ihre Wörter ein, wählen Sie das Format und drucken Sie die Karten sofort aus. 100% kostenlos.",
+    "keywords": "bingo generator, wort-bingo, bingo karten erstellen, bingo vorlagen, bingo für die schule, bingo spiel erstellen"
+  },
+  "schema": {
+    "app_name": "Wort-Bingo-Generator",
+    "app_description": "Kostenloses Online-Tool zum Erstellen und Ausdrucken individueller Bingo-Karten basierend auf einer Wortliste.",
+    "howto_name": "Wie man Wort-Bingo-Karten erstellt",
+    "howto_description": "Einfache Schritt-für-Schritt-Anleitung zur Erstellung zufälliger Bingo-Karten direkt im Browser.",
+    "breadcrumb_home": "Startseite",
+    "breadcrumb_current": "Wort-Bingo-Generator"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "rotulo_palavras": "Wortliste (ein Wort pro Zeile):",
+    "placeholder_palavras": "Geben Sie Ihre Wörter hier ein oder fügen Sie sie ein...\nBeispiel:\nApfel\nBanane\nTraube\nOrange\nBirne",
+    "rotulo_tamanho": "Kartengröße:",
+    "opcao_3x3": "3x3 (9 Felder)",
+    "opcao_4x4": "4x4 (16 Felder)",
+    "opcao_5x5": "5x5 (25 Felder)",
+    "rotulo_quantidade": "Anzahl der Karten:",
+    "rotulo_espaco_livre": "Zentrales 'Frei'-Feld einfügen",
+    "botao_gerar": "Bingo-Karten generieren",
+    "botao_imprimir": "Karten drucken",
+    "erro_palavras_insuficientes": "Sie benötigen mindestens {min} Wörter, um eine {tamanho} Karte zu erstellen (mit Freifeld werden {min_livre} benötigt).",
+    "cartela_titulo": "Bingo-Karte",
+    "espaco_livre_texto": "FREI",
+    "paste_text": "Zum Einfügen klicken",
+    "paste_shortcut": "Strg + V",
+    "error_clipboard": "Versuchen Sie es mit STRG + V oder überprüfen Sie, ob die Anzeige Ihrer Zwischenablage erlaubt ist.",
+    "tooltip_copy": "Text kopieren",
+    "tooltip_delete": "Text löschen"
+  },
+  "content": {
+    "h1_seo": "Online Wort-Bingo-Generator",
+    "intro_text": "Erstellen Sie schnell und einfach individuelle Bingo-Karten. Geben Sie Ihre Wortliste ein, wählen Sie das Format und generieren Sie so viele zufällige Kombinationen, wie Sie für Ihren Unterricht, Ihre Party oder Ihr Event benötigen.",
+    "usage_title": "So verwenden Sie den Bingo-Generator",
+    "step_1": "Fügen Sie Ihre Wortliste in das Textfeld ein oder geben Sie sie ein, wobei jedes Wort in einer neuen Zeile stehen sollte.",
+    "step_2": "Wählen Sie die Rastergröße, die gewünschte Anzahl an Karten und klicken Sie auf 'Bingo-Karten generieren'.",
+    "why_use_title": "Warum unser Bingo-Generator?",
+    "why_use_intro": "Unser Tool ist schnell, praktisch und sicher für Lehrer, Eltern und Veranstalter konzipiert.",
+    "benefit_1_title": "100% Kostenlos",
+    "benefit_1_text": "Keine versteckten Kosten, Abonnements oder Nutzungslimits beim Erstellen Ihrer Karten.",
+    "benefit_2_title": "Voller Datenschutz",
+    "benefit_2_text": "Alles wird direkt in Ihrem Browser verarbeitet. Ihre Wortlisten werden niemals an einen Server gesendet.",
+    "benefit_3_title": "Druckfertig",
+    "benefit_3_text": "Erstellen Sie mit einem Klick mehrere einzigartige Karten und drucken Sie diese direkt über den Browser aus.",
+    "benefit_4_title": "Einfach anzupassen",
+    "benefit_4_text": "Wählen Sie zwischen 3x3, 4x4 oder 5x5 Formaten und fügen Sie optional ein freies Feld in der Mitte hinzu.",
+    "footer_text": "Tool läuft zu 100% im Browser. Es werden keine Daten gespeichert oder geteilt."
+  }
+}

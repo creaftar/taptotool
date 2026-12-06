@@ -1,0 +1,47 @@
+{
+  "seo": {
+    "title": "Contador de Días Entre Fechas - Tap to Tool",
+    "description": "Calcula cuántos días, semanas y años faltan o han pasado entre dos fechas. Herramienta gratuita, rápida y 100% en el navegador.",
+    "keywords": "contador de días, diferencia entre fechas, calcular días, cuántos días faltan, días hábiles y naturales, calcular años entre fechas"
+  },
+  "schema": {
+    "app_name": "Contador de Días Entre Fechas",
+    "app_description": "Herramienta online gratuita para calcular la diferencia de días, semanas y años entre dos fechas directamente en el navegador.",
+    "howto_name": "Cómo calcular días entre dos fechas",
+    "howto_description": "Pasos sencillos para descubrir el intervalo exacto de tiempo entre una fecha inicial y una fecha final.",
+    "breadcrumb_home": "Inicio",
+    "breadcrumb_current": "Contador de Días"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_ferramenta": "Contador de días entre fechas",
+    "subtitulo_ferramenta": "Calcula la diferencia exacta de días, semanas y años entre dos fechas de forma sencilla y rápida.",
+    "rotulo_data_inicio": "Fecha de inicio",
+    "rotulo_data_fim": "Fecha de fin",
+    "rotulo_incluir_fim": "Incluir el último día en el conteo",
+    "rotulo_resultado": "Resultado",
+    "unidade_dias": "días",
+    "detalhes_semanas": "Aproximadamente {semanas} semanas",
+    "detalhes_anos": "Aproximadamente {anos} años",
+    "erro_data_vazia": "Por favor, completa ambas fechas.",
+    "erro_data_posterior": "La fecha de inicio no puede ser posterior a la fecha de fin."
+  },
+  "content": {
+    "h1_seo": "Contador de Días Entre Fechas",
+    "intro_text": "¿Necesitas saber exactamente cuántos días, semanas o años faltan para un evento o cuánto tiempo ha pasado desde una fecha específica? Usa nuestra calculadora gratuita para descubrirlo en segundos.",
+    "usage_title": "Cómo usar el contador de días",
+    "step_1": "Selecciona o escribe la fecha de inicio en el primer campo.",
+    "step_2": "Selecciona o escribe la fecha final en el segundo campo para visualizar el conteo al instante.",
+    "why_use_title": "¿Por qué usar esta herramienta?",
+    "why_use_intro": "Nuestra calculadora de fechas ha sido desarrollada para ser ágil, privada y accesible desde cualquier dispositivo.",
+    "benefit_1_title": "100% Privado",
+    "benefit_1_text": "Ningún dato de fecha o información personal se envía a servidores externos.",
+    "benefit_2_title": "Rápido y Preciso",
+    "benefit_2_text": "Cálculos instantáneos basados en el calendario de tu propio dispositivo.",
+    "benefit_3_title": "Totalmente Gratuito",
+    "benefit_3_text": "Sin necesidad de registro, suscripciones ni cargos ocultos.",
+    "benefit_4_title": "Sin Instalación",
+    "benefit_4_text": "Funciona directamente en tu navegador, ya sea en el ordenador o en el móvil.",
+    "footer_text": "Tap to Tool - Herramientas gratuitas que funcionan directamente en tu navegador."
+  }
+}

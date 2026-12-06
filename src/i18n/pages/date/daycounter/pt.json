@@ -1,0 +1,47 @@
+{
+  "seo": {
+    "title": "Contador de Dias Entre Datas - Tap to Tool",
+    "description": "Calcule quantos dias, semanas e anos faltam ou se passaram entre duas datas. Ferramenta gratuita, rápida e 100% no navegador.",
+    "keywords": "contador de dias, diferença entre datas, calcular dias, quantos dias faltam, dias úteis e corridos, calcular anos entre datas"
+  },
+  "schema": {
+    "app_name": "Contador de Dias Entre Datas",
+    "app_description": "Ferramenta online gratuita para calcular a diferença de dias, semanas e anos entre duas datas diretamente no navegador.",
+    "howto_name": "Como calcular dias entre duas datas",
+    "howto_description": "Passo a passo simples para descobrir o intervalo exato de tempo entre o dia inicial e o dia final.",
+    "breadcrumb_home": "Página Inicial",
+    "breadcrumb_current": "Contador de Dias"
+  },
+  "ui": {
+    "price_currency": "BRL",
+    "titulo_ferramenta": "Contador de dias entre datas",
+    "subtitulo_ferramenta": "Calcule a diferença exata de dias, semanas e anos entre duas datas de forma simples e rápida.",
+    "rotulo_data_inicio": "Data de início",
+    "rotulo_data_fim": "Data de fim",
+    "rotulo_incluir_fim": "Incluir o último dia na contagem",
+    "rotulo_resultado": "Resultado",
+    "unidade_dias": "dias",
+    "detalhes_semanas": "Aproximadamente {semanas} semanas",
+    "detalhes_anos": "Aproximadamente {anos} anos",
+    "erro_data_vazia": "Por favor, preencha ambas as datas.",
+    "erro_data_posterior": "A data de início não pode ser posterior à data de fim."
+  },
+  "content": {
+    "h1_seo": "Contador de Dias Entre Datas",
+    "intro_text": "Precisa saber exatamente quantos dias, semanas ou anos faltam para um evento ou quanto tempo passou desde uma data específica? Use nossa calculadora gratuita para descobrir em segundos.",
+    "usage_title": "Como usar o contador de dias",
+    "step_1": "Selecione ou digite a data de início no primeiro campo.",
+    "step_2": "Selecione ou digite a data final no segundo campo para visualizar a contagem instantaneamente.",
+    "why_use_title": "Por que usar esta ferramenta?",
+    "why_use_intro": "Nossa calculadora de datas foi desenvolvida para ser ágil, privada e acessível de qualquer dispositivo.",
+    "benefit_1_title": "100% Privado",
+    "benefit_1_text": "Nenhum dado de data ou informação pessoal é enviado para servidores externos.",
+    "benefit_2_title": "Rápido e Preciso",
+    "benefit_2_text": "Cálculos instantâneos baseados no calendário do seu próprio dispositivo.",
+    "benefit_3_title": "Totalmente Gratuito",
+    "benefit_3_text": "Sem necessidade de cadastro, assinaturas ou cobranças ocultas.",
+    "benefit_4_title": "Sem Instalação",
+    "benefit_4_text": "Funciona direto no seu navegador, seja no computador ou no celular.",
+    "footer_text": "Tap to Tool - Ferramentas gratuitas que rodam direto no seu navegador."
+  }
+}

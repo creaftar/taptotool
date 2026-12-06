@@ -16,6 +16,16 @@
     "click_counter": "Klickzähler",
     "icons": "Icon-Bibliothek",
     "crossword": "Kreuzworträtsel online erstellen",
-    "word_search": "Wortsuche online erstellen"
+    "word_search": "Wortsuche online erstellen",
+    "passwordgenerator": "Passwort-Generator",
+    "dice": "Online-Würfel",
+    "sortlist": "Online-Zufallsgenerator",
+    "pngtopdf": "PNG zu PDF",
+    "linkgenerator": "Link-Generator",
+    "wordbingogenerator": "Wort-Bingo-Generator",
+    "resumebuilder": "Lebenslauf-Generator",
+    "cnpjgenerator": "CNPJ-Generator",
+    "namegenerator": "Namensgenerator",
+    "daycounter": "Tagezähler"
   }
 }

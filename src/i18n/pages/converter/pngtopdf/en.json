@@ -1,0 +1,44 @@
+{
+  "seo": {
+    "title": "Convert PNG to PDF Online for Free - Tap to Tool",
+    "description": "Convert multiple PNG images to PDF with white background and detailed preview directly in your browser. Click the preview to download, no registration required.",
+    "keywords": "convert png to pdf, multiple png to pdf, turn png into pdf, online png to pdf converter, png with white background to pdf"
+  },
+  "schema": {
+    "app_name": "PNG to PDF Converter",
+    "app_description": "Online tool to convert multiple PNG images into PDF files directly in your browser with detailed preview and click-to-download functionality.",
+    "howto_name": "How to convert PNG to PDF",
+    "howto_description": "Simple step-by-step guide to transform multiple PNG images into a PDF document with a white background.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "PNG to PDF Converter"
+  },
+  "ui": {
+    "price_currency": "USD",
+    "titulo_principal": "Convert PNG to PDF",
+    "instrucao_colagem": "Choose files",
+    "legenda_drop": "Or drop files here",
+    "texto_preview": "Click the image to convert and download the PDF",
+    "texto_contador_paginas": "Page 1 of 1",
+    "mensagem_sucesso": "PDF generated and downloaded successfully!",
+    "mensagem_erro_formato": "Please insert or select valid PNG images.",
+    "mensagem_vazio": "Add at least one image to see the preview."
+  },
+  "content": {
+    "h1_seo": "Convert PNG to PDF Online",
+    "intro_text": "Transform multiple PNG images into PDF files instantly with detailed preview, white background, and direct download upon clicking the preview. Everything is processed on your device, ensuring total privacy.",
+    "usage_title": "How to use the PNG to PDF converter",
+    "step_1": "Select multiple PNG files or paste your images into the indicated area.",
+    "step_2": "View the preview with white background and page counter, click the preview to convert and download your ready-to-use PDF file in seconds.",
+    "why_use_title": "Why use Tap to Tool?",
+    "why_use_intro": "Our tool was developed to offer convenience without compromising your security.",
+    "benefit_1_title": "100% in-browser",
+    "benefit_1_text": "Your files never leave your computer or mobile device.",
+    "benefit_2_title": "No registration",
+    "benefit_2_text": "Use it as many times as you want, without needing to create accounts or log in.",
+    "benefit_3_title": "Totally free",
+    "benefit_3_text": "No hidden fees, subscriptions, or restrictive limits.",
+    "benefit_4_title": "Fast and lightweight",
+    "benefit_4_text": "No waiting in server queues or internet lag.",
+    "footer_text": "Tap to Tool - Free tools that run directly in your browser."
+  }
+}

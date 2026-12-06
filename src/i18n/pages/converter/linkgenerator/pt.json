@@ -1,0 +1,59 @@
+{
+  "seo": {
+    "title": "Gerador de Links para WhatsApp, E-mail, SMS e Sites - Tap to Tool",
+    "description": "Gere links prontos para WhatsApp, e-mail, telefone e sites instantaneamente no seu navegador. Ferramenta 100% gratuita, sem cadastro e sem anúncios.",
+    "keywords": "gerador de link whatsapp, criar link wa me, gerador de mailto, encurtador de link rapido, criar link para site"
+  },
+  "schema": {
+    "app_name": "Gerador de Links",
+    "app_description": "Ferramenta online e gratuita para gerar links formatados de WhatsApp, e-mail, telefone e sites diretamente no navegador.",
+    "howto_name": "Como gerar um link personalizado",
+    "howto_description": "Passo a passo simples para criar links prontos para uso em mensagens e sites.",
+    "breadcrumb_home": "Página Inicial",
+    "breadcrumb_current": "Gerador de Links"
+  },
+  "ui": {
+    "price_currency": "BRL",
+    "rotulo_tipo": "Tipo de Destino",
+    "opcao_site": "Site ou Página Web",
+    "opcao_email": "E-mail",
+    "opcao_telefone": "WhatsApp / Telefone",
+    "opcao_sms": "Mensagem SMS",
+    "rotulo_destino": "Destino",
+    "placeholder_destino": "Digite o endereço, número ou e-mail",
+    "rotulo_assunto": "Assunto do E-mail",
+    "placeholder_assunto": "Digite o assunto opcional",
+    "rotulo_mensagem": "Mensagem Pré-preenchida",
+    "placeholder_mensagem": "Digite a mensagem opcional",
+    "botao_gerar": "Gerar Link",
+    "rotulo_resultado": "Link Gerado",
+    "placeholder_resultado": "O link gerado aparecerá aqui",
+    "botao_copiar": "Copiar Link",
+    "mensagem_copiado": "Link copiado com sucesso!",
+    "erro_destino_vazio": "Por favor, preencha o campo de destino.",
+    "botao_qrcode": "Ir para Gerador de QR Code",
+    "paste_text": "Clique para colar seu texto",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Tente colar com CTRL + V ou veja se está permitido que vejamos sua área de transferência",
+    "tooltip_copy": "Copiar o texto",
+    "tooltip_delete": "Limpar texto"
+  },
+  "content": {
+    "h1_seo": "Gerador de Links para WhatsApp, E-mail e Sites",
+    "intro_text": "Crie links prontos para clique de forma rápida. Escolha o tipo de destino, insira as informações necessárias e obtenha um link formatado instantaneamente, sem precisar instalar nada.",
+    "usage_title": "Como usar o Gerador de Links",
+    "step_1": "Selecione o tipo de destino desejado, como WhatsApp, e-mail, SMS ou endereço de site.",
+    "step_2": "Preencha os campos com o número, endereço ou mensagem e clique em gerar para copiar o seu link.",
+    "why_use_title": "Por que usar nosso Gerador de Links?",
+    "why_use_intro": "Nossa ferramenta foi desenvolvida para facilitar a criação de atalhos de comunicação sem burocracia.",
+    "benefit_1_title": "100% no Navegador",
+    "benefit_1_text": "Todo o processamento é feito no seu dispositivo, garantindo velocidade e privacidade total.",
+    "benefit_2_title": "Sem Cadastro",
+    "benefit_2_text": "Abra a ferramenta e use imediatamente, sem necessidade de criar contas ou fazer login.",
+    "benefit_3_title": "Privacidade Garantida",
+    "benefit_3_text": "Nenhum dado ou número inserido é enviado para servidores externos.",
+    "benefit_4_title": "Gratuito",
+    "benefit_4_text": "Utilize quantas vezes precisar sem custos ou limitações ocultas.",
+    "footer_text": "Ferramenta parte do ecossistema Tap to Tool. Rodando localmente para sua total segurança."
+  }
+}

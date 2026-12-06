@@ -1,0 +1,105 @@
+#srt-app {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  max-width: 680px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  font-family: "texto", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: rgba(var(--padrao), 1);
+}
+
+#srt-app * { box-sizing: border-box; }
+
+#srt-app .srt-rotulo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+#srt-app .srt-campo {
+  width: 100%;
+  min-height: 140px;
+  padding: 12px;
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 8px;
+  color: inherit;
+  font-family: inherit;
+  font-size: 1rem;
+  line-height: 1.5;
+  resize: vertical;
+}
+
+#srt-app .srt-campo:focus-visible {
+  outline: none;
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.1);
+}
+
+#srt-app .srt-acoes { display: flex; justify-content: center; }
+
+#srt-app .srt-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 32px;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+#srt-app .srt-btn:focus-visible {
+  outline: 2px solid rgba(var(--padrao), var(--opacidade-media));
+  outline-offset: 2px;
+}
+
+#srt-app .srt-btn-primario {
+  background-color: var(--bg-destaque);
+  color: var(--cor-destaque);
+  border: none;
+  width: 100%;
+  max-width: 300px;
+}
+
+#srt-app .srt-btn-primario:hover { opacity: 0.9; }
+
+#srt-app .srt-alerta {
+  margin: 0;
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 1px solid rgba(var(--padrao), var(--opacidade-media));
+  background-color: var(--fundo-card);
+  font-size: 0.95rem;
+}
+
+#srt-app .srt-painel {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 8px;
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.1);
+}
+
+#srt-app .srt-saida {
+  font-size: 1.25rem;
+  font-weight: 700;
+  word-break: break-word;
+}
+
+/* Tap to Tool: moldura do gadget de colar/copiar/apagar do textarea (o visual do gadget vem de addons/copytext.css) */
+.tt-area-wrap { position: relative; width: 100%; }
+.tt-area-wrap > textarea { display: block; width: 100%; box-sizing: border-box; min-height: 160px; padding-right: 48px !important; }
+.tt-area-wrap .container-icones-text { overflow: hidden; }
+.tt-area-wrap [data-tt-erro] { pointer-events: none; }

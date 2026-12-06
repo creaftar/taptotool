@@ -1,0 +1,59 @@
+{
+  "seo": {
+    "title": "WhatsApp、电子邮件、短信及网站链接生成器 - Tap to Tool",
+    "description": "在浏览器中即时生成 WhatsApp、电子邮件、电话和网站的快捷链接。100% 免费，无需注册，无广告。",
+    "keywords": "WhatsApp 链接生成器, 创建 wa.me 链接, mailto 链接生成器, 快速链接生成, 创建网站链接"
+  },
+  "schema": {
+    "app_name": "链接生成器",
+    "app_description": "一款免费的在线工具，可直接在浏览器中生成 WhatsApp、电子邮件、电话和网站的格式化链接。",
+    "howto_name": "如何生成自定义链接",
+    "howto_description": "创建可用于消息和网站的即用型链接的简单步骤。",
+    "breadcrumb_home": "首页",
+    "breadcrumb_current": "链接生成器"
+  },
+  "ui": {
+    "price_currency": "CNY",
+    "rotulo_tipo": "目标类型",
+    "opcao_site": "网站或网页",
+    "opcao_email": "电子邮件",
+    "opcao_telefone": "WhatsApp / 电话",
+    "opcao_sms": "短信 (SMS)",
+    "rotulo_destino": "目标地址",
+    "placeholder_destino": "输入地址、号码或电子邮件",
+    "rotulo_assunto": "邮件主题",
+    "placeholder_assunto": "输入可选主题",
+    "rotulo_mensagem": "预填消息",
+    "placeholder_mensagem": "输入可选消息",
+    "botao_gerar": "生成链接",
+    "rotulo_resultado": "生成的链接",
+    "placeholder_resultado": "生成的链接将显示在此处",
+    "botao_copiar": "复制链接",
+    "mensagem_copiado": "链接已成功复制！",
+    "erro_destino_vazio": "请填写目标地址字段。",
+    "botao_qrcode": "前往二维码生成器",
+    "paste_text": "点击以粘贴您的文本",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "请尝试使用 CTRL + V 粘贴，或检查是否已允许我们查看您的剪贴板",
+    "tooltip_copy": "复制文本",
+    "tooltip_delete": "清空文本"
+  },
+  "content": {
+    "h1_seo": "WhatsApp、电子邮件和网站链接生成器",
+    "intro_text": "快速创建可点击的快捷链接。选择目标类型，输入必要信息，即可立即获得格式化链接，无需安装任何软件。",
+    "usage_title": "如何使用链接生成器",
+    "step_1": "选择所需的目标类型，例如 WhatsApp、电子邮件、短信或网站地址。",
+    "step_2": "填写号码、地址或消息字段，然后点击生成以复制您的链接。",
+    "why_use_title": "为什么要使用我们的链接生成器？",
+    "why_use_intro": "我们的工具旨在简化通信快捷方式的创建过程，无需繁琐步骤。",
+    "benefit_1_title": "100% 基于浏览器",
+    "benefit_1_text": "所有处理均在您的设备上完成，确保速度和完全的隐私。",
+    "benefit_2_title": "无需注册",
+    "benefit_2_text": "打开工具即可立即使用，无需创建账户或登录。",
+    "benefit_3_title": "隐私保障",
+    "benefit_3_text": "输入的任何数据或号码都不会发送到外部服务器。",
+    "benefit_4_title": "完全免费",
+    "benefit_4_text": "您可以根据需要多次使用，没有任何隐藏费用或限制。",
+    "footer_text": "Tap to Tool 生态系统工具。本地运行，确保您的绝对安全。"
+  }
+}

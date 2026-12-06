@@ -1,0 +1,46 @@
+{
+  "seo": {
+    "title": "在线掷骰子 - 随机骰子模拟器 - Tap to Tool",
+    "description": "免费在线模拟掷骰子。自定义骰子数量和面数，快速获得公平的随机结果。",
+    "keywords": "在线掷骰子, 掷骰子模拟器, 随机数生成器, 骰子工具, d6, d20, 桌面游戏骰子"
+  },
+  "schema": {
+    "app_name": "在线掷骰子",
+    "app_description": "一款简单易用的在线工具，可模拟投掷多个自定义面数的骰子。",
+    "howto_name": "如何使用骰子模拟器",
+    "howto_description": "设置骰子数量和面数，点击投掷按钮，即可立即查看结果。",
+    "breadcrumb_home": "首页",
+    "breadcrumb_current": "在线掷骰子"
+  },
+  "ui": {
+    "price_currency": "CNY",
+    "label_qtd_dados": "骰子数量",
+    "label_faces_dado": "骰子面数",
+    "btn_lancar": "投掷骰子",
+    "btn_limpar": "清除",
+    "resultado_titulo": "投掷结果",
+    "soma_total": "总和：",
+    "erro_valor_invalido": "请输入有效数值（至少为 1）。",
+    "erro_limite_maximo": "单次投掷最多支持 100 个骰子。",
+    "placeholder_qtd": "例如：2",
+    "placeholder_faces": "例如：6"
+  },
+  "content": {
+    "h1_seo": "在线掷骰子：随机投掷模拟器",
+    "intro_text": "玩桌游或跑团（RPG）需要随机结果？我们的在线掷骰子工具让您可以随时随地在浏览器中投掷任意数量和面数的骰子。",
+    "usage_title": "如何使用",
+    "step_1": "选择您想要同时投掷的骰子数量。",
+    "step_2": "设置每个骰子的面数（例如：普通骰子为 6 面，RPG 常用 20 面）。",
+    "why_use_title": "为什么使用我们的骰子模拟器？",
+    "why_use_intro": "当您手头没有实体骰子时，这是一个实用且便捷的数字替代方案。",
+    "benefit_1_title": "完全免费",
+    "benefit_1_text": "无需注册，随时随地免费使用本工具。",
+    "benefit_2_title": "高度自定义",
+    "benefit_2_text": "支持创建任意面数的骰子，从经典的 D6 到 100 面骰子均可。",
+    "benefit_3_title": "隐私保护",
+    "benefit_3_text": "所有操作均在您的浏览器本地运行，不会向服务器发送任何数据。",
+    "benefit_4_title": "自动求和",
+    "benefit_4_text": "无需手动计算，工具会立即为您显示投掷结果的总和。",
+    "footer_text": "专为快速、轻量和安全而设计的随机抽奖工具。"
+  }
+}

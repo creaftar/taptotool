@@ -1,0 +1,49 @@
+{
+  "seo": {
+    "title": "角色与RPG姓名生成器 - Tap to Tool",
+    "description": "立即生成男性、女性、姓氏及奇幻风格姓名。100%免费，无需注册，直接在浏览器中使用。",
+    "keywords": "姓名生成器, RPG姓名, 随机姓名生成器, 角色命名, 起名工具"
+  },
+  "schema": {
+    "app_name": "姓名生成器",
+    "app_description": "一款免费的在线工具，可直接在浏览器中生成各类随机姓名。",
+    "howto_name": "如何使用姓名生成器",
+    "howto_description": "快速生成随机姓名的操作步骤。",
+    "breadcrumb_home": "首页",
+    "breadcrumb_current": "姓名生成器"
+  },
+  "ui": {
+    "price_currency": "CNY",
+    "titulo_ferramenta": "姓名生成器",
+    "rotulo_tipo": "姓名类型",
+    "opcao_masculino": "男性",
+    "opcao_feminino": "女性",
+    "opcao_sobrenome": "姓氏",
+    "opcao_fantasia": "奇幻 / RPG",
+    "opcao_completo": "全名",
+    "rotulo_quantidade": "生成数量",
+    "botao_gerar": "生成姓名",
+    "botao_copiar_todos": "全部复制",
+    "botao_copiar_individual": "复制",
+    "mensagem_sucesso_copia": "已复制到剪贴板！",
+    "placeholder_resultado": "生成的姓名将显示在此处..."
+  },
+  "content": {
+    "h1_seo": "随机姓名生成器",
+    "intro_text": "需要为RPG角色、小说或新项目寻找灵感吗？使用我们免费的姓名生成器，即刻创建男性、女性、姓氏及奇幻风格的姓名列表。",
+    "usage_title": "如何使用姓名生成器",
+    "step_1": "在选择器中选择所需的类别（男性、女性、姓氏、奇幻或全名）。",
+    "step_2": "设置想要生成的数量，然后点击按钮即可立即查看结果。",
+    "why_use_title": "为什么要使用我们的姓名生成器？",
+    "why_use_intro": "我们的工具旨在为您创建虚构身份时提供便捷与高效。",
+    "benefit_1_title": "100%免费",
+    "benefit_1_text": "您可以无限次使用，无需支付任何费用，没有任何限制。",
+    "benefit_2_title": "隐私保障",
+    "benefit_2_text": "所有操作均在您的浏览器中本地运行，不会向外部服务器发送任何数据或生成的姓名。",
+    "benefit_3_title": "多样的类别",
+    "benefit_3_text": "从日常通用姓名到中世纪奇幻世界的史诗名称，应有尽有。",
+    "benefit_4_title": "快速便捷",
+    "benefit_4_text": "一键生成数十个选项，并可轻松复制到剪贴板。",
+    "footer_text": "Tap to Tool 工具集 - 直接在浏览器中使用的快速且安全的实用工具。"
+  }
+}

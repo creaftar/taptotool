@@ -1,0 +1,47 @@
+{
+  "seo": {
+    "title": "日期天数计算器 - Tap to Tool",
+    "description": "计算两个日期之间相差的天数、周数和年数。免费、快速且完全在浏览器中运行的在线工具。",
+    "keywords": "日期计算器, 日期差计算, 计算天数, 距离某天还有几天, 工作日计算, 日期间隔计算"
+  },
+  "schema": {
+    "app_name": "日期天数计算器",
+    "app_description": "免费在线工具，可直接在浏览器中计算两个日期之间的天数、周数和年数差异。",
+    "howto_name": "如何计算两个日期之间的天数",
+    "howto_description": "简单的分步指南，帮助您准确计算起始日期和结束日期之间的时间间隔。",
+    "breadcrumb_home": "首页",
+    "breadcrumb_current": "日期计算器"
+  },
+  "ui": {
+    "price_currency": "CNY",
+    "titulo_ferramenta": "日期天数计算器",
+    "subtitulo_ferramenta": "简单快速地计算两个日期之间准确的天数、周数和年数差异。",
+    "rotulo_data_inicio": "开始日期",
+    "rotulo_data_fim": "结束日期",
+    "rotulo_incluir_fim": "计算中包含结束日期",
+    "rotulo_resultado": "计算结果",
+    "unidade_dias": "天",
+    "detalhes_semanas": "约 {semanas} 周",
+    "detalhes_anos": "约 {anos} 年",
+    "erro_data_vazia": "请填写两个日期。",
+    "erro_data_posterior": "开始日期不能晚于结束日期。"
+  },
+  "content": {
+    "h1_seo": "日期天数计算器",
+    "intro_text": "想知道距离某个活动还有多少天、周或年，或者想计算从特定日期起过去了多久？使用我们的免费计算器，几秒钟即可得出结果。",
+    "usage_title": "如何使用日期计算器",
+    "step_1": "在第一个字段中选择或输入开始日期。",
+    "step_2": "在第二个字段中选择或输入结束日期，即可立即查看计算结果。",
+    "why_use_title": "为什么使用此工具？",
+    "why_use_intro": "我们的日期计算器旨在实现高效、隐私保护，并可在任何设备上轻松访问。",
+    "benefit_1_title": "100% 隐私保护",
+    "benefit_1_text": "您的任何日期数据或个人信息都不会发送到外部服务器。",
+    "benefit_2_title": "快速且准确",
+    "benefit_2_text": "基于您设备日历的即时计算，确保结果准确无误。",
+    "benefit_3_title": "完全免费",
+    "benefit_3_text": "无需注册、订阅或支付任何隐藏费用。",
+    "benefit_4_title": "无需安装",
+    "benefit_4_text": "直接在您的浏览器中运行，无论是电脑还是手机均可使用。",
+    "footer_text": "Tap to Tool - 直接在浏览器中运行的免费工具。"
+  }
+}

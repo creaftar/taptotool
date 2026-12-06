@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "Générateur de mots de passe forts et sécurisés - Tap to Tool",
+    "description": "Créez instantanément des mots de passe aléatoires, forts et sécurisés. Personnalisez la longueur, les symboles et les caractères. 100% privé et local.",
+    "keywords": "générateur de mot de passe, créer mot de passe fort, mot de passe aléatoire, sécurité numérique, password generator"
+  },
+  "schema": {
+    "app_name": "Générateur de mots de passe",
+    "app_description": "Outil gratuit pour créer des mots de passe aléatoires et sécurisés sans envoyer de données vers des serveurs.",
+    "howto_name": "Comment générer un mot de passe fort",
+    "howto_description": "Suivez ces étapes simples pour créer votre mot de passe personnalisé et sécurisé.",
+    "breadcrumb_home": "Accueil",
+    "breadcrumb_current": "Générateur de mots de passe"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo": "Générateur de mots de passe",
+    "label_tamanho": "Longueur du mot de passe",
+    "placeholder_tamanho": "12",
+    "label_maiusculas": "Lettres majuscules",
+    "label_minusculas": "Lettres minuscules",
+    "label_numeros": "Chiffres",
+    "label_simbolos": "Symboles",
+    "label_acentos": "Inclure des caractères accentués",
+    "btn_gerar": "Générer le mot de passe",
+    "btn_copiar": "Copier",
+    "btn_copiado": "Copié !",
+    "msg_erro_selecao": "Veuillez sélectionner au moins un type de caractère !",
+    "msg_limite_tamanho": "La longueur doit être comprise entre 6 et 64.",
+    "label_resultado": "Mot de passe généré",
+    "label_copiar": "Copier le mot de passe",
+    "label_gerar": "Générer un nouveau mot de passe"
+  },
+  "content": {
+    "h1_seo": "Générateur de mots de passe forts et aléatoires",
+    "intro_text": "Créez des mots de passe complexes et sécurisés pour protéger vos comptes en ligne rapidement, gratuitement et en toute confidentialité.",
+    "usage_title": "Comment utiliser le générateur",
+    "step_1": "Définissez la longueur souhaitée du mot de passe (entre 6 et 64 caractères).",
+    "step_2": "Sélectionnez les types de caractères à inclure (majuscules, minuscules, chiffres, symboles et éventuellement accents).",
+    "why_use_title": "Pourquoi utiliser des mots de passe forts ?",
+    "why_use_intro": "Les mots de passe simples ou prévisibles sont vulnérables aux attaques par force brute et par dictionnaire.",
+    "benefit_1_title": "Sécurité maximale",
+    "benefit_1_text": "L'aléa réel rend le mot de passe pratiquement impossible à deviner.",
+    "benefit_2_title": "Confidentialité totale",
+    "benefit_2_text": "Le mot de passe est généré localement dans votre navigateur ; aucune donnée ne quitte votre ordinateur.",
+    "benefit_3_title": "Personnalisation",
+    "benefit_3_text": "Ajustez le mot de passe pour répondre aux exigences spécifiques de chaque site ou application.",
+    "benefit_4_title": "Rapidité",
+    "benefit_4_text": "Générez des combinaisons complexes en quelques millisecondes en un seul clic.",
+    "footer_text": "Rappel : ne partagez jamais vos mots de passe et utilisez un gestionnaire de mots de passe fiable."
+  }
+}

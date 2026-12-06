@@ -1,0 +1,110 @@
+#gl-app {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  color: rgba(var(--padrao), 1);
+  font-family: "texto", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+#gl-app .gl-grupo-campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+}
+
+#gl-app label {
+  font-size: 0.95rem;
+  font-weight: 600;
+  font-family: "titulo", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#gl-app input[type="text"],
+#gl-app select,
+#gl-app textarea {
+  width: 100%;
+  padding: 12px;
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 7px;
+  color: inherit;
+  font-size: 1rem;
+  box-sizing: border-box;
+  outline: none;
+  min-height: 40px;
+  transition: border-color 0.2s;
+}
+
+#gl-app textarea {
+  resize: vertical;
+  min-height: 300px;
+}
+
+#gl-app input[type="text"]:focus-visible,
+#gl-app select:focus-visible,
+#gl-app textarea:focus-visible {
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.1);
+}
+
+#gl-app button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 12px;
+  background-color: var(--destaque);
+  border: none;
+  border-radius: 7px;
+  color: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  min-height: 42px;
+  box-sizing: border-box;
+  transition: opacity 0.2s;
+}
+
+#gl-app button:hover {
+  opacity: 0.9;
+}
+
+#gl-app button:focus-visible {
+  outline: 2px solid rgba(var(--padrao), var(--opacidade-media));
+  outline-offset: 2px;
+}
+
+#gl-app [hidden] {
+  display: none !important;
+}
+
+#gl-app #gl-erro {
+  color: rgba(var(--padrao), 1);
+  border-left: 3px solid rgba(var(--padrao), var(--opacidade-media));
+  padding-left: 8px;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+#gl-app #gl-copiado {
+  font-size: 0.9rem;
+  margin: 0;
+  color: rgba(var(--padrao), 0.8);
+}
+
+@media (max-width: 800px) {
+  #gl-app {
+    padding: 0 8px;
+  }
+}
+
+/* Tap to Tool: moldura do gadget de colar/copiar/apagar do textarea (o visual do gadget vem de addons/copytext.css) */
+.tt-area-wrap { position: relative; width: 100%; }
+.tt-area-wrap > textarea { display: block; width: 100%; box-sizing: border-box; min-height: 160px; padding-right: 48px !important; }
+.tt-area-wrap .container-icones-text { overflow: hidden; }
+.tt-area-wrap [data-tt-erro] { pointer-events: none; }

@@ -1,0 +1,49 @@
+{
+  "seo": {
+    "title": "Random Name Generator for Characters and RPG - Tap to Tool",
+    "description": "Generate male, female, last names, and fantasy names instantly. 100% free and browser-based, no registration required.",
+    "keywords": "name generator, rpg name generator, random name generator, character names, name creator"
+  },
+  "schema": {
+    "app_name": "Name Generator",
+    "app_description": "Free online tool to generate random names from various categories directly in your browser.",
+    "howto_name": "How to use the Name Generator",
+    "howto_description": "Step-by-step guide to generate random names quickly.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Name Generator"
+  },
+  "ui": {
+    "price_currency": "USD",
+    "titulo_ferramenta": "Name Generator",
+    "rotulo_tipo": "Name Type",
+    "opcao_masculino": "Male",
+    "opcao_feminino": "Female",
+    "opcao_sobrenome": "Last Name",
+    "opcao_fantasia": "Fantasy / RPG",
+    "opcao_completo": "Full Name",
+    "rotulo_quantidade": "Number of Names",
+    "botao_gerar": "Generate Names",
+    "botao_copiar_todos": "Copy All",
+    "botao_copiar_individual": "Copy",
+    "mensagem_sucesso_copia": "Copied to clipboard!",
+    "placeholder_resultado": "Generated names will appear here..."
+  },
+  "content": {
+    "h1_seo": "Random Name Generator",
+    "intro_text": "Need inspiration for an RPG character, a book, or a new project? Use our free name generator to create instant lists of male, female, last names, and fantasy names.",
+    "usage_title": "How to use the Name Generator",
+    "step_1": "Select the desired category from the dropdown (male, female, last name, fantasy, or full name).",
+    "step_2": "Choose how many names you want to generate and click the button to see the results instantly.",
+    "why_use_title": "Why use our Name Generator?",
+    "why_use_intro": "Our tool was designed to offer convenience and speed when creating fictional identities.",
+    "benefit_1_title": "100% Free",
+    "benefit_1_text": "Use it as many times as you want without paying anything and with no usage restrictions.",
+    "benefit_2_title": "Privacy Guaranteed",
+    "benefit_2_text": "Since everything runs directly in your browser, no data or generated names are sent to external servers.",
+    "benefit_3_title": "Variety of Categories",
+    "benefit_3_text": "Find everything from common everyday names to epic fantasy names for medieval universes.",
+    "benefit_4_title": "Fast and Practical",
+    "benefit_4_text": "Generate dozens of options with one click and easily copy them to your clipboard.",
+    "footer_text": "Tool part of Tap to Tool - Fast and secure utilities directly in your browser."
+  }
+}

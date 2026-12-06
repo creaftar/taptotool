@@ -1,0 +1,62 @@
+{
+  "seo": {
+    "title": "Générateur de CV en ligne gratuit et facile - Tap to Tool",
+    "description": "Créez votre CV professionnel rapidement en remplissant un formulaire simple. 100% gratuit, directement dans votre navigateur, sans inscription ni envoi de données.",
+    "keywords": "générateur de cv, créer un cv en ligne, cv gratuit, faire un cv pdf, modèle de cv"
+  },
+  "schema": {
+    "app_name": "Générateur de CV",
+    "app_description": "Outil en ligne gratuit pour créer et mettre en forme des CV professionnels directement dans votre navigateur.",
+    "howto_name": "Comment créer un CV en ligne",
+    "howto_description": "Remplissez vos informations dans les champs du formulaire, visualisez le résultat en temps réel et enregistrez votre CV au format PDF.",
+    "breadcrumb_home": "Accueil",
+    "breadcrumb_current": "Générateur de CV"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "rotulo_nome": "Nom complet",
+    "placeholder_nome": "Ex: Jean Dupont",
+    "rotulo_cargo": "Poste visé",
+    "placeholder_cargo": "Ex: Développeur Front-end",
+    "rotulo_email": "E-mail",
+    "placeholder_email": "exemple@email.com",
+    "rotulo_telefone": "Téléphone",
+    "placeholder_telefone": "06 00 00 00 00",
+    "rotulo_local": "Localisation",
+    "placeholder_local": "Paris, France",
+    "rotulo_resumo": "Résumé professionnel",
+    "placeholder_resumo": "Brève description de votre parcours et de vos objectifs...",
+    "rotulo_experiencia": "Expérience professionnelle",
+    "placeholder_experiencia": "Entreprise, poste, période et missions principales...",
+    "rotulo_formacao": "Formation",
+    "placeholder_formacao": "Diplôme, établissement et année d'obtention...",
+    "rotulo_habilidades": "Compétences",
+    "placeholder_habilidades": "JavaScript, HTML, CSS, Gestion de projet...",
+    "botao_gerar": "Mettre à jour le CV",
+    "botao_imprimir": "Enregistrer en PDF / Imprimer",
+    "titulo_preview": "Prévisualisation du CV",
+    "paste_text": "Cliquez pour coller votre texte",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Essayez de coller avec CTRL + V ou vérifiez si l'accès au presse-papiers est autorisé",
+    "tooltip_copy": "Copier le texte",
+    "tooltip_delete": "Effacer le texte"
+  },
+  "content": {
+    "h1_seo": "Générateur de CV en ligne et gratuit",
+    "intro_text": "Créez votre CV professionnel rapidement et facilement. Remplissez les champs ci-dessous avec vos informations et générez un document mis en forme, prêt à être enregistré en PDF.",
+    "usage_title": "Comment utiliser le générateur de CV",
+    "step_1": "Remplissez vos informations personnelles, vos expériences, votre formation et vos compétences dans les champs du formulaire.",
+    "step_2": "Visualisez le résultat instantanément à l'écran et cliquez sur le bouton pour enregistrer en PDF ou imprimer.",
+    "why_use_title": "Pourquoi utiliser notre générateur de CV ?",
+    "why_use_intro": "Notre outil a été conçu pour faciliter la création d'un document propre et efficace.",
+    "benefit_1_title": "100% Gratuit",
+    "benefit_1_text": "Aucun frais caché, aucune création de compte nécessaire et aucun abonnement.",
+    "benefit_2_title": "Confidentialité totale",
+    "benefit_2_text": "Vos données personnelles ne quittent jamais votre ordinateur. Tout est traité localement dans votre navigateur.",
+    "benefit_3_title": "Prêt pour le PDF",
+    "benefit_3_text": "Utilisez la fonction d'impression native de votre navigateur pour générer un fichier PDF propre et professionnel.",
+    "benefit_4_title": "Rapide et simple",
+    "benefit_4_text": "Sans fioritures inutiles. Une mise en page classique et élégante axée sur ce que les recruteurs veulent voir.",
+    "footer_text": "Cet outil fonctionne entièrement sur votre appareil. Aucune donnée personnelle n'est collectée ou stockée sur des serveurs."
+  }
+}

@@ -1,0 +1,148 @@
+#dc-app {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  color: rgba(var(--padrao), 1);
+  font-family: "texto", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 700px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+#dc-app .dc-header-box {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+#dc-app .dc-titulo-ferramenta {
+  font-family: "titulo", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0;
+  color: rgba(var(--padrao), 1);
+}
+
+#dc-app .dc-subtitulo-ferramenta {
+  font-size: 14px;
+  margin: 0;
+  opacity: 0.8;
+}
+
+#dc-app .dc-grid-datas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+@media (max-width: 800px) {
+  #dc-app .dc-grid-datas {
+    grid-template-columns: 1fr;
+  }
+}
+
+#dc-app .dc-campo-grupo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#dc-app label {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+#dc-app input[type="date"] {
+  padding: 12px;
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 8px;
+  color: inherit;
+  font-family: inherit;
+  font-size: 16px;
+  width: 100%;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+
+#dc-app input[type="date"]:focus-visible {
+  outline: none;
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.1);
+}
+
+#dc-app .dc-opcoes-grupo {
+  display: flex;
+  align-items: center;
+}
+
+#dc-app .dc-checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  user-select: none;
+  font-size: 14px;
+  min-height: 40px;
+}
+
+#dc-app input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--destaque);
+  cursor: pointer;
+}
+
+#dc-app .dc-erro-msg {
+  background-color: rgba(var(--padrao), 0.05);
+  border-left: 4px solid var(--destaque);
+  padding: 12px;
+  border-radius: 4px;
+  font-size: 14px;
+  margin: 0;
+}
+
+#dc-app .dc-resultado-box {
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 12px;
+  padding: 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.05);
+}
+
+#dc-app .dc-resultado-titulo {
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  opacity: 0.8;
+}
+
+#dc-app .dc-resultado-principal {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 8px;
+}
+
+#dc-app #dc-resultado-dias {
+  font-size: 48px;
+  font-weight: 700;
+  color: var(--destaque);
+  line-height: 1;
+  font-family: "titulo", sans-serif;
+}
+
+#dc-app .dc-unidade-dias {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+#dc-app .dc-resultado-detalhes {
+  font-size: 14px;
+  opacity: 0.9;
+}

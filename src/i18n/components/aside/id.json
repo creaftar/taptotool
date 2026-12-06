@@ -16,6 +16,16 @@
     "click_counter": "Penghitung klik",
     "icons": "Perpustakaan Ikon",
     "crossword": "Buat teka-teki silang online",
-    "word_search": "Buat cari kata online"
+    "word_search": "Buat cari kata online",
+    "passwordgenerator": "Generator Kata Sandi",
+    "dice": "Dadu Online",
+    "sortlist": "Pengundi Acak Online",
+    "pngtopdf": "PNG ke PDF",
+    "linkgenerator": "Pembuat Tautan",
+    "wordbingogenerator": "Bingo Kata",
+    "resumebuilder": "Pembuat CV",
+    "cnpjgenerator": "Generator CNPJ",
+    "namegenerator": "Generator Nama",
+    "daycounter": "Penghitung Hari"
   }
 }

@@ -1,0 +1,59 @@
+{
+  "seo": {
+    "title": "Link Generator for WhatsApp, Email, SMS, and Websites - Tap to Tool",
+    "description": "Instantly generate ready-to-use links for WhatsApp, email, phone, and websites in your browser. 100% free, no registration, and no ads.",
+    "keywords": "whatsapp link generator, create wa me link, mailto generator, quick link creator, create website link"
+  },
+  "schema": {
+    "app_name": "Link Generator",
+    "app_description": "Free online tool to generate formatted links for WhatsApp, email, phone, and websites directly in your browser.",
+    "howto_name": "How to generate a custom link",
+    "howto_description": "Simple step-by-step guide to create ready-to-use links for messages and websites.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Link Generator"
+  },
+  "ui": {
+    "price_currency": "USD",
+    "rotulo_tipo": "Destination Type",
+    "opcao_site": "Website or Web Page",
+    "opcao_email": "Email",
+    "opcao_telefone": "WhatsApp / Phone",
+    "opcao_sms": "SMS Message",
+    "rotulo_destino": "Destination",
+    "placeholder_destino": "Enter the address, number, or email",
+    "rotulo_assunto": "Email Subject",
+    "placeholder_assunto": "Enter an optional subject",
+    "rotulo_mensagem": "Pre-filled Message",
+    "placeholder_mensagem": "Enter an optional message",
+    "botao_gerar": "Generate Link",
+    "rotulo_resultado": "Generated Link",
+    "placeholder_resultado": "The generated link will appear here",
+    "botao_copiar": "Copy Link",
+    "mensagem_copiado": "Link copied successfully!",
+    "erro_destino_vazio": "Please fill in the destination field.",
+    "botao_qrcode": "Go to QR Code Generator",
+    "paste_text": "Click to Paste Text",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Try pasting with CTRL + V or check if clipboard access is allowed",
+    "tooltip_copy": "Copy Text",
+    "tooltip_delete": "Clear Text"
+  },
+  "content": {
+    "h1_seo": "Link Generator for WhatsApp, Email, and Websites",
+    "intro_text": "Create click-ready links quickly. Choose the destination type, enter the required information, and get a formatted link instantly, with no installation required.",
+    "usage_title": "How to use the Link Generator",
+    "step_1": "Select the desired destination type, such as WhatsApp, email, SMS, or website address.",
+    "step_2": "Fill in the fields with the number, address, or message and click generate to copy your link.",
+    "why_use_title": "Why use our Link Generator?",
+    "why_use_intro": "Our tool was developed to simplify the creation of communication shortcuts without any hassle.",
+    "benefit_1_title": "100% Browser-Based",
+    "benefit_1_text": "All processing is done on your device, ensuring speed and total privacy.",
+    "benefit_2_title": "No Registration",
+    "benefit_2_text": "Open the tool and use it immediately, with no need to create accounts or log in.",
+    "benefit_3_title": "Privacy Guaranteed",
+    "benefit_3_text": "No data or numbers entered are sent to external servers.",
+    "benefit_4_title": "Free",
+    "benefit_4_text": "Use it as many times as you need without costs or hidden limitations.",
+    "footer_text": "A tool part of the Tap to Tool ecosystem. Running locally for your complete security."
+  }
+}

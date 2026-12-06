@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "Generator Kata Sandi Kuat dan Aman - Tap to Tool",
+    "description": "Buat kata sandi acak yang kuat dan aman secara instan. Sesuaikan panjang, simbol, dan karakter. 100% pribadi dan berjalan di browser Anda.",
+    "keywords": "generator kata sandi, buat kata sandi kuat, kata sandi acak, keamanan digital, password generator"
+  },
+  "schema": {
+    "app_name": "Generator Kata Sandi",
+    "app_description": "Alat gratis untuk membuat kata sandi acak dan aman tanpa mengirim data ke server.",
+    "howto_name": "Cara membuat kata sandi yang kuat",
+    "howto_description": "Ikuti langkah-langkah sederhana untuk membuat kata sandi Anda yang dipersonalisasi dan aman.",
+    "breadcrumb_home": "Beranda",
+    "breadcrumb_current": "Generator Kata Sandi"
+  },
+  "ui": {
+    "price_currency": "IDR",
+    "titulo": "Generator Kata Sandi",
+    "label_tamanho": "Panjang Kata Sandi",
+    "placeholder_tamanho": "12",
+    "label_maiusculas": "Huruf Kapital",
+    "label_minusculas": "Huruf Kecil",
+    "label_numeros": "Angka",
+    "label_simbolos": "Simbol",
+    "label_acentos": "Sertakan karakter beraksen",
+    "btn_gerar": "Buat Kata Sandi",
+    "btn_copiar": "Salin",
+    "btn_copiado": "Disalin!",
+    "msg_erro_selecao": "Pilih setidaknya satu jenis karakter!",
+    "msg_limite_tamanho": "Panjang harus antara 6 dan 64.",
+    "label_resultado": "Kata sandi yang dihasilkan",
+    "label_copiar": "Salin kata sandi",
+    "label_gerar": "Buat kata sandi baru"
+  },
+  "content": {
+    "h1_seo": "Generator Kata Sandi Kuat dan Acak",
+    "intro_text": "Buat kata sandi yang kompleks dan aman untuk melindungi akun online Anda dengan cepat, gratis, dan sepenuhnya pribadi.",
+    "usage_title": "Cara menggunakan generator",
+    "step_1": "Tentukan panjang kata sandi yang diinginkan (antara 6 dan 64 karakter).",
+    "step_2": "Pilih jenis karakter yang ingin disertakan (huruf kapital, huruf kecil, angka, simbol, dan opsional karakter beraksen).",
+    "why_use_title": "Mengapa menggunakan kata sandi yang kuat?",
+    "why_use_intro": "Kata sandi yang sederhana atau mudah ditebak rentan terhadap serangan brute force dan kamus.",
+    "benefit_1_title": "Keamanan Maksimal",
+    "benefit_1_text": "Keacakan yang nyata membuat kata sandi hampir mustahil untuk ditebak.",
+    "benefit_2_title": "Privasi Total",
+    "benefit_2_text": "Kata sandi dibuat secara lokal di browser Anda; tidak ada data yang keluar dari komputer Anda.",
+    "benefit_3_title": "Kustomisasi",
+    "benefit_3_text": "Sesuaikan kata sandi untuk memenuhi persyaratan spesifik dari setiap situs atau aplikasi.",
+    "benefit_4_title": "Kecepatan",
+    "benefit_4_text": "Hasilkan kombinasi kompleks dalam milidetik dengan satu klik.",
+    "footer_text": "Ingat: jangan pernah membagikan kata sandi Anda kepada siapa pun dan gunakan pengelola kata sandi yang tepercaya."
+  }
+}

@@ -79,3 +79,13 @@
     background-color: var(--footer-game);
     color: var(--texto-games);
 }
+
+.page-converter{
+    background-color: #B5472D;
+    color: #ffffff;
+}
+
+.page-date{
+    background-color: #1F3A6E;
+    color: #ffffff;
+}

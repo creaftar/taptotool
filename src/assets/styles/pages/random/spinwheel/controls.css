@@ -19,7 +19,6 @@
     max-width: 400px;
     display: flex;
     flex-direction: row;
-    align-self: flex-start;
     gap: 10px;
     margin-left: 1.5px;
     width: 100%;

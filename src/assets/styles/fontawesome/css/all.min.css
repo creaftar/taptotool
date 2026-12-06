@@ -381,3 +381,18 @@
         display:none;
     }
 }*/
+.fa-chevron-down:before {
+    content: "\f078";
+}
+.fa-file-circle-plus:before {
+    content: "\e494";
+}
+.fa-file-lines:before {
+    content: "\f0f6";
+}
+.fa-rotate:before {
+    content: "\f2f1";
+}
+.fa-dice:before {
+    content: "\f522";
+}

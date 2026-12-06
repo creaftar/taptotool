@@ -48,7 +48,6 @@ nav a{
     flex-direction: column;
     justify-content: unset;
     align-items: unset;
-    border: none;
     max-width: 100%;
     padding: 30px;
 }

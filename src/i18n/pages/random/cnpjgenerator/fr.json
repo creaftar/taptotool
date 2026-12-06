@@ -1,0 +1,45 @@
+{
+  "seo": {
+    "title": "Générateur de CNPJ Valide pour Tests - Tap to Tool",
+    "description": "Générez instantanément des numéros de CNPJ valides pour vos tests de formulaires et systèmes. 100% gratuit et directement dans votre navigateur.",
+    "keywords": "générateur de cnpj, cnpj valide, créer cnpj pour test, générateur de cnpj avec formatage"
+  },
+  "schema": {
+    "app_name": "Générateur de CNPJ",
+    "app_description": "Outil en ligne gratuit pour générer des numéros de CNPJ valides pour les tests de logiciels.",
+    "howto_name": "Comment générer un CNPJ valide",
+    "howto_description": "Étapes simples pour générer des numéros de CNPJ formatés ou bruts pour vos tests.",
+    "breadcrumb_home": "Accueil",
+    "breadcrumb_current": "Générateur de CNPJ"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_pagina": "Générateur de CNPJ Valide",
+    "rotulo_pontuacao": "Inclure la ponctuation (formatage)",
+    "rotulo_quantidade": "Quantité de CNPJs :",
+    "rotulo_saida": "CNPJs générés",
+    "botao_gerar": "Générer un CNPJ",
+    "botao_copiar": "Copier les CNPJs",
+    "mensagem_copiado": "Copié avec succès !",
+    "mensagem_vazio": "Générez au moins un CNPJ pour copier.",
+    "placeholder_saida": "Cliquez sur Générer un CNPJ pour commencer..."
+  },
+  "content": {
+    "h1_seo": "Générateur de CNPJ Valide",
+    "intro_text": "Besoin de tester un formulaire ou un système qui valide le CNPJ ? Utilisez notre générateur en ligne gratuit pour créer des numéros de CNPJ valides avec le calcul correct des chiffres de contrôle.",
+    "usage_title": "Comment utiliser le générateur de CNPJ",
+    "step_1": "Choisissez si vous souhaitez le CNPJ avec ponctuation (format standard) ou uniquement les chiffres.",
+    "step_2": "Définissez le nombre de CNPJs à générer et cliquez sur le bouton pour créer les numéros instantanément.",
+    "why_use_title": "Pourquoi utiliser notre générateur de CNPJ ?",
+    "why_use_intro": "Notre outil est conçu pour les développeurs, testeurs et analystes ayant besoin de données fictives valides.",
+    "benefit_1_title": "100% Gratuit",
+    "benefit_1_text": "Utilisez-le autant de fois que nécessaire sans aucun coût ni limite quotidienne.",
+    "benefit_2_title": "Confidentialité garantie",
+    "benefit_2_text": "Tout s'exécute directement dans votre navigateur. Aucune donnée n'est envoyée ou stockée sur des serveurs.",
+    "benefit_3_title": "Validation correcte",
+    "benefit_3_text": "Tous les numéros générés respectent l'algorithme officiel de calcul des chiffres de contrôle de la Receita Federal.",
+    "benefit_4_title": "Praticité",
+    "benefit_4_text": "Copiez les résultats générés en un seul clic pour les utiliser dans vos tests.",
+    "footer_text": "Tap to Tool - Outils rapides et gratuits directement dans votre navigateur."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "seo": {
+    "title": "在线免费 PNG 转 PDF 转换器 - Tap to Tool",
+    "description": "在浏览器中将多张 PNG 图片转换为 PDF，支持白底处理与实时预览。无需注册，点击即可下载。",
+    "keywords": "png转pdf, png转pdf在线, 图片转pdf, png转pdf转换器, 批量png转pdf"
+  },
+  "schema": {
+    "app_name": "PNG 转 PDF 转换器",
+    "app_description": "在线工具，可直接在浏览器中将多张 PNG 图片转换为 PDF 文件，支持详细预览和一键下载。",
+    "howto_name": "如何将 PNG 转换为 PDF",
+    "howto_description": "将多张 PNG 图片转换为白底 PDF 文档的简单步骤。",
+    "breadcrumb_home": "首页",
+    "breadcrumb_current": "PNG 转 PDF"
+  },
+  "ui": {
+    "price_currency": "CNY",
+    "titulo_principal": "PNG 转 PDF",
+    "instrucao_colagem": "选择文件",
+    "legenda_drop": "或将文件拖拽至此",
+    "texto_preview": "点击图片进行转换并下载 PDF",
+    "texto_contador_paginas": "第 1 页，共 1 页",
+    "mensagem_sucesso": "PDF 已成功生成并下载！",
+    "mensagem_erro_formato": "请插入或选择有效的 PNG 图片。",
+    "mensagem_vazio": "请至少添加一张图片以查看预览。"
+  },
+  "content": {
+    "h1_seo": "在线 PNG 转 PDF 转换器",
+    "intro_text": "通过浏览器即时将多张 PNG 图片转换为 PDF 文件，支持详细预览、白底处理，点击预览即可直接下载。所有处理均在您的设备上完成，确保隐私安全。",
+    "usage_title": "如何使用 PNG 转 PDF 工具",
+    "step_1": "选择多个 PNG 文件或将图片粘贴到指定区域。",
+    "step_2": "查看带有白底和页码计数的预览，点击预览即可在几秒钟内转换并下载您的 PDF 文件。",
+    "why_use_title": "为什么选择 Tap to Tool？",
+    "why_use_intro": "我们的工具旨在为您提供便捷且安全的使用体验。",
+    "benefit_1_title": "100% 浏览器处理",
+    "benefit_1_text": "您的文件不会离开您的电脑或手机。",
+    "benefit_2_title": "无需注册",
+    "benefit_2_text": "无需创建账户或登录，即可无限次使用。",
+    "benefit_3_title": "完全免费",
+    "benefit_3_text": "没有隐藏费用、订阅要求或限制。",
+    "benefit_4_title": "快速轻量",
+    "benefit_4_text": "无需排队等待服务器处理，不受网络速度影响。",
+    "footer_text": "Tap to Tool - 直接在浏览器中运行的免费工具。"
+  }
+}

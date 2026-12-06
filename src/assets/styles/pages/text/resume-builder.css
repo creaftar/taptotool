@@ -1,0 +1,232 @@
+#cv-app {
+  font-family: "texto", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: rgba(var(--padrao), 1);
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+#cv-app .cv-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+@media (min-width: 800px) {
+  #cv-app .cv-layout {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+}
+
+#cv-app .cv-form-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background-color: var(--fundo-card);
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.1);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+#cv-app .cv-preview-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background-color: var(--fundo-card);
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.1);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+#cv-app .cv-field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+#cv-app label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: rgba(var(--padrao), 0.9);
+}
+
+#cv-app input[type="text"],
+#cv-app textarea {
+  padding: 10px;
+  min-height: 40px;
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 6px;
+  color: inherit;
+  font-family: inherit;
+  font-size: 0.95rem;
+  width: 100%;
+  box-sizing: border-box;
+  resize: vertical;
+}
+
+#cv-app textarea {
+  min-height: 300px;
+}
+
+#cv-app input[type="text"]:focus-visible,
+#cv-app textarea:focus-visible {
+  outline: none;
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+  box-shadow: 0 0 5px rgba(var(--padrao), 0.2);
+}
+
+#cv-app .cv-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+
+#cv-app button {
+  min-height: 40px;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: var(--fundo-card);
+  color: inherit;
+  transition: opacity 0.2s;
+  flex: 1;
+}
+#cv-gerar{
+
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+}
+
+#cv-app button:hover {
+  opacity: 0.85;
+}
+
+#cv-app button:focus-visible {
+  outline: none;
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+}
+
+#cv-app .cv-btn-principal {
+  background-color: var(--destaque);
+  color: rgba(var(--padrao), 1);
+  border: none;
+}
+
+#cv-app .cv-preview-header h2 {
+  font-family: "titulo", sans-serif;
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+#cv-app .cv-preview-content {
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 6px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+#cv-app .cv-doc-header {
+  border-bottom: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  padding-bottom: 12px;
+}
+
+#cv-app .cv-doc-nome {
+  font-family: "titulo", sans-serif;
+  font-size: 1.4rem;
+  margin: 0 0 4px 0;
+}
+
+#cv-app .cv-doc-cargo {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+  opacity: 0.8;
+}
+
+#cv-app .cv-doc-contatos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+#cv-app .cv-doc-section {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+#cv-app .cv-doc-sectitulo {
+  font-family: "titulo", sans-serif;
+  font-size: 1rem;
+  margin: 0;
+  border-bottom: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  padding-bottom: 2px;
+}
+
+#cv-app .cv-doc-secval {
+  font-size: 0.9rem;
+  margin: 0;
+  opacity: 0.9;
+  line-height: 1.4;
+}
+
+@media print {
+  footer, nav, aside, article, hr, #gadget-positioner, #container-paste-text, .cv-form-panel{
+    display: none !important;
+  }
+  #cv-app * {
+    visibility: hidden;
+  }
+  #cv-app .cv-preview-panel,
+  #cv-app .cv-preview-panel * {
+    visibility: visible;
+  }
+  #cv-app .cv-preview-panel {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+    background: transparent;
+  }
+  #cv-app .cv-preview-header {
+    display: none;
+  }
+  #cv-app .cv-preview-content {
+    border: none;
+    padding: 0;
+    background: transparent;
+  }
+}
+
+/* Tap to Tool: moldura do gadget de colar/copiar/apagar do textarea (o visual do gadget vem de addons/copytext.css) */
+.tt-area-wrap { position: relative; width: 100%; }
+.tt-area-wrap > textarea { display: block; width: 100%; box-sizing: border-box; min-height: 160px; padding-right: 48px !important; }
+.tt-area-wrap .container-icones-text { overflow: hidden; }
+.tt-area-wrap [data-tt-erro] { pointer-events: none; }

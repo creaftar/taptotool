@@ -16,6 +16,16 @@
     "click_counter": "Contador de cliques",
     "icons": "Biblioteca de Ícones",
     "crossword": "Criar cruzadinhas online",
-    "word_search": "Criar caça palavras online"
+    "word_search": "Criar caça palavras online",
+    "passwordgenerator": "Gerador de Senhas",
+    "dice": "Dados Online",
+    "sortlist": "Sorteador Online",
+    "pngtopdf": "PNG para PDF",
+    "linkgenerator": "Gerador de Links",
+    "wordbingogenerator": "Bingo de Palavras",
+    "resumebuilder": "Gerador de Currículo",
+    "cnpjgenerator": "Gerador de CNPJ",
+    "namegenerator": "Gerador de Nomes",
+    "daycounter": "Contador de Dias"
   }
 }

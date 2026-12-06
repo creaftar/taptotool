@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "Generatore di Password Forti e Sicure - Tap to Tool",
+    "description": "Crea password casuali, forti e sicure all'istante. Personalizza lunghezza, simboli e caratteri. 100% privato, funziona direttamente nel browser.",
+    "keywords": "generatore di password, creare password sicura, password casuale, sicurezza digitale, password generator"
+  },
+  "schema": {
+    "app_name": "Generatore di Password",
+    "app_description": "Strumento gratuito per creare password casuali e sicure senza inviare dati ai server.",
+    "howto_name": "Come generare una password forte",
+    "howto_description": "Segui i semplici passaggi per creare la tua password personalizzata e sicura.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Generatore di Password"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo": "Generatore di Password",
+    "label_tamanho": "Lunghezza Password",
+    "placeholder_tamanho": "12",
+    "label_maiusculas": "Lettere Maiuscole",
+    "label_minusculas": "Lettere Minuscole",
+    "label_numeros": "Numeri",
+    "label_simbolos": "Simboli",
+    "label_acentos": "Includi caratteri accentati",
+    "btn_gerar": "Genera Password",
+    "btn_copiar": "Copia",
+    "btn_copiado": "Copiato!",
+    "msg_erro_selecao": "Seleziona almeno un tipo di carattere!",
+    "msg_limite_tamanho": "La lunghezza deve essere compresa tra 6 e 64.",
+    "label_resultado": "Password generata",
+    "label_copiar": "Copia password",
+    "label_gerar": "Genera nuova password"
+  },
+  "content": {
+    "h1_seo": "Generatore di Password Forti e Casuali",
+    "intro_text": "Crea password complesse e sicure per proteggere i tuoi account online in modo rapido, gratuito e totalmente privato.",
+    "usage_title": "Come utilizzare il generatore",
+    "step_1": "Imposta la lunghezza della password desiderata (tra 6 e 64 caratteri).",
+    "step_2": "Seleziona i tipi di caratteri da includere (maiuscole, minuscole, numeri, simboli e opzionalmente caratteri accentati).",
+    "why_use_title": "Perché usare password forti?",
+    "why_use_intro": "Le password semplici o prevedibili sono vulnerabili ad attacchi brute force e dizionario.",
+    "benefit_1_title": "Massima Sicurezza",
+    "benefit_1_text": "La reale casualità rende la password praticamente impossibile da indovinare.",
+    "benefit_2_title": "Privacy Totale",
+    "benefit_2_text": "La password viene generata localmente nel tuo browser; nessun dato lascia il tuo computer.",
+    "benefit_3_title": "Personalizzazione",
+    "benefit_3_text": "Adatta la password per soddisfare i requisiti specifici di ogni sito o applicazione.",
+    "benefit_4_title": "Velocità",
+    "benefit_4_text": "Genera combinazioni complesse in pochi millisecondi con un solo clic.",
+    "footer_text": "Ricorda: non condividere mai le tue password con nessuno e utilizza un gestore di password affidabile."
+  }
+}

@@ -1,0 +1,117 @@
+#cnpj-app {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  color: rgba(var(--padrao), 1);
+  font-family: "texto", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+#cnpj-app .cnpj-form-grupo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+#cnpj-app label {
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+#cnpj-app .cnpj-label-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  user-select: none;
+}
+
+#cnpj-app input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--destaque);
+  cursor: pointer;
+}
+
+#cnpj-app input[type="number"],
+#cnpj-app textarea {
+  width: 100%;
+  padding: 12px;
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 8px;
+  color: inherit;
+  font-size: 1rem;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+#cnpj-app input[type="number"]:focus-visible,
+#cnpj-app textarea:focus-visible {
+  outline: none;
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.1);
+}
+
+#cnpj-app textarea {
+  resize: vertical;
+  min-height: 120px;
+  font-family: monospace;
+}
+
+#cnpj-app .cnpj-acoes {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+#cnpj-app button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex: 1;
+  min-width: 140px;
+  min-height: 40px;
+  padding: 10px 16px;
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 8px;
+  color: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+#cnpj-app button:hover {
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.1);
+}
+
+#cnpj-app button:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--destaque);
+}
+
+#cnpj-app [role="alert"] {
+  padding: 10px;
+  border-radius: 6px;
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-media));
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+@media (max-width: 800px) {
+  #cnpj-app .cnpj-acoes {
+    flex-direction: column;
+  }
+  
+  #cnpj-app button {
+    width: 100%;
+  }
+}

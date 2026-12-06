@@ -1,0 +1,47 @@
+{
+  "seo": {
+    "title": "在线姓名与数字抽奖器 - Tap to Tool",
+    "description": "快速、免费且安全地从列表中随机抽取姓名、数字或任何项目。100% 在您的浏览器中本地处理。",
+    "keywords": "在线抽奖, 姓名抽奖, 随机抽奖, 列表抽奖器, 免费抽奖工具"
+  },
+  "schema": {
+    "app_name": "在线抽奖器",
+    "app_description": "用于从自定义列表中进行随机抽奖的简单工具。",
+    "howto_name": "如何使用在线抽奖器",
+    "howto_description": "按照简单的步骤进行随机抽奖。",
+    "breadcrumb_home": "首页",
+    "breadcrumb_current": "在线抽奖器"
+  },
+  "ui": {
+    "price_currency": "CNY",
+    "label_lista": "输入项目（每行一个）：",
+    "placeholder_lista": "示例：\n张三\n李四\n王五\n选项 A\n选项 B",
+    "btn_sortear": "开始抽奖！",
+    "label_resultado": "抽奖结果：",
+    "msg_erro_vazio": "请输入至少一个有效项目以进行抽奖。",
+    "msg_resultado_prefixo": "抽中的项目是：",
+    "paste_text": "点击以粘贴您的文本",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "请尝试使用 CTRL + V 粘贴，或检查是否已允许我们查看您的剪贴板",
+    "tooltip_copy": "复制文本",
+    "tooltip_delete": "清空文本"
+  },
+  "content": {
+    "h1_seo": "在线抽奖器：快速抽取姓名与项目",
+    "intro_text": "需要一种公平快捷的方式来选择某人或某事吗？我们的在线抽奖器允许您输入自己的列表，只需点击一下即可随机选择一个项目。",
+    "usage_title": "如何使用",
+    "step_1": "在文本框中输入或粘贴您的姓名、数字或选项列表，每个项目占一行。",
+    "step_2": "点击“开始抽奖！”按钮，系统将立即为您从列表中选择一个项目。",
+    "why_use_title": "为什么使用我们的抽奖器？",
+    "why_use_intro": "一款专注于隐私和效率的极简工具。",
+    "benefit_1_title": "100% 隐私保护",
+    "benefit_1_text": "您的数据不会离开您的计算机。抽奖完全在您的浏览器中完成。",
+    "benefit_2_title": "无需注册",
+    "benefit_2_text": "我们不要求电子邮件、密码或任何个人数据。打开即可使用。",
+    "benefit_3_title": "完全免费",
+    "benefit_3_text": "无抽奖次数限制，无侵入性广告，无任何费用。",
+    "benefit_4_title": "多功能",
+    "benefit_4_text": "适用于礼品抽奖、决定谁洗碗、确定演示顺序等等。",
+    "footer_text": "在线抽奖器 - 最简单的随机决策方式。"
+  }
+}

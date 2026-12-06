@@ -1,0 +1,54 @@
+{
+  "seo": {
+    "title": "Free Online Word Bingo Card Generator - Tap to Tool",
+    "description": "Create custom, randomized word bingo cards online. Enter your word list, choose your grid size, and print instantly. 100% free.",
+    "keywords": "bingo generator, word bingo, custom bingo cards, create bingo online, classroom bingo"
+  },
+  "schema": {
+    "app_name": "Word Bingo Generator",
+    "app_description": "Free online tool to create and print custom bingo cards from a list of words.",
+    "howto_name": "How to create word bingo cards",
+    "howto_description": "Simple step-by-step guide to generate random bingo cards in your browser.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Word Bingo Generator"
+  },
+  "ui": {
+    "price_currency": "USD",
+    "rotulo_palavras": "Word List (one per line):",
+    "placeholder_palavras": "Type or paste your words here...\nExample:\nApple\nBanana\nGrape\nOrange\nPear",
+    "rotulo_tamanho": "Card Size:",
+    "opcao_3x3": "3x3 (9 spaces)",
+    "opcao_4x4": "4x4 (16 spaces)",
+    "opcao_5x5": "5x5 (25 spaces)",
+    "rotulo_quantidade": "Number of Cards:",
+    "rotulo_espaco_livre": "Include 'Free' center space",
+    "botao_gerar": "Generate Bingo Cards",
+    "botao_imprimir": "Print Cards",
+    "erro_palavras_insuficientes": "You need at least {min} words to generate a {tamanho} card (with a free space, {min_livre} are required).",
+    "cartela_titulo": "Bingo Card",
+    "espaco_livre_texto": "FREE",
+    "paste_text": "Click to Paste Text",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Try pasting with CTRL + V or check if clipboard access is allowed",
+    "tooltip_copy": "Copy Text",
+    "tooltip_delete": "Clear Text"
+  },
+  "content": {
+    "h1_seo": "Online Word Bingo Generator",
+    "intro_text": "Create custom bingo cards quickly and easily. Enter your word list, choose the card format, and generate as many random combinations as you need for your class, party, or event.",
+    "usage_title": "How to use the Bingo Generator",
+    "step_1": "Paste or type your word list into the text field, with one word per line.",
+    "step_2": "Choose the grid size, the number of cards desired, and click 'Generate Bingo Cards'.",
+    "why_use_title": "Why use our Bingo Generator?",
+    "why_use_intro": "Our tool is designed to be fast, practical, and secure for teachers, parents, and event organizers.",
+    "benefit_1_title": "100% Free",
+    "benefit_1_text": "No hidden costs, subscriptions, or usage limits to create your cards.",
+    "benefit_2_title": "Total Privacy",
+    "benefit_2_text": "Everything is processed directly in your browser. Your word lists are never sent to any server.",
+    "benefit_3_title": "Print-Ready",
+    "benefit_3_text": "Generate multiple unique cards with a single click and print them directly from your browser.",
+    "benefit_4_title": "Easy to Customize",
+    "benefit_4_text": "Choose between 3x3, 4x4, or 5x5 sizes and optionally add a free space in the center.",
+    "footer_text": "Tool running 100% in the browser. No data is saved or shared."
+  }
+}

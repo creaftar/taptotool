@@ -1,0 +1,49 @@
+{
+  "seo": {
+    "title": "Generador de Nombres Aleatorios para Personajes y RPG - Tap to Tool",
+    "description": "Genera nombres masculinos, femeninos, apellidos y de fantasía al instante. 100% gratuito y directamente en tu navegador, sin registros.",
+    "keywords": "generador de nombres, nombres para rpg, generador de nombres aleatorios, nombres de personajes, crear nombres"
+  },
+  "schema": {
+    "app_name": "Generador de Nombres",
+    "app_description": "Herramienta online y gratuita para generar nombres aleatorios de diferentes categorías directamente en tu navegador.",
+    "howto_name": "Cómo usar el Generador de Nombres",
+    "howto_description": "Paso a paso para generar nombres aleatorios rápidamente.",
+    "breadcrumb_home": "Inicio",
+    "breadcrumb_current": "Generador de Nombres"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_ferramenta": "Generador de Nombres",
+    "rotulo_tipo": "Tipo de Nombre",
+    "opcao_masculino": "Masculino",
+    "opcao_feminino": "Femenino",
+    "opcao_sobrenome": "Apellido",
+    "opcao_fantasia": "Fantasía / RPG",
+    "opcao_completo": "Nombre Completo",
+    "rotulo_quantidade": "Cantidad de Nombres",
+    "botao_gerar": "Generar Nombres",
+    "botao_copiar_todos": "Copiar Todos",
+    "botao_copiar_individual": "Copiar",
+    "mensagem_sucesso_copia": "¡Copiado al portapapeles!",
+    "placeholder_resultado": "Los nombres generados aparecerán aquí..."
+  },
+  "content": {
+    "h1_seo": "Generador de Nombres Aleatorios",
+    "intro_text": "¿Necesitas inspiración para un personaje de RPG, un libro o un nuevo proyecto? Usa nuestro generador de nombres gratuito para crear listas instantáneas de nombres masculinos, femeninos, apellidos y de fantasía.",
+    "usage_title": "Cómo usar el Generador de Nombres",
+    "step_1": "Elige la categoría deseada en el selector (masculino, femenino, apellido, fantasía o completo).",
+    "step_2": "Define cuántos nombres deseas generar y haz clic en el botón para ver los resultados al instante.",
+    "why_use_title": "¿Por qué usar nuestro Generador de Nombres?",
+    "why_use_intro": "Nuestra herramienta fue desarrollada para ofrecer practicidad y velocidad al crear identidades ficticias.",
+    "benefit_1_title": "100% Gratuito",
+    "benefit_1_text": "Utilízalo cuantas veces quieras sin pagar nada y sin restricciones de uso.",
+    "benefit_2_title": "Privacidad Garantizada",
+    "benefit_2_text": "Como todo se ejecuta directamente en tu navegador, ningún dato o nombre generado se envía a servidores externos.",
+    "benefit_3_title": "Variedad de Categorías",
+    "benefit_3_text": "Encuentra desde nombres comunes para el día a día hasta nombres épicos de fantasía para universos medievales.",
+    "benefit_4_title": "Rápido y Práctico",
+    "benefit_4_text": "Genera decenas de opciones con un clic y cópialas fácilmente a tu portapapeles.",
+    "footer_text": "Herramienta parte de Tap to Tool - Utilidades rápidas y seguras directamente en tu navegador."
+  }
+}

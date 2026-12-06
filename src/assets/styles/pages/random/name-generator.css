@@ -1,0 +1,174 @@
+#gn-app {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  color: rgba(var(--padrao), 1);
+  font-family: "texto", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+#gn-app .gn-grupo-campos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+#gn-app .gn-campo {
+  flex: 1;
+  min-width: 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+#gn-app label {
+  font-size: 0.95rem;
+  font-weight: 600;
+  font-family: "titulo", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#gn-app select,
+#gn-app input[type="number"] {
+  padding: 10px 14px;
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 7px;
+  color: inherit;
+  font-size: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.2s;
+  min-height: 40px;
+}
+
+#gn-app select:focus-visible,
+#gn-app input[type="number"]:focus-visible,
+#gn-app button:focus-visible {
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.1);
+}
+
+#gn-app .gn-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+#gn-app button {
+  padding: 10px 20px;
+  background-color: var(--destaque);
+  border: none;
+  border-radius: 7px;
+  color: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  transition: opacity 0.2s;
+}
+
+#gn-app button:hover {
+  opacity: 0.85;
+}
+
+#gn-app button.gn-secundario {
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+}
+
+#gn-app #gn-aviso {
+  padding: 10px;
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-media));
+  border-radius: 7px;
+  font-size: 0.9rem;
+}
+
+#gn-app .gn-container-resultado {
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 8px;
+  padding: 16px;
+  max-height: 380px;
+  overflow-y: auto;
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.1);
+  scrollbar-width: thin;
+  scrollbar-color: rgba(var(--padrao), 0.3) transparent;
+}
+
+#gn-app .gn-container-resultado::-webkit-scrollbar {
+  width: 8px;
+}
+
+#gn-app .gn-container-resultado::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+#gn-app .gn-container-resultado::-webkit-scrollbar-thumb {
+  background: rgba(var(--padrao), 0.3);
+  border-radius: 4px;
+}
+
+#gn-app #gn-resultado {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#gn-app .gn-placeholder {
+  opacity: 0.6;
+  text-align: center;
+  margin: 20px 0;
+}
+
+#gn-app .gn-item-nome {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  background-color: rgba(var(--padrao), 0.03);
+  border-radius: 5px;
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  font-size: 1rem;
+}
+
+#gn-app .gn-btn-copiar-unitario {
+  background: transparent;
+  border: none;
+  padding: 6px 10px;
+  min-height: 40px;
+  border-radius: 5px;
+  cursor: pointer;
+  color: inherit;
+  opacity: 0.7;
+  font-size: 0.85rem;
+}
+
+#gn-app .gn-btn-copiar-unitario:hover {
+  opacity: 1;
+  background-color: rgba(var(--padrao), 0.08);
+}
+
+@media (max-width: 800px) {
+  #gn-app .gn-grupo-campos {
+    flex-direction: column;
+    gap: 12px;
+  }
+  #gn-app .gn-campo {
+    min-width: 100%;
+  }
+  #gn-app .gn-acoes {
+    flex-direction: column;
+  }
+  #gn-app button {
+    width: 100%;
+  }
+}

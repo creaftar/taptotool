@@ -7,12 +7,18 @@
       "char_counter": "Penghitung karakter",
       "text_inverter": "Pembalik teks",
       "case_converter": "Pengubah huruf besar/kecil",
-      "alphabetical_order": "Urutkan abjad"
+      "alphabetical_order": "Urutkan abjad",
+      "resumebuilder": "Pembuat CV"
     },
     "math_tools": {},
     "random_tools": {
       "random_number": "Generator angka acak antara 2 angka",
-      "name_picker_wheel": "Roda Pemilih Nama Acak"
+      "name_picker_wheel": "Roda Pemilih Nama Acak",
+      "dice": "Dadu Online",
+      "sortlist": "Pengundi Acak Online",
+      "wordbingogenerator": "Bingo Kata",
+      "cnpjgenerator": "Generator CNPJ",
+      "namegenerator": "Generator Nama"
     },
     "time_tools": {
       "alarm_clock": "Jam alarm online",
@@ -20,7 +26,8 @@
       "timer": "Timer online"
     },
     "encrypt_tools": {
-      "qrcode": "Generator Kode QR"
+      "qrcode": "Generator Kode QR",
+      "passwordgenerator": "Generator Kata Sandi"
     },
     "external_links": {
       "creaftar": "Creaftar - Buat teka-teki silang",
@@ -35,6 +42,13 @@
     },
     "assets_tools": {
       "icons": "Perpustakaan Ikon"
+    },
+    "converter_tools": {
+      "pngtopdf": "PNG ke PDF",
+      "linkgenerator": "Pembuat Tautan"
+    },
+    "date_tools": {
+      "daycounter": "Penghitung Hari"
     }
   }
 }

@@ -7,12 +7,18 @@
       "char_counter": "Character counter",
       "text_inverter": "Text reverser",
       "case_converter": "Case converter",
-      "alphabetical_order": "Alphabetical order"
+      "alphabetical_order": "Alphabetical order",
+      "resumebuilder": "Resume Builder"
     },
     "math_tools": {},
     "random_tools": {
       "random_number": "Random number generator between 2 numbers",
-      "name_picker_wheel": "Random Name Picker Wheel"
+      "name_picker_wheel": "Random Name Picker Wheel",
+      "dice": "Online Dice Roller",
+      "sortlist": "Online Random Picker",
+      "wordbingogenerator": "Word Bingo",
+      "cnpjgenerator": "CNPJ Generator",
+      "namegenerator": "Name Generator"
     },
     "time_tools": {
       "alarm_clock": "Online alarm clock",
@@ -20,7 +26,8 @@
       "timer": "Online timer"
     },
     "encrypt_tools": {
-      "qrcode": "QR Code Generator"
+      "qrcode": "QR Code Generator",
+      "passwordgenerator": "Password Generator"
     },
     "external_links": {
       "creaftar": "Creaftar - Create crosswords",
@@ -35,6 +42,13 @@
     },
     "assets_tools": {
       "icons": "Icons Library"
+    },
+    "converter_tools": {
+      "pngtopdf": "PNG to PDF",
+      "linkgenerator": "Link Generator"
+    },
+    "date_tools": {
+      "daycounter": "Day Counter"
     }
   }
 }

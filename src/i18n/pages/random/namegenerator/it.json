@@ -1,0 +1,49 @@
+{
+  "seo": {
+    "title": "Generatore di Nomi Casuali per Personaggi e GDR - Tap to Tool",
+    "description": "Genera istantaneamente nomi maschili, femminili, cognomi e nomi fantasy. 100% gratuito e direttamente nel browser, senza registrazione.",
+    "keywords": "generatore di nomi, nomi per gdr, generatore di nomi casuali, nomi personaggi, creare nomi"
+  },
+  "schema": {
+    "app_name": "Generatore di Nomi",
+    "app_description": "Strumento online gratuito per generare nomi casuali di diverse categorie direttamente nel tuo browser.",
+    "howto_name": "Come usare il Generatore di Nomi",
+    "howto_description": "Guida passo dopo passo per generare nomi casuali rapidamente.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Generatore di Nomi"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_ferramenta": "Generatore di Nomi",
+    "rotulo_tipo": "Tipo di Nome",
+    "opcao_masculino": "Maschile",
+    "opcao_feminino": "Femminile",
+    "opcao_sobrenome": "Cognome",
+    "opcao_fantasia": "Fantasy / GDR",
+    "opcao_completo": "Nome Completo",
+    "rotulo_quantidade": "Quantità di Nomi",
+    "botao_gerar": "Genera Nomi",
+    "botao_copiar_todos": "Copia Tutto",
+    "botao_copiar_individual": "Copia",
+    "mensagem_sucesso_copia": "Copiato negli appunti!",
+    "placeholder_resultado": "I nomi generati appariranno qui..."
+  },
+  "content": {
+    "h1_seo": "Generatore di Nomi Casuali",
+    "intro_text": "Hai bisogno di ispirazione per un personaggio di un GDR, un libro o un nuovo progetto? Usa il nostro generatore di nomi gratuito per creare istantaneamente liste di nomi maschili, femminili, cognomi e nomi fantasy.",
+    "usage_title": "Come usare il Generatore di Nomi",
+    "step_1": "Scegli la categoria desiderata dal menu a tendina (maschile, femminile, cognome, fantasy o completo).",
+    "step_2": "Imposta quanti nomi vuoi generare e clicca sul pulsante per vedere i risultati all'istante.",
+    "why_use_title": "Perché usare il nostro Generatore di Nomi?",
+    "why_use_intro": "Il nostro strumento è stato progettato per offrire praticità e velocità nella creazione di identità fittizie.",
+    "benefit_1_title": "100% Gratuito",
+    "benefit_1_text": "Utilizzalo tutte le volte che vuoi senza costi e senza restrizioni.",
+    "benefit_2_title": "Privacy Garantita",
+    "benefit_2_text": "Poiché tutto viene elaborato direttamente nel tuo browser, nessun dato o nome generato viene inviato a server esterni.",
+    "benefit_3_title": "Varietà di Categorie",
+    "benefit_3_text": "Trova dai nomi comuni per la vita quotidiana ai nomi epici fantasy per universi medievali.",
+    "benefit_4_title": "Veloce e Pratico",
+    "benefit_4_text": "Genera decine di opzioni con un clic e copiale facilmente negli appunti.",
+    "footer_text": "Strumento parte di Tap to Tool - Utilità rapide e sicure direttamente nel tuo browser."
+  }
+}

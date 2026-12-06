@@ -1,0 +1,45 @@
+{
+  "seo": {
+    "title": "有效的 CNPJ 测试生成器 - Tap to Tool",
+    "description": "立即生成用于表单和系统测试的有效 CNPJ 号码。100% 免费，直接在浏览器中使用。",
+    "keywords": "cnpj 生成器, 有效 cnpj, 创建测试用 cnpj, 带格式的 cnpj 生成器"
+  },
+  "schema": {
+    "app_name": "CNPJ 生成器",
+    "app_description": "用于生成软件测试用有效 CNPJ 号码的免费在线工具。",
+    "howto_name": "如何生成有效的 CNPJ",
+    "howto_description": "生成格式化或纯数字 CNPJ 以进行测试的简单步骤。",
+    "breadcrumb_home": "首页",
+    "breadcrumb_current": "CNPJ 生成器"
+  },
+  "ui": {
+    "price_currency": "CNY",
+    "titulo_pagina": "有效的 CNPJ 生成器",
+    "rotulo_pontuacao": "包含标点符号（格式化）",
+    "rotulo_quantidade": "CNPJ 数量：",
+    "rotulo_saida": "生成的 CNPJ",
+    "botao_gerar": "生成 CNPJ",
+    "botao_copiar": "复制 CNPJ",
+    "mensagem_copiado": "复制成功！",
+    "mensagem_vazio": "请先生成至少一个 CNPJ 再进行复制。",
+    "placeholder_saida": "点击“生成 CNPJ”开始..."
+  },
+  "content": {
+    "h1_seo": "有效的 CNPJ 生成器",
+    "intro_text": "需要测试验证 CNPJ 的表单或系统吗？使用我们免费的在线生成器，创建符合校验位计算规则的有效 CNPJ 号码。",
+    "usage_title": "如何使用 CNPJ 生成器",
+    "step_1": "选择是否需要带标点符号（标准格式）的 CNPJ，或者仅生成纯数字。",
+    "step_2": "设置您想要生成的数量，然后点击按钮立即创建号码。",
+    "why_use_title": "为什么要使用我们的 CNPJ 生成器？",
+    "why_use_intro": "我们的工具专为需要有效虚拟数据的开发人员、测试人员和分析师而设计。",
+    "benefit_1_title": "100% 免费",
+    "benefit_1_text": "您可以根据需要多次使用，无需任何费用或每日使用限制。",
+    "benefit_2_title": "隐私保障",
+    "benefit_2_text": "所有操作均直接在您的浏览器中运行。没有任何数据会被发送或存储在服务器上。",
+    "benefit_3_title": "验证准确",
+    "benefit_3_text": "所有生成的号码均通过巴西联邦税务局的官方校验位算法验证。",
+    "benefit_4_title": "便捷高效",
+    "benefit_4_text": "只需点击一下即可复制生成的结果，方便直接用于您的测试。",
+    "footer_text": "Tap to Tool - 直接在浏览器中使用的快速免费工具。"
+  }
+}

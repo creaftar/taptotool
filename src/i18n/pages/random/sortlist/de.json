@@ -1,0 +1,47 @@
+{
+  "seo": {
+    "title": "Online-Zufallsgenerator für Namen und Zahlen - Tap to Tool",
+    "description": "Ziehen Sie Namen, Zahlen oder beliebige Elemente aus einer Liste schnell, kostenlos und sicher. 100% lokale Verarbeitung in Ihrem Browser.",
+    "keywords": "zufallsgenerator online, namen auslosen, zufallsprinzip, listen-generator, kostenloses los-tool"
+  },
+  "schema": {
+    "app_name": "Online-Zufallsgenerator",
+    "app_description": "Einfaches Tool, um Zufallsauswahlen aus einer benutzerdefinierten Liste zu treffen.",
+    "howto_name": "So verwenden Sie den Online-Zufallsgenerator",
+    "howto_description": "Folgen Sie diesen einfachen Schritten, um Ihre Zufallsauswahl durchzuführen.",
+    "breadcrumb_home": "Startseite",
+    "breadcrumb_current": "Online-Zufallsgenerator"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "label_lista": "Elemente eingeben (eines pro Zeile):",
+    "placeholder_lista": "Beispiel:\nMax\nAnna\nLukas\nOption A\nOption B",
+    "btn_sortear": "Auslosen!",
+    "label_resultado": "Ergebnis der Auslosung:",
+    "msg_erro_vazio": "Bitte geben Sie mindestens ein gültiges Element ein, um die Auslosung durchzuführen.",
+    "msg_resultado_prefixo": "Das gezogene Element ist: ",
+    "paste_text": "Zum Einfügen klicken",
+    "paste_shortcut": "Strg + V",
+    "error_clipboard": "Versuchen Sie es mit STRG + V oder überprüfen Sie, ob die Anzeige Ihrer Zwischenablage erlaubt ist.",
+    "tooltip_copy": "Text kopieren",
+    "tooltip_delete": "Text löschen"
+  },
+  "content": {
+    "h1_seo": "Online-Zufallsgenerator: Namen und Elemente schnell auslosen",
+    "intro_text": "Benötigen Sie eine faire und schnelle Methode, um jemanden oder etwas auszuwählen? Unser Online-Zufallsgenerator ermöglicht es Ihnen, Ihre eigene Liste einzugeben und mit nur einem Klick zufällig ein Element auszuwählen.",
+    "usage_title": "So funktioniert es",
+    "step_1": "Geben Sie Ihre Liste mit Namen, Zahlen oder Optionen in das Textfeld ein, wobei jedes Element in einer neuen Zeile stehen sollte.",
+    "step_2": "Klicken Sie auf die Schaltfläche 'Auslosen!' und das System wählt sofort eines der Elemente aus der Liste für Sie aus.",
+    "why_use_title": "Warum unser Zufallsgenerator?",
+    "why_use_intro": "Ein minimalistisches Tool, das auf Datenschutz und Schnelligkeit ausgelegt ist.",
+    "benefit_1_title": "100% Privat",
+    "benefit_1_text": "Ihre Daten verlassen niemals Ihren Computer. Die Auslosung erfolgt vollständig in Ihrem Browser.",
+    "benefit_2_title": "Keine Registrierung",
+    "benefit_2_text": "Wir fragen weder nach E-Mail, Passwort noch nach persönlichen Daten. Einfach öffnen und loslegen.",
+    "benefit_3_title": "Völlig kostenlos",
+    "benefit_3_text": "Keine Begrenzung der Auslosungen, keine aufdringliche Werbung und keine versteckten Kosten.",
+    "benefit_4_title": "Vielseitig",
+    "benefit_4_text": "Ideal für Gewinnspiele, die Entscheidung, wer den Abwasch macht, die Festlegung von Präsentationsreihenfolgen und vieles mehr.",
+    "footer_text": "Online-Zufallsgenerator - Der einfachste Weg, zufällige Entscheidungen zu treffen."
+  }
+}

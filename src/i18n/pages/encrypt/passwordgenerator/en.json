@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "Strong and Secure Password Generator - Tap to Tool",
+    "description": "Create random, strong, and secure passwords instantly. Customize length, symbols, and characters. 100% private and runs in your browser.",
+    "keywords": "password generator, create strong password, random password, digital security, secure password maker"
+  },
+  "schema": {
+    "app_name": "Password Generator",
+    "app_description": "Free tool to create random and secure passwords without sending data to servers.",
+    "howto_name": "How to generate a strong password",
+    "howto_description": "Follow these simple steps to create your custom and secure password.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Password Generator"
+  },
+  "ui": {
+    "price_currency": "USD",
+    "titulo": "Password Generator",
+    "label_tamanho": "Password Length",
+    "placeholder_tamanho": "12",
+    "label_maiusculas": "Uppercase Letters",
+    "label_minusculas": "Lowercase Letters",
+    "label_numeros": "Numbers",
+    "label_simbolos": "Symbols",
+    "label_acentos": "Include accented characters",
+    "btn_gerar": "Generate Password",
+    "btn_copiar": "Copy",
+    "btn_copiado": "Copied!",
+    "msg_erro_selecao": "Please select at least one character type!",
+    "msg_limite_tamanho": "Length must be between 6 and 64.",
+    "label_resultado": "Generated password",
+    "label_copiar": "Copy password",
+    "label_gerar": "Generate new password"
+  },
+  "content": {
+    "h1_seo": "Strong and Random Password Generator",
+    "intro_text": "Create complex and secure passwords to protect your online accounts quickly, for free, and with total privacy.",
+    "usage_title": "How to use the generator",
+    "step_1": "Set the desired password length (between 6 and 64 characters).",
+    "step_2": "Select the character types you want to include (uppercase, lowercase, numbers, symbols, and optional accents).",
+    "why_use_title": "Why use strong passwords?",
+    "why_use_intro": "Simple or predictable passwords are vulnerable to brute-force and dictionary attacks.",
+    "benefit_1_title": "Maximum Security",
+    "benefit_1_text": "True randomness makes the password virtually impossible to guess.",
+    "benefit_2_title": "Total Privacy",
+    "benefit_2_text": "The password is generated locally in your browser; no data leaves your computer.",
+    "benefit_3_title": "Customization",
+    "benefit_3_text": "Adjust the password to meet the specific requirements of any website or application.",
+    "benefit_4_title": "Speed",
+    "benefit_4_text": "Generate complex combinations in milliseconds with a single click.",
+    "footer_text": "Remember: never share your passwords with anyone and use a reliable password manager."
+  }
+}

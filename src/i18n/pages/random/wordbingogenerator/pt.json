@@ -1,0 +1,54 @@
+{
+  "seo": {
+    "title": "Gerador de Bingo de Palavras Online e Gratuito - Tap to Tool",
+    "description": "Crie cartelas de bingo de palavras personalizadas e aleatórias online. Insira sua lista, escolha o tamanho e imprima na hora. 100% gratuito.",
+    "keywords": "gerador de bingo, bingo de palavras, cartela de bingo personalizada, criar bingo online, bingo escolar"
+  },
+  "schema": {
+    "app_name": "Gerador de Bingo de Palavras",
+    "app_description": "Ferramenta online e gratuita para criar e imprimir cartelas de bingo personalizadas a partir de uma lista de palavras.",
+    "howto_name": "Como criar cartelas de bingo de palavras",
+    "howto_description": "Passo a passo simples para gerar cartelas de bingo aleatórias no navegador.",
+    "breadcrumb_home": "Página Inicial",
+    "breadcrumb_current": "Gerador de Bingo de Palavras"
+  },
+  "ui": {
+    "price_currency": "BRL",
+    "rotulo_palavras": "Lista de Palavras (uma por linha):",
+    "placeholder_palavras": "Digite ou cole suas palavras aqui...\nExemplo:\nMaçã\nBanana\nUva\nLaranja\nPêra",
+    "rotulo_tamanho": "Tamanho da Cartela:",
+    "opcao_3x3": "3x3 (9 espaços)",
+    "opcao_4x4": "4x4 (16 espaços)",
+    "opcao_5x5": "5x5 (25 espaços)",
+    "rotulo_quantidade": "Quantidade de Cartelas:",
+    "rotulo_espaco_livre": "Incluir espaço central 'Livre'",
+    "botao_gerar": "Gerar Cartelas de Bingo",
+    "botao_imprimir": "Imprimir Cartelas",
+    "erro_palavras_insuficientes": "Você precisa de pelo menos {min} palavras para gerar uma cartela {tamanho} (com espaço livre, são necessárias {min_livre}).",
+    "cartela_titulo": "Cartela de Bingo",
+    "espaco_livre_texto": "LIVRE",
+    "paste_text": "Clique para colar seu texto",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Tente colar com CTRL + V ou veja se está permitido que vejamos sua área de transferência",
+    "tooltip_copy": "Copiar o texto",
+    "tooltip_delete": "Limpar texto"
+  },
+  "content": {
+    "h1_seo": "Gerador de Bingo de Palavras Online",
+    "intro_text": "Crie cartelas de bingo personalizadas de forma rápida e prática. Insira sua lista de palavras, escolha o formato da cartela e gere quantas combinações aleatórias precisar para sua aula, festa ou evento.",
+    "usage_title": "Como usar o Gerador de Bingo",
+    "step_1": "Cole ou digite sua lista de palavras no campo de texto, colocando uma palavra por linha.",
+    "step_2": "Escolha o tamanho da grade, a quantidade de cartelas desejadas e clique em 'Gerar Cartelas de Bingo'.",
+    "why_use_title": "Por que usar nosso Gerador de Bingo?",
+    "why_use_intro": "Nossa ferramenta foi feita para ser rápida, prática e segura para professores, pais e organizadores de eventos.",
+    "benefit_1_title": "100% Gratuito",
+    "benefit_1_text": "Sem custos ocultos, assinaturas ou limites de uso para criar suas cartelas.",
+    "benefit_2_title": "Privacidade Total",
+    "benefit_2_text": "Tudo é processado diretamente no seu navegador. Suas listas de palavras nunca são enviadas para nenhum servidor.",
+    "benefit_3_title": "Pronto para Impressão",
+    "benefit_3_text": "Gere várias cartelas únicas com apenas um clique e imprima diretamente pelo navegador.",
+    "benefit_4_title": "Fácil de Personalizar",
+    "benefit_4_text": "Escolha entre tamanhos 3x3, 4x5 ou 5x5 e adicione opcionalmente um espaço livre no centro.",
+    "footer_text": "Ferramenta rodando 100% no navegador. Nenhum dado é salvo ou compartilhado."
+  }
+}

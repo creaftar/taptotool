@@ -1,0 +1,47 @@
+{
+  "seo": {
+    "title": "Penghitung Hari Antara Dua Tanggal - Tap to Tool",
+    "description": "Hitung berapa hari, minggu, dan tahun antara dua tanggal. Alat gratis, cepat, dan 100% berjalan di browser Anda.",
+    "keywords": "penghitung hari, selisih tanggal, hitung hari, berapa hari lagi, kalkulator durasi tanggal, hitung tahun antara tanggal"
+  },
+  "schema": {
+    "app_name": "Penghitung Hari Antara Dua Tanggal",
+    "app_description": "Alat online gratis untuk menghitung selisih hari, minggu, dan tahun antara dua tanggal langsung di browser.",
+    "howto_name": "Cara menghitung hari antara dua tanggal",
+    "howto_description": "Langkah mudah untuk mengetahui interval waktu yang tepat antara tanggal mulai dan tanggal akhir.",
+    "breadcrumb_home": "Beranda",
+    "breadcrumb_current": "Penghitung Hari"
+  },
+  "ui": {
+    "price_currency": "IDR",
+    "titulo_ferramenta": "Penghitung hari antara dua tanggal",
+    "subtitulo_ferramenta": "Hitung selisih hari, minggu, dan tahun yang tepat antara dua tanggal dengan mudah dan cepat.",
+    "rotulo_data_inicio": "Tanggal mulai",
+    "rotulo_data_fim": "Tanggal akhir",
+    "rotulo_incluir_fim": "Sertakan hari terakhir dalam hitungan",
+    "rotulo_resultado": "Hasil",
+    "unidade_dias": "hari",
+    "detalhes_semanas": "Sekitar {semanas} minggu",
+    "detalhes_anos": "Sekitar {anos} tahun",
+    "erro_data_vazia": "Harap isi kedua tanggal tersebut.",
+    "erro_data_posterior": "Tanggal mulai tidak boleh setelah tanggal akhir."
+  },
+  "content": {
+    "h1_seo": "Penghitung Hari Antara Dua Tanggal",
+    "intro_text": "Perlu tahu berapa hari, minggu, atau tahun yang tersisa menuju suatu acara atau berapa lama waktu yang telah berlalu sejak tanggal tertentu? Gunakan kalkulator gratis kami untuk mengetahuinya dalam hitungan detik.",
+    "usage_title": "Cara menggunakan penghitung hari",
+    "step_1": "Pilih atau masukkan tanggal mulai di kolom pertama.",
+    "step_2": "Pilih atau masukkan tanggal akhir di kolom kedua untuk melihat hasil hitungan secara instan.",
+    "why_use_title": "Mengapa menggunakan alat ini?",
+    "why_use_intro": "Kalkulator tanggal kami dirancang agar cepat, pribadi, dan dapat diakses dari perangkat apa pun.",
+    "benefit_1_title": "100% Pribadi",
+    "benefit_1_text": "Tidak ada data tanggal atau informasi pribadi yang dikirim ke server eksternal.",
+    "benefit_2_title": "Cepat dan Akurat",
+    "benefit_2_text": "Perhitungan instan berdasarkan kalender perangkat Anda sendiri.",
+    "benefit_3_title": "Sepenuhnya Gratis",
+    "benefit_3_text": "Tanpa perlu registrasi, langganan, atau biaya tersembunyi.",
+    "benefit_4_title": "Tanpa Instalasi",
+    "benefit_4_text": "Berjalan langsung di browser Anda, baik di komputer maupun ponsel.",
+    "footer_text": "Tap to Tool - Alat gratis yang berjalan langsung di browser Anda."
+  }
+}

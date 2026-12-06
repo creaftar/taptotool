@@ -7,12 +7,18 @@
       "char_counter": "Contatore di caratteri",
       "text_inverter": "Invertitore di testo",
       "case_converter": "Convertitore di maiuscole e minuscole",
-      "alphabetical_order": "Ordine alfabetico"
+      "alphabetical_order": "Ordine alfabetico",
+      "resumebuilder": "Generatore di Curriculum"
     },
     "math_tools": {},
     "random_tools": {
       "random_number": "Generatore di numeri casuali tra 2 numeri",
-      "name_picker_wheel": "Ruota della fortuna dei nomi"
+      "name_picker_wheel": "Ruota della fortuna dei nomi",
+      "dice": "Dadi Online",
+      "sortlist": "Sorteggio Online",
+      "wordbingogenerator": "Bingo di Parole",
+      "cnpjgenerator": "Generatore di CNPJ",
+      "namegenerator": "Generatore di Nomi"
     },
     "time_tools": {
       "alarm_clock": "Sveglia online",
@@ -20,7 +26,8 @@
       "timer": "Timer online"
     },
     "encrypt_tools": {
-      "qrcode": "Generatore di QR Code"
+      "qrcode": "Generatore di QR Code",
+      "passwordgenerator": "Generatore di Password"
     },
     "external_links": {
       "creaftar": "Creaftar - Crea parole crociate",
@@ -35,6 +42,13 @@
     },
     "assets_tools": {
       "icons": "Libreria di Icone"
+    },
+    "converter_tools": {
+      "pngtopdf": "Da PNG a PDF",
+      "linkgenerator": "Generatore di Link"
+    },
+    "date_tools": {
+      "daycounter": "Contatore di Giorni"
     }
   }
 }

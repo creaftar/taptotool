@@ -16,6 +16,16 @@
     "click_counter": "Счетчик кликов",
     "icons": "Библиотека иконок",
     "crossword": "Создать кроссворд онлайн",
-    "word_search": "Создать филворд онлайн"
+    "word_search": "Создать филворд онлайн",
+    "passwordgenerator": "Генератор паролей",
+    "dice": "Онлайн-кости",
+    "sortlist": "Онлайн-рандомайзер",
+    "pngtopdf": "PNG в PDF",
+    "linkgenerator": "Генератор ссылок",
+    "wordbingogenerator": "Словесное бинго",
+    "resumebuilder": "Генератор резюме",
+    "cnpjgenerator": "Генератор CNPJ",
+    "namegenerator": "Генератор имен",
+    "daycounter": "Счетчик дней"
   }
 }

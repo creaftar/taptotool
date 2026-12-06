@@ -1,0 +1,54 @@
+{
+  "seo": {
+    "title": "Generador de Bingo de Palabras Online y Gratis - Tap to Tool",
+    "description": "Crea cartones de bingo de palabras personalizados y aleatorios online. Introduce tu lista, elige el tamaño e imprime al instante. 100% gratuito.",
+    "keywords": "generador de bingo, bingo de palabras, cartón de bingo personalizado, crear bingo online, bingo escolar"
+  },
+  "schema": {
+    "app_name": "Generador de Bingo de Palabras",
+    "app_description": "Herramienta online y gratuita para crear e imprimir cartones de bingo personalizados a partir de una lista de palabras.",
+    "howto_name": "Cómo crear cartones de bingo de palabras",
+    "howto_description": "Pasos sencillos para generar cartones de bingo aleatorios en el navegador.",
+    "breadcrumb_home": "Inicio",
+    "breadcrumb_current": "Generador de Bingo de Palabras"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "rotulo_palavras": "Lista de palabras (una por línea):",
+    "placeholder_palavras": "Escribe o pega tus palabras aquí...\nEjemplo:\nManzana\nPlátano\nUva\nNaranja\nPera",
+    "rotulo_tamanho": "Tamaño del cartón:",
+    "opcao_3x3": "3x3 (9 espacios)",
+    "opcao_4x4": "4x4 (16 espacios)",
+    "opcao_5x5": "5x5 (25 espacios)",
+    "rotulo_quantidade": "Cantidad de cartones:",
+    "rotulo_espaco_livre": "Incluir espacio central 'Libre'",
+    "botao_gerar": "Generar cartones de bingo",
+    "botao_imprimir": "Imprimir cartones",
+    "erro_palavras_insuficientes": "Necesitas al menos {min} palabras para generar un cartón {tamanho} (con espacio libre, se requieren {min_livre}).",
+    "cartela_titulo": "Cartón de Bingo",
+    "espaco_livre_texto": "LIBRE",
+    "paste_text": "Haz clic para pegar tu texto",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Intenta pegar con CTRL + V o verifica si se permite que veamos tu área de transferencia",
+    "tooltip_copy": "Copiar el texto",
+    "tooltip_delete": "Borrar texto"
+  },
+  "content": {
+    "h1_seo": "Generador de Bingo de Palabras Online",
+    "intro_text": "Crea cartones de bingo personalizados de forma rápida y sencilla. Introduce tu lista de palabras, elige el formato del cartón y genera todas las combinaciones aleatorias que necesites para tu clase, fiesta o evento.",
+    "usage_title": "Cómo usar el Generador de Bingo",
+    "step_1": "Pega o escribe tu lista de palabras en el campo de texto, colocando una palabra por línea.",
+    "step_2": "Elige el tamaño de la cuadrícula, la cantidad de cartones deseados y haz clic en 'Generar cartones de bingo'.",
+    "why_use_title": "¿Por qué usar nuestro Generador de Bingo?",
+    "why_use_intro": "Nuestra herramienta está diseñada para ser rápida, práctica y segura para profesores, padres y organizadores de eventos.",
+    "benefit_1_title": "100% Gratuito",
+    "benefit_1_text": "Sin costes ocultos, suscripciones ni límites de uso para crear tus cartones.",
+    "benefit_2_title": "Privacidad total",
+    "benefit_2_text": "Todo se procesa directamente en tu navegador. Tus listas de palabras nunca se envían a ningún servidor.",
+    "benefit_3_title": "Listo para imprimir",
+    "benefit_3_text": "Genera varios cartones únicos con un solo clic e imprímelos directamente desde el navegador.",
+    "benefit_4_title": "Fácil de personalizar",
+    "benefit_4_text": "Elige entre tamaños 3x3, 4x4 o 5x5 y añade opcionalmente un espacio libre en el centro.",
+    "footer_text": "Herramienta ejecutándose 100% en el navegador. No se guardan ni comparten datos."
+  }
+}

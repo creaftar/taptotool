@@ -1,0 +1,62 @@
+{
+  "seo": {
+    "title": "免费在线简历生成器 - 快速制作专业简历 - Tap to Tool",
+    "description": "通过简单的表单快速创建专业简历。100%免费，直接在浏览器中操作，无需注册，无需上传数据。",
+    "keywords": "简历生成器, 在线制作简历, 免费简历模板, PDF简历制作, 简历生成"
+  },
+  "schema": {
+    "app_name": "简历生成器",
+    "app_description": "一款免费的在线工具，可直接在浏览器中创建和格式化专业简历。",
+    "howto_name": "如何在线创建简历",
+    "howto_description": "在表单字段中填写您的个人信息，实时预览效果，并保存为PDF文件。",
+    "breadcrumb_home": "首页",
+    "breadcrumb_current": "简历生成器"
+  },
+  "ui": {
+    "price_currency": "CNY",
+    "rotulo_nome": "全名",
+    "placeholder_nome": "例如：张三",
+    "rotulo_cargo": "目标职位",
+    "placeholder_cargo": "例如：前端开发工程师",
+    "rotulo_email": "电子邮箱",
+    "placeholder_email": "example@email.com",
+    "rotulo_telefone": "电话",
+    "placeholder_telefone": "138-0000-0000",
+    "rotulo_local": "所在地",
+    "placeholder_local": "北京，中国",
+    "rotulo_resumo": "个人总结",
+    "placeholder_resumo": "简要描述您的职业背景和目标...",
+    "rotulo_experiencia": "工作经验",
+    "placeholder_experiencia": "公司名称、职位、任职时间及主要工作内容...",
+    "rotulo_formacao": "教育背景",
+    "placeholder_formacao": "专业、学校及毕业年份...",
+    "rotulo_habilidades": "技能专长",
+    "placeholder_habilidades": "JavaScript, HTML, CSS, 项目管理...",
+    "botao_gerar": "更新简历",
+    "botao_imprimir": "保存为PDF / 打印",
+    "titulo_preview": "简历预览",
+    "paste_text": "点击以粘贴您的文本",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "请尝试使用 CTRL + V 粘贴，或检查是否已允许我们查看您的剪贴板",
+    "tooltip_copy": "复制文本",
+    "tooltip_delete": "清空文本"
+  },
+  "content": {
+    "h1_seo": "免费在线简历生成器",
+    "intro_text": "快速、便捷地制作您的专业简历。在下方填写您的信息，即可生成格式规范的文档，随时保存为PDF。",
+    "usage_title": "如何使用简历生成器",
+    "step_1": "在表单中填写您的个人信息、工作经验、教育背景和技能。",
+    "step_2": "在屏幕上即时查看预览效果，点击按钮即可保存为PDF或打印。",
+    "why_use_title": "为什么选择我们的简历生成器？",
+    "why_use_intro": "我们的工具旨在帮助您轻松创建简洁、重点突出的专业文档。",
+    "benefit_1_title": "100% 免费",
+    "benefit_1_text": "无隐藏费用，无需注册账户，无需订阅。",
+    "benefit_2_title": "完全隐私",
+    "benefit_2_text": "您的个人数据不会离开您的设备。所有处理均在您的浏览器本地完成。",
+    "benefit_3_title": "支持PDF导出",
+    "benefit_3_text": "利用浏览器的原生打印功能，生成整洁、专业的PDF文件。",
+    "benefit_4_title": "快速且简单",
+    "benefit_4_text": "拒绝繁琐。经典的排版设计，专注于招聘人员最关注的核心信息。",
+    "footer_text": "本工具完全在您的设备上运行。不会在服务器上收集或存储任何个人数据。"
+  }
+}

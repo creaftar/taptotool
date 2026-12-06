@@ -1,0 +1,47 @@
+{
+  "seo": {
+    "title": "Sorteador Online de Nomes e Números - Tap to Tool",
+    "description": "Sorteie nomes, números ou qualquer item de uma lista de forma rápida, gratuita e segura. Processamento 100% local no seu navegador.",
+    "keywords": "sorteador online, sortear nomes, sorteio aleatório, sorteador de lista, ferramenta de sorteio gratuita"
+  },
+  "schema": {
+    "app_name": "Sorteador Online",
+    "app_description": "Ferramenta simples para realizar sorteios aleatórios a partir de uma lista personalizada.",
+    "howto_name": "Como usar o Sorteador Online",
+    "howto_description": "Siga os passos simples para realizar seu sorteio aleatório.",
+    "breadcrumb_home": "Página Inicial",
+    "breadcrumb_current": "Sorteador Online"
+  },
+  "ui": {
+    "price_currency": "BRL",
+    "label_lista": "Insira os itens (um por linha):",
+    "placeholder_lista": "Exemplo:\nJoão\nMaria\nPedro\nOpção A\nOpção B",
+    "btn_sortear": "Sortear!",
+    "label_resultado": "Resultado do Sorteio:",
+    "msg_erro_vazio": "Por favor, insira pelo menos um item válido para realizar o sorteio.",
+    "msg_resultado_prefixo": "O item sorteado foi: ",
+    "paste_text": "Clique para colar seu texto",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Tente colar com CTRL + V ou veja se está permitido que vejamos sua área de transferência",
+    "tooltip_copy": "Copiar o texto",
+    "tooltip_delete": "Limpar texto"
+  },
+  "content": {
+    "h1_seo": "Sorteador Online: Sorteie Nomes e Itens Rapidamente",
+    "intro_text": "Precisa de uma forma justa e rápida de escolher alguém ou algo? Nosso sorteador online permite que você insira sua própria lista e escolha um item aleatoriamente com apenas um clique.",
+    "usage_title": "Como funciona",
+    "step_1": "Digite ou cole a sua lista de nomes, números ou opções na caixa de texto, colocando cada item em uma linha diferente.",
+    "step_2": "Clique no botão 'Sortear!' e o sistema escolherá instantaneamente um dos itens da lista para você.",
+    "why_use_title": "Por que usar nosso sorteador?",
+    "why_use_intro": "Uma ferramenta minimalista focada em privacidade e agilidade.",
+    "benefit_1_title": "100% Privado",
+    "benefit_1_text": "Seus dados não saem do seu computador. O sorteio acontece inteiramente no seu navegador.",
+    "benefit_2_title": "Sem Cadastro",
+    "benefit_2_text": "Não pedimos e-mail, senha ou qualquer dado pessoal. É só abrir e usar.",
+    "benefit_3_title": "Totalmente Grátis",
+    "benefit_3_text": "Sem limites de sorteios, sem propagandas intrusivas e sem cobranças.",
+    "benefit_4_title": "Versátil",
+    "benefit_4_text": "Serve para sorteios de brindes, escolha de quem lava a louça, definição de ordens de apresentação e muito mais.",
+    "footer_text": "Sorteador Online - A maneira mais simples de decidir aleatoriamente."
+  }
+}

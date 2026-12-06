@@ -1,0 +1,54 @@
+{
+  "seo": {
+    "title": "在线免费单词宾果生成器 - Tap to Tool",
+    "description": "在线创建自定义随机单词宾果卡。输入您的单词列表，选择尺寸并立即打印。100% 免费。",
+    "keywords": "宾果生成器, 单词宾果, 自定义宾果卡, 在线制作宾果, 教学宾果游戏"
+  },
+  "schema": {
+    "app_name": "单词宾果生成器",
+    "app_description": "一款免费的在线工具，可根据单词列表创建并打印自定义宾果卡。",
+    "howto_name": "如何制作单词宾果卡",
+    "howto_description": "在浏览器中生成随机宾果卡的简单步骤指南。",
+    "breadcrumb_home": "首页",
+    "breadcrumb_current": "单词宾果生成器"
+  },
+  "ui": {
+    "price_currency": "CNY",
+    "rotulo_palavras": "单词列表（每行一个）：",
+    "placeholder_palavras": "在此输入或粘贴您的单词...\n例如：\n苹果\n香蕉\n葡萄\n橙子\n梨",
+    "rotulo_tamanho": "卡片尺寸：",
+    "opcao_3x3": "3x3 (9 个空格)",
+    "opcao_4x4": "4x4 (16 个空格)",
+    "opcao_5x5": "5x5 (25 个空格)",
+    "rotulo_quantidade": "卡片数量：",
+    "rotulo_espaco_livre": "包含中心“免费”空格",
+    "botao_gerar": "生成宾果卡",
+    "botao_imprimir": "打印卡片",
+    "erro_palavras_insuficientes": "生成 {tamanho} 尺寸的卡片至少需要 {min} 个单词（若包含免费空格，则需要 {min_livre} 个）。",
+    "cartela_titulo": "宾果卡",
+    "espaco_livre_texto": "免费",
+    "paste_text": "点击以粘贴您的文本",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "请尝试使用 CTRL + V 粘贴，或检查是否已允许我们查看您的剪贴板",
+    "tooltip_copy": "复制文本",
+    "tooltip_delete": "清空文本"
+  },
+  "content": {
+    "h1_seo": "在线单词宾果生成器",
+    "intro_text": "快速便捷地创建自定义宾果卡。输入您的单词列表，选择卡片格式，并为您的课堂、派对或活动生成任意数量的随机组合。",
+    "usage_title": "如何使用宾果生成器",
+    "step_1": "在文本框中粘贴或输入您的单词列表，每行一个单词。",
+    "step_2": "选择网格尺寸和所需的卡片数量，然后点击“生成宾果卡”。",
+    "why_use_title": "为什么使用我们的宾果生成器？",
+    "why_use_intro": "我们的工具专为教师、家长和活动组织者设计，旨在提供快速、便捷且安全的体验。",
+    "benefit_1_title": "100% 免费",
+    "benefit_1_text": "创建卡片无任何隐藏费用、订阅要求或使用限制。",
+    "benefit_2_title": "完全隐私",
+    "benefit_2_text": "所有操作均在您的浏览器中直接处理。您的单词列表绝不会发送到任何服务器。",
+    "benefit_3_title": "即打即用",
+    "benefit_3_text": "一键生成多张独特的卡片，并直接通过浏览器打印。",
+    "benefit_4_title": "轻松自定义",
+    "benefit_4_text": "支持 3x3、4x4 或 5x5 尺寸，并可选择在中心添加免费空格。",
+    "footer_text": "工具完全在浏览器中运行。不会保存或共享任何数据。"
+  }
+}

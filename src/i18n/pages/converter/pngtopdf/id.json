@@ -1,0 +1,44 @@
+{
+  "seo": {
+    "title": "Konversi PNG ke PDF Online Gratis - Tap to Tool",
+    "description": "Ubah banyak gambar PNG menjadi PDF dengan latar belakang putih dan pratinjau detail langsung di browser. Klik pratinjau untuk mengunduh, tanpa perlu registrasi.",
+    "keywords": "konversi png ke pdf, ubah banyak png ke pdf, ubah png jadi pdf, konverter png ke pdf online, png dengan latar belakang putih ke pdf"
+  },
+  "schema": {
+    "app_name": "Konversi PNG ke PDF",
+    "app_description": "Alat online untuk mengubah banyak gambar PNG menjadi file PDF langsung di browser dengan pratinjau detail dan unduhan sekali klik.",
+    "howto_name": "Cara mengubah PNG ke PDF",
+    "howto_description": "Langkah mudah untuk mengubah berbagai gambar PNG menjadi dokumen PDF dengan latar belakang putih.",
+    "breadcrumb_home": "Beranda",
+    "breadcrumb_current": "Konversi PNG ke PDF"
+  },
+  "ui": {
+    "price_currency": "IDR",
+    "titulo_principal": "Konversi PNG ke PDF",
+    "instrucao_colagem": "Pilih file",
+    "legenda_drop": "Atau lepas file di sini",
+    "texto_preview": "Klik gambar untuk mengonversi dan mengunduh PDF",
+    "texto_contador_paginas": "Halaman 1 dari 1",
+    "mensagem_sucesso": "PDF berhasil dibuat dan diunduh!",
+    "mensagem_erro_formato": "Harap masukkan atau pilih gambar PNG yang valid.",
+    "mensagem_vazio": "Tambahkan setidaknya satu gambar untuk melihat pratinjau."
+  },
+  "content": {
+    "h1_seo": "Konversi PNG ke PDF Online",
+    "intro_text": "Ubah berbagai gambar PNG menjadi file PDF secara instan dengan pratinjau detail, latar belakang putih, dan unduhan langsung saat mengklik pratinjau. Semua diproses di perangkat Anda, menjamin privasi penuh.",
+    "usage_title": "Cara menggunakan konverter PNG ke PDF",
+    "step_1": "Pilih beberapa file PNG atau tempel gambar Anda di area yang disediakan.",
+    "step_2": "Lihat pratinjau dengan latar belakang putih dan penghitung halaman, klik pratinjau untuk mengonversi dan mengunduh file PDF Anda dalam hitungan detik.",
+    "why_use_title": "Mengapa menggunakan Tap to Tool?",
+    "why_use_intro": "Alat kami dirancang untuk memberikan kemudahan tanpa mengorbankan keamanan Anda.",
+    "benefit_1_title": "100% di browser",
+    "benefit_1_text": "File Anda tidak pernah meninggalkan komputer atau ponsel Anda.",
+    "benefit_2_title": "Tanpa registrasi",
+    "benefit_2_text": "Gunakan sesering yang Anda mau, tanpa perlu membuat akun atau login.",
+    "benefit_3_title": "Sepenuhnya gratis",
+    "benefit_3_text": "Tanpa biaya tersembunyi, langganan, atau batasan yang ketat.",
+    "benefit_4_title": "Cepat dan ringan",
+    "benefit_4_text": "Tanpa antrean server atau kelambatan koneksi internet.",
+    "footer_text": "Tap to Tool - Alat gratis yang berjalan langsung di browser Anda."
+  }
+}

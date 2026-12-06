@@ -1,0 +1,45 @@
+{
+  "seo": {
+    "title": "Generator CNPJ Valid untuk Pengujian - Tap to Tool",
+    "description": "Hasilkan nomor CNPJ valid secara instan untuk pengujian formulir dan sistem. 100% gratis dan langsung di browser Anda.",
+    "keywords": "generator cnpj, cnpj valid, buat cnpj untuk tes, generator cnpj dengan format"
+  },
+  "schema": {
+    "app_name": "Generator CNPJ",
+    "app_description": "Alat online gratis untuk menghasilkan nomor CNPJ yang valid untuk pengujian perangkat lunak.",
+    "howto_name": "Cara menghasilkan CNPJ yang valid",
+    "howto_description": "Langkah mudah untuk menghasilkan nomor CNPJ dengan format atau hanya angka untuk keperluan pengujian.",
+    "breadcrumb_home": "Beranda",
+    "breadcrumb_current": "Generator CNPJ"
+  },
+  "ui": {
+    "price_currency": "IDR",
+    "titulo_pagina": "Generator CNPJ Valid",
+    "rotulo_pontuacao": "Sertakan tanda baca (format)",
+    "rotulo_quantidade": "Jumlah CNPJ:",
+    "rotulo_saida": "CNPJ yang dihasilkan",
+    "botao_gerar": "Hasilkan CNPJ",
+    "botao_copiar": "Salin CNPJ",
+    "mensagem_copiado": "Berhasil disalin!",
+    "mensagem_vazio": "Hasilkan setidaknya satu CNPJ untuk disalin.",
+    "placeholder_saida": "Klik Hasilkan CNPJ untuk memulai..."
+  },
+  "content": {
+    "h1_seo": "Generator CNPJ Valid",
+    "intro_text": "Perlu menguji formulir atau sistem yang memvalidasi CNPJ? Gunakan generator online gratis kami untuk membuat nomor CNPJ yang valid dengan perhitungan digit verifikasi yang benar.",
+    "usage_title": "Cara menggunakan Generator CNPJ",
+    "step_1": "Pilih apakah Anda ingin CNPJ dengan tanda baca (format standar) atau hanya angka.",
+    "step_2": "Tentukan berapa banyak CNPJ yang ingin dihasilkan dan klik tombol untuk membuat nomor secara instan.",
+    "why_use_title": "Mengapa menggunakan generator CNPJ kami?",
+    "why_use_intro": "Alat kami dikembangkan untuk pengembang, penguji, dan analis yang membutuhkan data fiktif yang valid.",
+    "benefit_1_title": "100% Gratis",
+    "benefit_1_text": "Gunakan sebanyak yang Anda butuhkan tanpa biaya atau batasan penggunaan harian.",
+    "benefit_2_title": "Privasi Terjamin",
+    "benefit_2_text": "Semuanya berjalan langsung di browser Anda. Tidak ada data yang dikirim atau disimpan di server.",
+    "benefit_3_title": "Validasi Akurat",
+    "benefit_3_text": "Semua nomor yang dihasilkan melewati algoritma resmi perhitungan digit verifikasi Receita Federal.",
+    "benefit_4_title": "Praktis",
+    "benefit_4_text": "Salin hasil yang dibuat hanya dengan satu klik untuk digunakan dalam pengujian Anda.",
+    "footer_text": "Tap to Tool - Alat cepat dan gratis langsung di browser."
+  }
+}

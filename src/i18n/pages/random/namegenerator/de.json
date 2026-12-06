@@ -1,0 +1,49 @@
+{
+  "seo": {
+    "title": "Zufälliger Namensgenerator für Charaktere und RPG - Tap to Tool",
+    "description": "Erstelle sofort männliche, weibliche, Nachnamen und Fantasienamen. 100% kostenlos und direkt im Browser, ohne Registrierung.",
+    "keywords": "namensgenerator, rpg namen, zufälliger namensgenerator, charakternamen, namen erstellen"
+  },
+  "schema": {
+    "app_name": "Namensgenerator",
+    "app_description": "Kostenloses Online-Tool zum Generieren zufälliger Namen verschiedener Kategorien direkt in Ihrem Browser.",
+    "howto_name": "So verwenden Sie den Namensgenerator",
+    "howto_description": "Schritt-für-Schritt-Anleitung zum schnellen Generieren von Zufallsnamen.",
+    "breadcrumb_home": "Startseite",
+    "breadcrumb_current": "Namensgenerator"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_ferramenta": "Namensgenerator",
+    "rotulo_tipo": "Namenstyp",
+    "opcao_masculino": "Männlich",
+    "opcao_feminino": "Weiblich",
+    "opcao_sobrenome": "Nachname",
+    "opcao_fantasia": "Fantasie / RPG",
+    "opcao_completo": "Vollständiger Name",
+    "rotulo_quantidade": "Anzahl der Namen",
+    "botao_gerar": "Namen generieren",
+    "botao_copiar_todos": "Alle kopieren",
+    "botao_copiar_individual": "Kopieren",
+    "mensagem_sucesso_copia": "In die Zwischenablage kopiert!",
+    "placeholder_resultado": "Die generierten Namen erscheinen hier..."
+  },
+  "content": {
+    "h1_seo": "Zufälliger Namensgenerator",
+    "intro_text": "Brauchen Sie Inspiration für einen RPG-Charakter, ein Buch oder ein neues Projekt? Nutzen Sie unseren kostenlosen Namensgenerator, um sofort Listen mit männlichen, weiblichen, Nachnamen oder Fantasienamen zu erstellen.",
+    "usage_title": "So verwenden Sie den Namensgenerator",
+    "step_1": "Wählen Sie die gewünschte Kategorie aus (männlich, weiblich, Nachname, Fantasie oder vollständig).",
+    "step_2": "Legen Sie fest, wie viele Namen generiert werden sollen, und klicken Sie auf die Schaltfläche, um die Ergebnisse sofort zu sehen.",
+    "why_use_title": "Warum unser Namensgenerator?",
+    "why_use_intro": "Unser Tool wurde entwickelt, um Ihnen bei der Erstellung fiktiver Identitäten Schnelligkeit und Komfort zu bieten.",
+    "benefit_1_title": "100% Kostenlos",
+    "benefit_1_text": "Nutzen Sie das Tool so oft Sie möchten, ohne Gebühren und ohne Einschränkungen.",
+    "benefit_2_title": "Datenschutz garantiert",
+    "benefit_2_text": "Da alles direkt in Ihrem Browser abläuft, werden keine Daten oder generierten Namen an externe Server gesendet.",
+    "benefit_3_title": "Vielzahl an Kategorien",
+    "benefit_3_text": "Finden Sie alles – von alltäglichen Namen bis hin zu epischen Fantasienamen für mittelalterliche Welten.",
+    "benefit_4_title": "Schnell und praktisch",
+    "benefit_4_text": "Generieren Sie mit einem Klick Dutzende Optionen und kopieren Sie diese einfach in Ihre Zwischenablage.",
+    "footer_text": "Ein Tool von Tap to Tool – Schnelle und sichere Dienstprogramme direkt in Ihrem Browser."
+  }
+}

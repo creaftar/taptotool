@@ -1,0 +1,49 @@
+{
+  "seo": {
+    "title": "Generator Nama Acak untuk Karakter dan RPG - Tap to Tool",
+    "description": "Hasilkan nama laki-laki, perempuan, nama keluarga, dan fantasi secara instan. 100% gratis dan langsung di browser, tanpa perlu daftar.",
+    "keywords": "generator nama, nama rpg, generator nama acak, nama karakter, buat nama"
+  },
+  "schema": {
+    "app_name": "Generator Nama",
+    "app_description": "Alat online gratis untuk menghasilkan nama acak dari berbagai kategori langsung di browser Anda.",
+    "howto_name": "Cara menggunakan Generator Nama",
+    "howto_description": "Panduan langkah demi langkah untuk menghasilkan nama acak dengan cepat.",
+    "breadcrumb_home": "Beranda",
+    "breadcrumb_current": "Generator Nama"
+  },
+  "ui": {
+    "price_currency": "IDR",
+    "titulo_ferramenta": "Generator Nama",
+    "rotulo_tipo": "Jenis Nama",
+    "opcao_masculino": "Laki-laki",
+    "opcao_feminino": "Perempuan",
+    "opcao_sobrenome": "Nama Keluarga",
+    "opcao_fantasia": "Fantasi / RPG",
+    "opcao_completo": "Nama Lengkap",
+    "rotulo_quantidade": "Jumlah Nama",
+    "botao_gerar": "Hasilkan Nama",
+    "botao_copiar_todos": "Salin Semua",
+    "botao_copiar_individual": "Salin",
+    "mensagem_sucesso_copia": "Berhasil disalin ke papan klip!",
+    "placeholder_resultado": "Nama yang dihasilkan akan muncul di sini..."
+  },
+  "content": {
+    "h1_seo": "Generator Nama Acak",
+    "intro_text": "Butuh inspirasi untuk karakter RPG, buku, atau proyek baru? Gunakan generator nama gratis kami untuk membuat daftar nama laki-laki, perempuan, nama keluarga, dan fantasi secara instan.",
+    "usage_title": "Cara menggunakan Generator Nama",
+    "step_1": "Pilih kategori yang diinginkan (laki-laki, perempuan, nama keluarga, fantasi, atau lengkap).",
+    "step_2": "Tentukan berapa banyak nama yang ingin dihasilkan dan klik tombol untuk melihat hasilnya secara instan.",
+    "why_use_title": "Mengapa menggunakan Generator Nama kami?",
+    "why_use_intro": "Alat kami dirancang untuk memberikan kemudahan dan kecepatan saat membuat identitas fiktif.",
+    "benefit_1_title": "100% Gratis",
+    "benefit_1_text": "Gunakan sesering mungkin tanpa biaya dan tanpa batasan penggunaan.",
+    "benefit_2_title": "Privasi Terjamin",
+    "benefit_2_text": "Karena semuanya berjalan langsung di browser Anda, tidak ada data atau nama yang dihasilkan yang dikirim ke server eksternal.",
+    "benefit_3_title": "Variasi Kategori",
+    "benefit_3_text": "Temukan mulai dari nama umum sehari-hari hingga nama fantasi epik untuk dunia abad pertengahan.",
+    "benefit_4_title": "Cepat dan Praktis",
+    "benefit_4_text": "Hasilkan puluhan opsi dalam satu klik dan salin dengan mudah ke papan klip Anda.",
+    "footer_text": "Alat bagian dari Tap to Tool - Utilitas cepat dan aman langsung di browser Anda."
+  }
+}

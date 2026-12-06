@@ -1,0 +1,46 @@
+{
+  "seo": {
+    "title": "Dados Online - Jogar Dados Aleatórios - Tap to Tool",
+    "description": "Simule o lançamento de dados online de forma gratuita. Escolha a quantidade de dados e o número de faces para sorteios rápidos e justos.",
+    "keywords": "dados online, jogar dados, simulador de dados, sorteio de dados, dados aleatórios, d6, d20"
+  },
+  "schema": {
+    "app_name": "Dados Online",
+    "app_description": "Ferramenta simples para simular o lançamento de múltiplos dados com faces personalizáveis.",
+    "howto_name": "Como usar o simulador de dados",
+    "howto_description": "Defina a quantidade de dados e o número de faces, clique em lançar e veja os resultados instantaneamente.",
+    "breadcrumb_home": "Página Inicial",
+    "breadcrumb_current": "Dados Online"
+  },
+  "ui": {
+    "price_currency": "BRL",
+    "label_qtd_dados": "Quantidade de Dados",
+    "label_faces_dado": "Faces por Dado",
+    "btn_lancar": "Lançar Dados",
+    "btn_limpar": "Limpar",
+    "resultado_titulo": "Resultado do Lançamento",
+    "soma_total": "Soma Total: ",
+    "erro_valor_invalido": "Por favor, insira valores válidos (mínimo 1).",
+    "erro_limite_maximo": "Limite máximo de 100 dados por lançamento.",
+    "placeholder_qtd": "Ex: 2",
+    "placeholder_faces": "Ex: 6"
+  },
+  "content": {
+    "h1_seo": "Dados Online: Simulador de Lançamento Aleatório",
+    "intro_text": "Precisa de um resultado aleatório para um jogo de tabuleiro ou RPG? Nossa ferramenta de dados online permite que você lance quantos dados quiser, com qualquer número de faces, tudo instantaneamente no seu navegador.",
+    "usage_title": "Como funciona",
+    "step_1": "Escolha a quantidade de dados que deseja lançar simultaneamente.",
+    "step_2": "Defina o número de faces de cada dado (por exemplo, 6 para dados comuns ou 20 para RPG).",
+    "why_use_title": "Por que usar nosso simulador de dados?",
+    "why_use_intro": "Uma alternativa prática e digital para quem não tem dados físicos à mão.",
+    "benefit_1_title": "Totalmente Grátis",
+    "benefit_1_text": "Use a ferramenta quantas vezes quiser sem custos ou cadastros.",
+    "benefit_2_title": "Customizável",
+    "benefit_2_text": "Crie dados de qualquer tamanho, desde o clássico D6 até dados de 100 faces.",
+    "benefit_3_title": "Privacidade Total",
+    "benefit_3_text": "Tudo roda localmente no seu navegador; nenhum dado é enviado para servidores.",
+    "benefit_4_title": "Soma Automática",
+    "benefit_4_text": "Não perca tempo somando; a ferramenta entrega o total dos lançamentos na hora.",
+    "footer_text": "Ferramenta de sorteio aleatório desenvolvida para ser rápida, leve e segura."
+  }
+}

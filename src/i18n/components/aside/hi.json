@@ -16,6 +16,16 @@
     "click_counter": "क्लिक काउंटर",
     "icons": "आइकन लाइब्रेरी",
     "crossword": "ऑनलाइन क्रॉसवर्ड बनाएं",
-    "word_search": "ऑनलाइन शब्द खोजें बनाएं"
+    "word_search": "ऑनलाइन शब्द खोजें बनाएं",
+    "passwordgenerator": "पासवर्ड जनरेटर",
+    "dice": "ऑनलाइन पासा",
+    "sortlist": "ऑनलाइन रैंडम पिकर",
+    "pngtopdf": "PNG से PDF",
+    "linkgenerator": "लिंक जनरेटर",
+    "wordbingogenerator": "शब्द बिंगो",
+    "resumebuilder": "रिज्यूमे जनरेटर",
+    "cnpjgenerator": "CNPJ जनरेटर",
+    "namegenerator": "नाम जनरेटर",
+    "daycounter": "दिनों की गणना"
   }
 }

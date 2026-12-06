@@ -1,0 +1,47 @@
+{
+  "seo": {
+    "title": "Compteur de jours entre deux dates - Tap to Tool",
+    "description": "Calculez le nombre de jours, semaines et années entre deux dates. Outil gratuit, rapide et 100% en ligne.",
+    "keywords": "compteur de jours, différence entre deux dates, calculer le nombre de jours, combien de jours entre deux dates, calcul de durée, calculer années entre dates"
+  },
+  "schema": {
+    "app_name": "Compteur de jours entre deux dates",
+    "app_description": "Outil en ligne gratuit pour calculer la différence en jours, semaines et années entre deux dates directement dans votre navigateur.",
+    "howto_name": "Comment calculer le nombre de jours entre deux dates",
+    "howto_description": "Suivez ces étapes simples pour découvrir l'intervalle de temps exact entre une date de début et une date de fin.",
+    "breadcrumb_home": "Accueil",
+    "breadcrumb_current": "Compteur de jours"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_ferramenta": "Compteur de jours entre deux dates",
+    "subtitulo_ferramenta": "Calculez la différence exacte en jours, semaines et années entre deux dates simplement et rapidement.",
+    "rotulo_data_inicio": "Date de début",
+    "rotulo_data_fim": "Date de fin",
+    "rotulo_incluir_fim": "Inclure le dernier jour dans le calcul",
+    "rotulo_resultado": "Résultat",
+    "unidade_dias": "jours",
+    "detalhes_semanas": "Environ {semanas} semaines",
+    "detalhes_anos": "Environ {anos} années",
+    "erro_data_vazia": "Veuillez remplir les deux dates.",
+    "erro_data_posterior": "La date de début ne peut pas être postérieure à la date de fin."
+  },
+  "content": {
+    "h1_seo": "Compteur de jours entre deux dates",
+    "intro_text": "Besoin de savoir exactement combien de jours, semaines ou années séparent deux événements ou combien de temps s'est écoulé depuis une date précise ? Utilisez notre calculatrice gratuite pour le découvrir en quelques secondes.",
+    "usage_title": "Comment utiliser le compteur de jours",
+    "step_1": "Sélectionnez ou saisissez la date de début dans le premier champ.",
+    "step_2": "Sélectionnez ou saisissez la date de fin dans le second champ pour voir le résultat instantanément.",
+    "why_use_title": "Pourquoi utiliser cet outil ?",
+    "why_use_intro": "Notre calculatrice de dates a été conçue pour être rapide, privée et accessible depuis n'importe quel appareil.",
+    "benefit_1_title": "100% Privé",
+    "benefit_1_text": "Aucune donnée de date ou information personnelle n'est envoyée vers des serveurs externes.",
+    "benefit_2_title": "Rapide et Précis",
+    "benefit_2_text": "Calculs instantanés basés sur le calendrier de votre propre appareil.",
+    "benefit_3_title": "Totalement Gratuit",
+    "benefit_3_text": "Aucune inscription, abonnement ou frais cachés.",
+    "benefit_4_title": "Sans Installation",
+    "benefit_4_text": "Fonctionne directement dans votre navigateur, sur ordinateur ou sur mobile.",
+    "footer_text": "Tap to Tool - Des outils gratuits qui fonctionnent directement dans votre navigateur."
+  }
+}

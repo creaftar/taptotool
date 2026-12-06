@@ -30,7 +30,7 @@
     "fontmin": "^1.1.1",
     "jsdom": "^29.1.1",
     "json-minify": "^1.0.0",
-    "puppeteer": "^25.4.0",
+    "puppeteer": "^25.19.0",
     "svg-path-bounding-box": "^1.0.4",
     "svgo": "^4.0.2",
     "typescript": "^7.0.2"

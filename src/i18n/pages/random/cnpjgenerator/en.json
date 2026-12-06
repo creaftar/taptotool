@@ -1,0 +1,45 @@
+{
+  "seo": {
+    "title": "Valid CNPJ Generator for Testing - Tap to Tool",
+    "description": "Generate valid CNPJ numbers instantly for form and system testing. 100% free and runs directly in your browser.",
+    "keywords": "cnpj generator, valid cnpj, create test cnpj, cnpj generator with formatting"
+  },
+  "schema": {
+    "app_name": "CNPJ Generator",
+    "app_description": "Free online tool to generate valid CNPJ numbers for software testing purposes.",
+    "howto_name": "How to generate a valid CNPJ",
+    "howto_description": "Simple step-by-step guide to generate formatted or raw CNPJ numbers for your tests.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "CNPJ Generator"
+  },
+  "ui": {
+    "price_currency": "USD",
+    "titulo_pagina": "Valid CNPJ Generator",
+    "rotulo_pontuacao": "Include formatting (punctuation)",
+    "rotulo_quantidade": "Number of CNPJs:",
+    "rotulo_saida": "Generated CNPJs",
+    "botao_gerar": "Generate CNPJ",
+    "botao_copiar": "Copy CNPJs",
+    "mensagem_copiado": "Copied successfully!",
+    "mensagem_vazio": "Generate at least one CNPJ to copy.",
+    "placeholder_saida": "Click Generate CNPJ to start..."
+  },
+  "content": {
+    "h1_seo": "Valid CNPJ Generator",
+    "intro_text": "Need to test a form or system that validates CNPJ? Use our free online generator to create valid CNPJ numbers with correctly calculated check digits.",
+    "usage_title": "How to use the CNPJ Generator",
+    "step_1": "Choose whether you want the CNPJ with formatting (standard format) or just numbers.",
+    "step_2": "Set how many CNPJs you want to generate and click the button to create the numbers instantly.",
+    "why_use_title": "Why use our CNPJ generator?",
+    "why_use_intro": "Our tool was developed for developers, testers, and analysts who need valid dummy data.",
+    "benefit_1_title": "100% Free",
+    "benefit_1_text": "Use it as many times as you need without any cost or daily usage limits.",
+    "benefit_2_title": "Privacy Guaranteed",
+    "benefit_2_text": "Everything runs directly in your browser. No data is sent to or stored on servers.",
+    "benefit_3_title": "Correct Validation",
+    "benefit_3_text": "All generated numbers pass the official check digit calculation algorithm used by the Brazilian Federal Revenue Service.",
+    "benefit_4_title": "Convenience",
+    "benefit_4_text": "Copy the generated results with just one click to use in your tests.",
+    "footer_text": "Tap to Tool - Fast and free tools directly in your browser."
+  }
+}

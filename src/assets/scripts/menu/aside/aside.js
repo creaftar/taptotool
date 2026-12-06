@@ -13,22 +13,35 @@ let pesquisarFerramentaInp = document.getElementById("pesquisar-ferramenta");
 let lupaAsideEl = document.getElementById("lupa-aside");
 let hrAside = menuLateralEl.querySelectorAll('.hr-aside');
 
-let possuiListener = false;
+// Função auxiliar para verificar se o menu está aberto (considerando que começa aberto com 250px)
+function EstaAberto() {
+    // Se a largura estiver vazia ou for 250px, consideramos aberto (já que ele inicia aberto)
+    let largura = menuLateralEl.style.width;
+    return largura === "" || largura === "250px";
+}
 
-bloco0El.addEventListener("click", AbrirMenu);
-lupaAsideEl.addEventListener("click", AbrirMenu);
+// O botão hambúrguer alterna entre abrir e fechar
+function AlternarMenu() {
+    if (EstaAberto()) {
+        FecharMenu();
+    } else {
+        AbrirMenu();
+    }
+}
+
+// Vinculando os eventos aos botões de controle
+bloco0El.addEventListener("click", AlternarMenu);
+lupaAsideEl.addEventListener("click", FecharMenu);
 
 function AbrirMenu(){
     if(isMobile){
         hrAside.forEach(hr => hr.style.visibility = "visible");
         menuLateralEl.style.visibility = "visible";    
     }
-    menuLateralEl.style.width = "300px";
-    placeholderAsideEl.style.width = "300px";
-    containerConteudoEl.style.opacity = "0.5";
+    menuLateralEl.style.width = "250px";
+    placeholderAsideEl.style.width = "250px";
     DesabilitarCards();
     HabilitarTextIcons();
-    AlternarListener();
     pesquisarFerramentaInp.focus();
 }
 
@@ -38,7 +51,6 @@ function FecharMenu(){
     containerConteudoEl.style.opacity = "1";
     HabilitarCards();
     DesabilitarTextIcons();
-    AlternarListener();
     if(isMobile){
         hrAside.forEach(hr => hr.style.visibility = "hidden");
         menuLateralEl.style.visibility = "hidden";
@@ -69,18 +81,4 @@ function DesabilitarCards(){
     cardElements.forEach(card => {
         card.classList.add("desativar-cliques");
     });
-}
-
-function AlternarListener(){
-    if(!possuiListener){
-        bloco0El.removeEventListener("click", AbrirMenu);
-        bloco0El.addEventListener("click", FecharMenu);
-        containerConteudoEl.addEventListener("click", FecharMenu);
-        possuiListener = true;
-        return;
-    }
-    bloco0El.removeEventListener("click", FecharMenu);
-    bloco0El.addEventListener("click", AbrirMenu);
-    containerConteudoEl.removeEventListener("click", FecharMenu);
-    possuiListener = false;
 }

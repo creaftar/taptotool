@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "Generador de Contraseñas Fuertes y Seguras - Tap to Tool",
+    "description": "Crea contraseñas aleatorias, fuertes y seguras al instante. Personaliza la longitud, símbolos y caracteres. 100% privado y ejecutado en tu navegador.",
+    "keywords": "generador de contraseñas, crear contraseña fuerte, contraseña aleatoria, seguridad digital, password generator"
+  },
+  "schema": {
+    "app_name": "Generador de Contraseñas",
+    "app_description": "Herramienta gratuita para crear contraseñas aleatorias y seguras sin enviar datos a servidores.",
+    "howto_name": "Cómo generar una contraseña fuerte",
+    "howto_description": "Sigue estos sencillos pasos para crear tu contraseña personalizada y segura.",
+    "breadcrumb_home": "Inicio",
+    "breadcrumb_current": "Generador de Contraseñas"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo": "Generador de Contraseñas",
+    "label_tamanho": "Longitud de la contraseña",
+    "placeholder_tamanho": "12",
+    "label_maiusculas": "Letras mayúsculas",
+    "label_minusculas": "Letras minúsculas",
+    "label_numeros": "Números",
+    "label_simbolos": "Símbolos",
+    "label_acentos": "Incluir caracteres acentuados",
+    "btn_gerar": "Generar contraseña",
+    "btn_copiar": "Copiar",
+    "btn_copiado": "¡Copiado!",
+    "msg_erro_selecao": "¡Selecciona al menos un tipo de carácter!",
+    "msg_limite_tamanho": "La longitud debe estar entre 6 y 64.",
+    "label_resultado": "Contraseña generada",
+    "label_copiar": "Copiar contraseña",
+    "label_gerar": "Generar nueva contraseña"
+  },
+  "content": {
+    "h1_seo": "Generador de Contraseñas Fuertes y Aleatorias",
+    "intro_text": "Crea contraseñas complejas y seguras para proteger tus cuentas en línea de forma rápida, gratuita y totalmente privada.",
+    "usage_title": "Cómo usar el generador",
+    "step_1": "Define la longitud de la contraseña deseada (entre 6 y 64 caracteres).",
+    "step_2": "Selecciona los tipos de caracteres que deseas incluir (mayúsculas, minúsculas, números, símbolos y opcionalmente acentos).",
+    "why_use_title": "¿Por qué usar contraseñas fuertes?",
+    "why_use_intro": "Las contraseñas simples o predecibles son vulnerables a ataques de fuerza bruta y de diccionario.",
+    "benefit_1_title": "Seguridad Máxima",
+    "benefit_1_text": "La aleatoriedad real hace que la contraseña sea prácticamente imposible de adivinar.",
+    "benefit_2_title": "Privacidad Total",
+    "benefit_2_text": "La contraseña se genera localmente en tu navegador; ningún dato sale de tu dispositivo.",
+    "benefit_3_title": "Personalización",
+    "benefit_3_text": "Ajusta la contraseña para cumplir con los requisitos específicos de cada sitio o aplicación.",
+    "benefit_4_title": "Rapidez",
+    "benefit_4_text": "Genera combinaciones complejas en milisegundos con un solo clic.",
+    "footer_text": "Recuerda: nunca compartas tus contraseñas con nadie y utiliza un gestor de contraseñas confiable."
+  }
+}

@@ -16,6 +16,16 @@
     "click_counter": "Contador de clics",
     "icons": "Biblioteca de Íconos",
     "crossword": "Crear crucigramas online",
-    "word_search": "Crear sopa de letras online"
+    "word_search": "Crear sopa de letras online",
+    "passwordgenerator": "Generador de Contraseñas",
+    "dice": "Dados Online",
+    "sortlist": "Sorteador Online",
+    "pngtopdf": "PNG a PDF",
+    "linkgenerator": "Generador de Enlaces",
+    "wordbingogenerator": "Bingo de Palabras",
+    "resumebuilder": "Generador de Currículum",
+    "cnpjgenerator": "Generador de CNPJ",
+    "namegenerator": "Generador de Nombres",
+    "daycounter": "Contador de Días"
   }
 }

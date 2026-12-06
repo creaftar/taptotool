@@ -7,12 +7,18 @@
       "char_counter": "Compteur de caractères",
       "text_inverter": "Inverseur de texte",
       "case_converter": "Convertisseur de casse",
-      "alphabetical_order": "Ordre alphabétique"
+      "alphabetical_order": "Ordre alphabétique",
+      "resumebuilder": "Générateur de CV"
     },
     "math_tools": {},
     "random_tools": {
       "random_number": "Générateur de nombres aléatoires entre 2 nombres",
-      "name_picker_wheel": "Roue de tirage au sort de noms"
+      "name_picker_wheel": "Roue de tirage au sort de noms",
+      "dice": "Dés en ligne",
+      "sortlist": "Tirage au sort",
+      "wordbingogenerator": "Bingo de mots",
+      "cnpjgenerator": "Générateur de CNPJ",
+      "namegenerator": "Générateur de Noms"
     },
     "time_tools": {
       "alarm_clock": "Réveil en ligne",
@@ -20,7 +26,8 @@
       "timer": "Minuteur en ligne"
     },
     "encrypt_tools": {
-      "qrcode": "Générateur de QR Code"
+      "qrcode": "Générateur de QR Code",
+      "passwordgenerator": "Générateur de mots de passe"
     },
     "external_links": {
       "creaftar": "Creaftar - Créer des mots croisés",
@@ -35,6 +42,13 @@
     },
     "assets_tools": {
       "icons": "Bibliothèque d'icônes"
+    },
+    "converter_tools": {
+      "pngtopdf": "PNG en PDF",
+      "linkgenerator": "Générateur de liens"
+    },
+    "date_tools": {
+      "daycounter": "Compteur de jours"
     }
   }
 }

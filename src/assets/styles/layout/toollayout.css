@@ -1,17 +1,22 @@
 #toollayout{
-    margin: 0 calc(10% + 64px) 0 10%;
     display: flex;
     align-items: stretch;
 }
-
 footer{
     margin-top: 90px;
-    border-top: solid 1px rgba(var(--padrao), var(--opacidade-fraca));
+    border-top: solid 1px rgba(var(--padrao), var(--opacidade-hr));
     padding: 9px;
     display: flex;
     align-items: center;
     justify-content: center;
 }
+
+button{
+    font-family: "titulo";
+}
+input, select{
+    font-family: "texto";
+ }
 
 #description-area > footer > p{
     text-align: center;

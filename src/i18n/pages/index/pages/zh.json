@@ -7,12 +7,18 @@
       "char_counter": "字符计数器",
       "text_inverter": "文本翻转器",
       "case_converter": "大小写转换器",
-      "alphabetical_order": "按字母顺序排序"
+      "alphabetical_order": "按字母顺序排序",
+      "resumebuilder": "简历生成器"
     },
     "math_tools": {},
     "random_tools": {
       "random_number": "两数间随机数生成器",
-      "name_picker_wheel": "随机名字转盘"
+      "name_picker_wheel": "随机名字转盘",
+      "dice": "在线掷骰子",
+      "sortlist": "在线抽奖器",
+      "wordbingogenerator": "单词宾果生成器",
+      "cnpjgenerator": "CNPJ 生成器",
+      "namegenerator": "姓名生成器"
     },
     "time_tools": {
       "alarm_clock": "在线闹钟",
@@ -20,7 +26,8 @@
       "timer": "在线定时器"
     },
     "encrypt_tools": {
-      "qrcode": "二维码生成器"
+      "qrcode": "二维码生成器",
+      "passwordgenerator": "密码生成器"
     },
     "external_links": {
       "creaftar": "Creaftar - 在线制作填字游戏",
@@ -35,6 +42,13 @@
     },
     "assets_tools": {
       "icons": "图标资源库"
+    },
+    "converter_tools": {
+      "pngtopdf": "PNG 转 PDF",
+      "linkgenerator": "链接生成器"
+    },
+    "date_tools": {
+      "daycounter": "日期计算器"
     }
   }
 }

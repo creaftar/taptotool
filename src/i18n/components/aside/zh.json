@@ -16,6 +16,16 @@
     "click_counter": "点击计数器",
     "icons": "图标库",
     "crossword": "在线制作填字游戏",
-    "word_search": "在线制作寻字游戏"
+    "word_search": "在线制作寻字游戏",
+    "passwordgenerator": "密码生成器",
+    "dice": "在线掷骰子",
+    "sortlist": "在线抽奖器",
+    "pngtopdf": "PNG 转 PDF",
+    "linkgenerator": "链接生成器",
+    "wordbingogenerator": "单词宾果生成器",
+    "resumebuilder": "简历生成器",
+    "cnpjgenerator": "CNPJ 生成器",
+    "namegenerator": "姓名生成器",
+    "daycounter": "日期计算器"
   }
 }

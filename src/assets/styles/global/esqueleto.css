@@ -10,16 +10,9 @@ body{
 #container-body{
     top: 0;
 }
-:where(#toollayout){
-    #container-conteudo{
-        width: 100%;
-        overflow: hidden;
-        /*margin-top: 65px;
-        margin-bottom: 16px;*/
-        padding: 9px;
-    }
-}
+
 .adArea{
+    display: none;
     color: transparent;
     position: fixed;
     top: 0;
@@ -43,13 +36,6 @@ body{
     font-family: "texto", Bahnschrift, Cascadia Code, Courier New, Bazooka, CG Times, AvantGard Md BT, Moderna, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-:where(#description-area, .description) {
-    p, ol{
-        padding: 9px;
-        text-align: justify;
-        list-style-position: inside;
-    }
-}
 .link-description{
     color: rgba(var(--padrao), 1);
     transition: color 0.1s;
@@ -60,11 +46,6 @@ body{
 .title-list{
     font-weight: 600;
 }
-/*footer{
-    background-color: var(--destaque);
-    color: white;
-    font-family: "titulo", Bahnschrift, Cascadia Code, Courier New, Bazooka, CG Times, AvantGard Md BT, Moderna, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-}*/
 /*GLOBAL-FIM*/
 
 
@@ -83,3 +64,19 @@ body{
     }
 }
 
+:where(#toollayout){
+    #container-conteudo{
+        width: 100%;
+        overflow: hidden;
+        /*margin-top: 65px;
+        margin-bottom: 16px;*/
+        padding: 9px;
+    }
+}
+:where(#description-area, .description) {
+    p, ol{
+        padding: 9px;
+        text-align: justify;
+        list-style-position: inside;
+    }
+}

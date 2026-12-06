@@ -7,12 +7,18 @@
       "char_counter": "वर्ण काउंटर",
       "text_inverter": "टेक्स्ट इनवर्टर",
       "case_converter": "केस कनवर्टर",
-      "alphabetical_order": "वर्णानुक्रम में रखें"
+      "alphabetical_order": "वर्णानुक्रम में रखें",
+      "resumebuilder": "रिज्यूमे जनरेटर"
     },
     "math_tools": {},
     "random_tools": {
       "random_number": "2 संख्याओं के बीच रैंडम नंबर जनरेटर",
-      "name_picker_wheel": "रैंडम नाम बीनने वाला पहिया"
+      "name_picker_wheel": "रैंडम नाम बीनने वाला पहिया",
+      "dice": "ऑनलाइन पासा",
+      "sortlist": "ऑनलाइन रैंडम पिकर",
+      "wordbingogenerator": "शब्द बिंगो",
+      "cnpjgenerator": "CNPJ जनरेटर",
+      "namegenerator": "नाम जनरेटर"
     },
     "time_tools": {
       "alarm_clock": "ऑनलाइन अलार्म घड़ी",
@@ -20,7 +26,8 @@
       "timer": "ऑनलाइन टाइमर"
     },
     "encrypt_tools": {
-      "qrcode": "QR कोड जनरेटर"
+      "qrcode": "QR कोड जनरेटर",
+      "passwordgenerator": "पासवर्ड जनरेटर"
     },
     "external_links": {
       "creaftar": "Creaftar - क्रॉसवर्ड बनाएं",
@@ -35,6 +42,13 @@
     },
     "assets_tools": {
       "icons": "आइकन लाइब्रेरी"
+    },
+    "converter_tools": {
+      "pngtopdf": "PNG से PDF",
+      "linkgenerator": "लिंक जनरेटर"
+    },
+    "date_tools": {
+      "daycounter": "दिनों की गणना"
     }
   }
 }

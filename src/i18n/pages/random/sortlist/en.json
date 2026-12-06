@@ -1,0 +1,47 @@
+{
+  "seo": {
+    "title": "Online Random Picker: Names and Numbers - Tap to Tool",
+    "description": "Randomly pick names, numbers, or any items from a list quickly, for free, and securely. 100% local processing in your browser.",
+    "keywords": "online random picker, pick names randomly, random generator, list randomizer, free raffle tool"
+  },
+  "schema": {
+    "app_name": "Online Random Picker",
+    "app_description": "A simple tool to perform random draws from a custom list.",
+    "howto_name": "How to use the Online Random Picker",
+    "howto_description": "Follow these simple steps to perform your random draw.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Online Random Picker"
+  },
+  "ui": {
+    "price_currency": "USD",
+    "label_lista": "Enter items (one per line):",
+    "placeholder_lista": "Example:\nJohn\nMary\nPeter\nOption A\nOption B",
+    "btn_sortear": "Pick Randomly!",
+    "label_resultado": "Draw Result:",
+    "msg_erro_vazio": "Please enter at least one valid item to perform the draw.",
+    "msg_resultado_prefixo": "The randomly selected item is: ",
+    "paste_text": "Click to Paste Text",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Try pasting with CTRL + V or check if clipboard access is allowed",
+    "tooltip_copy": "Copy Text",
+    "tooltip_delete": "Clear Text"
+  },
+  "content": {
+    "h1_seo": "Online Random Picker: Pick Names and Items Instantly",
+    "intro_text": "Need a fair and fast way to choose someone or something? Our online random picker allows you to enter your own list and select an item randomly with just one click.",
+    "usage_title": "How it works",
+    "step_1": "Type or paste your list of names, numbers, or options into the text box, placing each item on a new line.",
+    "step_2": "Click the 'Pick Randomly!' button and the system will instantly choose one of the items from your list.",
+    "why_use_title": "Why use our random picker?",
+    "why_use_intro": "A minimalist tool focused on privacy and speed.",
+    "benefit_1_title": "100% Private",
+    "benefit_1_text": "Your data never leaves your computer. The draw happens entirely within your browser.",
+    "benefit_2_title": "No Registration",
+    "benefit_2_text": "We don't ask for emails, passwords, or any personal data. Just open and use it.",
+    "benefit_3_title": "Totally Free",
+    "benefit_3_text": "No limits on draws, no intrusive ads, and no hidden fees.",
+    "benefit_4_title": "Versatile",
+    "benefit_4_text": "Perfect for giveaways, deciding who does the chores, setting presentation orders, and much more.",
+    "footer_text": "Online Random Picker - The simplest way to make random decisions."
+  }
+}

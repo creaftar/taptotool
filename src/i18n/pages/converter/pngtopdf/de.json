@@ -1,0 +1,44 @@
+{
+  "seo": {
+    "title": "PNG in PDF umwandeln – Online & Kostenlos - Tap to Tool",
+    "description": "Wandeln Sie mehrere PNG-Bilder direkt im Browser in PDF-Dateien um. Mit weißem Hintergrund und Vorschau. Einfach klicken und herunterladen, ohne Registrierung.",
+    "keywords": "png in pdf umwandeln, mehrere png zu pdf, png in pdf konverter, png zu pdf online, bilder in pdf umwandeln"
+  },
+  "schema": {
+    "app_name": "PNG in PDF umwandeln",
+    "app_description": "Online-Tool zur Umwandlung mehrerer PNG-Bilder in PDF-Dateien direkt im Browser mit detaillierter Vorschau und einfachem Download.",
+    "howto_name": "Wie man PNG in PDF umwandelt",
+    "howto_description": "Einfache Schritt-für-Schritt-Anleitung, um mehrere PNG-Bilder in ein PDF-Dokument mit weißem Hintergrund zu verwandeln.",
+    "breadcrumb_home": "Startseite",
+    "breadcrumb_current": "PNG in PDF umwandeln"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_principal": "PNG in PDF umwandeln",
+    "instrucao_colagem": "Dateien auswählen",
+    "legenda_drop": "Oder Dateien hierher ziehen",
+    "texto_preview": "Klicken Sie auf das Bild, um es in PDF zu konvertieren und herunterzuladen",
+    "texto_contador_paginas": "Seite 1 von 1",
+    "mensagem_sucesso": "PDF erfolgreich erstellt und heruntergeladen!",
+    "mensagem_erro_formato": "Bitte wählen Sie gültige PNG-Bilder aus.",
+    "mensagem_vazio": "Fügen Sie mindestens ein Bild hinzu, um die Vorschau zu sehen."
+  },
+  "content": {
+    "h1_seo": "PNG online in PDF umwandeln",
+    "intro_text": "Verwandeln Sie mehrere PNG-Bilder sofort in PDF-Dateien mit detaillierter Vorschau, weißem Hintergrund und direktem Download per Klick. Alles wird lokal auf Ihrem Gerät verarbeitet, was volle Privatsphäre garantiert.",
+    "usage_title": "So verwenden Sie den PNG-zu-PDF-Konverter",
+    "step_1": "Wählen Sie mehrere PNG-Dateien aus oder fügen Sie Ihre Bilder in den markierten Bereich ein.",
+    "step_2": "Überprüfen Sie die Vorschau mit weißem Hintergrund und Seitenzähler. Klicken Sie auf die Vorschau, um Ihre PDF-Datei in Sekunden zu konvertieren und herunterzuladen.",
+    "why_use_title": "Warum Tap to Tool nutzen?",
+    "why_use_intro": "Unser Tool wurde entwickelt, um Ihnen Komfort zu bieten, ohne Ihre Sicherheit zu gefährden.",
+    "benefit_1_title": "100% im Browser",
+    "benefit_1_text": "Ihre Dateien verlassen niemals Ihren Computer oder Ihr Smartphone.",
+    "benefit_2_title": "Keine Registrierung",
+    "benefit_2_text": "Nutzen Sie das Tool so oft Sie möchten, ohne Konten zu erstellen oder sich anzumelden.",
+    "benefit_3_title": "Völlig kostenlos",
+    "benefit_3_text": "Keine versteckten Gebühren, Abonnements oder restriktiven Limits.",
+    "benefit_4_title": "Schnell und leicht",
+    "benefit_4_text": "Kein Warten in Server-Warteschlangen oder Verzögerungen durch das Internet.",
+    "footer_text": "Tap to Tool - Kostenlose Tools, die direkt in Ihrem Browser laufen."
+  }
+}

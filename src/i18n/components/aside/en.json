@@ -16,6 +16,16 @@
     "click_counter": "Click counter",
     "icons": "Icons Library",
     "crossword": "Create crosswords online",
-    "word_search": "Create word search online"
+    "word_search": "Create word search online",
+    "passwordgenerator": "Password Generator",
+    "dice": "Online Dice Roller",
+    "sortlist": "Online Random Picker",
+    "pngtopdf": "PNG to PDF",
+    "linkgenerator": "Link Generator",
+    "wordbingogenerator": "Word Bingo",
+    "resumebuilder": "Resume Builder",
+    "cnpjgenerator": "CNPJ Generator",
+    "namegenerator": "Name Generator",
+    "daycounter": "Day Counter"
   }
 }

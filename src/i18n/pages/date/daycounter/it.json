@@ -1,0 +1,47 @@
+{
+  "seo": {
+    "title": "Contatore di Giorni tra Date - Tap to Tool",
+    "description": "Calcola quanti giorni, settimane e anni mancano o sono trascorsi tra due date. Strumento gratuito, veloce e 100% nel browser.",
+    "keywords": "contatore di giorni, differenza tra date, calcolare giorni, quanti giorni mancano, calcolo giorni lavorativi, calcolare anni tra date"
+  },
+  "schema": {
+    "app_name": "Contatore di Giorni tra Date",
+    "app_description": "Strumento online gratuito per calcolare la differenza di giorni, settimane e anni tra due date direttamente nel browser.",
+    "howto_name": "Come calcolare i giorni tra due date",
+    "howto_description": "Passaggi semplici per scoprire l'intervallo di tempo esatto tra una data di inizio e una data di fine.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Contatore di Giorni"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_ferramenta": "Contatore di giorni tra date",
+    "subtitulo_ferramenta": "Calcola la differenza esatta di giorni, settimane e anni tra due date in modo semplice e veloce.",
+    "rotulo_data_inicio": "Data di inizio",
+    "rotulo_data_fim": "Data di fine",
+    "rotulo_incluir_fim": "Includi l'ultimo giorno nel conteggio",
+    "rotulo_resultado": "Risultato",
+    "unidade_dias": "giorni",
+    "detalhes_semanas": "Circa {semanas} settimane",
+    "detalhes_anos": "Circa {anos} anni",
+    "erro_data_vazia": "Per favore, inserisci entrambe le date.",
+    "erro_data_posterior": "La data di inizio non può essere successiva alla data di fine."
+  },
+  "content": {
+    "h1_seo": "Contatore di Giorni tra Date",
+    "intro_text": "Hai bisogno di sapere esattamente quanti giorni, settimane o anni mancano a un evento o quanto tempo è passato da una data specifica? Usa il nostro calcolatore gratuito per scoprirlo in pochi secondi.",
+    "usage_title": "Come utilizzare il contatore di giorni",
+    "step_1": "Seleziona o inserisci la data di inizio nel primo campo.",
+    "step_2": "Seleziona o inserisci la data di fine nel secondo campo per visualizzare il conteggio istantaneamente.",
+    "why_use_title": "Perché usare questo strumento?",
+    "why_use_intro": "Il nostro calcolatore di date è progettato per essere agile, privato e accessibile da qualsiasi dispositivo.",
+    "benefit_1_title": "100% Privato",
+    "benefit_1_text": "Nessun dato relativo alle date o informazioni personali viene inviato a server esterni.",
+    "benefit_2_title": "Veloce e Preciso",
+    "benefit_2_text": "Calcoli istantanei basati sul calendario del tuo dispositivo.",
+    "benefit_3_title": "Totalmente Gratuito",
+    "benefit_3_text": "Nessuna registrazione, abbonamento o costi nascosti.",
+    "benefit_4_title": "Nessuna Installazione",
+    "benefit_4_text": "Funziona direttamente nel tuo browser, sia su computer che su smartphone.",
+    "footer_text": "Tap to Tool - Strumenti gratuiti che funzionano direttamente nel tuo browser."
+  }
+}

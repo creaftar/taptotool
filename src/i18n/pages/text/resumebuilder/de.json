@@ -1,0 +1,62 @@
+{
+  "seo": {
+    "title": "Kostenloser Online-Lebenslauf-Generator - Tap to Tool",
+    "description": "Erstellen Sie schnell und einfach einen professionellen Lebenslauf. 100% kostenlos, direkt im Browser, ohne Registrierung und ohne Datenspeicherung.",
+    "keywords": "lebenslauf generator, lebenslauf online erstellen, lebenslauf kostenlos, cv erstellen, lebenslauf pdf"
+  },
+  "schema": {
+    "app_name": "Lebenslauf-Generator",
+    "app_description": "Kostenloses Online-Tool zum Erstellen und Formatieren professioneller Lebensläufe direkt im Browser.",
+    "howto_name": "Wie man einen Lebenslauf online erstellt",
+    "howto_description": "Geben Sie Ihre Daten in das Formular ein, sehen Sie das Ergebnis in Echtzeit und speichern Sie Ihren Lebenslauf als PDF.",
+    "breadcrumb_home": "Startseite",
+    "breadcrumb_current": "Lebenslauf-Generator"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "rotulo_nome": "Vollständiger Name",
+    "placeholder_nome": "Z. B. Max Mustermann",
+    "rotulo_cargo": "Angestrebte Position",
+    "placeholder_cargo": "Z. B. Front-end Entwickler",
+    "rotulo_email": "E-Mail",
+    "placeholder_email": "beispiel@email.com",
+    "rotulo_telefone": "Telefonnummer",
+    "placeholder_telefone": "0123 456789",
+    "rotulo_local": "Wohnort",
+    "placeholder_local": "Berlin, Deutschland",
+    "rotulo_resumo": "Kurzprofil",
+    "placeholder_resumo": "Kurze Beschreibung Ihres Werdegangs und Ihrer Ziele...",
+    "rotulo_experiencia": "Berufserfahrung",
+    "placeholder_experiencia": "Unternehmen, Position, Zeitraum und Hauptaufgaben...",
+    "rotulo_formacao": "Ausbildung",
+    "placeholder_formacao": "Studiengang, Institution und Abschlussjahr...",
+    "rotulo_habilidades": "Fähigkeiten",
+    "placeholder_habilidades": "JavaScript, HTML, CSS, Projektmanagement...",
+    "botao_gerar": "Lebenslauf aktualisieren",
+    "botao_imprimir": "Als PDF speichern / Drucken",
+    "titulo_preview": "Lebenslauf-Vorschau",
+    "paste_text": "Zum Einfügen klicken",
+    "paste_shortcut": "Strg + V",
+    "error_clipboard": "Versuchen Sie es mit STRG + V oder überprüfen Sie, ob die Anzeige Ihrer Zwischenablage erlaubt ist.",
+    "tooltip_copy": "Text kopieren",
+    "tooltip_delete": "Text löschen"
+  },
+  "content": {
+    "h1_seo": "Kostenloser Online-Lebenslauf-Generator",
+    "intro_text": "Erstellen Sie Ihren professionellen Lebenslauf schnell und unkompliziert. Füllen Sie die untenstehenden Felder aus und generieren Sie ein formatiertes Dokument, das bereit für den PDF-Export ist.",
+    "usage_title": "So nutzen Sie den Lebenslauf-Generator",
+    "step_1": "Geben Sie Ihre persönlichen Daten, Erfahrungen, Ausbildung und Fähigkeiten in die Formularfelder ein.",
+    "step_2": "Sehen Sie das Ergebnis sofort auf dem Bildschirm und klicken Sie auf die Schaltfläche, um es als PDF zu speichern oder zu drucken.",
+    "why_use_title": "Warum unser Lebenslauf-Generator?",
+    "why_use_intro": "Unser Tool wurde entwickelt, um die Erstellung eines sauberen und prägnanten Dokuments zu erleichtern.",
+    "benefit_1_title": "100% Kostenlos",
+    "benefit_1_text": "Keine versteckten Gebühren, keine Kontoregistrierung und keine Abonnements.",
+    "benefit_2_title": "Voller Datenschutz",
+    "benefit_2_text": "Ihre persönlichen Daten verlassen niemals Ihren Computer. Alles wird lokal in Ihrem Browser verarbeitet.",
+    "benefit_3_title": "PDF-bereit",
+    "benefit_3_text": "Nutzen Sie die native Druckfunktion Ihres Browsers, um eine saubere und professionelle PDF-Datei zu erstellen.",
+    "benefit_4_title": "Schnell und Einfach",
+    "benefit_4_text": "Kein unnötiger Schnickschnack. Ein klassisches und elegantes Layout, das sich auf das Wesentliche für Personaler konzentriert.",
+    "footer_text": "Dieses Tool läuft vollständig auf Ihrem Gerät. Es werden keine persönlichen Daten gesammelt oder auf Servern gespeichert."
+  }
+}

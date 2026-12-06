@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "Gerador de Senhas Fortes e Seguras - Tap to Tool",
+    "description": "Crie senhas aleatórias, fortes e seguras instantaneamente. Personalize o tamanho, símbolos e acentos. 100% privado e roda no seu navegador.",
+    "keywords": "gerador de senhas, criar senha forte, senha aleatória, segurança digital, password generator"
+  },
+  "schema": {
+    "app_name": "Gerador de Senhas",
+    "app_description": "Ferramenta gratuita para criar senhas aleatórias e seguras sem enviar dados para servidores.",
+    "howto_name": "Como gerar uma senha forte",
+    "howto_description": "Siga os passos simples para criar sua senha personalizada e segura.",
+    "breadcrumb_home": "Página Inicial",
+    "breadcrumb_current": "Gerador de Senhas"
+  },
+  "ui": {
+    "price_currency": "BRL",
+    "titulo": "Gerador de Senhas",
+    "label_tamanho": "Tamanho da Senha",
+    "placeholder_tamanho": "12",
+    "label_maiusculas": "Letras Maiúsculas",
+    "label_minusculas": "Letras Minúsculas",
+    "label_numeros": "Números",
+    "label_simbolos": "Símbolos",
+    "label_acentos": "Incluir caracteres acentuados",
+    "btn_gerar": "Gerar Senha",
+    "btn_copiar": "Copiar",
+    "btn_copiado": "Copiado!",
+    "msg_erro_selecao": "Selecione pelo menos um tipo de caractere!",
+    "msg_limite_tamanho": "O tamanho deve estar entre 6 e 64.",
+    "label_resultado": "Senha gerada",
+    "label_copiar": "Copiar senha",
+    "label_gerar": "Gerar nova senha"
+  },
+  "content": {
+    "h1_seo": "Gerador de Senhas Fortes e Aleatórias",
+    "intro_text": "Crie senhas complexas e seguras para proteger suas contas online de forma rápida, gratuita e totalmente privada.",
+    "usage_title": "Como usar o gerador",
+    "step_1": "Defina o comprimento da senha desejada (entre 6 e 64 caracteres).",
+    "step_2": "Selecione os tipos de caracteres que deseja incluir (maiúsculas, minúsculas, números, símbolos e acentos opcionalmente).",
+    "why_use_title": "Por que usar senhas fortes?",
+    "why_use_intro": "Senhas simples ou previsíveis são vulneráveis a ataques de força bruta e dicionário.",
+    "benefit_1_title": "Segurança Máxima",
+    "benefit_1_text": "A aleatoriedade real torna a senha praticamente impossível de ser adivinhada.",
+    "benefit_2_title": "Privacidade Total",
+    "benefit_2_text": "A senha é gerada localmente no seu navegador; nenhum dado sai do seu computador.",
+    "benefit_3_title": "Customização",
+    "benefit_3_text": "Ajuste a senha para atender aos requisitos específicos de cada site ou aplicativo.",
+    "benefit_4_title": "Rapidez",
+    "benefit_4_text": "Gere combinações complexas em milissegundos com um único clique.",
+    "footer_text": "Lembre-se: nunca compartilhe suas senhas com ninguém e utilize um gerenciador de senhas confiável."
+  }
+}

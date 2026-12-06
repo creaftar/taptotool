@@ -1,0 +1,46 @@
+{
+  "seo": {
+    "title": "Online-Würfel - Zufallszahlen würfeln - Tap to Tool",
+    "description": "Simulieren Sie das Würfeln online kostenlos. Wählen Sie die Anzahl der Würfel und die Seitenzahl für schnelle und faire Ergebnisse.",
+    "keywords": "online würfeln, würfelsimulator, zufallszahlen würfel, würfel werfen, d6, d20, würfel generator"
+  },
+  "schema": {
+    "app_name": "Online-Würfel",
+    "app_description": "Einfaches Tool zur Simulation des Würfelns mit mehreren, anpassbaren Würfeln.",
+    "howto_name": "Wie man den Würfelsimulator benutzt",
+    "howto_description": "Legen Sie die Anzahl der Würfel und die Seitenzahl fest, klicken Sie auf Würfeln und sehen Sie die Ergebnisse sofort.",
+    "breadcrumb_home": "Startseite",
+    "breadcrumb_current": "Online-Würfel"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "label_qtd_dados": "Anzahl der Würfel",
+    "label_faces_dado": "Seiten pro Würfel",
+    "btn_lancar": "Würfeln",
+    "btn_limpar": "Zurücksetzen",
+    "resultado_titulo": "Würfelergebnis",
+    "soma_total": "Gesamtsumme: ",
+    "erro_valor_invalido": "Bitte geben Sie gültige Werte ein (mindestens 1).",
+    "erro_limite_maximo": "Maximales Limit von 100 Würfeln pro Wurf.",
+    "placeholder_qtd": "Bsp: 2",
+    "placeholder_faces": "Bsp: 6"
+  },
+  "content": {
+    "h1_seo": "Online-Würfel: Zufalls-Würfelsimulator",
+    "intro_text": "Benötigen Sie ein zufälliges Ergebnis für ein Brettspiel oder RPG? Unser Online-Würfel-Tool ermöglicht es Ihnen, beliebig viele Würfel mit einer beliebigen Anzahl von Seiten direkt in Ihrem Browser zu werfen.",
+    "usage_title": "So funktioniert es",
+    "step_1": "Wählen Sie die Anzahl der Würfel, die Sie gleichzeitig werfen möchten.",
+    "step_2": "Legen Sie die Anzahl der Seiten pro Würfel fest (z. B. 6 für Standardwürfel oder 20 für RPGs).",
+    "why_use_title": "Warum unser Würfelsimulator?",
+    "why_use_intro": "Eine praktische digitale Alternative, wenn Sie gerade keine physischen Würfel zur Hand haben.",
+    "benefit_1_title": "Völlig kostenlos",
+    "benefit_1_text": "Nutzen Sie das Tool so oft Sie möchten, ohne Kosten oder Registrierung.",
+    "benefit_2_title": "Anpassbar",
+    "benefit_2_text": "Erstellen Sie Würfel jeder Größe, vom klassischen W6 bis hin zu 100-seitigen Würfeln.",
+    "benefit_3_title": "Volle Privatsphäre",
+    "benefit_3_text": "Alles läuft lokal in Ihrem Browser; keine Daten werden an Server gesendet.",
+    "benefit_4_title": "Automatische Summe",
+    "benefit_4_text": "Verschwenden Sie keine Zeit mit Rechnen; das Tool liefert sofort die Gesamtsumme der Würfe.",
+    "footer_text": "Zufalls-Tool, entwickelt für Schnelligkeit, Leichtigkeit und Sicherheit."
+  }
+}

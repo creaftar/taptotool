@@ -16,6 +16,16 @@
     "click_counter": "Contatore di click",
     "icons": "Libreria di Icone",
     "crossword": "Crea parole crociate online",
-    "word_search": "Crea caccia ai nomi online"
+    "word_search": "Crea caccia ai nomi online",
+    "passwordgenerator": "Generatore di Password",
+    "dice": "Dadi Online",
+    "sortlist": "Sorteggio Online",
+    "pngtopdf": "Da PNG a PDF",
+    "linkgenerator": "Generatore di Link",
+    "wordbingogenerator": "Bingo di Parole",
+    "resumebuilder": "Generatore di Curriculum",
+    "cnpjgenerator": "Generatore di CNPJ",
+    "namegenerator": "Generatore di Nomi",
+    "daycounter": "Contatore di Giorni"
   }
 }

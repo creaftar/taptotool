@@ -1,0 +1,47 @@
+{
+  "seo": {
+    "title": "Sorteggio Online di Nomi e Numeri - Tap to Tool",
+    "description": "Estrai nomi, numeri o qualsiasi elemento da una lista in modo rapido, gratuito e sicuro. Elaborazione 100% locale nel tuo browser.",
+    "keywords": "sorteggio online, estrazione nomi, sorteggio casuale, generatore di sorteggi, strumento di estrazione gratuito"
+  },
+  "schema": {
+    "app_name": "Sorteggio Online",
+    "app_description": "Strumento semplice per effettuare sorteggi casuali da una lista personalizzata.",
+    "howto_name": "Come usare il Sorteggio Online",
+    "howto_description": "Segui i semplici passaggi per effettuare il tuo sorteggio casuale.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Sorteggio Online"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "label_lista": "Inserisci gli elementi (uno per riga):",
+    "placeholder_lista": "Esempio:\nMario\nGiulia\nLuca\nOpzione A\nOpzione B",
+    "btn_sortear": "Estrai!",
+    "label_resultado": "Risultato del sorteggio:",
+    "msg_erro_vazio": "Per favore, inserisci almeno un elemento valido per effettuare il sorteggio.",
+    "msg_resultado_prefixo": "L'elemento estratto è: ",
+    "paste_text": "Clicca per incollare il tuo testo",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Prova a incollare con CTRL + V oppure verifica se è consentito che visualizziamo la tua area di trasferimento",
+    "tooltip_copy": "Copia il testo",
+    "tooltip_delete": "Cancella il testo"
+  },
+  "content": {
+    "h1_seo": "Sorteggio Online: Estrai Nomi ed Elementi Rapidamente",
+    "intro_text": "Hai bisogno di un modo equo e veloce per scegliere qualcuno o qualcosa? Il nostro sorteggio online ti permette di inserire la tua lista e scegliere un elemento casualmente con un solo clic.",
+    "usage_title": "Come funziona",
+    "step_1": "Digita o incolla la tua lista di nomi, numeri o opzioni nella casella di testo, inserendo ogni elemento su una riga diversa.",
+    "step_2": "Clicca sul pulsante 'Estrai!' e il sistema sceglierà istantaneamente uno degli elementi della lista per te.",
+    "why_use_title": "Perché usare il nostro sorteggiatore?",
+    "why_use_intro": "Uno strumento minimalista focalizzato sulla privacy e sulla velocità.",
+    "benefit_1_title": "100% Privato",
+    "benefit_1_text": "I tuoi dati non lasciano il tuo computer. Il sorteggio avviene interamente nel tuo browser.",
+    "benefit_2_title": "Nessuna Registrazione",
+    "benefit_2_text": "Non chiediamo e-mail, password o dati personali. Basta aprire e usare.",
+    "benefit_3_title": "Totalmente Gratuito",
+    "benefit_3_text": "Senza limiti di sorteggi, senza pubblicità invasive e senza costi.",
+    "benefit_4_title": "Versatile",
+    "benefit_4_text": "Utile per estrazioni a premi, per decidere chi lava i piatti, definire l'ordine di presentazione e molto altro.",
+    "footer_text": "Sorteggio Online - Il modo più semplice per decidere casualmente."
+  }
+}

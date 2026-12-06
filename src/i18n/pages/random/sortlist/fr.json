@@ -1,0 +1,47 @@
+{
+  "seo": {
+    "title": "Tirage au sort en ligne de noms et numéros - Tap to Tool",
+    "description": "Tirez au sort des noms, des numéros ou n'importe quel élément d'une liste rapidement, gratuitement et en toute sécurité. Traitement 100% local dans votre navigateur.",
+    "keywords": "tirage au sort en ligne, tirer des noms au sort, tirage aléatoire, générateur de liste aléatoire, outil de tirage gratuit"
+  },
+  "schema": {
+    "app_name": "Tirage au sort en ligne",
+    "app_description": "Outil simple pour effectuer des tirages au sort à partir d'une liste personnalisée.",
+    "howto_name": "Comment utiliser le tirage au sort en ligne",
+    "howto_description": "Suivez ces étapes simples pour effectuer votre tirage au sort.",
+    "breadcrumb_home": "Accueil",
+    "breadcrumb_current": "Tirage au sort en ligne"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "label_lista": "Entrez les éléments (un par ligne) :",
+    "placeholder_lista": "Exemple :\nJean\nMarie\nPierre\nOption A\nOption B",
+    "btn_sortear": "Tirer au sort !",
+    "label_resultado": "Résultat du tirage :",
+    "msg_erro_vazio": "Veuillez entrer au moins un élément valide pour effectuer le tirage.",
+    "msg_resultado_prefixo": "L'élément tiré au sort est : ",
+    "paste_text": "Cliquez pour coller votre texte",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Essayez de coller avec CTRL + V ou vérifiez si l'accès au presse-papiers est autorisé",
+    "tooltip_copy": "Copier le texte",
+    "tooltip_delete": "Effacer le texte"
+  },
+  "content": {
+    "h1_seo": "Tirage au sort en ligne : Tirez des noms et des éléments rapidement",
+    "intro_text": "Besoin d'un moyen juste et rapide pour choisir quelqu'un ou quelque chose ? Notre outil de tirage au sort vous permet d'insérer votre propre liste et de choisir un élément aléatoirement en un seul clic.",
+    "usage_title": "Comment ça marche",
+    "step_1": "Saisissez ou collez votre liste de noms, numéros ou options dans la zone de texte, en plaçant chaque élément sur une ligne différente.",
+    "step_2": "Cliquez sur le bouton 'Tirer au sort !' et le système choisira instantanément l'un des éléments de la liste pour vous.",
+    "why_use_title": "Pourquoi utiliser notre outil de tirage ?",
+    "why_use_intro": "Un outil minimaliste axé sur la confidentialité et la rapidité.",
+    "benefit_1_title": "100% Privé",
+    "benefit_1_text": "Vos données ne quittent pas votre ordinateur. Le tirage s'effectue entièrement dans votre navigateur.",
+    "benefit_2_title": "Sans inscription",
+    "benefit_2_text": "Nous ne demandons ni e-mail, ni mot de passe, ni aucune donnée personnelle. Il suffit d'ouvrir et d'utiliser.",
+    "benefit_3_title": "Totalement gratuit",
+    "benefit_3_text": "Sans limite de tirages, sans publicités intrusives et sans frais.",
+    "benefit_4_title": "Polyvalent",
+    "benefit_4_text": "Idéal pour les tirages au sort de cadeaux, choisir qui fait la vaisselle, définir l'ordre de passage et bien plus encore.",
+    "footer_text": "Tirage au sort en ligne - Le moyen le plus simple de décider aléatoirement."
+  }
+}

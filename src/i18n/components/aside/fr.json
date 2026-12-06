@@ -16,6 +16,16 @@
     "click_counter": "Compteur de clics",
     "icons": "Bibliothèque d'icônes",
     "crossword": "Créer des mots croisés en ligne",
-    "word_search": "Créer des mots mêlés en ligne"
+    "word_search": "Créer des mots mêlés en ligne",
+    "passwordgenerator": "Générateur de mots de passe",
+    "dice": "Dés en ligne",
+    "sortlist": "Tirage au sort",
+    "pngtopdf": "PNG en PDF",
+    "linkgenerator": "Générateur de liens",
+    "wordbingogenerator": "Bingo de mots",
+    "resumebuilder": "Générateur de CV",
+    "cnpjgenerator": "Générateur de CNPJ",
+    "namegenerator": "Générateur de Noms",
+    "daycounter": "Compteur de jours"
   }
 }

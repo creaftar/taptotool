@@ -1,0 +1,47 @@
+{
+  "seo": {
+    "title": "Days Between Dates Calculator - Tap to Tool",
+    "description": "Calculate the number of days, weeks, and years between two dates. Free, fast, and 100% browser-based tool.",
+    "keywords": "day counter, days between dates, date difference calculator, how many days until, calculate days, date range calculator"
+  },
+  "schema": {
+    "app_name": "Days Between Dates Calculator",
+    "app_description": "Free online tool to calculate the difference in days, weeks, and years between two dates directly in your browser.",
+    "howto_name": "How to calculate days between two dates",
+    "howto_description": "A simple step-by-step guide to find the exact time interval between a start date and an end date.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Day Counter"
+  },
+  "ui": {
+    "price_currency": "USD",
+    "titulo_ferramenta": "Days between dates calculator",
+    "subtitulo_ferramenta": "Calculate the exact difference in days, weeks, and years between two dates quickly and easily.",
+    "rotulo_data_inicio": "Start date",
+    "rotulo_data_fim": "End date",
+    "rotulo_incluir_fim": "Include end date in count",
+    "rotulo_resultado": "Result",
+    "unidade_dias": "days",
+    "detalhes_semanas": "Approximately {semanas} weeks",
+    "detalhes_anos": "Approximately {anos} years",
+    "erro_data_vazia": "Please fill in both dates.",
+    "erro_data_posterior": "The start date cannot be after the end date."
+  },
+  "content": {
+    "h1_seo": "Days Between Dates Calculator",
+    "intro_text": "Need to know exactly how many days, weeks, or years are left until an event, or how much time has passed since a specific date? Use our free calculator to find out in seconds.",
+    "usage_title": "How to use the day counter",
+    "step_1": "Select or enter the start date in the first field.",
+    "step_2": "Select or enter the end date in the second field to view the count instantly.",
+    "why_use_title": "Why use this tool?",
+    "why_use_intro": "Our date calculator is designed to be fast, private, and accessible from any device.",
+    "benefit_1_title": "100% Private",
+    "benefit_1_text": "No date data or personal information is sent to external servers.",
+    "benefit_2_title": "Fast and Accurate",
+    "benefit_2_text": "Instant calculations based on your device's own calendar.",
+    "benefit_3_title": "Completely Free",
+    "benefit_3_text": "No registration, subscriptions, or hidden charges required.",
+    "benefit_4_title": "No Installation",
+    "benefit_4_text": "Works directly in your browser, whether on a computer or mobile device.",
+    "footer_text": "Tap to Tool - Free tools that run directly in your browser."
+  }
+}
