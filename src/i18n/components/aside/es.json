@@ -26,6 +26,12 @@
     "resumebuilder": "Generador de Currículum",
     "cnpjgenerator": "Generador de CNPJ",
     "namegenerator": "Generador de Nombres",
-    "daycounter": "Contador de Días"
+    "daycounter": "Contador de Días",
+    "reactiontimetest": "Test de Reacción",
+    "contadordeestudos": "Contador de Estudio",
+    "contadordecps": "Test de CPS",
+    "contadordeerroseacertos": "Contador de Aciertos y Errores",
+    "bytescounter": "Contador de Bytes",
+    "scorecounter": "Contador de Puntos"
   }
 }

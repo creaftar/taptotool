@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "Contador de Pontos Online para Jogos de Tabuleiro - Tap to Tool",
+    "description": "Marcador de pontos digital e gratuito para jogos de tabuleiro ou partidas. Controle o placar de quantos jogadores precisar direto no navegador, sem cadastro.",
+    "keywords": "contador de pontos, marcador de placar, placar digital, contador para jogos de tabuleiro, marcar pontos online"
+  },
+  "schema": {
+    "app_name": "Contador de Pontos",
+    "app_description": "Marcador de pontos digital minimalista para jogos de tabuleiro e partidas com quantidade de jogadores customizável.",
+    "howto_name": "Como usar o Contador de Pontos",
+    "howto_description": "Passos simples para gerenciar o placar das suas partidas utilizando o navegador.",
+    "breadcrumb_home": "Página Inicial",
+    "breadcrumb_current": "Contador de Pontos"
+  },
+  "ui": {
+    "price_currency": "BRL",
+    "titulo_pagina": "Contador de Pontos",
+    "rotulo_jogadores": "Número de Jogadores:",
+    "placeholder_nome": "Nome do Jogador",
+    "botao_menos": "-",
+    "botao_mais": "+",
+    "botao_reiniciar": "Zerar Placar",
+    "jogador_1_padrao": "Jogador 1",
+    "jogador_2_padrao": "Jogador 2",
+    "jogador_3_padrao": "Jogador 3",
+    "jogador_4_padrao": "Jogador 4",
+    "jogador_5_padrao": "Jogador 5",
+    "jogador_6_padrao": "Jogador 6",
+    "jogador_7_padrao": "Jogador 7",
+    "jogador_8_padrao": "Jogador 8"
+  },
+  "content": {
+    "h1_seo": "Contador de Pontos Digital",
+    "intro_text": "Um marcador de pontos simples, rápido e minimalista para acompanhar partidas de jogos de tabuleiro, card games ou qualquer brincadeira com amigos.",
+    "usage_title": "Como usar o marcador de pontos",
+    "step_1": "Digite quantos jogadores vão participar da partida no campo numérico.",
+    "step_2": "Personalize os nomes se desejar e use os botões de mais e menos para atualizar a pontuação em tempo real.",
+    "why_use_title": "Por que usar este contador de pontos?",
+    "why_use_intro": "Ideal para quando você esquece bloquinhos de papel ou quer uma interface limpa e sem distrações.",
+    "benefit_1_title": "100% Gratuito",
+    "benefit_1_text": "Sem custos, sem assinaturas e sem barreiras para usar.",
+    "benefit_2_title": "Sem Cadastro",
+    "benefit_2_text": "Abriu a página, começou a usar. Não precisa criar conta.",
+    "benefit_3_title": "Privacidade Total",
+    "benefit_3_text": "Funciona direto no seu navegador. Nenhum dado de placar é enviado para servidores externos.",
+    "benefit_4_title": "Leve e Rápido",
+    "benefit_4_text": "Interface minimalista que carrega instantaneamente em celulares, tablets ou computadores.",
+    "footer_text": "Ferramenta gratuita rodando 100% no navegador. Nenhum dado é salvo ou compartilhado."
+  }
+}

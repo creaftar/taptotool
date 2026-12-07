@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "Contador de Puntos Online para Juegos de Mesa - Tap to Tool",
+    "description": "Marcador de puntos digital y gratuito para juegos de mesa o partidas. Controla el marcador de los jugadores que necesites directamente en el navegador, sin registros.",
+    "keywords": "contador de puntos, marcador de puntaje, marcador digital, contador para juegos de mesa, apuntar puntos online"
+  },
+  "schema": {
+    "app_name": "Contador de Puntos",
+    "app_description": "Marcador de puntos digital minimalista para juegos de mesa y partidas con cantidad de jugadores personalizable.",
+    "howto_name": "Cómo usar el Contador de Puntos",
+    "howto_description": "Pasos simples para gestionar el puntaje de tus partidas utilizando el navegador.",
+    "breadcrumb_home": "Inicio",
+    "breadcrumb_current": "Contador de Puntos"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_pagina": "Contador de Puntos",
+    "rotulo_jogadores": "Número de Jugadores:",
+    "placeholder_nome": "Nombre del Jugador",
+    "botao_menos": "-",
+    "botao_mais": "+",
+    "botao_reiniciar": "Reiniciar Marcador",
+    "jogador_1_padrao": "Jugador 1",
+    "jogador_2_padrao": "Jugador 2",
+    "jogador_3_padrao": "Jugador 3",
+    "jogador_4_padrao": "Jugador 4",
+    "jogador_5_padrao": "Jugador 5",
+    "jogador_6_padrao": "Jugador 6",
+    "jogador_7_padrao": "Jugador 7",
+    "jogador_8_padrao": "Jugador 8"
+  },
+  "content": {
+    "h1_seo": "Contador de Puntos Digital",
+    "intro_text": "Un marcador de puntos sencillo, rápido y minimalista para llevar la cuenta en partidas de juegos de mesa, juegos de cartas o cualquier entretenimiento con amigos.",
+    "usage_title": "Cómo usar el marcador de puntos",
+    "step_1": "Indica cuántos jugadores van a participar en la partida en el campo numérico.",
+    "step_2": "Personaliza los nombres si lo deseas y usa los botones de más y menos para actualizar la puntuación en tiempo real.",
+    "why_use_title": "¿Por qué usar este contador de puntos?",
+    "why_use_intro": "Ideal para cuando te quedas sin blocs de notas o quieres una interfaz limpia y sin distracciones.",
+    "benefit_1_title": "100% Gratuito",
+    "benefit_1_text": "Sin costos, sin suscripciones y sin barreras de uso.",
+    "benefit_2_title": "Sin Registro",
+    "benefit_2_text": "Abres la página y empiezas a usarlo. No es necesario crear una cuenta.",
+    "benefit_3_title": "Privacidad Total",
+    "benefit_3_text": "Funciona directamente en tu navegador. Ningún dato de puntuación se envía a servidores externos.",
+    "benefit_4_title": "Ligero y Rápido",
+    "benefit_4_text": "Interfaz minimalista que carga instantáneamente en móviles, tabletas u ordenadores.",
+    "footer_text": "Herramienta gratuita que funciona 100% en el navegador. No se guardan ni comparten datos."
+  }
+}

@@ -23,7 +23,8 @@
     "time_tools": {
       "alarm_clock": "在线闹钟",
       "stopwatch": "在线秒表",
-      "timer": "在线定时器"
+      "timer": "在线定时器",
+      "contadordeestudos": "学习计时器"
     },
     "encrypt_tools": {
       "qrcode": "二维码生成器",
@@ -38,17 +39,24 @@
       "word_search_generator": "在线制作寻字游戏"
     },
     "performance_tools": {
-      "click_counter": "点击计数器"
+      "click_counter": "点击计数器",
+      "reactiontimetest": "反应测试",
+      "contadordecps": "CPS测试",
+      "contadordeerroseacertos": "对错计数器"
     },
     "assets_tools": {
       "icons": "图标资源库"
     },
     "converter_tools": {
       "pngtopdf": "PNG 转 PDF",
-      "linkgenerator": "链接生成器"
+      "linkgenerator": "链接生成器",
+      "bytescounter": "字节计数器"
     },
     "date_tools": {
       "daycounter": "日期计算器"
+    },
+    "games_tools": {
+      "scorecounter": "计分器"
     }
   }
 }

@@ -23,7 +23,8 @@
     "time_tools": {
       "alarm_clock": "Despertador online",
       "stopwatch": "Cronómetro online",
-      "timer": "Temporizador online"
+      "timer": "Temporizador online",
+      "contadordeestudos": "Contador de Estudio"
     },
     "encrypt_tools": {
       "qrcode": "Generador de código QR",
@@ -38,17 +39,24 @@
       "word_search_generator": "Crear sopa de letras online"
     },
     "performance_tools": {
-      "click_counter": "Contador de clics"
+      "click_counter": "Contador de clics",
+      "reactiontimetest": "Test de Reacción",
+      "contadordecps": "Test de CPS",
+      "contadordeerroseacertos": "Contador de Aciertos y Errores"
     },
     "assets_tools": {
       "icons": "Biblioteca de Íconos"
     },
     "converter_tools": {
       "pngtopdf": "PNG a PDF",
-      "linkgenerator": "Generador de Enlaces"
+      "linkgenerator": "Generador de Enlaces",
+      "bytescounter": "Contador de Bytes"
     },
     "date_tools": {
       "daycounter": "Contador de Días"
+    },
+    "games_tools": {
+      "scorecounter": "Contador de Puntos"
     }
   }
 }

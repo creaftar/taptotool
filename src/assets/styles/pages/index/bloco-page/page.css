@@ -172,3 +172,12 @@
 .fa-calendar-days:before {
     content: "\f073";
 }
+.fa-graduation-cap:before {
+    content: "\f19d";
+}
+.fa-computer-mouse:before {
+    content: "\f8cc";
+}
+.fa-gamepad:before {
+    content: "\f11b";
+}

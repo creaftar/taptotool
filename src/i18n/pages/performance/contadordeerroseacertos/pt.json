@@ -1,0 +1,43 @@
+{
+  "seo": {
+    "title": "Contador de Erros e Acertos Online - Tap to Tool",
+    "description": "Conte acertos e erros facilmente em tempo real. Ferramenta online gratuita, rápida e sem cadastro para pontuações e contagens.",
+    "keywords": "contador de acertos, contador de erros, somador de pontos, contador online, placar simples"
+  },
+  "schema": {
+    "app_name": "Contador de Erros e Acertos",
+    "app_description": "Ferramenta online para somar acertos e erros em tempo real diretamente no navegador.",
+    "howto_name": "Como usar o Contador de Erros e Acertos",
+    "howto_description": "Aprenda a registrar pontos, acertos e erros rapidamente usando nossa ferramenta web.",
+    "breadcrumb_home": "Página Inicial",
+    "breadcrumb_current": "Contador de Erros e Acertos"
+  },
+  "ui": {
+    "price_currency": "BRL",
+    "titulo_principal": "Contador de Erros e Acertos",
+    "rotulo_acertos": "Acertos",
+    "rotulo_erros": "Erros",
+    "botao_acerto": "+ Acerto",
+    "botao_erro": "+ Erro",
+    "botao_zerar_aria": "Zerar Contadores",
+    "taxa_aproveitamento": "Taxa de Acertos:"
+  },
+  "content": {
+    "h1_seo": "Contador de Erros e Acertos Online",
+    "intro_text": "Use esta ferramenta prática para contar acertos e erros durante jogos, testes, treinos ou contagens rápidas. Tudo funciona diretamente no seu navegador, de forma totalmente gratuita e privada.",
+    "usage_title": "Como usar o contador",
+    "step_1": "Clique no botão de Acerto ou Erro sempre que precisar registrar uma ocorrência.",
+    "step_2": "Acompanhe o total e a porcentagem de aproveitamento em tempo real e clique no botão de reiniciar (setinha redonda) quando quiser zerar.",
+    "why_use_title": "Por que usar esta ferramenta?",
+    "why_use_intro": "Nossa ferramenta foi desenhada para ser simples, direta e focada em produtividade.",
+    "benefit_1_title": "100% Gratuito",
+    "benefit_1_text": "Utilize quantas vezes precisar sem pagar nada, sem limites de cliques.",
+    "benefit_2_title": "Privacidade Total",
+    "benefit_2_text": "Nenhum dado de contagem é enviado para servidores externos. Tudo roda no seu dispositivo.",
+    "benefit_3_title": "Sem Cadastro",
+    "benefit_3_text": "Abriu a página, começou a usar. Sem necessidade de criar contas ou fazer login.",
+    "benefit_4_title": "Rápido e Prático",
+    "benefit_4_text": "Botões grandes e layout limpo projetados para facilitar o uso em computadores, tablets ou celulares.",
+    "footer_text": "Tap to Tool — Ferramentas online rápidas, gratuitas e que respeitam a sua privacidade."
+  }
+}

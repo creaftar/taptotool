@@ -1,0 +1,48 @@
+{
+  "seo": {
+    "title": "Online Reaction Test: Measure Your Reflexes - Tap to Tool",
+    "description": "Test your reflex speed for free in 5 rounds without registration. Discover your average millisecond reaction time to visual stimuli.",
+    "keywords": "reaction test, reflex test, measure reaction time, human benchmark reaction time, online reflex tool"
+  },
+  "schema": {
+    "app_name": "Reaction Test",
+    "app_description": "Online tool to measure human reaction time and reflex speed through 5 attempts with average calculation.",
+    "howto_name": "How to take the reaction test",
+    "howto_description": "Follow these simple steps to test your reflex speed across 5 rounds.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Reaction Test"
+  },
+  "ui": {
+    "price_currency": "USD",
+    "titulo_inicial": "Reaction Test",
+    "instrucao_inicial": "Click anywhere to start.",
+    "instrucao_espera": "Wait for green...",
+    "instrucao_clique": "CLICK NOW!",
+    "mensagem_cedo": "Too fast! You clicked too early. Attempt repeated.",
+    "mensagem_cedo_curta": "Too fast! You clicked too early.",
+    "mensagem_repetindo": "Repeating attempt",
+    "resultado_tempo": "Time for this attempt:",
+    "resultado_tentativa": "Attempt",
+    "resultado_media": "Average of 5 attempts:",
+    "unidade_tempo": "ms",
+    "botao_tentar_novamente": "Try again"
+  },
+  "content": {
+    "h1_seo": "Online Reaction Test",
+    "intro_text": "Want to know how fast your reflexes are? This test measures exactly how many milliseconds it takes you to react to a visual change on the screen over 5 attempts.",
+    "usage_title": "How to use the test",
+    "step_1": "Click the starting area to begin the 5-round test.",
+    "step_2": "Wait for the screen to turn green and click as fast as possible on each attempt to see your final average.",
+    "why_use_title": "Why measure your reaction time?",
+    "why_use_intro": "Reflex time is an important indicator of mental agility and focus, very useful for gamers, athletes, and productivity enthusiasts.",
+    "benefit_1_title": "100% Free",
+    "benefit_1_text": "Take as many tests as you want without paying anything and without creating an account.",
+    "benefit_2_title": "Total Privacy",
+    "benefit_2_text": "No data or scores are sent to external servers. Everything runs right in your browser.",
+    "benefit_3_title": "High Precision",
+    "benefit_3_text": "We use high-performance counters to ensure millisecond accuracy with every click.",
+    "benefit_4_title": "Simple and Direct",
+    "benefit_4_text": "No visual clutter or distractions. Total focus on your performance and final average.",
+    "footer_text": "Tap to Tool • Free tools that run directly in your browser."
+  }
+}

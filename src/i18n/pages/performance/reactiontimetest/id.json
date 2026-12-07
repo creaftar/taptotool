@@ -1,0 +1,48 @@
+{
+  "seo": {
+    "title": "Tes Reaksi Online: Ukur Kecepatan Refleks Anda - Tap to Tool",
+    "description": "Uji kecepatan refleks Anda secara gratis dalam 5 putaran tanpa registrasi. Ketahui rata-rata milidetik reaksi Anda terhadap rangsangan visual.",
+    "keywords": "tes reaksi, tes refleks, ukur waktu reaksi, human benchmark reaction time, alat tes refleks online"
+  },
+  "schema": {
+    "app_name": "Tes Kecepatan Reaksi",
+    "app_description": "Alat online untuk mengukur waktu reaksi dan kecepatan refleks manusia melalui 5 percobaan dengan perhitungan rata-rata.",
+    "howto_name": "Cara melakukan tes reaksi",
+    "howto_description": "Ikuti langkah-langkah sederhana ini untuk menguji kecepatan refleks Anda dalam 5 putaran.",
+    "breadcrumb_home": "Beranda",
+    "breadcrumb_current": "Tes Kecepatan Reaksi"
+  },
+  "ui": {
+    "price_currency": "IDR",
+    "titulo_inicial": "Tes Kecepatan Reaksi",
+    "instrucao_inicial": "Klik di mana saja untuk mulai.",
+    "instrucao_espera": "Tunggu warna hijau...",
+    "instrucao_clique": "KLIK SEKARANG!",
+    "mensagem_cedo": "Terlalu cepat! Anda mengklik sebelum waktunya. Percobaan diulang.",
+    "mensagem_cedo_curta": "Terlalu cepat! Anda mengklik sebelum waktunya.",
+    "mensagem_repetindo": "Mengulang percobaan",
+    "resultado_tempo": "Waktu percobaan ini:",
+    "resultado_tentativa": "Percobaan",
+    "resultado_media": "Rata-rata dari 5 percobaan:",
+    "unidade_tempo": "ms",
+    "botao_tentar_novamente": "Coba lagi"
+  },
+  "content": {
+    "h1_seo": "Tes Reaksi Online",
+    "intro_text": "Ingin tahu seberapa cepat refleks Anda? Tes ini mengukur secara tepat berapa milidetik yang Anda butuhkan untuk merespons perubahan visual di layar melalui 5 percobaan.",
+    "usage_title": "Cara menggunakan tes ini",
+    "step_1": "Klik area awal untuk memulai tes yang terdiri dari 5 putaran.",
+    "step_2": "Tunggu layar berubah menjadi hijau dan klik secepat mungkin pada setiap percobaan untuk melihat rata-rata Anda di akhir.",
+    "why_use_title": "Mengapa mengukur waktu reaksi Anda?",
+    "why_use_intro": "Waktu refleks adalah indikator penting dari kelincahan mental dan fokus, sangat berguna bagi gamer, atlet, dan penggemar produktivitas.",
+    "benefit_1_title": "100% Gratis",
+    "benefit_1_text": "Lakukan tes sebanyak yang Anda inginkan tanpa biaya dan tanpa perlu membuat akun.",
+    "benefit_2_title": "Privasi Penuh",
+    "benefit_2_text": "Tidak ada data atau skor yang dikirim ke server eksternal. Semuanya berjalan di browser Anda.",
+    "benefit_3_title": "Akurasi Tinggi",
+    "benefit_3_text": "Kami menggunakan pengukur performa tinggi untuk memastikan keakuratan hingga tingkat milidetik pada setiap klik.",
+    "benefit_4_title": "Sederhana dan Langsung",
+    "benefit_4_text": "Tanpa gangguan visual. Fokus penuh pada performa dan rata-rata akhir Anda.",
+    "footer_text": "Tap to Tool • Alat gratis yang berjalan langsung di browser Anda."
+  }
+}

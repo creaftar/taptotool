@@ -26,6 +26,12 @@
     "resumebuilder": "Lebenslauf-Generator",
     "cnpjgenerator": "CNPJ-Generator",
     "namegenerator": "Namensgenerator",
-    "daycounter": "Tagezähler"
+    "daycounter": "Tagezähler",
+    "reactiontimetest": "Reaktionstest",
+    "contadordeestudos": "Lernzeitzähler",
+    "contadordecps": "CPS-Test",
+    "contadordeerroseacertos": "Fehler- und Richtzähler",
+    "bytescounter": "Byte-Zähler",
+    "scorecounter": "Punktezaehler"
   }
 }

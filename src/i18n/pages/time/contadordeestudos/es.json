@@ -1,0 +1,46 @@
+{
+  "seo": {
+    "title": "Cronómetro de Tiempo de Estudio Online - Tap to Tool",
+    "description": "Cronometra bloques de estudio por asignatura con historial guardado en el navegador. Gratis, directo en línea y sin registro.",
+    "keywords": "contador de tiempo de estudio, cronómetro de estudio, organizar tiempo de estudio, control de tiempo por materia"
+  },
+  "schema": {
+    "app_name": "Contador de Tiempo de Estudio",
+    "app_description": "Herramienta online gratuita para cronometrar bloques de estudio por asignatura y realizar un seguimiento del tiempo invertido con guardado local.",
+    "howto_name": "Cómo usar el Contador de Tiempo de Estudio",
+    "howto_description": "Paso a paso para cronometrar tus horas de estudio por materia.",
+    "breadcrumb_home": "Inicio",
+    "breadcrumb_current": "Contador de Tiempo de Estudio"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "rotulo_disciplina": "📖 Asignatura o Materia:",
+    "placeholder_disciplina": "Ej: Matemáticas, Historia...",
+    "botao_iniciar": "Iniciar",
+    "botao_pausar": "Pausar",
+    "botao_parar": "Finalizar Bloque",
+    "botao_limpar": "Reiniciar Sesión",
+    "rotulo_tempo_atual": "Tiempo del Bloque:",
+    "rotulo_historico": "Historial de Bloques de la Sesión",
+    "rotulo_total_sessao": "Tiempo Total de Estudio:",
+    "mensagem_sem_registros": "Ningún bloque registrado en esta sesión todavía."
+  },
+  "content": {
+    "h1_seo": "Contador de Tiempo de Estudio",
+    "intro_text": "Mantén la concentración y gestiona tus horas de dedicación de forma sencilla. Cronometra bloques de estudio por asignatura y supervisa tu rendimiento con un historial persistente en tu navegador.",
+    "usage_title": "Cómo usar el cronómetro de estudio",
+    "step_1": "Escribe el nombre de la asignatura o materia que vas a estudiar en el campo indicado.",
+    "step_2": "Usa 'Iniciar' para comenzar el conteo, 'Pausar' para pausas y 'Finalizar Bloque' para registrar el tiempo estudiado de forma permanente en la sesión.",
+    "why_use_title": "¿Por qué usar nuestro contador de estudio?",
+    "why_use_intro": "Una solución ligera y práctica para quienes necesitan organizar su tiempo de concentración sin complicaciones.",
+    "benefit_1_title": "100% Gratuito",
+    "benefit_1_text": "Utiliza todas las funciones libremente, sin cobros ni tarifas ocultas.",
+    "benefit_2_title": "Sin Registro",
+    "benefit_2_text": "Abre la página y comienza a cronometrar de inmediato, sin necesidad de crear cuentas.",
+    "benefit_3_title": "Privacidad Garantizada",
+    "benefit_3_text": "Todo se ejecuta en tu navegador y el historial se guarda localmente en IndexedDB, sin enviar datos a servidores externos.",
+    "benefit_4_title": "Enfoque por Asignatura",
+    "benefit_4_text": "Separa tu tiempo por materia y observa exactamente cuánto has invertido en cada una.",
+    "footer_text": "Tap to Tool — Herramientas rápidas y gratuitas directamente en tu navegador."
+  }
+}

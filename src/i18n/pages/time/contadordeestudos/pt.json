@@ -1,0 +1,46 @@
+{
+  "seo": {
+    "title": "Contador de Tempo de Estudos Online - Tap to Tool",
+    "description": "Cronometre blocos de estudo por disciplina com histórico salvo no navegador. Gratuito, direto no navegador e sem cadastro.",
+    "keywords": "contador de tempo de estudos, cronômetro de estudos, organizar tempo de estudo, controle de tempo por matéria"
+  },
+  "schema": {
+    "app_name": "Contador de Tempo de Estudos",
+    "app_description": "Ferramenta online gratuita para cronometrar blocos de estudo por disciplina e acompanhar o tempo investido com salvamento local.",
+    "howto_name": "Como usar o Contador de Tempo de Estudos",
+    "howto_description": "Passo a passo para cronometrar suas horas de estudo por matéria.",
+    "breadcrumb_home": "Página Inicial",
+    "breadcrumb_current": "Contador de Tempo de Estudos"
+  },
+  "ui": {
+    "price_currency": "BRL",
+    "rotulo_disciplina": "📖 Disciplina ou Matéria:",
+    "placeholder_disciplina": "Ex: Matemática, História...",
+    "botao_iniciar": "Iniciar",
+    "botao_pausar": "Pausar",
+    "botao_parar": "Finalizar Bloco",
+    "botao_limpar": "Zerar Sessão",
+    "rotulo_tempo_atual": "Tempo do Bloco:",
+    "rotulo_historico": "Histórico de Blocos da Sessão",
+    "rotulo_total_sessao": "Tempo Total de Estudos:",
+    "mensagem_sem_registros": "Nenhum bloco registrado nesta sessão ainda."
+  },
+  "content": {
+    "h1_seo": "Contador de Tempo de Estudos",
+    "intro_text": "Mantenha o foco e gerencie suas horas de dedicação de forma simples. Cronometre blocos de estudo por disciplina e acompanhe seu rendimento com histórico persistido no seu navegador.",
+    "usage_title": "Como usar o cronômetro de estudos",
+    "step_1": "Digite o nome da disciplina ou matéria que você vai estudar no campo indicado.",
+    "step_2": "Use 'Iniciar' para começar a contagem, 'Pausar' para pausas e 'Finalizar Bloco' para registrar o tempo estudado de forma permanente na sessão.",
+    "why_use_title": "Por que usar nosso contador de estudos?",
+    "why_use_intro": "Uma solução leve e prática para quem precisa organizar o tempo de foco sem complicações.",
+    "benefit_1_title": "100% Gratuito",
+    "benefit_1_text": "Utilize todas as funções livremente, sem cobranças ou taxas ocultas.",
+    "benefit_2_title": "Sem Cadastro",
+    "benefit_2_text": "Abra a página e comece a cronometrar imediatamente, sem precisar criar contas.",
+    "benefit_3_title": "Privacidade Garantida",
+    "benefit_3_text": "Tudo roda no seu navegador e o histórico fica salvo localmente no IndexedDB, sem enviar dados para servidores externos.",
+    "benefit_4_title": "Foco na Disciplina",
+    "benefit_4_text": "Separe seu tempo por matéria e veja exatamente quanto investiu em cada uma.",
+    "footer_text": "Tap to Tool — Ferramentas rápidas e gratuitas direto no seu navegador."
+  }
+}

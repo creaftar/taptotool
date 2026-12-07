@@ -1,0 +1,200 @@
+---
+import ToolLayout from "@/layout/ToolLayout.astro";
+import '@/assets/styles/pages/games/score-counter.css';
+
+export async function getStaticPaths() {
+  return [
+    { params: { lang: undefined } }, // /games/score-counter (en, padrão)
+    { params: { lang: 'pt' } },
+    { params: { lang: 'es' } },
+    { params: { lang: 'fr' } },
+    { params: { lang: 'it' } },
+    { params: { lang: 'de' } },
+    { params: { lang: 'ru' } },
+    { params: { lang: 'id' } },
+    { params: { lang: 'hi' } },
+    { params: { lang: 'zh' } },
+  ];
+}
+
+import pt from "@/i18n/pages/games/scorecounter/pt.json";
+import en from "@/i18n/pages/games/scorecounter/en.json";
+import es from "@/i18n/pages/games/scorecounter/es.json";
+import fr from "@/i18n/pages/games/scorecounter/fr.json";
+import it from "@/i18n/pages/games/scorecounter/it.json";
+import de from "@/i18n/pages/games/scorecounter/de.json";
+import ru from "@/i18n/pages/games/scorecounter/ru.json";
+import id from "@/i18n/pages/games/scorecounter/id.json";
+import hi from "@/i18n/pages/games/scorecounter/hi.json";
+import zh from "@/i18n/pages/games/scorecounter/zh.json";
+
+const locales = { pt, en, es, fr, it, de, ru, id, hi, zh };
+
+const { lang: paramLang } = Astro.params;
+const lang = (paramLang === 'en' || !paramLang) ? 'en' : paramLang;
+
+const d = locales[lang as keyof typeof locales] || locales.en;
+
+const urlPath = lang === 'en' ? '' : `/${lang}`;
+const currentUrl = `https://taptotool.com${urlPath}/games/score-counter/`;
+---
+
+<ToolLayout
+  title={d.seo.title}
+  description={d.seo.description}
+  keywords={d.seo.keywords}
+  lang={lang}
+  canonical={currentUrl}
+>
+<script type="application/ld+json" slot="ld-json" set:html={JSON.stringify({
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": `${currentUrl}#software`,
+      "name": d.schema.app_name,
+      "alternateName": en.schema.app_name,
+      "url": currentUrl,
+      "applicationCategory": "UtilityApplication",
+      "operatingSystem": "Any",
+      "inLanguage": lang,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": d.ui.price_currency || "USD",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": { "@id": "https://taptotool.com/#organization" },
+      "description": d.schema.app_description
+    },
+    {
+      "@type": "HowTo",
+      "@id": `${currentUrl}#howto`,
+      "name": d.schema.howto_name,
+      "description": d.schema.howto_description,
+      "mainEntityOfPage": { "@id": `${currentUrl}#webpage` },
+      "totalTime": "PT1M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": d.content.step_1,
+          "text": d.content.step_1
+        },
+        {
+          "@type": "HowToStep",
+          "name": d.content.step_2,
+          "text": d.content.step_2
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": `${currentUrl}#webpage`,
+      "url": currentUrl,
+      "name": d.seo.title,
+      "isPartOf": { "@id": "https://taptotool.com/#website" },
+      "description": d.seo.description,
+      "breadcrumb": { "@id": `${currentUrl}#breadcrumb` },
+      "inLanguage": lang,
+      "mainEntity": { "@id": `${currentUrl}#software` }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": `${currentUrl}#breadcrumb`,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": d.schema.breadcrumb_home,
+          "item": "https://taptotool.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": d.schema.breadcrumb_current,
+          "item": currentUrl
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://taptotool.com/#website",
+      "url": "https://taptotool.com/",
+      "name": "Tap to Tool",
+      "publisher": { "@id": "https://taptotool.com/#organization" },
+      "inLanguage": lang
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://taptotool.com/#organization",
+      "name": "Tap to Tool",
+      "url": "https://taptotool.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://taptotool.com/web-app-manifest-512x512.png",
+        "width": "512",
+        "height": "512"
+      },
+      "sameAs": [
+        "https://www.youtube.com/@TaptoTool",
+        "https://www.youtube.com/@TaptoTool-English"
+      ]
+    }
+  ]
+})}>
+</script>
+
+  <div id="cp-app" data-i18n={JSON.stringify(d.ui)}>
+    <div class="cp-controles-topo">
+      <div class="cp-grupo-input">
+        <div class="cp-icone-wrapper" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+        </div>
+        <label for="cp-num-jogadores" title={d.ui.titulo_pagina}>{d.ui.rotulo_jogadores}</label>
+        <input id="cp-num-jogadores" type="number" min="1" max="99" value="4">
+      </div>
+      <button id="cp-reiniciar" type="button">
+        <svg class="cp-btn-icone" viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="1 4 1 10 7 10"></polyline><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path></svg>
+        {d.ui.botao_reiniciar}
+      </button>
+    </div>
+
+    <div class="cp-grid-jogadores" id="cp-grid-jogadores">
+      <!-- Os cards de jogadores são gerados dinamicamente pelo script.js -->
+    </div>
+  </div>
+
+  <article id="description-area" slot="SEO">
+      <header>
+          <h1>{d.content.h1_seo}</h1>
+          <p>{d.content.intro_text}</p>
+      </header>
+      <section>
+          <h2>{d.content.usage_title}</h2>
+          <ol>
+              <li>{d.content.step_1}</li>
+              <li>{d.content.step_2}</li>
+          </ol>
+      </section>
+      <section>
+          <h2>{d.content.why_use_title}</h2>
+          <p>{d.content.why_use_intro}</p>
+          <ul>
+              <li><span class="title-list">{d.content.benefit_1_title}</span><p>- {d.content.benefit_1_text}</p></li>
+              <li><span class="title-list">{d.content.benefit_2_title}</span><p>- {d.content.benefit_2_text}</p></li>
+              <li><span class="title-list">{d.content.benefit_3_title}</span><p>- {d.content.benefit_3_text}</p></li>
+              <li><span class="title-list">{d.content.benefit_4_title}</span><p>- {d.content.benefit_4_text}</p></li>
+          </ul>
+      </section>
+      <footer>
+          <div class="share-buttons">
+              <p>{d.content.footer_text}</p>
+          </div>
+      </footer>
+  </article>
+
+  <script>
+    import '@/assets/scripts/imports/scorecounter.js';
+  </script>
+</ToolLayout>

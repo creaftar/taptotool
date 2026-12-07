@@ -1,0 +1,47 @@
+{
+  "seo": {
+    "title": "CPS测试：免费每秒点击次数测试 - Tap to Tool",
+    "description": "测试您每秒能点多少次。免费的在线CPS测试工具，支持5、10和15秒时长，直接在浏览器中运行。",
+    "keywords": "cps测试, 每秒点击次数, 点击速度测试, cps test online, 点击计数器"
+  },
+  "schema": {
+    "app_name": "CPS测试 - Tap to Tool",
+    "app_description": "免费的在线工具，用于直接在浏览器中测量您的每秒点击速度。",
+    "howto_name": "如何进行CPS测试",
+    "howto_description": "测试您每秒点击速度的简单分步指南。",
+    "breadcrumb_home": "首页",
+    "breadcrumb_current": "CPS测试"
+  },
+  "ui": {
+    "price_currency": "CNY",
+    "titulo_principal": "CPS测试（每秒点击次数）",
+    "rotulo_tempo": "选择时长：",
+    "opcao_5s": "5秒",
+    "opcao_10s": "10秒",
+    "opcao_15s": "15秒",
+    "rotulo_contador_tempo": "剩余时间：",
+    "rotulo_total_cliques": "点击次数：",
+    "instrucao_clique": "在此区域尽情快点！",
+    "mensagem_inicio": "点击第一下时测试开始。",
+    "resultado_cps_rotulo": "您的CPS：",
+    "botao_reiniciar": "重新测试"
+  },
+  "content": {
+    "h1_seo": "CPS测试 - 每秒点击次数",
+    "intro_text": "通过这个快速免费的CPS测试来测量您的点击速度。选择您想要的时间，在指定区域内尽最大努力快速点击，并了解您的表现。",
+    "usage_title": "如何使用CPS测试",
+    "step_1": "在选项菜单中选择测试时长（5、10或15秒）。",
+    "step_2": "将光标放在指定区域并开始以最快速度点击。计时器将自动启动。",
+    "why_use_title": "为什么使用我们的CPS测试？",
+    "why_use_intro": "一个旨在快速、轻量且可在任何设备上访问的工具。",
+    "benefit_1_title": "100%免费",
+    "benefit_1_text": "无隐藏费用，无需付费版本。",
+    "benefit_2_title": "完全隐私",
+    "benefit_2_text": "完全在您的浏览器中运行。没有任何点击数据会被发送到服务器。",
+    "benefit_3_title": "免注册",
+    "benefit_3_text": "打开页面即可立即开始测试，无需创建账户。",
+    "benefit_4_title": "轻量且快速",
+    "benefit_4_text": "开发时未引入冗余库，确保对每次点击都有即时响应。",
+    "footer_text": "Tap to Tool旗下的工具 - 浏览器直接可用的免费实用工具。"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "seo": {
+    "title": "CPS-Test: Klicks pro Sekunde kostenlos prüfen - Tap to Tool",
+    "description": "Finde heraus, wie viele Klicks pro Sekunde du schaffst. Kostenloser Online-CPS-Test direkt im Browser mit Dauern von 5, 10 und 15 Sekunden.",
+    "keywords": "cps test, klicks pro sekunde, click speed test, cps test deutsch, klickzähler online"
+  },
+  "schema": {
+    "app_name": "CPS-Test - Tap to Tool",
+    "app_description": "Kostenloses Online-Tool zur Messung der Klickgeschwindigkeit pro Sekunde direkt im Browser.",
+    "howto_name": "So machst du den CPS-Test",
+    "howto_description": "Einfache Schritt-für-Schritt-Anleitung, um deine Klickgeschwindigkeit pro Sekunde zu testen.",
+    "breadcrumb_home": "Startseite",
+    "breadcrumb_current": "CPS-Test"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_principal": "CPS-Test (Klicks pro Sekunde)",
+    "rotulo_tempo": "Dauer wählen:",
+    "opcao_5s": "5 Sekunden",
+    "opcao_10s": "10 Sekunden",
+    "opcao_15s": "15 Sekunden",
+    "rotulo_contador_tempo": "Verbleibende Zeit:",
+    "rotulo_total_cliques": "Klicks:",
+    "instrucao_clique": "Klicke hier so schnell wie möglich!",
+    "mensagem_inicio": "Der Test beginnt mit deinem ersten Klick.",
+    "resultado_cps_rotulo": "Dein CPS:",
+    "botao_reiniciar": "Test neu starten"
+  },
+  "content": {
+    "h1_seo": "CPS-Test - Klicks pro Sekunde",
+    "intro_text": "Messe deine Klickgeschwindigkeit mit diesem schnellen und kostenlosen CPS-Test. Wähle die gewünschte Zeit, klicke so schnell du kannst in den markierten Bereich und finde heraus, wie gut du bist.",
+    "usage_title": "Wie man den CPS-Test benutzt",
+    "step_1": "Wähle die Testdauer (5, 10 oder 15 Sekunden) aus den Optionen aus.",
+    "step_2": "Platziere deinen Zeiger im dafür vorgesehenen Bereich und beginne so schnell wie möglich zu klicken. Der Timer startet automatisch.",
+    "why_use_title": "Warum unseren CPS-Test nutzen?",
+    "why_use_intro": "Ein Tool, das entwickelt wurde, um schnell, leicht und auf jedem Gerät zugänglich zu sein.",
+    "benefit_1_title": "100% Kostenlos",
+    "benefit_1_text": "Keine Kosten, keine Gebühren und keine kostenpflichtigen Versionen.",
+    "benefit_2_title": "Volle Privatsphäre",
+    "benefit_2_text": "Läuft vollständig in deinem Browser. Es werden keine Klick-Daten an Server gesendet.",
+    "benefit_3_title": "Keine Registrierung",
+    "benefit_3_text": "Öffne die Seite und teste sofort, ohne ein Konto erstellen zu müssen.",
+    "benefit_4_title": "Leicht und Schnell",
+    "benefit_4_text": "Entwickelt ohne schwere Bibliotheken, was eine sofortige Reaktion auf jeden Klick garantiert.",
+    "footer_text": "Ein Tool von Tap to Tool - Kostenlose Dienstprogramme direkt im Browser."
+  }
+}

@@ -26,6 +26,12 @@
     "resumebuilder": "रिज्यूमे जनरेटर",
     "cnpjgenerator": "CNPJ जनरेटर",
     "namegenerator": "नाम जनरेटर",
-    "daycounter": "दिनों की गणना"
+    "daycounter": "दिनों की गणना",
+    "reactiontimetest": "प्रतिक्रिया परीक्षण",
+    "contadordeestudos": "अध्ययन टाइमर",
+    "contadordecps": "CPS टेस्ट",
+    "contadordeerroseacertos": "सही और गलत काउंटर",
+    "bytescounter": "बाइट्स काउंटर",
+    "scorecounter": "स्कोर काउंटर"
   }
 }

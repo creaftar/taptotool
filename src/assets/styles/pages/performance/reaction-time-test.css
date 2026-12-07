@@ -1,0 +1,166 @@
+:root, .claro:root{
+  --blue:#3E3E75;
+  --green:#2A835F;
+  --red:#843054;
+}
+
+.escuro:root{
+  --blue:#3E3E75;
+  --green:#2A835F;
+  --red:#843054;
+}
+
+#tr-app {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  font-family: "texto", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  padding: 0 12px;
+}
+
+#tr-app #tr-area-teste {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 350px;
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 8px;
+  padding: 24px;
+  text-align: center;
+  cursor: pointer;
+  touch-action: manipulation;
+  user-select: none;
+  box-shadow: 0 4px 12px rgba(var(--padrao), 0.08);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  outline: none;
+  will-change: background-color;
+  transition: background-color 0.15s ease;
+}
+
+#tr-app #tr-area-teste:focus-visible {
+  box-shadow: 0 0 0 3px rgba(var(--padrao), var(--opacidade-media));
+}
+
+#tr-app #tr-area-teste.tr-estado-inicial {
+  background-color: var(--destaque);
+  color: rgba(var(--fundo-card), 1);
+}
+
+.tr-conteudo-teste {
+  color: rgba(var(--padrao), 1);
+  filter: contrast(1.5);
+}
+
+#tr-app #tr-area-teste.tr-estado-esperando {
+  background-color: var(--blue);
+}
+#tr-app #tr-area-teste.tr-estado-esperando .tr-conteudo-teste{
+  color: white;
+}
+
+#tr-app #tr-area-teste.tr-estado-cedo {
+  background-color: var(--red);
+  color: white;
+}
+
+#tr-area-teste.tr-estado-cedo .tr-conteudo-teste{
+  color: unset;
+}
+#tr-app #tr-area-teste.tr-estado-pronto {
+  background-color: var(--green);
+  color: var(--fundo-card);
+  filter: brightness(1.2);
+}
+
+#tr-app #tr-area-teste.tr-estado-pronto #tr-texto-instrucao,
+#tr-app #tr-area-teste.tr-estado-pronto #tr-icone-estado,
+#tr-app #tr-area-teste.tr-estado-pronto #tr-saida-resultado {
+  color: white;
+}
+
+#tr-app #tr-area-teste.tr-estado-resultado-parcial,
+#tr-app #tr-area-teste.tr-estado-pausa,
+#tr-app #tr-area-teste.tr-estado-final {
+  background-color: var(--fundo-card);
+  color: rgba(var(--padrao), 1);
+;}
+
+#tr-app .tr-conteudo-teste {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+#tr-app #tr-icone-estado {
+  font-size: 2.5rem;
+}
+
+#tr-app #tr-texto-instrucao {
+  font-size: 1.5rem;
+  font-weight: 700;
+  font-family: var(--titulo, inherit);
+}
+
+#tr-app #tr-saida-resultado {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+#tr-app .tr-painel-controles {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+#tr-app .tr-botao {
+  background-color: var(--destaque);
+  color: rgba(var(--padrao), 1);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 6px;
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  min-height: 40px;
+  transition: opacity 0.2s ease, transform 0.1s ease;
+  box-shadow: 0 2px 6px rgba(var(--padrao), 0.1);
+}
+
+#tr-app .tr-botao:hover {
+  opacity: 0.9;
+}
+
+#tr-app .tr-botao:active {
+  transform: scale(0.98);
+}
+
+#tr-app .tr-botao:focus-visible {
+  outline: 2px solid rgba(var(--padrao), 1);
+  outline-offset: 2px;
+}
+
+@media (max-width: 800px) {
+  #tr-app {
+    gap: 16px;
+    padding: 0 8px;
+  }
+
+  #tr-app #tr-area-teste {
+    min-height: 280px;
+    padding: 16px;
+  }
+
+  #tr-app #tr-texto-instrucao {
+    font-size: 1.2rem;
+  }
+}

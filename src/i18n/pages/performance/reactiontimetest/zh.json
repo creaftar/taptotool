@@ -1,0 +1,48 @@
+{
+  "seo": {
+    "title": "在线反应测试：测 试您的反射神经 - Tap to Tool",
+    "description": "免费进行5轮测试，无需注册。立即测试您的反射速度，获取视觉刺激反应的毫秒级平均成绩。",
+    "keywords": "反应测试, 反射测试, 测试反应时间, 人类反应时间测试, 在线反射工具"
+  },
+  "schema": {
+    "app_name": "反应测试",
+    "app_description": "通过5次尝试测量人类反应时间和反射速度的在线工具，并自动计算平均值。",
+    "howto_name": "如何进行反应测试",
+    "howto_description": "按照以下简单步骤，在5轮测试中检验您的反射速度。",
+    "breadcrumb_home": "首页",
+    "breadcrumb_current": "反应测试"
+  },
+  "ui": {
+    "price_currency": "CNY",
+    "titulo_inicial": "反应测试",
+    "instrucao_inicial": "点击屏幕任意位置开始。",
+    "instrucao_espera": "等待变绿...",
+    "instrucao_clique": "立即点击！",
+    "mensagem_cedo": "太快了！您点早了。该轮测试将重试。",
+    "mensagem_cedo_curta": "太快了！您点早了。",
+    "mensagem_repetindo": "正在重试该轮",
+    "resultado_tempo": "本次用时：",
+    "resultado_tentativa": "尝试",
+    "resultado_media": "5次尝试平均值：",
+    "unidade_tempo": "毫秒",
+    "botao_tentar_novamente": "再试一次"
+  },
+  "content": {
+    "h1_seo": "在线反应测试",
+    "intro_text": "想知道您的反射神经有多快吗？本测试通过5轮尝试，精确测量您对屏幕视觉变化做出反应所需的毫秒数。",
+    "usage_title": "如何使用本测试",
+    "step_1": "点击起始区域，开始包含5轮的测试。",
+    "step_2": "等待屏幕变为绿色，并在每一轮中以最快速度点击，最终查看您的平均成绩。",
+    "why_use_title": "为什么要测试您的反应时间？",
+    "why_use_intro": "反射时间是衡量思维敏捷度和专注力的重要指标，对游戏玩家、运动员和效率追求者都非常有用。",
+    "benefit_1_title": "100% 免费",
+    "benefit_1_text": "想测几次就测几次，完全免费，无需注册账号。",
+    "benefit_2_title": "绝对隐私",
+    "benefit_2_text": "不会将任何数据或分数发送至外部服务器。所有计算均在您的浏览器中运行。",
+    "benefit_3_title": "高精度",
+    "benefit_3_text": "我们采用高性能计时器，确保每次点击都精确到毫秒。",
+    "benefit_4_title": "简单直接",
+    "benefit_4_text": "无视觉污染或干扰。专注于您的表现和最终平均分。",
+    "footer_text": "Tap to Tool • 直接在浏览器中运行的免费实用工具。"
+  }
+}

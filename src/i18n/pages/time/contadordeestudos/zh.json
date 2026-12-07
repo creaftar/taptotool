@@ -1,0 +1,46 @@
+{
+  "seo": {
+    "title": "在线学习时间计时器 - Tap to Tool",
+    "description": "按科目记录学习时间块，浏览器本地保存历史记录。免费、免注册、即开即用。",
+    "keywords": "学习时间计时器, 学习秒表, 合理安排学习时间, 各科目学习时长管理"
+  },
+  "schema": {
+    "app_name": "学习时间计时器",
+    "app_description": "免费的在线学习工具，可按学科计时学习区块并通过本地存储追踪投入的时间。",
+    "howto_name": "如何使用学习时间计时器",
+    "howto_description": "分步指导如何按科目记录学习时间。",
+    "breadcrumb_home": "首页",
+    "breadcrumb_current": "学习时间计时器"
+  },
+  "ui": {
+    "price_currency": "CNY",
+    "rotulo_disciplina": "📖 学科或科目：",
+    "placeholder_disciplina": "例如：数学、历史...",
+    "botao_iniciar": "开始",
+    "botao_pausar": "暂停",
+    "botao_parar": "结束计时段",
+    "botao_limpar": "重置会话",
+    "rotulo_tempo_atual": "当前计时段：",
+    "rotulo_historico": "本次会话历史记录",
+    "rotulo_total_sessao": "总学习时间：",
+    "mensagem_sem_registros": "本次会话暂无记录。"
+  },
+  "content": {
+    "h1_seo": "学习时间计时器",
+    "intro_text": "保持专注，轻松管理你的学习时间。按学科计时学习模块，并在浏览器中保存历史记录以追踪学习效率。",
+    "usage_title": "如何使用学习计时器",
+    "step_1": "在指定输入框中输入你将要学习的学科或科目名称。",
+    "step_2": "点击“开始”启动计时，“暂停”进行休息，“结束计时段”将学习时间永久记录到本次会话中。",
+    "why_use_title": "为什么使用我们的学习计时器？",
+    "why_use_intro": "一个轻量实用的解决方案，适合需要简单高效管理专注时间的人群。",
+    "benefit_1_title": "100% 免费",
+    "benefit_1_text": "免费使用所有功能，无任何隐藏收费。",
+    "benefit_2_title": "无需注册",
+    "benefit_2_text": "打开网页即可开始计时，无需创建账号。",
+    "benefit_3_title": "隐私保障",
+    "benefit_3_text": "所有操作均在浏览器中运行，历史记录保存在本地 IndexedDB 中，不会向外部服务器发送数据。",
+    "benefit_4_title": "专注学科",
+    "benefit_4_text": "按科目划分时间，精确了解你在每门课程上投入的时间。",
+    "footer_text": "Tap to Tool — 浏览器端快速、免费的实用工具。"
+  }
+}

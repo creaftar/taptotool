@@ -26,6 +26,12 @@
     "resumebuilder": "Resume Builder",
     "cnpjgenerator": "CNPJ Generator",
     "namegenerator": "Name Generator",
-    "daycounter": "Day Counter"
+    "daycounter": "Day Counter",
+    "reactiontimetest": "Reaction Test",
+    "contadordeestudos": "Study Timer",
+    "contadordecps": "CPS Test",
+    "contadordeerroseacertos": "Score Counter",
+    "bytescounter": "Byte Counter",
+    "scorecounter": "Score Counter"
   }
 }

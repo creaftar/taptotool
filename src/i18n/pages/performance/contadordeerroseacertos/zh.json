@@ -1,0 +1,43 @@
+{
+  "seo": {
+    "title": "在线对错计数器 - Tap to Tool",
+    "description": "实时轻松计算正确与错误次数。免费、快速且免注册的在线计分与计数工具。",
+    "keywords": "对错计数器, 计数工具, 得分统计, 在线计分板, 正误统计"
+  },
+  "schema": {
+    "app_name": "对错计数器",
+    "app_description": "直接在浏览器中实时统计正确与错误次数的在线工具。",
+    "howto_name": "如何使用对错计数器",
+    "howto_description": "了解如何使用我们的网页工具快速记录得分、正确和错误次数。",
+    "breadcrumb_home": "首页",
+    "breadcrumb_current": "对错计数器"
+  },
+  "ui": {
+    "price_currency": "CNY",
+    "titulo_principal": "对错计数器",
+    "rotulo_acertos": "正确",
+    "rotulo_erros": "错误",
+    "botao_acerto": "+ 正确",
+    "botao_erro": "+ 错误",
+    "botao_zerar_aria": "重置计数器",
+    "taxa_aproveitamento": "正确率："
+  },
+  "content": {
+    "h1_seo": "在线对错计数器",
+    "intro_text": "在游戏、测试、培训或日常快速计数时，使用此实用工具来记录正确与错误。所有操作均直接在您的浏览器中运行，完全免费且注重隐私。",
+    "usage_title": "如何使用计数器",
+    "step_1": "每当需要记录结果时，点击“正确”或“错误”按钮。",
+    "step_2": "实时查看总数和正确率，随时点击重置按钮（圆形箭头）清空数据。",
+    "why_use_title": "为什么使用本工具？",
+    "why_use_intro": "我们的工具旨在为您提供简单、直接且高效的体验。",
+    "benefit_1_title": "100% 免费",
+    "benefit_1_text": "无限次免费使用，无点击次数限制。",
+    "benefit_2_title": "完全隐私",
+    "benefit_2_text": "没有任何计数数据会发送到外部服务器。所有数据均在您的设备本地运行。",
+    "benefit_3_title": "免注册",
+    "benefit_3_text": "打开网页即可使用。无需创建账号或登录。",
+    "benefit_4_title": "快速便捷",
+    "benefit_4_text": "大按钮与简洁的布局设计，方便在电脑、平板或手机上轻松操作。",
+    "footer_text": "Tap to Tool — 快速、免费且尊重您隐私的在线工具。"
+  }
+}

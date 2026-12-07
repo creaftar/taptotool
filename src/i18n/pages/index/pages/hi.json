@@ -23,7 +23,8 @@
     "time_tools": {
       "alarm_clock": "ऑनलाइन अलार्म घड़ी",
       "stopwatch": "ऑनलाइन स्टॉपवॉच",
-      "timer": "ऑनलाइन टाइमर"
+      "timer": "ऑनलाइन टाइमर",
+      "contadordeestudos": "अध्ययन टाइमर"
     },
     "encrypt_tools": {
       "qrcode": "QR कोड जनरेटर",
@@ -38,17 +39,24 @@
       "word_search_generator": "ऑनलाइन शब्द खोजें बनाएं"
     },
     "performance_tools": {
-      "click_counter": "क्लिक काउंटर"
+      "click_counter": "क्लिक काउंटर",
+      "reactiontimetest": "प्रतिक्रिया परीक्षण",
+      "contadordecps": "CPS टेस्ट",
+      "contadordeerroseacertos": "सही और गलत काउंटर"
     },
     "assets_tools": {
       "icons": "आइकन लाइब्रेरी"
     },
     "converter_tools": {
       "pngtopdf": "PNG से PDF",
-      "linkgenerator": "लिंक जनरेटर"
+      "linkgenerator": "लिंक जनरेटर",
+      "bytescounter": "बाइट्स काउंटर"
     },
     "date_tools": {
       "daycounter": "दिनों की गणना"
+    },
+    "games_tools": {
+      "scorecounter": "स्कोर काउंटर"
     }
   }
 }

@@ -1,0 +1,46 @@
+{
+  "seo": {
+    "title": "Penghitung Waktu Belajar Online - Tap to Tool",
+    "description": "Catat waktu belajar per mata pelajaran dengan riwayat yang tersimpan di browser. Gratis, langsung di browser, dan tanpa registrasi.",
+    "keywords": "penghitung waktu belajar, stopwatch belajar, atur waktu belajar, pengatur waktu per mata pelajaran"
+  },
+  "schema": {
+    "app_name": "Penghitung Waktu Belajar",
+    "app_description": "Alat online gratis untuk menghitung waktu belajar per mata pelajaran dan memantau waktu yang dihabiskan dengan penyimpanan lokal.",
+    "howto_name": "Cara Menggunakan Penghitung Waktu Belajar",
+    "howto_description": "Panduan langkah demi langkah untuk menghitung jam belajar Anda per mata pelajaran.",
+    "breadcrumb_home": "Beranda",
+    "breadcrumb_current": "Penghitung Waktu Belajar"
+  },
+  "ui": {
+    "price_currency": "IDR",
+    "rotulo_disciplina": "📖 Mata Pelajaran:",
+    "placeholder_disciplina": "Cth: Matematika, Sejarah...",
+    "botao_iniciar": "Mulai",
+    "botao_pausar": "Jeda",
+    "botao_parar": "Selesaikan Sesi",
+    "botao_limpar": "Reset Sesi",
+    "rotulo_tempo_atual": "Waktu Sesi:",
+    "rotulo_historico": "Riwayat Sesi Belajar",
+    "rotulo_total_sessao": "Total Waktu Belajar:",
+    "mensagem_sem_registros": "Belum ada sesi yang dicatat dalam sesi ini."
+  },
+  "content": {
+    "h1_seo": "Penghitung Waktu Belajar",
+    "intro_text": "Tetap fokus dan kelola jam belajar Anda dengan mudah. Hitung waktu belajar per mata pelajaran dan pantau produktivitas Anda dengan riwayat yang disimpan langsung di browser.",
+    "usage_title": "Cara menggunakan stopwatch belajar",
+    "step_1": "Ketik nama mata pelajaran atau topik yang akan Anda pelajari di kolom yang tersedia.",
+    "step_2": "Gunakan 'Mulai' untuk memulai penghitungan, 'Jeda' untuk istirahat, dan 'Selesaikan Sesi' untuk mencatat waktu belajar Anda secara permanen dalam sesi ini.",
+    "why_use_title": "Mengapa menggunakan penghitung belajar kami?",
+    "why_use_intro": "Solusi ringan dan praktis bagi siapa saja yang perlu mengatur waktu fokus tanpa ribet.",
+    "benefit_1_title": "100% Gratis",
+    "benefit_1_text": "Gunakan semua fitur secara bebas tanpa biaya atau biaya tersembunyi.",
+    "benefit_2_title": "Tanpa Pendaftaran",
+    "benefit_2_text": "Buka halaman dan langsung mulai menghitung waktu tanpa harus membuat akun.",
+    "benefit_3_title": "Privasi Terjamin",
+    "benefit_3_text": "Semuanya berjalan di browser Anda dan riwayat disimpan secara lokal di IndexedDB, tanpa mengirim data ke server eksternal.",
+    "benefit_4_title": "Fokus pada Mata Pelajaran",
+    "benefit_4_text": "Pisahkan waktu Anda berdasarkan mata pelajaran dan lihat secara akurat berapa banyak waktu yang Anda habiskan untuk masing-masing pelajaran.",
+    "footer_text": "Tap to Tool — Alat cepat dan gratis langsung di browser Anda."
+  }
+}

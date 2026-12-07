@@ -1,0 +1,201 @@
+#cte-app {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  color: rgba(var(--padrao), 1);
+  font-family: "texto", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 100%;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+#cte-app .cte-painel-controle,
+#cte-app .cte-painel-sessao {
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+#cte-app .cte-grupo-input {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+#cte-app label {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+#cte-app input[type="text"] {
+  padding: 12px;
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 6px;
+  color: inherit;
+  font-size: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 40px;
+}
+
+#cte-app input[type="text"]:focus-visible {
+  outline: none;
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+  box-shadow: 0 0 5px rgba(var(--padrao), 0.2);
+}
+
+#cte-app .cte-bloco-cronometro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 15px;
+  background-color: rgba(var(--padrao), 0.03);
+  border-radius: 6px;
+  border: 1px dashed rgba(var(--padrao), var(--opacidade-fraca));
+}
+
+#cte-app .cte-rotulo-tempo {
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+#cte-app #cte-tempo-display {
+  font-size: 2.5rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  font-family: "titulo", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#cte-app .cte-grupo-botoes {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+#cte-app button {
+  flex: 1;
+  min-width: 100px;
+  min-height: 42px;
+  padding: 10px 16px;
+  border-radius: 6px;
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  background-color: var(--fundo-card);
+  color: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+#cte-app button:hover {
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+  background-color: rgba(var(--padrao), 0.05);
+}
+
+#cte-app button:focus-visible {
+  outline: none;
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+  box-shadow: 0 0 5px rgba(var(--padrao), 0.3);
+}
+
+/* Garantindo rigorosamente que Iniciar, Pausar e Parar tenham exatamente a mesma cor, opacidade e borda */
+#cte-app #cte-iniciar,
+#cte-app #cte-pausar,
+#cte-app #cte-parar {
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  color: inherit;
+}
+
+#cte-app #cte-iniciar:hover,
+#cte-app #cte-pausar:hover,
+#cte-app #cte-parar:hover {
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+  background-color: rgba(var(--padrao), 0.05);
+}
+
+#cte-app .cte-cabecalho-historico {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+#cte-app h2 {
+  font-size: 1.1rem;
+  margin: 0;
+  font-family: "titulo", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#cte-app #cte-limpar {
+  flex: unset;
+  min-width: auto;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+}
+
+#cte-app #cte-lista-registros {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-height: 250px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#cte-app .cte-item-registro {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  background-color: rgba(var(--padrao), 0.03);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+#cte-app .cte-vazio {
+  text-align: center;
+  padding: 15px;
+  opacity: 0.7;
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+#cte-app .cte-total-sessao {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 12px;
+  border-top: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  font-weight: bold;
+}
+
+#cte-app #cte-tempo-total {
+  font-size: 1.2rem;
+  font-family: "titulo", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+@media (max-width: 800px) {
+  #cte-app .cte-grupo-botoes {
+    flex-direction: column;
+  }
+  
+  #cte-app button {
+    width: 100%;
+  }
+}

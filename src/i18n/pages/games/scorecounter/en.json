@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "Online Score Counter for Board Games - Tap to Tool",
+    "description": "Free digital score tracker for board games and matches. Keep track of scores for any number of players directly in your browser, no registration required.",
+    "keywords": "score counter, scoreboard, digital scoreboard, board game score tracker, online score keeper"
+  },
+  "schema": {
+    "app_name": "Score Counter",
+    "app_description": "Minimalist digital score tracker for board games and matches with customizable player count.",
+    "howto_name": "How to use the Score Counter",
+    "howto_description": "Simple steps to manage your game scores using your web browser.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Score Counter"
+  },
+  "ui": {
+    "price_currency": "USD",
+    "titulo_pagina": "Score Counter",
+    "rotulo_jogadores": "Number of Players:",
+    "placeholder_nome": "Player Name",
+    "botao_menos": "-",
+    "botao_mais": "+",
+    "botao_reiniciar": "Reset Scores",
+    "jogador_1_padrao": "Player 1",
+    "jogador_2_padrao": "Player 2",
+    "jogador_3_padrao": "Player 3",
+    "jogador_4_padrao": "Player 4",
+    "jogador_5_padrao": "Player 5",
+    "jogador_6_padrao": "Player 6",
+    "jogador_7_padrao": "Player 7",
+    "jogador_8_padrao": "Player 8"
+  },
+  "content": {
+    "h1_seo": "Digital Score Counter",
+    "intro_text": "A simple, fast, and minimalist score tracker to keep track of board games, card games, or any match with friends.",
+    "usage_title": "How to use the score tracker",
+    "step_1": "Enter the number of players participating in the match in the numeric field.",
+    "step_2": "Customize the names if you wish and use the plus and minus buttons to update scores in real time.",
+    "why_use_title": "Why use this score counter?",
+    "why_use_intro": "Ideal for when you forget paper scorepads or want a clean, distraction-free interface.",
+    "benefit_1_title": "100% Free",
+    "benefit_1_text": "No costs, no subscriptions, and no barriers to use.",
+    "benefit_2_title": "No Sign-Up",
+    "benefit_2_text": "Open the page and start using it. No account creation required.",
+    "benefit_3_title": "Total Privacy",
+    "benefit_3_text": "Runs directly in your browser. No score data is sent to external servers.",
+    "benefit_4_title": "Lightweight & Fast",
+    "benefit_4_text": "Minimalist interface that loads instantly on mobile phones, tablets, or computers.",
+    "footer_text": "Free tool running 100% in the browser. No data is saved or shared."
+  }
+}

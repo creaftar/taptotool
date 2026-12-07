@@ -1,0 +1,48 @@
+{
+  "seo": {
+    "title": "Test di Reazione Online: Misura i Tuoi Riflessi - Tap to Tool",
+    "description": "Testa la velocità dei tuoi riflessi gratuitamente e in 5 round senza registrazione. Scopri la tua media in millisecondi reagendo a stimoli visivi.",
+    "keywords": "test di reazione, test dei riflessi, misurare tempo di reazione, human benchmark reaction time, strumento riflessi online"
+  },
+  "schema": {
+    "app_name": "Test di Reazione",
+    "app_description": "Strumento online per misurare il tempo di reazione e la velocità dei riflessi umani attraverso 5 tentativi con calcolo della media.",
+    "howto_name": "Come fare il test di reazione",
+    "howto_description": "Segui questi semplici passaggi per testare la velocità dei tuoi riflessi in 5 round.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Test di Reazione"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_inicial": "Test di Reazione",
+    "instrucao_inicial": "Clicca ovunque per iniziare.",
+    "instrucao_espera": "Aspetta il verde...",
+    "instrucao_clique": "CLICCA ORA!",
+    "mensagem_cedo": "Troppo veloce! Hai cliccato troppo presto. Tentativo ripetuto.",
+    "mensagem_cedo_curta": "Troppo veloce! Hai cliccato prima del tempo.",
+    "mensagem_repetindo": "Ripetizione del tentativo",
+    "resultado_tempo": "Tempo di questo tentativo:",
+    "resultado_tentativa": "Tentativo",
+    "resultado_media": "Media dei 5 tentativi:",
+    "unidade_tempo": "ms",
+    "botao_tentar_novamente": "Riprova"
+  },
+  "content": {
+    "h1_seo": "Test di Reazione Online",
+    "intro_text": "Vuoi scoprire la velocità dei tuoi riflessi? Questo test misura esattamente quanti millisecondi impieghi a reagire a un cambiamento visivo sullo schermo nel corso di 5 tentativi.",
+    "usage_title": "Come usare il test",
+    "step_1": "Clicca sull'area iniziale per avviare il test di 5 round.",
+    "step_2": "Attendi che lo schermo diventi verde e clicca il più velocemente possibile a ogni tentativo per vedere la tua media alla fine.",
+    "why_use_title": "Perché misurare il tuo tempo di reazione?",
+    "why_use_intro": "Il tempo di riflesso è un indicatore importante di agilità mentale e concentrazione, molto utile per gamer, atleti e appassionati di produttività.",
+    "benefit_1_title": "100% Gratuito",
+    "benefit_1_text": "Fai tutti i test che vuoi senza pagare nulla e senza bisogno di creare account.",
+    "benefit_2_title": "Privacy Totale",
+    "benefit_2_text": "Nessun dato o punteggio viene inviato a server esterni. Tutto viene eseguito nel tuo browser.",
+    "benefit_3_title": "Alta Precisione",
+    "benefit_3_text": "Utilizziamo contatori ad alte prestazioni per garantire l'esattezza al millisecondo a ogni clic.",
+    "benefit_4_title": "Semplice e Diretto",
+    "benefit_4_text": "Nessun disordine visivo o distrazione. Focus totale sulle tue prestazioni e sulla media finale.",
+    "footer_text": "Tap to Tool • Strumenti gratuiti che funzionano direttamente nel tuo browser."
+  }
+}

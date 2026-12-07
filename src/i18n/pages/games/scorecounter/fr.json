@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "Compteur de Points en Ligne pour Jeux de Société - Tap to Tool",
+    "description": "Marqueur de points numérique et gratuit pour jeux de société ou parties. Gérez le score de vos joueurs directement dans le navigateur, sans inscription.",
+    "keywords": "compteur de points, marqueur de score, tableau de score numérique, compteur pour jeux de société, compter les points en ligne"
+  },
+  "schema": {
+    "app_name": "Compteur de Points",
+    "app_description": "Marqueur de points numérique minimaliste pour jeux de société et parties avec nombre de joueurs personnalisable.",
+    "howto_name": "Comment utiliser le Compteur de Points",
+    "howto_description": "Étapes simples pour gérer le score de vos parties en utilisant le navigateur.",
+    "breadcrumb_home": "Accueil",
+    "breadcrumb_current": "Compteur de Points"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_pagina": "Compteur de Points",
+    "rotulo_jogadores": "Nombre de Joueurs :",
+    "placeholder_nome": "Nom du joueur",
+    "botao_menos": "-",
+    "botao_mais": "+",
+    "botao_reiniciar": "Réinitialiser",
+    "jogador_1_padrao": "Joueur 1",
+    "jogador_2_padrao": "Joueur 2",
+    "jogador_3_padrao": "Joueur 3",
+    "jogador_4_padrao": "Joueur 4",
+    "jogador_5_padrao": "Joueur 5",
+    "jogador_6_padrao": "Joueur 6",
+    "jogador_7_padrao": "Joueur 7",
+    "jogador_8_padrao": "Joueur 8"
+  },
+  "content": {
+    "h1_seo": "Compteur de Points Numérique",
+    "intro_text": "Un marqueur de points simple, rapide et minimaliste pour suivre les parties de jeux de société, jeux de cartes ou tout autre jeu entre amis.",
+    "usage_title": "Comment utiliser le marqueur de points",
+    "step_1": "Indiquez le nombre de joueurs qui participent à la partie dans le champ numérique.",
+    "step_2": "Personnalisez les noms si vous le souhaitez et utilisez les boutons plus et moins pour mettre à jour le score en temps réel.",
+    "why_use_title": "Pourquoi utiliser ce compteur de points ?",
+    "why_use_intro": "Idéal lorsque vous n'avez pas de bloc-notes sous la main ou que vous voulez une interface épurée sans distractions.",
+    "benefit_1_title": "100% Gratuit",
+    "benefit_1_text": "Sans frais, sans abonnement et sans barrière à l'utilisation.",
+    "benefit_2_title": "Sans Inscription",
+    "benefit_2_text": "Ouvrez la page et commencez à l'utiliser. Aucun compte requis.",
+    "benefit_3_title": "Confidentialité Totale",
+    "benefit_3_text": "Fonctionne directement dans votre navigateur. Aucune donnée de score n'est envoyée à des serveurs externes.",
+    "benefit_4_title": "Léger et Rapide",
+    "benefit_4_text": "Interface minimaliste qui se charge instantanément sur mobile, tablette ou ordinateur.",
+    "footer_text": "Outil gratuit fonctionnant à 100% dans le navigateur. Aucune donnée n'est enregistrée ou partagée."
+  }
+}

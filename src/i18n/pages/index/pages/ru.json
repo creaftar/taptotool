@@ -23,7 +23,8 @@
     "time_tools": {
       "alarm_clock": "Онлайн-будильник",
       "stopwatch": "Онлайн-секундомер",
-      "timer": "Онлайн-таймер"
+      "timer": "Онлайн-таймер",
+      "contadordeestudos": "Учет учебы"
     },
     "encrypt_tools": {
       "qrcode": "Генератор QR-кода",
@@ -38,17 +39,24 @@
       "word_search_generator": "Создать филворд онлайн"
     },
     "performance_tools": {
-      "click_counter": "Счетчик кликов"
+      "click_counter": "Счетчик кликов",
+      "reactiontimetest": "Тест на реакцию",
+      "contadordecps": "CPS Тест",
+      "contadordeerroseacertos": "Счетчик побед и ошибок"
     },
     "assets_tools": {
       "icons": "Библиотека иконок"
     },
     "converter_tools": {
       "pngtopdf": "PNG в PDF",
-      "linkgenerator": "Генератор ссылок"
+      "linkgenerator": "Генератор ссылок",
+      "bytescounter": "Счетчик байтов"
     },
     "date_tools": {
       "daycounter": "Счетчик дней"
+    },
+    "games_tools": {
+      "scorecounter": "Счетчик очков"
     }
   }
 }

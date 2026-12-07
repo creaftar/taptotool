@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "Online Punktezaehler fuer Brettspiele - Tap to Tool",
+    "description": "Kostenloser digitaler Punktezähler für Brettspiele und Partien. Verfolgen Sie den Punktestand beliebig vieler Spieler direkt im Browser, ganz ohne Registrierung.",
+    "keywords": "punktezaehler, punktestand zaehlen, digitaler punktezähler, punktezähler für brettspiele, punkte online zaehlen"
+  },
+  "schema": {
+    "app_name": "Punktezaehler",
+    "app_description": "Minimalistischer digitaler Punktezähler für Brettspiele und Spieleabende mit anpassbarer Spieleranzahl.",
+    "howto_name": "So verwenden Sie den Punktezaehler",
+    "howto_description": "Einfache Schritte zur Verwaltung der Spielstände direkt im Browser.",
+    "breadcrumb_home": "Startseite",
+    "breadcrumb_current": "Punktezaehler"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_pagina": "Punktezaehler",
+    "rotulo_jogadores": "Anzahl der Spieler:",
+    "placeholder_nome": "Spielername",
+    "botao_menos": "-",
+    "botao_mais": "+",
+    "botao_reiniciar": "Zuruecksetzen",
+    "jogador_1_padrao": "Spieler 1",
+    "jogador_2_padrao": "Spieler 2",
+    "jogador_3_padrao": "Spieler 3",
+    "jogador_4_padrao": "Spieler 4",
+    "jogador_5_padrao": "Spieler 5",
+    "jogador_6_padrao": "Spieler 6",
+    "jogador_7_padrao": "Spieler 7",
+    "jogador_8_padrao": "Spieler 8"
+  },
+  "content": {
+    "h1_seo": "Digitaler Punktezaehler",
+    "intro_text": "Ein einfacher, schneller und minimalistischer Punktezähler für Brettspiele, Kartenspiele oder Spieleabende mit Freunden.",
+    "usage_title": "So verwenden Sie den Punktezähler",
+    "step_1": "Geben Sie im Zahlenfeld ein, wie viele Spieler am Spiel teilnehmen.",
+    "step_2": "Passen Sie optional die Namen an und nutzen Sie die Plus- und Minustasten, um die Punkte in Echtzeit zu aktualisieren.",
+    "why_use_title": "Warum diesen Punktezaehler nutzen?",
+    "why_use_intro": "Ideal, wenn Sie keinen Notizblock zur Hand haben oder eine übersichtliche, ablenkungsfreie Oberfläche wünschen.",
+    "benefit_1_title": "100% Kostenlos",
+    "benefit_1_text": "Keine Kosten, keine Abonnements und keine Nutzungshürden.",
+    "benefit_2_title": "Keine Registrierung",
+    "benefit_2_text": "Seite öffnen und sofort loslegen. Kein Konto erforderlich.",
+    "benefit_3_title": "Volle Privatsphäre",
+    "benefit_3_text": "Funktioniert direkt in Ihrem Browser. Es werden keine Punktestände an externe Server übertragen.",
+    "benefit_4_title": "Leicht und Schnell",
+    "benefit_4_text": "Minimalistische Oberfläche, die auf Smartphones, Tablets und Computern sofort lädt.",
+    "footer_text": "Kostenloses Tool, das zu 100% im Browser läuft. Es werden keine Daten gespeichert oder weitergegeben."
+  }
+}

@@ -26,6 +26,12 @@
     "resumebuilder": "Pembuat CV",
     "cnpjgenerator": "Generator CNPJ",
     "namegenerator": "Generator Nama",
-    "daycounter": "Penghitung Hari"
+    "daycounter": "Penghitung Hari",
+    "reactiontimetest": "Tes Kecepatan Reaksi",
+    "contadordeestudos": "Penghitung Studi",
+    "contadordecps": "Tes CPS",
+    "contadordeerroseacertos": "Penghitung Benar dan Salah",
+    "bytescounter": "Penghitung Byte",
+    "scorecounter": "Penghitung Skor"
   }
 }

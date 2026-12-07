@@ -1,0 +1,51 @@
+{
+  "seo": {
+    "title": "Bytes Zählen Online - Text- und Dateigröße - Tap to Tool",
+    "description": "Ermitteln Sie die exakte Größe von Texten oder lokalen Dateien in Bytes, KB und MB direkt im Browser. 100% kostenlos und sicher.",
+    "keywords": "byte zähler, text größe in bytes, bytes in kb mb umrechnen, zeichen zählen online, dateigröße in bytes ermitteln"
+  },
+  "schema": {
+    "app_name": "Byte-Zähler",
+    "app_description": "Kostenloses Tool zur Berechnung der exakten Größe von Texten und Dateien in Bytes, Kilobytes und Megabytes direkt im Browser.",
+    "howto_name": "So zählen Sie die Bytes eines Textes oder einer Datei",
+    "howto_description": "Schritt-für-Schritt-Anleitung zur sofortigen Messung der Größe digitaler Inhalte.",
+    "breadcrumb_home": "Startseite",
+    "breadcrumb_current": "Byte-Zähler"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_ferramenta": "Byte-Zähler",
+    "rotulo_texto": "Geben Sie Ihren Text ein oder fügen Sie ihn ein:",
+    "placeholder_texto": "Hier schreiben oder einfügen...",
+    "rotulo_arquivo": "Oder wählen Sie eine Datei von Ihrem Computer aus:",
+    "botao_limpar": "Löschen",
+    "rotulo_bytes": "Bytes:",
+    "rotulo_kb": "Kilobytes (KB):",
+    "rotulo_mb": "Megabytes (MB):",
+    "rotulo_caracteres": "Zeichen:",
+    "rotulo_linhas": "Zeilen:",
+    "paste_text": "Zum Einfügen klicken",
+    "paste_shortcut": "Strg + V",
+    "error_clipboard": "Versuchen Sie es mit STRG + V oder überprüfen Sie, ob die Anzeige Ihrer Zwischenablage erlaubt ist.",
+    "tooltip_copy": "Text kopieren",
+    "tooltip_delete": "Text löschen"
+  },
+  "content": {
+    "h1_seo": "Byte-Zähler Online",
+    "intro_text": "Ermitteln Sie die exakte Größe von Texten oder lokalen Dateien in Bytes, Kilobytes (KB) und Megabytes (MB). Alles läuft direkt in Ihrem Browser mit vollständiger Privatsphäre.",
+    "usage_title": "So verwenden Sie den Byte-Zähler",
+    "step_1": "Geben Sie Ihren Text in das dafür vorgesehene Feld ein, fügen Sie ihn ein oder wählen Sie eine Datei von Ihrem Gerät aus.",
+    "step_2": "Sehen Sie sofort die berechnete Größe in Bytes, KB, MB sowie die Gesamtzahl der Zeichen und Zeilen.",
+    "why_use_title": "Warum unseren Byte-Zähler verwenden?",
+    "why_use_intro": "Ein einfaches, schnelles und unverzichtbares Werkzeug für Programmierer, Content Creator und Studenten.",
+    "benefit_1_title": "100% im Browser",
+    "benefit_1_text": "Ihre Daten verlassen niemals Ihren Computer. Es werden keine Informationen an Server gesendet.",
+    "benefit_2_title": "Echtzeit-Berechnung",
+    "benefit_2_text": "Die Metriken werden während der Eingabe aktualisiert, ganz ohne unnötige Klicks.",
+    "benefit_3_title": "Dateiunterstützung",
+    "benefit_3_text": "Laden Sie lokale Dateien hoch, um deren genaue Größe in Bytes schnell zu überprüfen.",
+    "benefit_4_title": "Kostenlos und Ohne Registrierung",
+    "benefit_4_text": "Nutzen Sie das Tool so oft Sie möchten, ohne Konten erstellen oder bezahlen zu müssen.",
+    "footer_text": "Tap to Tool - Kostenlose Tools, die zu 100% in Ihrem Browser laufen."
+  }
+}

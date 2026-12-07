@@ -1,0 +1,46 @@
+{
+  "seo": {
+    "title": "Online Study Timer & Stopwatch - Tap to Tool",
+    "description": "Track study blocks by subject with history saved in your browser. Free, web-based, and no registration required.",
+    "keywords": "study timer, study stopwatch, track study time, study schedule timer, subject time tracker"
+  },
+  "schema": {
+    "app_name": "Study Timer",
+    "app_description": "Free online tool to time study sessions by subject and track your invested time with local storage.",
+    "howto_name": "How to Use the Study Timer",
+    "howto_description": "Step-by-step guide on how to time your study hours by subject.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Study Timer"
+  },
+  "ui": {
+    "price_currency": "USD",
+    "rotulo_disciplina": "📖 Subject or Topic:",
+    "placeholder_disciplina": "e.g., Mathematics, History...",
+    "botao_iniciar": "Start",
+    "botao_pausar": "Pause",
+    "botao_parar": "End Block",
+    "botao_limpar": "Reset Session",
+    "rotulo_tempo_atual": "Current Block Time:",
+    "rotulo_historico": "Session Block History",
+    "rotulo_total_sessao": "Total Study Time:",
+    "mensagem_sem_registros": "No blocks recorded in this session yet."
+  },
+  "content": {
+    "h1_seo": "Study Timer",
+    "intro_text": "Stay focused and manage your study hours simply and effectively. Time your study blocks by subject and track your progress with history saved directly in your browser.",
+    "usage_title": "How to use the study timer",
+    "step_1": "Type the name of the subject or topic you are going to study in the designated field.",
+    "step_2": "Click 'Start' to begin counting, 'Pause' for breaks, and 'End Block' to permanently log your studied time for the session.",
+    "why_use_title": "Why use our study timer?",
+    "why_use_intro": "A lightweight and practical solution for anyone who needs to organize their focus time without complications.",
+    "benefit_1_title": "100% Free",
+    "benefit_1_text": "Use all features freely with no hidden fees or charges.",
+    "benefit_2_title": "No Registration",
+    "benefit_2_text": "Open the page and start timing immediately, with no account creation required.",
+    "benefit_3_title": "Guaranteed Privacy",
+    "benefit_3_text": "Everything runs in your browser and your history is stored locally in IndexedDB, with no data sent to external servers.",
+    "benefit_4_title": "Subject Focus",
+    "benefit_4_text": "Break down your time by subject and see exactly how much you invested in each one.",
+    "footer_text": "Tap to Tool — Fast and free tools right in your browser."
+  }
+}

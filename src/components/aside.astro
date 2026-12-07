@@ -111,6 +111,13 @@ const getActiveId = (idPagina: string) => (paginaCerta === idPagina ? "opcaoAtiv
       </a>
     </div>
 
+    <div class="opcaoAside" data-pagina="contador-de-estudos" id={getActiveId("contador-de-estudos")}>
+      <a href={`${urlPrefix}/time/contador-de-estudos/`} aria-label={d.aside.contadordeestudos}>
+        <i class="fa-solid fa-graduation-cap aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.contadordeestudos}</p>
+      </a>
+    </div>
+
     <hr class="hr-aside">
 
     <div class="opcaoAside" data-pagina="random-number" id={getActiveId("random-number")}>
@@ -188,6 +195,27 @@ const getActiveId = (idPagina: string) => (paginaCerta === idPagina ? "opcaoAtiv
       </a>
     </div>
 
+    <div class="opcaoAside" data-pagina="reaction-time-test" id={getActiveId("reaction-time-test")}>
+      <a href={`${urlPrefix}/performance/reaction-time-test/`} aria-label={d.aside.reactiontimetest}>
+        <i class="fa-solid fa-stopwatch aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.reactiontimetest}</p>
+      </a>
+    </div>
+
+    <div class="opcaoAside" data-pagina="contador-de-cps" id={getActiveId("contador-de-cps")}>
+      <a href={`${urlPrefix}/performance/contador-de-cps/`} aria-label={d.aside.contadordecps}>
+        <i class="fa-solid fa-computer-mouse aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.contadordecps}</p>
+      </a>
+    </div>
+
+    <div class="opcaoAside" data-pagina="contador-de-erros-e-acertos" id={getActiveId("contador-de-erros-e-acertos")}>
+      <a href={`${urlPrefix}/performance/contador-de-erros-e-acertos/`} aria-label={d.aside.contadordeerroseacertos}>
+        <i class="fa-solid fa-square-check aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.contadordeerroseacertos}</p>
+      </a>
+    </div>
+
     <hr class="hr-aside">
 
     <div class="opcaoAside" data-pagina="png-to-pdf" id={getActiveId("png-to-pdf")}>
@@ -204,12 +232,28 @@ const getActiveId = (idPagina: string) => (paginaCerta === idPagina ? "opcaoAtiv
       </a>
     </div>
 
+    <div class="opcaoAside" data-pagina="bytes-counter" id={getActiveId("bytes-counter")}>
+      <a href={`${urlPrefix}/converter/bytes-counter/`} aria-label={d.aside.bytescounter}>
+        <i class="fa-solid fa-file-lines aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.bytescounter}</p>
+      </a>
+    </div>
+
     <hr class="hr-aside">
 
     <div class="opcaoAside" data-pagina="day-counter" id={getActiveId("day-counter")}>
       <a href={`${urlPrefix}/date/day-counter/`} aria-label={d.aside.daycounter}>
         <i class="fa-solid fa-calendar-days aside-icon"></i>
         <p class="aside-text-icon">{d.aside.daycounter}</p>
+      </a>
+    </div>
+
+    <hr class="hr-aside">
+
+    <div class="opcaoAside" data-pagina="score-counter" id={getActiveId("score-counter")}>
+      <a href={`${urlPrefix}/games/score-counter/`} aria-label={d.aside.scorecounter}>
+        <i class="fa-solid fa-gamepad aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.scorecounter}</p>
       </a>
     </div>
     

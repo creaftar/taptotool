@@ -1,0 +1,240 @@
+---
+import ToolLayout from "@/layout/ToolLayout.astro";
+import '@/assets/styles/pages/converter/bytes-counter.css';
+import '@/assets/styles/addons/copytext.css';
+
+export async function getStaticPaths() {
+  return [
+    { params: { lang: undefined } }, // /converter/bytes-counter (en, padrão)
+    { params: { lang: 'pt' } },
+    { params: { lang: 'es' } },
+    { params: { lang: 'fr' } },
+    { params: { lang: 'it' } },
+    { params: { lang: 'de' } },
+    { params: { lang: 'ru' } },
+    { params: { lang: 'id' } },
+    { params: { lang: 'hi' } },
+    { params: { lang: 'zh' } },
+  ];
+}
+
+import pt from "@/i18n/pages/converter/bytescounter/pt.json";
+import en from "@/i18n/pages/converter/bytescounter/en.json";
+import es from "@/i18n/pages/converter/bytescounter/es.json";
+import fr from "@/i18n/pages/converter/bytescounter/fr.json";
+import it from "@/i18n/pages/converter/bytescounter/it.json";
+import de from "@/i18n/pages/converter/bytescounter/de.json";
+import ru from "@/i18n/pages/converter/bytescounter/ru.json";
+import id from "@/i18n/pages/converter/bytescounter/id.json";
+import hi from "@/i18n/pages/converter/bytescounter/hi.json";
+import zh from "@/i18n/pages/converter/bytescounter/zh.json";
+
+const locales = { pt, en, es, fr, it, de, ru, id, hi, zh };
+
+const { lang: paramLang } = Astro.params;
+const lang = (paramLang === 'en' || !paramLang) ? 'en' : paramLang;
+
+const d = locales[lang as keyof typeof locales] || locales.en;
+
+const urlPath = lang === 'en' ? '' : `/${lang}`;
+const currentUrl = `https://taptotool.com${urlPath}/converter/bytes-counter/`;
+---
+
+<ToolLayout
+  title={d.seo.title}
+  description={d.seo.description}
+  keywords={d.seo.keywords}
+  lang={lang}
+  canonical={currentUrl}
+>
+<script type="application/ld+json" slot="ld-json" set:html={JSON.stringify({
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": `${currentUrl}#software`,
+      "name": d.schema.app_name,
+      "alternateName": en.schema.app_name,
+      "url": currentUrl,
+      "applicationCategory": "UtilityApplication",
+      "operatingSystem": "Any",
+      "inLanguage": lang,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": d.ui.price_currency || "USD",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": { "@id": "https://taptotool.com/#organization" },
+      "description": d.schema.app_description
+    },
+    {
+      "@type": "HowTo",
+      "@id": `${currentUrl}#howto`,
+      "name": d.schema.howto_name,
+      "description": d.schema.howto_description,
+      "mainEntityOfPage": { "@id": `${currentUrl}#webpage` },
+      "totalTime": "PT1M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": d.content.step_1,
+          "text": d.content.step_1
+        },
+        {
+          "@type": "HowToStep",
+          "name": d.content.step_2,
+          "text": d.content.step_2
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": `${currentUrl}#webpage`,
+      "url": currentUrl,
+      "name": d.seo.title,
+      "isPartOf": { "@id": "https://taptotool.com/#website" },
+      "description": d.seo.description,
+      "breadcrumb": { "@id": `${currentUrl}#breadcrumb` },
+      "inLanguage": lang,
+      "mainEntity": { "@id": `${currentUrl}#software` }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": `${currentUrl}#breadcrumb`,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": d.schema.breadcrumb_home,
+          "item": "https://taptotool.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": d.schema.breadcrumb_current,
+          "item": currentUrl
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://taptotool.com/#website",
+      "url": "https://taptotool.com/",
+      "name": "Tap to Tool",
+      "publisher": { "@id": "https://taptotool.com/#organization" },
+      "inLanguage": lang
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://taptotool.com/#organization",
+      "name": "Tap to Tool",
+      "url": "https://taptotool.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://taptotool.com/web-app-manifest-512x512.png",
+        "width": "512",
+        "height": "512"
+      },
+      "sameAs": [
+        "https://www.youtube.com/@TaptoTool",
+        "https://www.youtube.com/@TaptoTool-English"
+      ]
+    }
+  ]
+})}>
+</script>
+
+  <div id="cb-app" data-i18n={JSON.stringify(d.ui)}>
+    <div class="cb-cabecalho" hidden>{d.ui.titulo_ferramenta}</div>
+
+    <div class="cb-grupo">
+      <label for="cb-entrada-texto">{d.ui.rotulo_texto}</label>
+      <div class="tt-area-wrap">
+        <textarea id="cb-entrada-texto" placeholder={d.ui.placeholder_texto}></textarea>
+        <div id="container-paste-text" data-tt-paste>
+          <i class="fa-regular fa-clipboard"></i>
+          <p>{d.ui.paste_text}</p>
+          <p id="ctrlv">{d.ui.paste_shortcut}</p>
+        </div>
+        <div id="container-bloco-error" data-tt-erro>
+          <p>{d.ui.error_clipboard}</p>
+        </div>
+        <div class="container-icones-text" id="container-icones-textID" data-tt-icones>
+          <button type="button" id="btn-copiar-areatext" data-tt-copiar title={d.ui.tooltip_copy} aria-label={d.ui.tooltip_copy}>
+            <i class="fa-solid fa-copy"></i>
+          </button>
+          <button type="button" id="btn-exlcuir-areatext" data-tt-apagar title={d.ui.tooltip_delete} aria-label={d.ui.tooltip_delete}>
+            <i class="fa-solid fa-trash"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="cb-grupo">
+      <label for="cb-arquivo-input">{d.ui.rotulo_arquivo}</label>
+      <input id="cb-arquivo-input" type="file">
+    </div>
+
+    <div class="cb-acoes">
+      <button id="cb-btn-limpar" type="button">{d.ui.botao_limpar}</button>
+    </div>
+
+    <div class="cb-resultados" aria-live="polite">
+      <div class="cb-card-metrica">
+        <span class="cb-rotulo-metrica">{d.ui.rotulo_bytes}</span>
+        <span id="cb-saida-bytes" class="cb-valor-metrica">0</span>
+      </div>
+      <div class="cb-card-metrica">
+        <span class="cb-rotulo-metrica">{d.ui.rotulo_kb}</span>
+        <span id="cb-saida-kb" class="cb-valor-metrica">0</span>
+      </div>
+      <div class="cb-card-metrica">
+        <span class="cb-rotulo-metrica">{d.ui.rotulo_mb}</span>
+        <span id="cb-saida-mb" class="cb-valor-metrica">0</span>
+      </div>
+      <div class="cb-card-metrica">
+        <span class="cb-rotulo-metrica">{d.ui.rotulo_caracteres}</span>
+        <span id="cb-saida-caracteres" class="cb-valor-metrica">0</span>
+      </div>
+      <div class="cb-card-metrica">
+        <span class="cb-rotulo-metrica">{d.ui.rotulo_linhas}</span>
+        <span id="cb-saida-linhas" class="cb-valor-metrica">0</span>
+      </div>
+    </div>
+  </div>
+
+  <article id="description-area" slot="SEO">
+      <header>
+          <h1>{d.content.h1_seo}</h1>
+          <p>{d.content.intro_text}</p>
+      </header>
+      <section>
+          <h2>{d.content.usage_title}</h2>
+          <ol>
+              <li>{d.content.step_1}</li>
+              <li>{d.content.step_2}</li>
+          </ol>
+      </section>
+      <section>
+          <h2>{d.content.why_use_title}</h2>
+          <p>{d.content.why_use_intro}</p>
+          <ul>
+              <li><span class="title-list">{d.content.benefit_1_title}</span><p>- {d.content.benefit_1_text}</p></li>
+              <li><span class="title-list">{d.content.benefit_2_title}</span><p>- {d.content.benefit_2_text}</p></li>
+              <li><span class="title-list">{d.content.benefit_3_title}</span><p>- {d.content.benefit_3_text}</p></li>
+              <li><span class="title-list">{d.content.benefit_4_title}</span><p>- {d.content.benefit_4_text}</p></li>
+          </ul>
+      </section>
+      <footer>
+          <div class="share-buttons">
+              <p>{d.content.footer_text}</p>
+          </div>
+      </footer>
+  </article>
+
+  <script>
+    import '@/assets/scripts/imports/bytescounter.js';
+  </script>
+</ToolLayout>

@@ -1,0 +1,47 @@
+{
+  "seo": {
+    "title": "Tes CPS: Klik per Detik Gratis - Tap to Tool",
+    "description": "Temukan berapa banyak klik per detik yang dapat Anda lakukan. Tes CPS online gratis langsung di browser dengan durasi 5, 10, dan 15 detik.",
+    "keywords": "tes cps, klik per detik, click speed test, tes cps online, penghitung klik"
+  },
+  "schema": {
+    "app_name": "Tes CPS - Tap to Tool",
+    "app_description": "Alat online gratis untuk mengukur kecepatan klik per detik langsung di browser Anda.",
+    "howto_name": "Cara Melakukan Tes CPS",
+    "howto_description": "Panduan langkah demi langkah yang mudah untuk menguji kecepatan klik per detik Anda.",
+    "breadcrumb_home": "Beranda",
+    "breadcrumb_current": "Tes CPS"
+  },
+  "ui": {
+    "price_currency": "IDR",
+    "titulo_principal": "Tes CPS (Klik per Detik)",
+    "rotulo_tempo": "Pilih durasi:",
+    "opcao_5s": "5 detik",
+    "opcao_10s": "10 detik",
+    "opcao_15s": "15 detik",
+    "rotulo_contador_tempo": "Sisa waktu:",
+    "rotulo_total_cliques": "Klik:",
+    "instrucao_clique": "Klik di sini secepat mungkin!",
+    "mensagem_inicio": "Tes dimulai pada klik pertama Anda.",
+    "resultado_cps_rotulo": "CPS Anda:",
+    "botao_reiniciar": "Ulangi Tes"
+  },
+  "content": {
+    "h1_seo": "Tes CPS - Klik per Detik",
+    "intro_text": "Ukur kecepatan mengklik Anda dengan tes CPS yang cepat dan gratis ini. Pilih waktu yang diinginkan, klik secepat mungkin di area yang ditentukan, dan temukan performa Anda.",
+    "usage_title": "Cara Menggunakan Tes CPS",
+    "step_1": "Pilih durasi tes (5, 10, atau 15 detik) dari menu pilihan.",
+    "step_2": "Arahkan kursor ke area yang ditentukan dan mulai klik secepat mungkin. Timer akan mulai secara otomatis.",
+    "why_use_title": "Mengapa Menggunakan Tes CPS Kami?",
+    "why_use_intro": "Alat yang dirancang agar cepat, ringan, dan dapat diakses di perangkat apa pun.",
+    "benefit_1_title": "100% Gratis",
+    "benefit_1_text": "Tanpa biaya, tanpa tarif, dan tanpa versi berbayar.",
+    "benefit_2_title": "Privasi Penuh",
+    "benefit_2_text": "Berjalan sepenuhnya di browser Anda. Tidak ada data klik yang dikirim ke server.",
+    "benefit_3_title": "Tanpa Pendaftaran",
+    "benefit_3_text": "Buka halaman dan langsung mulai menguji tanpa perlu membuat akun.",
+    "benefit_4_title": "Ringan dan Cepat",
+    "benefit_4_text": "Dikembangkan tanpa pustaka yang berat, memastikan respons instan untuk setiap klik.",
+    "footer_text": "Alat bagian dari Tap to Tool - Utilitas gratis langsung di browser."
+  }
+}

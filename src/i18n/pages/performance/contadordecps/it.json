@@ -1,0 +1,47 @@
+{
+  "seo": {
+    "title": "Test CPS: Click al Secondo Gratis - Tap to Tool",
+    "description": "Scopri quanti click al secondo riesci a fare. Test CPS online, gratuito e direttamente nel browser con durate di 5, 10 e 15 secondi.",
+    "keywords": "test cps, click al secondo, click speed test, cps test online, contatore di click"
+  },
+  "schema": {
+    "app_name": "Test CPS - Tap to Tool",
+    "app_description": "Strumento online gratuito per misurare la velocità di click al secondo direttamente nel browser.",
+    "howto_name": "Come fare il Test CPS",
+    "howto_description": "Semplice guida passo dopo passo per testare la tua velocità di click al secondo.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Test CPS"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_principal": "Test CPS (Click al Secondo)",
+    "rotulo_tempo": "Scegli la durata:",
+    "opcao_5s": "5 secondi",
+    "opcao_10s": "10 secondi",
+    "opcao_15s": "15 secondi",
+    "rotulo_contador_tempo": "Tempo rimanente:",
+    "rotulo_total_cliques": "Click:",
+    "instrucao_clique": "Clicca qui il più velocemente possibile!",
+    "mensagem_inicio": "Il test inizia al tuo primo click.",
+    "resultado_cps_rotulo": "Il tuo CPS:",
+    "botao_reiniciar": "Riavvia Test"
+  },
+  "content": {
+    "h1_seo": "Test CPS - Click al Secondo",
+    "intro_text": "Misura la tua velocità di click con questo test CPS rapido e gratuito. Scegli la durata desiderata, clicca il più velocemente possibile nell'area indicata e scopri le tue prestazioni.",
+    "usage_title": "Come usare il Test CPS",
+    "step_1": "Seleziona la durata del test (5, 10 o 15 secondi) dal menu delle opzioni.",
+    "step_2": "Posiziona il cursore nell'area designata e inizia a cliccare il più velocemente possibile. Il timer si avvierà automaticamente.",
+    "why_use_title": "Perché usare il nostro Test CPS?",
+    "why_use_intro": "Uno strumento progettato per essere veloce, leggero e accessibile su qualsiasi dispositivo.",
+    "benefit_1_title": "100% Gratuito",
+    "benefit_1_text": "Senza costi, senza commissioni e senza versioni a pagamento.",
+    "benefit_2_title": "Privacy Totale",
+    "benefit_2_text": "Funziona interamente nel tuo browser. Nessun dato sui click viene inviato ai server.",
+    "benefit_3_title": "Nessuna Registrazione",
+    "benefit_3_text": "Apri la pagina e inizia subito a testare, senza bisogno di creare account.",
+    "benefit_4_title": "Leggero e Veloce",
+    "benefit_4_text": "Sviluppato senza librerie pesanti, garantendo una risposta immediata ad ogni click.",
+    "footer_text": "Strumento parte di Tap to Tool - Utilità gratuite direttamente nel browser."
+  }
+}

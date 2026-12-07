@@ -26,6 +26,12 @@
     "resumebuilder": "简历生成器",
     "cnpjgenerator": "CNPJ 生成器",
     "namegenerator": "姓名生成器",
-    "daycounter": "日期计算器"
+    "daycounter": "日期计算器",
+    "reactiontimetest": "反应测试",
+    "contadordeestudos": "学习计时器",
+    "contadordecps": "CPS测试",
+    "contadordeerroseacertos": "对错计数器",
+    "bytescounter": "字节计数器",
+    "scorecounter": "计分器"
   }
 }

@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "在线桌游计分器 - Tap to Tool",
+    "description": "免费的数字计分板，适用于桌游或比赛。直接在浏览器中追踪任意数量玩家的分数，无需注册。",
+    "keywords": "计分器, 记分板, 数字计分板, 桌游计分器, 在线记分"
+  },
+  "schema": {
+    "app_name": "计分器",
+    "app_description": "适用于桌游和比赛的极简数字记分板，支持自定义玩家数量。",
+    "howto_name": "如何使用计分器",
+    "howto_description": "通过浏览器轻松管理游戏分数的简单步骤。",
+    "breadcrumb_home": "首页",
+    "breadcrumb_current": "计分器"
+  },
+  "ui": {
+    "price_currency": "CNY",
+    "titulo_pagina": "计分器",
+    "rotulo_jogadores": "玩家人数：",
+    "placeholder_nome": "玩家姓名",
+    "botao_menos": "-",
+    "botao_mais": "+",
+    "botao_reiniciar": "重置分数",
+    "jogador_1_padrao": "玩家 1",
+    "jogador_2_padrao": "玩家 2",
+    "jogador_3_padrao": "玩家 3",
+    "jogador_4_padrao": "玩家 4",
+    "jogador_5_padrao": "玩家 5",
+    "jogador_6_padrao": "玩家 6",
+    "jogador_7_padrao": "玩家 7",
+    "jogador_8_padrao": "玩家 8"
+  },
+  "content": {
+    "h1_seo": "数字计分器",
+    "intro_text": "一个简单、快速且极简的计分板，用于记录桌游、卡牌游戏或与朋友聚会时的得分。",
+    "usage_title": "如何使用计分器",
+    "step_1": "在数字输入框中输入参与游戏的玩家人数。",
+    "step_2": "根据需要自定义玩家姓名，并使用加减按钮实时更新分数。",
+    "why_use_title": "为什么要使用这个计分器？",
+    "why_use_intro": "当您找不到记分纸，或者想要一个干净、无干扰的界面时，这是理想的选择。",
+    "benefit_1_title": "100% 免费",
+    "benefit_1_text": "无费用、无订阅，毫无使用门槛。",
+    "benefit_2_title": "无需注册",
+    "benefit_2_text": "打开页面即可使用，无需创建账号。",
+    "benefit_3_title": "完全隐私",
+    "benefit_3_text": "直接在您的浏览器中运行。没有任何分数数据发送到外部服务器。",
+    "benefit_4_title": "轻量快速",
+    "benefit_4_text": "极简界面，在手机、平板或电脑上均可秒开。",
+    "footer_text": "免费工具，100%在浏览器中运行。不会保存或分享任何数据。"
+  }
+}

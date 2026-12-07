@@ -1,0 +1,47 @@
+{
+  "seo": {
+    "title": "CPS Test: Free Clicks Per Second Test - Tap to Tool",
+    "description": "Find out how many clicks per second you can make. Free online CPS test directly in your browser with 5, 10, and 15-second durations.",
+    "keywords": "cps test, clicks per second, click speed test, cps test online, click counter"
+  },
+  "schema": {
+    "app_name": "CPS Test - Tap to Tool",
+    "app_description": "Free online tool to measure click speed per second directly in your browser.",
+    "howto_name": "How to Take the CPS Test",
+    "howto_description": "Simple step-by-step guide to test your clicks per second speed.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "CPS Test"
+  },
+  "ui": {
+    "price_currency": "USD",
+    "titulo_principal": "CPS Test (Clicks Per Second)",
+    "rotulo_tempo": "Choose duration:",
+    "opcao_5s": "5 seconds",
+    "opcao_10s": "10 seconds",
+    "opcao_15s": "15 seconds",
+    "rotulo_contador_tempo": "Time remaining:",
+    "rotulo_total_cliques": "Clicks:",
+    "instrucao_clique": "Click here as fast as you can!",
+    "mensagem_inicio": "The test starts on your first click.",
+    "resultado_cps_rotulo": "Your CPS:",
+    "botao_reiniciar": "Restart Test"
+  },
+  "content": {
+    "h1_seo": "CPS Test - Clicks Per Second",
+    "intro_text": "Measure your clicking speed with this fast and free CPS test. Choose your preferred time, click as fast as possible in the indicated area, and discover your performance.",
+    "usage_title": "How to Use the CPS Test",
+    "step_1": "Select the test duration (5, 10, or 15 seconds) from the options menu.",
+    "step_2": "Position your cursor in the designated area and start clicking as fast as possible. The timer will start automatically.",
+    "why_use_title": "Why Use Our CPS Test?",
+    "why_use_intro": "A tool designed to be fast, lightweight, and accessible on any device.",
+    "benefit_1_title": "100% Free",
+    "benefit_1_text": "No costs, no fees, and no paid versions.",
+    "benefit_2_title": "Total Privacy",
+    "benefit_2_text": "Runs entirely in your browser. No click data is sent to servers.",
+    "benefit_3_title": "No Registration",
+    "benefit_3_text": "Open the page and start testing immediately without creating an account.",
+    "benefit_4_title": "Lightweight & Fast",
+    "benefit_4_text": "Built without heavy libraries, ensuring immediate response to every click.",
+    "footer_text": "Tool part of Tap to Tool - Free utilities directly in your browser."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "seo": {
+    "title": "Online Reaktionstest: Reflexe Messen - Tap to Tool",
+    "description": "Testen Sie Ihre Reflexgeschwindigkeit kostenlos in 5 Runden ohne Registrierung. Finden Sie Ihre Durchschnittszeit in Millisekunden heraus.",
+    "keywords": "Reaktionstest, Reflexetest, Reaktionszeit messen, Human Benchmark Reaction Time, Online Reflexwerkzeug"
+  },
+  "schema": {
+    "app_name": "Reaktionstest",
+    "app_description": "Online-Tool zur Messung der Reaktionszeit und Reflexgeschwindigkeit des Menschen durch 5 Versuche mit Durchschnittsberechnung.",
+    "howto_name": "So machen Sie den Reaktionstest",
+    "howto_description": "Befolgen Sie diese einfachen Schritte, um Ihre Reflexgeschwindigkeit in 5 Runden zu testen.",
+    "breadcrumb_home": "Startseite",
+    "breadcrumb_current": "Reaktionstest"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_inicial": "Reaktionstest",
+    "instrucao_inicial": "Klicken Sie irgendwohin, um zu beginnen.",
+    "instrucao_espera": "Warten Sie auf Grün...",
+    "instrucao_clique": "JETZT KLICKEN!",
+    "mensagem_cedo": "Zu früh! Sie haben zu früh geklickt. Versuch wird wiederholt.",
+    "mensagem_cedo_curta": "Zu früh! Sie haben zu früh geklickt.",
+    "mensagem_repetindo": "Versuch wird wiederholt",
+    "resultado_tempo": "Zeit dieses Versuchs:",
+    "resultado_tentativa": "Versuch",
+    "resultado_media": "Durchschnitt aus 5 Versuchen:",
+    "unidade_tempo": "ms",
+    "botao_tentar_novamente": "Erneut versuchen"
+  },
+  "content": {
+    "h1_seo": "Online Reaktionstest",
+    "intro_text": "Möchten Sie wissen, wie schnell Ihre Reflexe sind? Dieser Test misst genau, wie viele Millisekunden Sie über 5 Versuche hinweg benötigen, um auf eine visuelle Änderung auf dem Bildschirm zu reagieren.",
+    "usage_title": "So verwenden Sie den Test",
+    "step_1": "Klicken Sie auf den Startbereich, um den Test mit 5 Runden zu beginnen.",
+    "step_2": "Warten Sie, bis der Bildschirm grün wird, und klicken Sie bei jedem Versuch so schnell wie möglich, um am Ende Ihren Durchschnitt zu sehen.",
+    "why_use_title": "Warum die Reaktionszeit messen?",
+    "why_use_intro": "Die Reflexzeit ist ein wichtiger Indikator für mentale Agilität und Konzentration, der sich hervorragend für Gamer, Sportler und Produktivitäts-Enthusiasten eignet.",
+    "benefit_1_title": "100% Kostenlos",
+    "benefit_1_text": "Machen Sie so viele Tests, wie Sie möchten, ohne zu bezahlen und ohne ein Konto erstellen zu müssen.",
+    "benefit_2_title": "Volkommene Privatsphäre",
+    "benefit_2_text": "Keine Daten oder Ergebnisse werden an externe Server gesendet. Alles läuft in Ihrem Browser.",
+    "benefit_3_title": "Höchste Präzision",
+    "benefit_3_text": "Wir verwenden Hochleistungs-Timer, um die Millisekunden-Genauigkeit bei jedem Klick zu gewährleisten.",
+    "benefit_4_title": "Einfach und direkt",
+    "benefit_4_text": "Keine visuelle Unordnung oder Ablenkungen. Voller Fokus auf Ihre Leistung und den Enddurchschnitt.",
+    "footer_text": "Tap to Tool • Kostenlose Tools, die direkt in Ihrem Browser laufen."
+  }
+}

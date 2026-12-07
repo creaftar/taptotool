@@ -1,0 +1,43 @@
+{
+  "seo": {
+    "title": "Penghitung Benar dan Salah Online - Tap to Tool",
+    "description": "Hitung jawaban benar dan salah dengan mudah secara real-time. Alat online gratis, cepat, dan tanpa registrasi untuk skor dan penghitungan.",
+    "keywords": "penghitung benar salah, penghitung skor, pencatat poin online, papan skor sederhana"
+  },
+  "schema": {
+    "app_name": "Penghitung Benar dan Salah",
+    "app_description": "Alat online untuk menghitung jawaban benar dan salah secara real-time langsung di peramban.",
+    "howto_name": "Cara Menggunakan Penghitung Benar dan Salah",
+    "howto_description": "Pelajari cara mencatat poin, jawaban benar, dan salah dengan cepat menggunakan alat web kami.",
+    "breadcrumb_home": "Beranda",
+    "breadcrumb_current": "Penghitung Benar dan Salah"
+  },
+  "ui": {
+    "price_currency": "IDR",
+    "titulo_principal": "Penghitung Benar dan Salah",
+    "rotulo_acertos": "Benar",
+    "rotulo_erros": "Salah",
+    "botao_acerto": "+ Benar",
+    "botao_erro": "+ Salah",
+    "botao_zerar_aria": "Reset Penghitung",
+    "taxa_aproveitamento": "Tingkat Akurasi:"
+  },
+  "content": {
+    "h1_seo": "Penghitung Benar dan Salah Online",
+    "intro_text": "Gunakan alat praktis ini untuk menghitung jawaban benar dan salah selama permainan, ujian, latihan, atau penghitungan cepat. Semuanya bekerja langsung di peramban Anda secara gratis dan pribadi.",
+    "usage_title": "Cara menggunakan penghitung",
+    "step_1": "Klik tombol Benar atau Salah setiap kali Anda perlu mencatat suatu kejadian.",
+    "step_2": "Pantau total dan persentase akurasi secara real-time, lalu klik tombol reset (panah melingkar) saat ingin mengaturnya kembali ke nol.",
+    "why_use_title": "Mengapa menggunakan alat ini?",
+    "why_use_intro": "Alat kami didesain agar simpel, langsung, dan berfokus pada produktivitas.",
+    "benefit_1_title": "100% Gratis",
+    "benefit_1_text": "Gunakan sepuasnya tanpa membayar apa pun, tanpa batasan klik.",
+    "benefit_2_title": "Privasi Penuh",
+    "benefit_2_text": "Tidak ada data penghitungan yang dikirim ke server eksternal. Semuanya berjalan di perangkat Anda.",
+    "benefit_3_title": "Tanpa Registrasi",
+    "benefit_3_text": "Buka halaman, langsung gunakan. Tidak perlu membuat akun atau masuk.",
+    "benefit_4_title": "Cepat dan Praktis",
+    "benefit_4_text": "Tombol besar dan tata letak bersih yang dirancang untuk memudahkan penggunaan di komputer, tablet, atau ponsel.",
+    "footer_text": "Tap to Tool — Alat online cepat, gratis, dan menghormati privasi Anda."
+  }
+}

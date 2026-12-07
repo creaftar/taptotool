@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "Penghitung Skor Online untuk Board Game - Tap to Tool",
+    "description": "Papan skor digital gratis untuk board game atau pertandingan. Kelola skor berapa pun pemain langsung di browser tanpa perlu daftar.",
+    "keywords": "penghitung skor, papan skor digital, pencatat skor online, penghitung poin board game, aplikasi skor"
+  },
+  "schema": {
+    "app_name": "Penghitung Skor",
+    "app_description": "Penghitung skor digital minimalis untuk board game dan pertandingan dengan jumlah pemain yang dapat disesuaikan.",
+    "howto_name": "Cara Menggunakan Penghitung Skor",
+    "howto_description": "Langkah mudah untuk mengelola skor permainan Anda langsung melalui browser.",
+    "breadcrumb_home": "Beranda",
+    "breadcrumb_current": "Penghitung Skor"
+  },
+  "ui": {
+    "price_currency": "IDR",
+    "titulo_pagina": "Penghitung Skor",
+    "rotulo_jogadores": "Jumlah Pemain:",
+    "placeholder_nome": "Nama Pemain",
+    "botao_menos": "-",
+    "botao_mais": "+",
+    "botao_reiniciar": "Reset Skor",
+    "jogador_1_padrao": "Pemain 1",
+    "jogador_2_padrao": "Pemain 2",
+    "jogador_3_padrao": "Pemain 3",
+    "jogador_4_padrao": "Pemain 4",
+    "jogador_5_padrao": "Pemain 5",
+    "jogador_6_padrao": "Pemain 6",
+    "jogador_7_padrao": "Pemain 7",
+    "jogador_8_padrao": "Pemain 8"
+  },
+  "content": {
+    "h1_seo": "Penghitung Skor Digital",
+    "intro_text": "Pencatat skor yang simpel, cepat, dan minimalis untuk melacak permainan board game, card game, atau permainan apa pun bersama teman.",
+    "usage_title": "Cara menggunakan penghitung skor",
+    "step_1": "Masukkan jumlah pemain yang akan berpartisipasi dalam kolom angka.",
+    "step_2": "Sesuaikan nama jika diinginkan dan gunakan tombol plus dan minus untuk memperbarui skor secara real-time.",
+    "why_use_title": "Mengapa menggunakan penghitung skor ini?",
+    "why_use_intro": "Ideal untuk saat Anda lupa membawa catatan kertas atau menginginkan antarmuka yang bersih tanpa gangguan.",
+    "benefit_1_title": "100% Gratis",
+    "benefit_1_text": "Tanpa biaya, tanpa langganan, dan tanpa batasan untuk digunakan.",
+    "benefit_2_title": "Tanpa Pendaftaran",
+    "benefit_2_text": "Buka halaman, langsung gunakan. Tidak perlu membuat akun.",
+    "benefit_3_title": "Privasi Total",
+    "benefit_3_text": "Berfungsi langsung di browser Anda. Tidak ada data skor yang dikirim ke server eksternal.",
+    "benefit_4_title": "Ringan & Cepat",
+    "benefit_4_text": "Antarmuka minimalis yang dimuat secara instan di ponsel, tablet, atau komputer.",
+    "footer_text": "Alat gratis yang berjalan 100% di browser. Tidak ada data yang disimpan atau dibagikan."
+  }
+}

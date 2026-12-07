@@ -26,6 +26,12 @@
     "resumebuilder": "Генератор резюме",
     "cnpjgenerator": "Генератор CNPJ",
     "namegenerator": "Генератор имен",
-    "daycounter": "Счетчик дней"
+    "daycounter": "Счетчик дней",
+    "reactiontimetest": "Тест на реакцию",
+    "contadordeestudos": "Учет учебы",
+    "contadordecps": "CPS Тест",
+    "contadordeerroseacertos": "Счетчик побед и ошибок",
+    "bytescounter": "Счетчик байтов",
+    "scorecounter": "Счетчик очков"
   }
 }

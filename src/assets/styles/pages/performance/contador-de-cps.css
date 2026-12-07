@@ -1,0 +1,159 @@
+#cps-app {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  color: rgba(var(--padrao), 1);
+  font-family: "texto", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+#cps-app .cps-header-titulo {
+  font-family: "titulo", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+#cps-app .cps-config {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+#cps-app label {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+#cps-app select {
+  padding: 10px 36px 10px 12px;
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 7px;
+  color: inherit;
+  font-size: 1rem;
+  font-family: inherit;
+  cursor: pointer;
+  min-height: 40px;
+}
+
+#cps-app select:focus-visible {
+  outline: none;
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.1);
+}
+
+#cps-app .cps-placar {
+  display: flex;
+  gap: 12px;
+}
+
+#cps-app .cps-stat {
+  flex: 1;
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 7px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+#cps-app .cps-stat-label {
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+#cps-app .cps-stat span:last-child {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+#cps-app #cps-area-clique {
+  background-color: var(--fundo-card);
+  border: 2px dashed rgba(var(--padrao), var(--opacidade-media));
+  border-radius: 9px;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  color: inherit;
+  font-family: inherit;
+  min-height: 160px;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+#cps-app #cps-area-clique:hover {
+  border-color: rgba(var(--padrao), 1);
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.1);
+}
+
+#cps-app #cps-area-clique:focus-visible {
+  outline: none;
+  border-color: rgba(var(--padrao), 1);
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.2);
+}
+
+#cps-app .cps-instrucao {
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+#cps-app .cps-sub-instrucao {
+  font-size: 0.9rem;
+  opacity: 0.7;
+  text-align: center;
+}
+
+#cps-app #cps-resultado-final {
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 7px;
+  padding: 16px;
+  text-align: center;
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+#cps-app #cps-btn-reiniciar {
+  background-color: var(--destaque);
+  border: none;
+  border-radius: 7px;
+  padding: 12px 20px;
+  color: inherit;
+  font-size: 1rem;
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  transition: opacity 0.15s ease;
+}
+
+#cps-app #cps-btn-reiniciar:hover {
+  opacity: 0.9;
+}
+
+#cps-app #cps-btn-reiniciar:focus-visible {
+  outline: none;
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.3);
+}
+
+@media (max-width: 800px) {
+  #cps-app {
+    gap: 12px;
+  }
+  #cps-app #cps-area-clique {
+    padding: 30px 15px;
+    min-height: 130px;
+  }
+}

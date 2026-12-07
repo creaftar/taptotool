@@ -138,6 +138,15 @@ const url = (path: string) => getRelativeLocaleUrl(lang, path);
       </a>
     </div>
 
+    <div class="opcaoPage">
+      <a href={url("/time/contador-de-estudos")}>
+        <div class="page-icon page-time">
+          <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+        <p class="page-text-icon">{d.tools_list.time_tools.contadordeestudos}</p>
+      </a>
+    </div>
+
     <hr class="hr-pages">
   
     <div class="opcaoPage" id="map">
@@ -233,6 +242,33 @@ const url = (path: string) => getRelativeLocaleUrl(lang, path);
         <p class="page-text-icon">{d.tools_list.performance_tools.click_counter}</p>
       </a>
     </div>
+
+    <div class="opcaoPage">
+      <a href={url("/performance/reaction-time-test")}>
+        <div class="page-icon page-performance">
+          <i class="fa-solid fa-stopwatch"></i>
+        </div>
+        <p class="page-text-icon">{d.tools_list.performance_tools.reactiontimetest}</p>
+      </a>
+    </div>
+
+    <div class="opcaoPage">
+      <a href={url("/performance/contador-de-cps")}>
+        <div class="page-icon page-performance">
+          <i class="fa-solid fa-computer-mouse"></i>
+        </div>
+        <p class="page-text-icon">{d.tools_list.performance_tools.contadordecps}</p>
+      </a>
+    </div>
+
+    <div class="opcaoPage">
+      <a href={url("/performance/contador-de-erros-e-acertos")}>
+        <div class="page-icon page-performance">
+          <i class="fa-solid fa-square-check"></i>
+        </div>
+        <p class="page-text-icon">{d.tools_list.performance_tools.contadordeerroseacertos}</p>
+      </a>
+    </div>
     
     <hr class="hr-pages">
 
@@ -254,6 +290,15 @@ const url = (path: string) => getRelativeLocaleUrl(lang, path);
       </a>
     </div>
 
+    <div class="opcaoPage">
+      <a href={url("/converter/bytes-counter")}>
+        <div class="page-icon page-converter">
+          <i class="fa-solid fa-file-lines"></i>
+        </div>
+        <p class="page-text-icon">{d.tools_list.converter_tools.bytescounter}</p>
+      </a>
+    </div>
+
     <hr class="hr-pages">
 
     <div class="opcaoPage">
@@ -262,6 +307,17 @@ const url = (path: string) => getRelativeLocaleUrl(lang, path);
           <i class="fa-solid fa-calendar-days"></i>
         </div>
         <p class="page-text-icon">{d.tools_list.date_tools.daycounter}</p>
+      </a>
+    </div>
+
+    <hr class="hr-pages">
+
+    <div class="opcaoPage">
+      <a href={url("/games/score-counter")}>
+        <div class="page-icon page-games">
+          <i class="fa-solid fa-gamepad"></i>
+        </div>
+        <p class="page-text-icon">{d.tools_list.games_tools.scorecounter}</p>
       </a>
     </div>
 

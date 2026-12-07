@@ -1,0 +1,43 @@
+{
+  "seo": {
+    "title": "Online Score & Error Counter - Tap to Tool",
+    "description": "Easily count correct and incorrect answers in real time. Free, fast, and registration-free online tool for scoring and tallying.",
+    "keywords": "score counter, error counter, tally counter, online counter, simple scoreboard"
+  },
+  "schema": {
+    "app_name": "Score & Error Counter",
+    "app_description": "Online tool to track correct and incorrect answers in real time directly in your browser.",
+    "howto_name": "How to Use the Score & Error Counter",
+    "howto_description": "Learn how to quickly record points, hits, and misses using our web tool.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Score & Error Counter"
+  },
+  "ui": {
+    "price_currency": "USD",
+    "titulo_principal": "Score & Error Counter",
+    "rotulo_acertos": "Correct",
+    "rotulo_erros": "Errors",
+    "botao_acerto": "+ Correct",
+    "botao_erro": "+ Error",
+    "botao_zerar_aria": "Reset Counters",
+    "taxa_aproveitamento": "Accuracy Rate:"
+  },
+  "content": {
+    "h1_seo": "Online Score & Error Counter",
+    "intro_text": "Use this practical tool to count correct and incorrect answers during games, tests, training sessions, or quick tallies. Everything works directly in your browser, completely free and private.",
+    "usage_title": "How to use the counter",
+    "step_1": "Click the Correct or Error button whenever you need to record an occurrence.",
+    "step_2": "Track the total and accuracy percentage in real time and click the reset button (round arrow) when you want to start over.",
+    "why_use_title": "Why use this tool?",
+    "why_use_intro": "Our tool is designed to be simple, straightforward, and focused on productivity.",
+    "benefit_1_title": "100% Free",
+    "benefit_1_text": "Use it as many times as you need without paying anything, with no click limits.",
+    "benefit_2_title": "Total Privacy",
+    "benefit_2_text": "No counting data is sent to external servers. Everything runs on your device.",
+    "benefit_3_title": "No Registration",
+    "benefit_3_text": "Open the page and start using it right away. No need to create accounts or log in.",
+    "benefit_4_title": "Fast and Practical",
+    "benefit_4_text": "Large buttons and a clean layout designed for easy use on computers, tablets, or mobile phones.",
+    "footer_text": "Tap to Tool — Fast, free online tools that respect your privacy."
+  }
+}

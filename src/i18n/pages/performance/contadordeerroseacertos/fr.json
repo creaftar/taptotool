@@ -1,0 +1,43 @@
+{
+  "seo": {
+    "title": "Compteur de Bonnes et Mauvaises Réponses En Ligne - Tap to Tool",
+    "description": "Comptez facilement les réussites et les erreurs en temps réel. Outil en ligne gratuit, rapide et sans inscription pour les scores et comptages.",
+    "keywords": "compteur de bonnes réponses, compteur d'erreurs, additionneur de points, compteur en ligne, tableau de score simple"
+  },
+  "schema": {
+    "app_name": "Compteur de Bonnes et Mauvaises Réponses",
+    "app_description": "Outil en ligne pour comptabiliser les réussites et les erreurs en temps réel directement dans le navigateur.",
+    "howto_name": "Comment utiliser le Compteur de Bonnes et Mauvaises Réponses",
+    "howto_description": "Apprenez à enregistrer rapidement des points, des réussites et des erreurs grâce à notre outil Web.",
+    "breadcrumb_home": "Accueil",
+    "breadcrumb_current": "Compteur de Bonnes et Mauvaises Réponses"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_principal": "Compteur de Bonnes et Mauvaises Réponses",
+    "rotulo_acertos": "Réussites",
+    "rotulo_erros": "Erreurs",
+    "botao_acerto": "+ Réussite",
+    "botao_erro": "+ Erreur",
+    "botao_zerar_aria": "Réinitialiser les Compteurs",
+    "taxa_aproveitamento": "Taux de réussite :"
+  },
+  "content": {
+    "h1_seo": "Compteur de Bonnes et Mauvaises Réponses En Ligne",
+    "intro_text": "Utilisez cet outil pratique pour compter les réussites et les erreurs lors de jeux, de tests, d'entraînements ou de comptages rapides. Tout fonctionne directement dans votre navigateur, de manière totalement gratuite et privée.",
+    "usage_title": "Comment utiliser le compteur",
+    "step_1": "Cliquez sur le bouton de Réussite ou d'Erreur chaque fois que vous devez enregistrer une occurrence.",
+    "step_2": "Suivez le total et le pourcentage de réussite en temps réel et cliquez sur le bouton de réinitialisation (flèche ronde) lorsque vous souhaitez tout remettre à zéro.",
+    "why_use_title": "Pourquoi utiliser cet outil ?",
+    "why_use_intro": "Notre outil a été conçu pour être simple, direct et axé sur la productivité.",
+    "benefit_1_title": "100 % Gratuit",
+    "benefit_1_text": "Utilisez-le autant de fois que nécessaire sans rien payer, sans limite de clics.",
+    "benefit_2_title": "Confidentialité Totale",
+    "benefit_2_text": "Aucune donnée de comptage n'est envoyée à des serveurs externes. Tout s'exécute sur votre appareil.",
+    "benefit_3_title": "Sans Inscription",
+    "benefit_3_text": "Ouvrez la page et commencez à l'utiliser. Aucun besoin de créer de compte ou de se connecter.",
+    "benefit_4_title": "Rapide et Pratique",
+    "benefit_4_text": "Des boutons larges et une interface épurée conçus pour faciliter l'utilisation sur ordinateurs, tablettes ou téléphones portables.",
+    "footer_text": "Tap to Tool — Outils en ligne rapides, gratuits et respectueux de votre vie privée."
+  }
+}

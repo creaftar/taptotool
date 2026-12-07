@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "Segnapunti Online per Giochi da Tavolo - Tap to Tool",
+    "description": "Segnapunti digitale e gratuito per giochi da tavolo e partite. Tieni traccia del punteggio di tutti i giocatori direttamente nel browser, senza registrazione.",
+    "keywords": "segnapunti, segnapunti online, contapunti digitale, segnapunti per giochi da tavolo, tabellone segnapunti"
+  },
+  "schema": {
+    "app_name": "Segnapunti",
+    "app_description": "Segnapunti digitale minimalista per giochi da tavolo e partite con numero di giocatori personalizzabile.",
+    "howto_name": "Come usare il Segnapunti",
+    "howto_description": "Semplici passaggi per gestire il punteggio delle tue partite utilizzando il browser.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Segnapunti"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_pagina": "Segnapunti",
+    "rotulo_jogadores": "Numero di Giocatori:",
+    "placeholder_nome": "Nome del Giocatore",
+    "botao_menos": "-",
+    "botao_mais": "+",
+    "botao_reiniciar": "Azzera Punteggio",
+    "jogador_1_padrao": "Giocatore 1",
+    "jogador_2_padrao": "Giocatore 2",
+    "jogador_3_padrao": "Giocatore 3",
+    "jogador_4_padrao": "Giocatore 4",
+    "jogador_5_padrao": "Giocatore 5",
+    "jogador_6_padrao": "Giocatore 6",
+    "jogador_7_padrao": "Giocatore 7",
+    "jogador_8_padrao": "Giocatore 8"
+  },
+  "content": {
+    "h1_seo": "Segnapunti Digitale",
+    "intro_text": "Un segnapunti semplice, veloce e minimalista per tenere traccia di partite di giochi da tavolo, giochi di carte o qualsiasi sfida con gli amici.",
+    "usage_title": "Come usare il segnapunti",
+    "step_1": "Inserisci il numero di giocatori che partecipano alla partita nel campo numerico.",
+    "step_2": "Personalizza i nomi se lo desideri e usa i pulsanti più e meno per aggiornare il punteggio in tempo reale.",
+    "why_use_title": "Perché usare questo segnapunti?",
+    "why_use_intro": "Ideale per quando dimentichi i blocchetti di carta o desideri un'interfaccia pulita e senza distrazioni.",
+    "benefit_1_title": "100% Gratuito",
+    "benefit_1_text": "Senza costi, senza abbonamenti e senza barriere all'uso.",
+    "benefit_2_title": "Senza Registrazione",
+    "benefit_2_text": "Apri la pagina e inizia a usarlo. Non è necessario creare un account.",
+    "benefit_3_title": "Privacy Totale",
+    "benefit_3_text": "Funziona direttamente nel tuo browser. Nessun dato sui punteggi viene inviato a server esterni.",
+    "benefit_4_title": "Leggero e Veloce",
+    "benefit_4_text": "Interfaccia minimalista che si carica istantaneamente su smartphone, tablet o computer.",
+    "footer_text": "Strumento gratuito che funziona al 100% nel browser. Nessun dato viene salvato o condiviso."
+  }
+}

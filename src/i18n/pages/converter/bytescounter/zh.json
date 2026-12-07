@@ -1,0 +1,51 @@
+{
+  "seo": {
+    "title": "在线字节计数器 - 文本与文件大小计算 - Tap to Tool",
+    "description": "在浏览器中即时计算任何文本或本地文件的精确字节数、KB和MB。100%免费且安全。",
+    "keywords": "字节计数器, 文本字节大小, 字节转kb mb, 在线计算字符数, 文件字节大小"
+  },
+  "schema": {
+    "app_name": "字节计数器",
+    "app_description": "免费工具，直接在浏览器中以字节、千字节和兆字节计算文本和文件的精确大小。",
+    "howto_name": "如何计算文本或文件的字节数",
+    "howto_description": "即时测量任何数字内容大小的分步指南。",
+    "breadcrumb_home": "首页",
+    "breadcrumb_current": "字节计数器"
+  },
+  "ui": {
+    "price_currency": "CNY",
+    "titulo_ferramenta": "字节计数器",
+    "rotulo_texto": "在下方输入或粘贴您的文本：",
+    "placeholder_texto": "在此输入或粘贴...",
+    "rotulo_arquivo": "或从您的计算机中选择文件：",
+    "botao_limpar": "清空",
+    "rotulo_bytes": "字节 (Bytes)：",
+    "rotulo_kb": "千字节 (KB)：",
+    "rotulo_mb": "兆字节 (MB)：",
+    "rotulo_caracteres": "字符数：",
+    "rotulo_linhas": "行数：",
+    "paste_text": "点击以粘贴您的文本",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "请尝试使用 CTRL + V 粘贴，或检查是否已允许我们查看您的剪贴板",
+    "tooltip_copy": "复制文本",
+    "tooltip_delete": "清空文本"
+  },
+  "content": {
+    "h1_seo": "在线字节计数器",
+    "intro_text": "以字节、千字节 (KB) 和兆字节 (MB) 为单位，精确了解任何文本或本地文件的大小。所有处理均直接在您的浏览器中运行，确保完全隐私。",
+    "usage_title": "如何使用字节计数器",
+    "step_1": "在指定区域输入或粘贴文本，或从您的设备中选择一个文件。",
+    "step_2": "即时查看以字节、KB、MB计算的大小，以及总字符数和行数。",
+    "why_use_title": "为什么使用我们的字节计数器？",
+    "why_use_intro": "专为程序员、内容创作者和学生打造的简单、快速且必不可少的工具。",
+    "benefit_1_title": "100% 浏览器端运行",
+    "benefit_1_text": "您的数据永远不会离开您的计算机。没有任何信息会发送到服务器。",
+    "benefit_2_title": "实时计算",
+    "benefit_2_text": "随着您的输入实时更新统计数据，无需进行不必要的点击。",
+    "benefit_3_title": "支持文件上传",
+    "benefit_3_text": "上传本地文件以快速验证其精确的字节大小。",
+    "benefit_4_title": "免费且无需注册",
+    "benefit_4_text": "无限次使用，无需创建账号或支付任何费用。",
+    "footer_text": "Tap to Tool - 100% 在您的浏览器中运行的免费工具。"
+  }
+}

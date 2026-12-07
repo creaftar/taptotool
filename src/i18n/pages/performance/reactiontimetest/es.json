@@ -1,0 +1,48 @@
+{
+  "seo": {
+    "title": "Test de Reacción Online: Mide Tus Reflejos - Tap to Tool",
+    "description": "Pon a prueba tu velocidad de reflejos gratis y en 5 rondas sin registro. Descubre tu promedio de milisegundos en reacciones a estímulos visuales.",
+    "keywords": "test de reacción, prueba de reflejos, medir tiempo de reacción, human benchmark reaction time, herramienta de reflejos online"
+  },
+  "schema": {
+    "app_name": "Test de Reacción",
+    "app_description": "Herramienta online para medir el tiempo de reacción y velocidad de los reflejos humanos a través de 5 intentos con cálculo de promedio.",
+    "howto_name": "Cómo hacer el test de reacción",
+    "howto_description": "Sigue estos sencillos pasos para probar la velocidad de tus reflejos en 5 rondas.",
+    "breadcrumb_home": "Inicio",
+    "breadcrumb_current": "Test de Reacción"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_inicial": "Test de Reacción",
+    "instrucao_inicial": "Haz clic en cualquier parte para empezar.",
+    "instrucao_espera": "Espera al verde...",
+    "instrucao_clique": "¡HAZ CLIC AHORA!",
+    "mensagem_cedo": "¡Muy rápido! Hiciste clic antes de tiempo. Intento repetido.",
+    "mensagem_cedo_curta": "¡Muy rápido! Hiciste clic antes de tiempo.",
+    "mensagem_repetindo": "Repitiendo el intento",
+    "resultado_tempo": "Tiempo de este intento:",
+    "resultado_tentativa": "Intento",
+    "resultado_media": "Promedio de los 5 intentos:",
+    "unidade_tempo": "ms",
+    "botao_tentar_novamente": "Intentar de nuevo"
+  },
+  "content": {
+    "h1_seo": "Test de Reacción Online",
+    "intro_text": "¿Quieres saber cuál es la velocidad de tus reflejos? Esta prueba mide exactamente cuántos milisegundos tardas en reaccionar a un cambio visual en la pantalla a lo largo de 5 intentos.",
+    "usage_title": "Cómo usar la prueba",
+    "step_1": "Haz clic en el área inicial para comenzar el test de 5 rondas.",
+    "step_2": "Espera a que la pantalla se ponga verde y haz clic lo más rápido posible en cada intento para ver tu promedio al final.",
+    "why_use_title": "¿Por qué medir tu tiempo de reacción?",
+    "why_use_intro": "El tiempo de reflejo es un indicador importante de agilidad mental y concentración, muy útil para gamers, deportistas y entusiastas de la productividad.",
+    "benefit_1_title": "100% Gratuito",
+    "benefit_1_text": "Haz todas las pruebas que quieras sin pagar nada y sin necesidad de crear cuentas.",
+    "benefit_2_title": "Privacidad Total",
+    "benefit_2_text": "Ningún dato o puntuación se envía a servidores externos. Todo se ejecuta en tu navegador.",
+    "benefit_3_title": "Alta Precisión",
+    "benefit_3_text": "Utilizamos contadores de alto rendimiento para garantizar la exactitud en milisegundos en cada clic.",
+    "benefit_4_title": "Simple y Directo",
+    "benefit_4_text": "Sin contaminación visual ni distracciones. Foco total en tu rendimiento y promedio final.",
+    "footer_text": "Tap to Tool • Herramientas gratuitas que se ejecutan directamente en tu navegador."
+  }
+}

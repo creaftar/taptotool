@@ -1,0 +1,48 @@
+{
+  "seo": {
+    "title": "Teste de Reação Online: Meça Seus Reflexos - Tap to Tool",
+    "description": "Teste sua velocidade de reflexo gratuitamente e em 5 rodadas sem cadastro. Descubra sua média de milissegundos em reações a estímulos visuais.",
+    "keywords": "teste de reação, teste de reflexo, medir tempo de reação, human benchmark reaction time, ferramenta de reflexo online"
+  },
+  "schema": {
+    "app_name": "Teste de Reação",
+    "app_description": "Ferramenta online para medir o tempo de reação e velocidade de reflexos humanos através de 5 tentativas com cálculo de média.",
+    "howto_name": "Como fazer o teste de reação",
+    "howto_description": "Siga estes passos simples para testar a velocidade dos seus reflexos em 5 rodadas.",
+    "breadcrumb_home": "Página Inicial",
+    "breadcrumb_current": "Teste de Reação"
+  },
+  "ui": {
+    "price_currency": "BRL",
+    "titulo_inicial": "Teste de Reação",
+    "instrucao_inicial": "Clique em qualquer lugar para começar.",
+    "instrucao_espera": "Espere o verde...",
+    "instrucao_clique": "CLIQUE AGORA!",
+    "mensagem_cedo": "Muito rápido! Você clicou antes da hora. Tentativa repetida.",
+    "mensagem_cedo_curta": "Muito rápido! Você clicou antes da hora.",
+    "mensagem_repetindo": "Repetindo a tentativa",
+    "resultado_tempo": "Tempo desta tentativa:",
+    "resultado_tentativa": "Tentativa",
+    "resultado_media": "Média das 5 tentativas:",
+    "unidade_tempo": "ms",
+    "botao_tentar_novamente": "Tentar novamente"
+  },
+  "content": {
+    "h1_seo": "Teste de Reação Online",
+    "intro_text": "Quer saber qual é a velocidade dos seus reflexos? Este teste mede exatamente quantos milissegundos você leva para reagir a uma mudança visual na tela ao longo de 5 tentativas.",
+    "usage_title": "Como usar o teste",
+    "step_1": "Clique na área inicial para começar o teste de 5 rodadas.",
+    "step_2": "Aguarde a tela ficar verde e clique o mais rápido possível em cada tentativa para ver sua média ao final.",
+    "why_use_title": "Por que medir seu tempo de reação?",
+    "why_use_intro": "O tempo de reflexo é um indicador importante de agilidade mental e foco, muito útil para gamers, atletas e entusiastas de produtividade.",
+    "benefit_1_title": "100% Gratuito",
+    "benefit_1_text": "Faça quantos testes quiser sem pagar nada e sem precisar criar contas.",
+    "benefit_2_title": "Privacidade Total",
+    "benefit_2_text": "Nenhum dado ou pontuação é enviado para servidores externos. Tudo roda no seu navegador.",
+    "benefit_3_title": "Alta Precisão",
+    "benefit_3_text": "Utilizamos contadores de alta performance para garantir a exatidão em milissegundos a cada clique.",
+    "benefit_4_title": "Simples e Direto",
+    "benefit_4_text": "Sem poluição visual ou distrações. Foco total na sua performance e média final.",
+    "footer_text": "Tap to Tool • Ferramentas gratuitas que rodam direto no seu navegador."
+  }
+}

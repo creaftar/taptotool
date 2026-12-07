@@ -59,6 +59,7 @@
 	
 	--gradiente-botao: linear-gradient(to bottom, rgba(var(--fundo-body-rgb), 0.88), var(--fundo-card));
 	--gradiente-large-botao: linear-gradient(to bottom, rgba(var(--fundo-card-rgb), 0.6), var(--fundo-card));
+
 }
 #carrega_tela{
 	background-color: var(--fundo-body-FILL);

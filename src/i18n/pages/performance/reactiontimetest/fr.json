@@ -1,0 +1,48 @@
+{
+  "seo": {
+    "title": "Test de Réaction en Ligne : Mesurez Vos Réflexes - Tap to Tool",
+    "description": "Testez la vitesse de vos réflexes gratuitement et en 5 manches sans inscription. Découvrez votre moyenne en millisecondes face à des stimuli visuels.",
+    "keywords": "test de réaction, test de réflexe, mesurer le temps de réaction, human benchmark reaction time, outil de réflexe en ligne"
+  },
+  "schema": {
+    "app_name": "Test de Réaction",
+    "app_description": "Outil en ligne pour mesurer le temps de réaction et la vitesse des réflexes humains à travers 5 essais avec calcul de la moyenne.",
+    "howto_name": "Comment faire le test de réaction",
+    "howto_description": "Suivez ces étapes simples pour tester la vitesse de vos réflexes en 5 manches.",
+    "breadcrumb_home": "Accueil",
+    "breadcrumb_current": "Test de Réaction"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_inicial": "Test de Réaction",
+    "instrucao_inicial": "Cliquez n'importe où pour commencer.",
+    "instrucao_espera": "Attendez le vert...",
+    "instrucao_clique": "CLIQUEZ MAINTENANT !",
+    "mensagem_cedo": "Trop rapide ! Vous avez cliqué trop tôt. Essai répété.",
+    "mensagem_cedo_curta": "Trop rapide ! Vous avez cliqué trop tôt.",
+    "mensagem_repetindo": "Répétition de l'essai",
+    "resultado_tempo": "Temps de cet essai :",
+    "resultado_tentativa": "Essai",
+    "resultado_media": "Moyenne des 5 essais :",
+    "unidade_tempo": "ms",
+    "botao_tentar_novamente": "Réessayer"
+  },
+  "content": {
+    "h1_seo": "Test de Réaction en Ligne",
+    "intro_text": "Vous voulez connaître la vitesse de vos réflexes ? Ce test mesure précisément combien de millisecondes vous mettez à réagir à un changement visuel sur l'écran au fil de 5 essais.",
+    "usage_title": "Comment utiliser le test",
+    "step_1": "Cliquez sur la zone de départ pour lancer le test en 5 manches.",
+    "step_2": "Attendez que l'écran devienne vert et cliquez le plus vite possible à chaque essai pour voir votre moyenne à la fin.",
+    "why_use_title": "Pourquoi mesurer votre temps de réaction ?",
+    "why_use_intro": "Le temps de réflexe est un indicateur clé de l'agilité mentale et de la concentration, très utile pour les joueurs, les athlètes et les passionnés de productivité.",
+    "benefit_1_title": "100 % Gratuit",
+    "benefit_1_text": "Faites autant de tests que vous voulez sans rien payer et sans avoir besoin de créer de compte.",
+    "benefit_2_title": "Confidentialité Totale",
+    "benefit_2_text": "Aucune donnée ni aucun score n'est envoyé à des serveurs externes. Tout s'exécute dans votre navigateur.",
+    "benefit_3_title": "Haute Précision",
+    "benefit_3_text": "Nous utilisons des compteurs haute performance pour garantir l'exactitude à la milliseconde près à chaque clic.",
+    "benefit_4_title": "Simple et Direct",
+    "benefit_4_text": "Sans encombrement visuel ni distractions. Concentration totale sur vos performances et votre moyenne finale.",
+    "footer_text": "Tap to Tool • Des outils gratuits qui s'exécutent directement dans votre navigateur."
+  }
+}

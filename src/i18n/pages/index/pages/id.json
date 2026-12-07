@@ -23,7 +23,8 @@
     "time_tools": {
       "alarm_clock": "Jam alarm online",
       "stopwatch": "Stopwatch online",
-      "timer": "Timer online"
+      "timer": "Timer online",
+      "contadordeestudos": "Penghitung Studi"
     },
     "encrypt_tools": {
       "qrcode": "Generator Kode QR",
@@ -38,17 +39,24 @@
       "word_search_generator": "Buat cari kata online"
     },
     "performance_tools": {
-      "click_counter": "Penghitung klik"
+      "click_counter": "Penghitung klik",
+      "reactiontimetest": "Tes Kecepatan Reaksi",
+      "contadordecps": "Tes CPS",
+      "contadordeerroseacertos": "Penghitung Benar dan Salah"
     },
     "assets_tools": {
       "icons": "Perpustakaan Ikon"
     },
     "converter_tools": {
       "pngtopdf": "PNG ke PDF",
-      "linkgenerator": "Pembuat Tautan"
+      "linkgenerator": "Pembuat Tautan",
+      "bytescounter": "Penghitung Byte"
     },
     "date_tools": {
       "daycounter": "Penghitung Hari"
+    },
+    "games_tools": {
+      "scorecounter": "Penghitung Skor"
     }
   }
 }
