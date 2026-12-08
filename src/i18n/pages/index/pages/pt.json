@@ -8,7 +8,8 @@
       "text_inverter": "Inversor de texto",
       "case_converter": "Conversor de maiúsculas e minúsculas",
       "alphabetical_order": "Colocar em ordem alfabética",
-      "resumebuilder": "Gerador de Currículo"
+      "resumebuilder": "Gerador de Currículo",
+      "textformatter": "Formatador de Texto"
     },
     "math_tools": {},
     "random_tools": {
@@ -57,6 +58,9 @@
     },
     "games_tools": {
       "scorecounter": "Contador de Pontos"
+    },
+    "code_tools": {
+      "htmlformatter": "Formatador de HTML"
     }
   }
 }

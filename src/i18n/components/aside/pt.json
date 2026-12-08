@@ -32,6 +32,8 @@
     "contadordecps": "Teste de CPS",
     "contadordeerroseacertos": "Contador de Erros e Acertos",
     "bytescounter": "Contador de Bytes",
-    "scorecounter": "Contador de Pontos"
+    "scorecounter": "Contador de Pontos",
+    "textformatter": "Formatador de Texto",
+    "htmlformatter": "Formatador de HTML"
   }
 }

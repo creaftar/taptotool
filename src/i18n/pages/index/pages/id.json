@@ -8,7 +8,8 @@
       "text_inverter": "Pembalik teks",
       "case_converter": "Pengubah huruf besar/kecil",
       "alphabetical_order": "Urutkan abjad",
-      "resumebuilder": "Pembuat CV"
+      "resumebuilder": "Pembuat CV",
+      "textformatter": "Penyusun Teks"
     },
     "math_tools": {},
     "random_tools": {
@@ -57,6 +58,9 @@
     },
     "games_tools": {
       "scorecounter": "Penghitung Skor"
+    },
+    "code_tools": {
+      "htmlformatter": "Formatter HTML"
     }
   }
 }

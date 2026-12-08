@@ -88,6 +88,13 @@ const getActiveId = (idPagina: string) => (paginaCerta === idPagina ? "opcaoAtiv
       </a>
     </div>
 
+    <div class="opcaoAside" data-pagina="text-formatter" id={getActiveId("text-formatter")}>
+      <a href={`${urlPrefix}/text/text-formatter/`} aria-label={d.aside.textformatter}>
+        <i class="fa-solid fa-align-left aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.textformatter}</p>
+      </a>
+    </div>
+
     <hr class="hr-aside">
 
     <div class="opcaoAside" data-pagina="alarm-clock" id={getActiveId("alarm-clock")}>
@@ -254,6 +261,15 @@ const getActiveId = (idPagina: string) => (paginaCerta === idPagina ? "opcaoAtiv
       <a href={`${urlPrefix}/games/score-counter/`} aria-label={d.aside.scorecounter}>
         <i class="fa-solid fa-gamepad aside-icon"></i>
         <p class="aside-text-icon">{d.aside.scorecounter}</p>
+      </a>
+    </div>
+
+    <hr class="hr-aside">
+
+    <div class="opcaoAside" data-pagina="html-formatter" id={getActiveId("html-formatter")}>
+      <a href={`${urlPrefix}/code/html-formatter/`} aria-label={d.aside.htmlformatter}>
+        <i class="fa-solid fa-code aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.htmlformatter}</p>
       </a>
     </div>
     

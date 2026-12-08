@@ -8,7 +8,8 @@
       "text_inverter": "टेक्स्ट इनवर्टर",
       "case_converter": "केस कनवर्टर",
       "alphabetical_order": "वर्णानुक्रम में रखें",
-      "resumebuilder": "रिज्यूमे जनरेटर"
+      "resumebuilder": "रिज्यूमे जनरेटर",
+      "textformatter": "टेक्स्ट फ़ॉर्मatter"
     },
     "math_tools": {},
     "random_tools": {
@@ -57,6 +58,9 @@
     },
     "games_tools": {
       "scorecounter": "स्कोर काउंटर"
+    },
+    "code_tools": {
+      "htmlformatter": "HTML फ़ॉर्मatटर"
     }
   }
 }

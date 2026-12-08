@@ -8,7 +8,8 @@
       "text_inverter": "Инвертор текста",
       "case_converter": "Конвертер регистра",
       "alphabetical_order": "Сортировка по алфавиту",
-      "resumebuilder": "Генератор резюме"
+      "resumebuilder": "Генератор резюме",
+      "textformatter": "Форматирование текста"
     },
     "math_tools": {},
     "random_tools": {
@@ -57,6 +58,9 @@
     },
     "games_tools": {
       "scorecounter": "Счетчик очков"
+    },
+    "code_tools": {
+      "htmlformatter": "HTML-форматтер"
     }
   }
 }

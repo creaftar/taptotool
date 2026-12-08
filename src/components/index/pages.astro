@@ -97,6 +97,15 @@ const url = (path: string) => getRelativeLocaleUrl(lang, path);
       </a>
     </div>
 
+    <div class="opcaoPage">
+      <a href={url("/text/text-formatter")}>
+        <div class="page-icon page-text">
+          <i class="fa-solid fa-align-left"></i>
+        </div>
+        <p class="page-text-icon">{d.tools_list.text_tools.textformatter}</p>
+      </a>
+    </div>
+
     <!--
     <hr class="hr-pages">
   
@@ -318,6 +327,17 @@ const url = (path: string) => getRelativeLocaleUrl(lang, path);
           <i class="fa-solid fa-gamepad"></i>
         </div>
         <p class="page-text-icon">{d.tools_list.games_tools.scorecounter}</p>
+      </a>
+    </div>
+
+    <hr class="hr-pages">
+
+    <div class="opcaoPage">
+      <a href={url("/code/html-formatter")}>
+        <div class="page-icon page-code">
+          <i class="fa-solid fa-code"></i>
+        </div>
+        <p class="page-text-icon">{d.tools_list.code_tools.htmlformatter}</p>
       </a>
     </div>
 

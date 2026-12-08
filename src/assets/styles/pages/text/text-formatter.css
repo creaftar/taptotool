@@ -1,0 +1,134 @@
+#fmt-app {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  color: rgba(var(--padrao), 1);
+  font-family: "texto", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+#fmt-app .fmt-grupo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+#fmt-app label {
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+#fmt-app textarea {
+  width: 100%;
+  max-width: 100%;
+  min-height: 140px;
+  padding: 12px;
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 8px;
+  color: inherit;
+  font-family: inherit;
+  font-size: 0.95rem;
+  resize: vertical;
+  box-sizing: border-box;
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.05);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#fmt-app textarea:focus-visible {
+  outline: none;
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.15);
+}
+
+#fmt-app .fmt-opcoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 4px 0;
+}
+
+#fmt-app .fmt-checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  min-height: 40px;
+  user-select: none;
+}
+
+#fmt-app input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--destaque);
+  cursor: pointer;
+}
+
+#fmt-app .fmt-acoes {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+#fmt-app button {
+  min-height: 40px;
+  padding: 0 20px;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  background-color: var(--fundo-card);
+  color: rgba(var(--padrao), 1);
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+#fmt-app button:hover {
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+}
+
+#fmt-app button:focus-visible {
+  outline: none;
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.2);
+}
+
+#fmt-app #fmt-copiar {
+  background-color: var(--destaque);
+  color: rgba(var(--padrao), 1);
+  border: none;
+}
+
+#fmt-app #fmt-copiar:hover {
+  opacity: 0.9;
+}
+
+#fmt-app #fmt-feedback {
+  font-size: 0.9rem;
+  color: var(--destaque);
+  font-weight: 500;
+  margin-top: -8px;
+}
+
+@media (max-width: 800px) {
+  #fmt-app {
+    gap: 12px;
+  }
+  
+  #fmt-app .fmt-acoes {
+    flex-direction: column;
+  }
+
+  #fmt-app button {
+    width: 100%;
+  }
+}
+
+/* Tap to Tool: moldura do gadget de colar/copiar/apagar do textarea (o visual do gadget vem de addons/copytext.css) */
+.tt-area-wrap { position: relative; width: 100%; }
+.tt-area-wrap > textarea { display: block; width: 100%; box-sizing: border-box; min-height: 160px; padding-right: 48px !important; }
+.tt-area-wrap .container-icones-text { overflow: hidden; }
+.tt-area-wrap [data-tt-erro] { pointer-events: none; }

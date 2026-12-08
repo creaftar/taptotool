@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "Free Online HTML Formatter - Tap to Tool",
+    "description": "Format and indent your HTML code online quickly and for free. 100% in your browser, no registration required, and no data uploaded.",
+    "keywords": "html formatter, html beautifier, clean html online, indent html, fix messy html"
+  },
+  "schema": {
+    "app_name": "HTML Formatter",
+    "app_description": "Free online tool to format, clean, and indent HTML code directly in your browser.",
+    "howto_name": "How to format HTML online",
+    "howto_description": "Simple steps to organize and indent messy HTML code.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "HTML Formatter"
+  },
+  "ui": {
+    "price_currency": "USD",
+    "titulo_principal": "HTML Formatter",
+    "rotulo_entrada": "Paste your messy HTML here:",
+    "placeholder_entrada": "<div>\n<p>Example of unorganized HTML...</p>\n</div>",
+    "botao_formatar": "Format HTML",
+    "botao_limpar": "Clear",
+    "rotulo_saida": "Formatted and cleaned HTML:",
+    "botao_copiar": "Copy Code",
+    "mensagem_copiado": "Code copied successfully!",
+    "mensagem_vazio": "Please enter some HTML code to format.",
+    "paste_text": "Click to Paste Text",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Try pasting with CTRL + V or check if clipboard access is allowed",
+    "tooltip_copy": "Copy Text",
+    "tooltip_delete": "Clear Text"
+  },
+  "content": {
+    "h1_seo": "Online HTML Formatter",
+    "intro_text": "Paste your disorganized HTML code below and make it clean, readable, and perfectly indented in seconds. Everything runs directly in your browser with complete privacy.",
+    "usage_title": "How to use the HTML Formatter",
+    "step_1": "Paste your HTML code into the input text box.",
+    "step_2": "Click 'Format HTML' to get the clean and organized result automatically.",
+    "why_use_title": "Why use our HTML Formatter?",
+    "why_use_intro": "Designed to simplify the daily lives of developers and students, offering a clean and secure experience.",
+    "benefit_1_title": "100% Free",
+    "benefit_1_text": "Use all features without paying anything and with no usage limits.",
+    "benefit_2_title": "Total Privacy",
+    "benefit_2_text": "The code is processed entirely within your browser. No data is sent to external servers.",
+    "benefit_3_title": "No Registration",
+    "benefit_3_text": "Open the tool and start using it immediately, with no need to create accounts or log in.",
+    "benefit_4_title": "Fast and Practical",
+    "benefit_4_text": "Intuitive interface designed to deliver instant results with just one click.",
+    "footer_text": "Free tool integrated into the Tap to Tool ecosystem."
+  }
+}

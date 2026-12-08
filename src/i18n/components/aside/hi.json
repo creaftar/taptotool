@@ -32,6 +32,8 @@
     "contadordecps": "CPS टेस्ट",
     "contadordeerroseacertos": "सही और गलत काउंटर",
     "bytescounter": "बाइट्स काउंटर",
-    "scorecounter": "स्कोर काउंटर"
+    "scorecounter": "स्कोर काउंटर",
+    "textformatter": "टेक्स्ट फ़ॉर्मatter",
+    "htmlformatter": "HTML फ़ॉर्मatटर"
   }
 }

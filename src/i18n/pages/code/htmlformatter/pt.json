@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "Formatador de HTML Online e Gratuito - Tap to Tool",
+    "description": "Formate e idente seu código HTML online de forma rápida e gratuita. 100% no navegador, sem cadastro e sem enviar dados.",
+    "keywords": "formatador html, identador html, arrumar html bagunçado, limpar html online, beautifier html"
+  },
+  "schema": {
+    "app_name": "Formatador de HTML",
+    "app_description": "Ferramenta online gratuita para formatar, limpar e identar códigos HTML diretamente no navegador.",
+    "howto_name": "Como formatar HTML online",
+    "howto_description": "Passos simples para organizar e identar códigos HTML bagunçados.",
+    "breadcrumb_home": "Página Inicial",
+    "breadcrumb_current": "Formatador de HTML"
+  },
+  "ui": {
+    "price_currency": "BRL",
+    "titulo_principal": "Formatador de HTML",
+    "rotulo_entrada": "Cole seu HTML bagunçado aqui:",
+    "placeholder_entrada": "<div>\n<p>Exemplo de HTML desorganizado...</p>\n</div>",
+    "botao_formatar": "Formatar HTML",
+    "botao_limpar": "Limpar",
+    "rotulo_saida": "HTML formatado e limpo:",
+    "botao_copiar": "Copiar Código",
+    "mensagem_copiado": "Código copiado com sucesso!",
+    "mensagem_vazio": "Por favor, insira algum código HTML para formatar.",
+    "paste_text": "Clique para colar seu texto",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Tente colar com CTRL + V ou veja se está permitido que vejamos sua área de transferência",
+    "tooltip_copy": "Copiar o texto",
+    "tooltip_delete": "Limpar texto"
+  },
+  "content": {
+    "h1_seo": "Formatador de HTML Online",
+    "intro_text": "Cole seu código HTML desorganizado abaixo e deixe-o limpo, legível e perfeitamente identado em segundos. Tudo roda diretamente no seu navegador com total privacidade.",
+    "usage_title": "Como usar o Formatador de HTML",
+    "step_1": "Cole o seu código HTML na caixa de texto de entrada.",
+    "step_2": "Clique em 'Formatar HTML' para obter o resultado limpo e organizado automaticamente.",
+    "why_use_title": "Por que usar nosso Formatador de HTML?",
+    "why_use_intro": "Desenvolvido para facilitar o dia a dia de desenvolvedores e estudantes, oferecendo uma experiência limpa e segura.",
+    "benefit_1_title": "100% Gratuito",
+    "benefit_1_text": "Utilize todas as funções sem pagar nada e sem limites de uso.",
+    "benefit_2_title": "Privacidade Total",
+    "benefit_2_text": "O código é processado inteiramente no seu navegador. Nenhum dado é enviado para servidores externos.",
+    "benefit_3_title": "Sem Cadastro",
+    "benefit_3_text": "Abra a ferramenta e comece a usar imediatamente, sem precisar criar contas ou fazer login.",
+    "benefit_4_title": "Rápido e Prático",
+    "benefit_4_text": "Interface intuitiva projetada para entregar resultados instantâneos com apenas um clique.",
+    "footer_text": "Ferramenta gratuita integrada ao ecossistema Tap to Tool."
+  }
+}

@@ -32,6 +32,8 @@
     "contadordecps": "CPS测试",
     "contadordeerroseacertos": "对错计数器",
     "bytescounter": "字节计数器",
-    "scorecounter": "计分器"
+    "scorecounter": "计分器",
+    "textformatter": "文本格式化工具",
+    "htmlformatter": "HTML 格式化工具"
   }
 }

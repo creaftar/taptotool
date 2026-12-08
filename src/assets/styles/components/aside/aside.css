@@ -243,3 +243,9 @@
 .fa-gamepad:before {
     content: "\f11b";
 }
+.fa-align-left:before {
+    content: "\f036";
+}
+.fa-code:before {
+    content: "\f121";
+}

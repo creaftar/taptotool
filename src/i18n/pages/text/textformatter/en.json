@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "Online Text Formatter and Cleaner - Tap to Tool",
+    "description": "Remove extra line breaks, clean unwanted formatting, and fix text spacing instantly in your browser. Free and no registration required.",
+    "keywords": "text formatter, clean text, remove line breaks, fix spacing, online formatting cleaner"
+  },
+  "schema": {
+    "app_name": "Text Formatter",
+    "app_description": "Free online tool to clean formatting, remove extra line breaks, and fix text spacing.",
+    "howto_name": "How to Use the Text Formatter",
+    "howto_description": "Follow these simple steps to clean and format any pasted text.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Text Formatter"
+  },
+  "ui": {
+    "price_currency": "USD",
+    "rotulo_entrada": "Paste your text here:",
+    "placeholder_entrada": "Type or paste unformatted text...",
+    "rotulo_saida": "Clean and formatted text:",
+    "placeholder_saida": "Formatted text will appear here...",
+    "label_remover_quebras": "Remove extra line breaks",
+    "label_remover_espacos": "Remove multiple spaces",
+    "botao_limpar": "Clear All",
+    "botao_copiar": "Copy Text",
+    "mensagem_copiado": "Copied successfully!",
+    "paste_text": "Click to Paste Text",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Try pasting with CTRL + V or check if clipboard access is allowed",
+    "tooltip_copy": "Copy Text",
+    "tooltip_delete": "Clear Text"
+  },
+  "content": {
+    "h1_seo": "Online Text Formatter and Cleaner",
+    "intro_text": "Paste your text below to instantly remove unwanted formatting, unnecessary line breaks, and excessive spacing. All directly in your browser with complete privacy.",
+    "usage_title": "How to Use the Text Formatter",
+    "step_1": "Paste the desired text into the input field.",
+    "step_2": "Select the cleanup options and copy the clean text instantly.",
+    "why_use_title": "Why Use This Tool?",
+    "why_use_intro": "Our text formatting tool is designed to save you time when dealing with text copied from PDFs, emails, or poorly formatted websites.",
+    "benefit_1_title": "100% Free",
+    "benefit_1_text": "Use all features freely with no fees or usage limits.",
+    "benefit_2_title": "No Registration",
+    "benefit_2_text": "No need to create accounts, log in, or provide an email.",
+    "benefit_3_title": "Total Privacy",
+    "benefit_3_text": "Processing happens entirely within your browser. No data is sent to external servers.",
+    "benefit_4_title": "Fast and Practical",
+    "benefit_4_text": "Clean line breaks and spacing in seconds with just one click.",
+    "footer_text": "Tap to Tool — Fast, free, and secure online tools for your everyday needs."
+  }
+}

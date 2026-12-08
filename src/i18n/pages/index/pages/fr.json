@@ -8,7 +8,8 @@
       "text_inverter": "Inverseur de texte",
       "case_converter": "Convertisseur de casse",
       "alphabetical_order": "Ordre alphabétique",
-      "resumebuilder": "Générateur de CV"
+      "resumebuilder": "Générateur de CV",
+      "textformatter": "Formateur de Texte"
     },
     "math_tools": {},
     "random_tools": {
@@ -57,6 +58,9 @@
     },
     "games_tools": {
       "scorecounter": "Compteur de Points"
+    },
+    "code_tools": {
+      "htmlformatter": "Formateur HTML"
     }
   }
 }

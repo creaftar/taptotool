@@ -1,0 +1,229 @@
+---
+import ToolLayout from "@/layout/ToolLayout.astro";
+import '@/assets/styles/pages/text/text-formatter.css';
+import '@/assets/styles/addons/copytext.css';
+
+export async function getStaticPaths() {
+  return [
+    { params: { lang: undefined } }, // /text/text-formatter (en, padrão)
+    { params: { lang: 'pt' } },
+    { params: { lang: 'es' } },
+    { params: { lang: 'fr' } },
+    { params: { lang: 'it' } },
+    { params: { lang: 'de' } },
+    { params: { lang: 'ru' } },
+    { params: { lang: 'id' } },
+    { params: { lang: 'hi' } },
+    { params: { lang: 'zh' } },
+  ];
+}
+
+import pt from "@/i18n/pages/text/textformatter/pt.json";
+import en from "@/i18n/pages/text/textformatter/en.json";
+import es from "@/i18n/pages/text/textformatter/es.json";
+import fr from "@/i18n/pages/text/textformatter/fr.json";
+import it from "@/i18n/pages/text/textformatter/it.json";
+import de from "@/i18n/pages/text/textformatter/de.json";
+import ru from "@/i18n/pages/text/textformatter/ru.json";
+import id from "@/i18n/pages/text/textformatter/id.json";
+import hi from "@/i18n/pages/text/textformatter/hi.json";
+import zh from "@/i18n/pages/text/textformatter/zh.json";
+
+const locales = { pt, en, es, fr, it, de, ru, id, hi, zh };
+
+const { lang: paramLang } = Astro.params;
+const lang = (paramLang === 'en' || !paramLang) ? 'en' : paramLang;
+
+const d = locales[lang as keyof typeof locales] || locales.en;
+
+const urlPath = lang === 'en' ? '' : `/${lang}`;
+const currentUrl = `https://taptotool.com${urlPath}/text/text-formatter/`;
+---
+
+<ToolLayout
+  title={d.seo.title}
+  description={d.seo.description}
+  keywords={d.seo.keywords}
+  lang={lang}
+  canonical={currentUrl}
+>
+<script type="application/ld+json" slot="ld-json" set:html={JSON.stringify({
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": `${currentUrl}#software`,
+      "name": d.schema.app_name,
+      "alternateName": en.schema.app_name,
+      "url": currentUrl,
+      "applicationCategory": "UtilityApplication",
+      "operatingSystem": "Any",
+      "inLanguage": lang,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": d.ui.price_currency || "USD",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": { "@id": "https://taptotool.com/#organization" },
+      "description": d.schema.app_description
+    },
+    {
+      "@type": "HowTo",
+      "@id": `${currentUrl}#howto`,
+      "name": d.schema.howto_name,
+      "description": d.schema.howto_description,
+      "mainEntityOfPage": { "@id": `${currentUrl}#webpage` },
+      "totalTime": "PT1M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": d.content.step_1,
+          "text": d.content.step_1
+        },
+        {
+          "@type": "HowToStep",
+          "name": d.content.step_2,
+          "text": d.content.step_2
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": `${currentUrl}#webpage`,
+      "url": currentUrl,
+      "name": d.seo.title,
+      "isPartOf": { "@id": "https://taptotool.com/#website" },
+      "description": d.seo.description,
+      "breadcrumb": { "@id": `${currentUrl}#breadcrumb` },
+      "inLanguage": lang,
+      "mainEntity": { "@id": `${currentUrl}#software` }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": `${currentUrl}#breadcrumb`,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": d.schema.breadcrumb_home,
+          "item": "https://taptotool.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": d.schema.breadcrumb_current,
+          "item": currentUrl
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://taptotool.com/#website",
+      "url": "https://taptotool.com/",
+      "name": "Tap to Tool",
+      "publisher": { "@id": "https://taptotool.com/#organization" },
+      "inLanguage": lang
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://taptotool.com/#organization",
+      "name": "Tap to Tool",
+      "url": "https://taptotool.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://taptotool.com/web-app-manifest-512x512.png",
+        "width": "512",
+        "height": "512"
+      },
+      "sameAs": [
+        "https://www.youtube.com/@TaptoTool",
+        "https://www.youtube.com/@TaptoTool-English"
+      ]
+    }
+  ]
+})}>
+</script>
+
+  <div id="fmt-app" data-i18n={JSON.stringify(d.ui)}>
+    <div class="fmt-grupo">
+      <label for="fmt-texto-entrada">{d.ui.rotulo_entrada}</label>
+      <div class="tt-area-wrap">
+        <textarea id="fmt-texto-entrada" placeholder={d.ui.placeholder_entrada}></textarea>
+        <div id="container-paste-text" data-tt-paste>
+          <i class="fa-regular fa-clipboard"></i>
+          <p>{d.ui.paste_text}</p>
+          <p id="ctrlv">{d.ui.paste_shortcut}</p>
+        </div>
+        <div id="container-bloco-error" data-tt-erro>
+          <p>{d.ui.error_clipboard}</p>
+        </div>
+        <div class="container-icones-text" id="container-icones-textID" data-tt-icones>
+          <button type="button" id="btn-copiar-areatext" data-tt-copiar title={d.ui.tooltip_copy} aria-label={d.ui.tooltip_copy}>
+            <i class="fa-solid fa-copy"></i>
+          </button>
+          <button type="button" id="btn-exlcuir-areatext" data-tt-apagar title={d.ui.tooltip_delete} aria-label={d.ui.tooltip_delete}>
+            <i class="fa-solid fa-trash"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="fmt-opcoes">
+      <label class="fmt-checkbox-label">
+        <input type="checkbox" id="fmt-remover-quebras" checked>
+        <span>{d.ui.label_remover_quebras}</span>
+      </label>
+      <label class="fmt-checkbox-label">
+        <input type="checkbox" id="fmt-remover-espacos" checked>
+        <span>{d.ui.label_remover_espacos}</span>
+      </label>
+    </div>
+
+    <div class="fmt-acoes">
+      <button type="button" id="fmt-limpar-tudo">{d.ui.botao_limpar}</button>
+      <button type="button" id="fmt-copiar">{d.ui.botao_copiar}</button>
+    </div>
+
+    <div class="fmt-grupo">
+      <label for="fmt-texto-saida">{d.ui.rotulo_saida}</label>
+      <textarea id="fmt-texto-saida" placeholder={d.ui.placeholder_saida} readonly></textarea>
+    </div>
+
+    <div id="fmt-feedback" role="alert" aria-live="polite" hidden>{d.ui.mensagem_copiado}</div>
+  </div>
+
+  <article id="description-area" slot="SEO">
+      <header>
+          <h1>{d.content.h1_seo}</h1>
+          <p>{d.content.intro_text}</p>
+      </header>
+      <section>
+          <h2>{d.content.usage_title}</h2>
+          <ol>
+              <li>{d.content.step_1}</li>
+              <li>{d.content.step_2}</li>
+          </ol>
+      </section>
+      <section>
+          <h2>{d.content.why_use_title}</h2>
+          <p>{d.content.why_use_intro}</p>
+          <ul>
+              <li><span class="title-list">{d.content.benefit_1_title}</span><p>- {d.content.benefit_1_text}</p></li>
+              <li><span class="title-list">{d.content.benefit_2_title}</span><p>- {d.content.benefit_2_text}</p></li>
+              <li><span class="title-list">{d.content.benefit_3_title}</span><p>- {d.content.benefit_3_text}</p></li>
+              <li><span class="title-list">{d.content.benefit_4_title}</span><p>- {d.content.benefit_4_text}</p></li>
+          </ul>
+      </section>
+      <footer>
+          <div class="share-buttons">
+              <p>{d.content.footer_text}</p>
+          </div>
+      </footer>
+  </article>
+
+  <script>
+    import '@/assets/scripts/imports/textformatter.js';
+  </script>
+</ToolLayout>

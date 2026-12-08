@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "Formattatore e Pulitore di Testo Online - Tap to Tool",
+    "description": "Rimuovi interruzioni di riga extra, pulisci formattazioni indesiderate e regola la spaziatura del testo istantaneamente nel browser. Gratis e senza registrazione.",
+    "keywords": "formattatore di testo, pulire testo, rimuovere interruzioni di riga, sistemare spazi, pulire formattazione online"
+  },
+  "schema": {
+    "app_name": "Formattatore di Testo",
+    "app_description": "Strumento online gratuito per pulire formattazioni, rimuovere interruzioni di riga extra e regolare la spaziatura dei testi.",
+    "howto_name": "Come usare il Formattatore di Testo",
+    "howto_description": "Segui questi semplici passaggi per pulire e formattare qualsiasi testo incollato.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Formattatore di Testo"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "rotulo_entrada": "Incolla il tuo testo qui:",
+    "placeholder_entrada": "Digita o incolla il testo non formattato...",
+    "rotulo_saida": "Testo pulito e formattato:",
+    "placeholder_saida": "Il testo formattato apparirà qui...",
+    "label_remover_quebras": "Rimuovi interruzioni di riga extra",
+    "label_remover_espacos": "Rimuovi spazi multipli",
+    "botao_limpar": "Cancella Tutto",
+    "botao_copiar": "Copia Testo",
+    "mensagem_copiado": "Copiato con successo!",
+    "paste_text": "Clicca per incollare il tuo testo",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Prova a incollare con CTRL + V oppure verifica se è consentito che visualizziamo la tua area di trasferimento",
+    "tooltip_copy": "Copia il testo",
+    "tooltip_delete": "Cancella il testo"
+  },
+  "content": {
+    "h1_seo": "Formattatore e Pulitore di Testo Online",
+    "intro_text": "Incolla il tuo testo qui sotto per rimuovere istantaneamente formattazioni indesiderate, interruzioni di riga non necessarie e spaziatura eccessiva. Tutto direttamente nel tuo browser, con totale privacy.",
+    "usage_title": "Come usare il Formattatore di Testo",
+    "step_1": "Incolla il testo desiderato nel campo di input.",
+    "step_2": "Seleziona le opzioni di pulizia e copia subito il testo pulito.",
+    "why_use_title": "Perché usare questo strumento?",
+    "why_use_intro": "Il nostro strumento di formattazione del testo è progettato per farti risparmiare tempo quando gestisci testi copiati da PDF, e-mail o siti Web mal formattati.",
+    "benefit_1_title": "100% Gratuito",
+    "benefit_1_text": "Utilizza tutte le funzioni liberamente, senza costi o limiti di utilizzo.",
+    "benefit_2_title": "Senza Registrazione",
+    "benefit_2_text": "Non è necessario creare account, effettuare il login o fornire un'e-mail.",
+    "benefit_3_title": "Privacy Totale",
+    "benefit_3_text": "L'elaborazione avviene interamente nel tuo browser. Nessun dato viene inviato a server esterni.",
+    "benefit_4_title": "Veloce e Pratico",
+    "benefit_4_text": "Pulisci interruzioni di riga e spaziatura in pochi secondi con un solo clic.",
+    "footer_text": "Tap to Tool — Strumenti online veloci, gratuiti e sicuri per la tua vita quotidiana."
+  }
+}

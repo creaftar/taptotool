@@ -8,7 +8,8 @@
       "text_inverter": "Text reverser",
       "case_converter": "Case converter",
       "alphabetical_order": "Alphabetical order",
-      "resumebuilder": "Resume Builder"
+      "resumebuilder": "Resume Builder",
+      "textformatter": "Text Formatter"
     },
     "math_tools": {},
     "random_tools": {
@@ -57,6 +58,9 @@
     },
     "games_tools": {
       "scorecounter": "Score Counter"
+    },
+    "code_tools": {
+      "htmlformatter": "HTML Formatter"
     }
   }
 }

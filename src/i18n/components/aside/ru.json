@@ -32,6 +32,8 @@
     "contadordecps": "CPS Тест",
     "contadordeerroseacertos": "Счетчик побед и ошибок",
     "bytescounter": "Счетчик байтов",
-    "scorecounter": "Счетчик очков"
+    "scorecounter": "Счетчик очков",
+    "textformatter": "Форматирование текста",
+    "htmlformatter": "HTML-форматтер"
   }
 }

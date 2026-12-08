@@ -32,6 +32,8 @@
     "contadordecps": "Tes CPS",
     "contadordeerroseacertos": "Penghitung Benar dan Salah",
     "bytescounter": "Penghitung Byte",
-    "scorecounter": "Penghitung Skor"
+    "scorecounter": "Penghitung Skor",
+    "textformatter": "Penyusun Teks",
+    "htmlformatter": "Formatter HTML"
   }
 }

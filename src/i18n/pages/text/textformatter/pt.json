@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "Formatador e Limpador de Texto Online - Tap to Tool",
+    "description": "Remova quebras de linha extras, limpe formatações indesejadas e ajuste espaçamentos de textos instantaneamente no navegador. Grátis e sem cadastro.",
+    "keywords": "formatador de texto, limpar texto, remover quebras de linha, arrumar espacamentos, limpar formatacao online"
+  },
+  "schema": {
+    "app_name": "Formatador de Texto",
+    "app_description": "Ferramenta online gratuita para limpar formatações, remover quebras de linha extras e ajustar espaçamentos de textos.",
+    "howto_name": "Como usar o Formatador de Texto",
+    "howto_description": "Siga estes passos simples para limpar e formatar qualquer texto colado.",
+    "breadcrumb_home": "Página Inicial",
+    "breadcrumb_current": "Formatador de Texto"
+  },
+  "ui": {
+    "price_currency": "BRL",
+    "rotulo_entrada": "Cole seu texto aqui:",
+    "placeholder_entrada": "Digite ou cole o texto desformatado...",
+    "rotulo_saida": "Texto limpo e formatado:",
+    "placeholder_saida": "O texto formatado aparecerá aqui...",
+    "label_remover_quebras": "Remover quebras de linha extras",
+    "label_remover_espacos": "Remover espaços múltiplos",
+    "botao_limpar": "Limpar Tudo",
+    "botao_copiar": "Copiar Texto",
+    "mensagem_copiado": "Copiado com sucesso!",
+    "paste_text": "Clique para colar seu texto",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Tente colar com CTRL + V ou veja se está permitido que vejamos sua área de transferência",
+    "tooltip_copy": "Copiar o texto",
+    "tooltip_delete": "Limpar texto"
+  },
+  "content": {
+    "h1_seo": "Formatador e Limpador de Texto Online",
+    "intro_text": "Cole seu texto abaixo para remover instantaneamente formatações indesejadas, quebras de linha desnecessárias e espaçamentos excessivos. Tudo direto no seu navegador, com total privacidade.",
+    "usage_title": "Como usar o Formatador de Texto",
+    "step_1": "Cole o texto desejado no campo de entrada.",
+    "step_2": "Selecione as opções de limpeza e copie o texto limpo instantaneamente.",
+    "why_use_title": "Por que usar esta ferramenta?",
+    "why_use_intro": "Nossa ferramenta de formatação de texto foi desenvolvida para poupar seu tempo ao lidar com textos copiados de PDFs, e-mails ou sites mal formatados.",
+    "benefit_1_title": "100% Gratuito",
+    "benefit_1_text": "Utilize todas as funções livremente, sem cobranças ou limites de uso.",
+    "benefit_2_title": "Sem Cadastro",
+    "benefit_2_text": "Não é necessário criar contas, fazer login ou fornecer e-mail.",
+    "benefit_3_title": "Privacidade Total",
+    "benefit_3_text": "O processamento ocorre inteiramente no seu navegador. Nenhum dado é enviado para servidores externos.",
+    "benefit_4_title": "Rápido e Prático",
+    "benefit_4_text": "Limpe quebras de linha e espaçamentos em segundos com apenas um clique.",
+    "footer_text": "Tap to Tool — Ferramentas online rápidas, gratuitas e seguras para o seu dia a dia."
+  }
+}

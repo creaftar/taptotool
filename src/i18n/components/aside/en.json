@@ -32,6 +32,8 @@
     "contadordecps": "CPS Test",
     "contadordeerroseacertos": "Score Counter",
     "bytescounter": "Byte Counter",
-    "scorecounter": "Score Counter"
+    "scorecounter": "Score Counter",
+    "textformatter": "Text Formatter",
+    "htmlformatter": "HTML Formatter"
   }
 }

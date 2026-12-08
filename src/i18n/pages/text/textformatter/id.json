@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "Pemformat dan Pembersih Teks Online - Tap to Tool",
+    "description": "Hapus kelebihan baris baru, bersihkan format yang tidak diinginkan, dan sesuaikan spasi teks secara instan di peramban. Gratis dan tanpa registrasi.",
+    "keywords": "pemformat teks, bersihkan teks, hapus baris baru, rapikan spasi, bersihkan format online"
+  },
+  "schema": {
+    "app_name": "Penyusun Teks",
+    "app_description": "Alat online gratis untuk membersihkan format, menghapus kelebihan baris baru, dan menyesuaikan spasi teks.",
+    "howto_name": "Cara Menggunakan Penyusun Teks",
+    "howto_description": "Ikuti langkah-langkah sederhana ini untuk membersihkan dan memformat teks yang Anda tempel.",
+    "breadcrumb_home": "Beranda",
+    "breadcrumb_current": "Penyusun Teks"
+  },
+  "ui": {
+    "price_currency": "IDR",
+    "rotulo_entrada": "Tempel teks Anda di sini:",
+    "placeholder_entrada": "Ketik atau tempel teks yang belum diformat...",
+    "rotulo_saida": "Teks bersih dan terformat:",
+    "placeholder_saida": "Teks yang diformat akan muncul di sini...",
+    "label_remover_quebras": "Hapus kelebihan baris baru",
+    "label_remover_espacos": "Hapus beberapa spasi",
+    "botao_limpar": "Hapus Semua",
+    "botao_copiar": "Salin Teks",
+    "mensagem_copiado": "Berhasil disalin!",
+    "paste_text": "Klik untuk menempelkan teks",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Gagal menempel. Gunakan Ctrl + V atau periksa izin clipboard browser Anda.",
+    "tooltip_copy": "Salin teks",
+    "tooltip_delete": "Hapus semua"
+  },
+  "content": {
+    "h1_seo": "Pemformat dan Pembersih Teks Online",
+    "intro_text": "Tempel teks Anda di bawah ini untuk langsung menghapus format yang tidak diinginkan, jeda baris yang tidak perlu, dan spasi yang berlebihan. Semuanya langsung di peramban Anda, dengan privasi penuh.",
+    "usage_title": "Cara Menggunakan Penyusun Teks",
+    "step_1": "Tempel teks yang diinginkan ke dalam kolom masukan.",
+    "step_2": "Pilih opsi pembersihan dan salin teks bersih secara instan.",
+    "why_use_title": "Mengapa menggunakan alat ini?",
+    "why_use_intro": "Alat pemformatan teks kami dirancang untuk menghemat waktu Anda saat menangani teks yang disalin dari PDF, email, atau situs web dengan format yang buruk.",
+    "benefit_1_title": "100% Gratis",
+    "benefit_1_text": "Gunakan semua fungsi secara bebas tanpa biaya atau batasan penggunaan.",
+    "benefit_2_title": "Tanpa Registrasi",
+    "benefit_2_text": "Tidak perlu membuat akun, masuk, atau memberikan email.",
+    "benefit_3_title": "Privasi Penuh",
+    "benefit_3_text": "Pemrosesan terjadi sepenuhnya di peramban Anda. Tidak ada data yang dikirim ke server eksternal.",
+    "benefit_4_title": "Cepat dan Praktis",
+    "benefit_4_text": "Bersihkan jeda baris dan spasi dalam hitungan detik hanya dengan satu klik.",
+    "footer_text": "Tap to Tool — Alat online yang cepat, gratis, dan aman untuk aktivitas harian Anda."
+  }
+}

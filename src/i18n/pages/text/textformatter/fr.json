@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "Formateur et Nettoyeur de Texte en Ligne - Tap to Tool",
+    "description": "Supprimez les sauts de ligne superflus, nettoyez le formatage indésirable et ajustez les espaces de vos textes instantanément dans le navigateur. Gratuit et sans inscription.",
+    "keywords": "formateur de texte, nettoyer texte, supprimer sauts de ligne, corriger espaces, nettoyer formatage en ligne"
+  },
+  "schema": {
+    "app_name": "Formateur de Texte",
+    "app_description": "Outil en ligne gratuit pour nettoyer le formatage, supprimer les sauts de ligne superflus et ajuster les espaces des textes.",
+    "howto_name": "Comment utiliser le Formateur de Texte",
+    "howto_description": "Suivez ces étapes simples pour nettoyer et formater n'importe quel texte collé.",
+    "breadcrumb_home": "Accueil",
+    "breadcrumb_current": "Formateur de Texte"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "rotulo_entrada": "Collez votre texte ici :",
+    "placeholder_entrada": "Tapez ou collez le texte non formaté...",
+    "rotulo_saida": "Texte nettoyé et formaté :",
+    "placeholder_saida": "Le texte formaté apparaîtra ici...",
+    "label_remover_quebras": "Supprimer les sauts de ligne superflus",
+    "label_remover_espacos": "Supprimer les espaces multiples",
+    "botao_limpar": "Tout effacer",
+    "botao_copiar": "Copier le texte",
+    "mensagem_copiado": "Copié avec succès !",
+    "paste_text": "Cliquez pour coller votre texte",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Essayez de coller avec CTRL + V ou vérifiez si l'accès au presse-papiers est autorisé",
+    "tooltip_copy": "Copier le texte",
+    "tooltip_delete": "Effacer le texte"
+  },
+  "content": {
+    "h1_seo": "Formateur et Nettoyeur de Texte en Ligne",
+    "intro_text": "Collez votre texte ci-dessous pour supprimer instantanément les formatages indésirables, les sauts de ligne inutiles et les espaces excessifs. Le tout directement dans votre navigateur, en toute confidentialité.",
+    "usage_title": "Comment utiliser le Formateur de Texte",
+    "step_1": "Collez le texte souhaité dans le champ de saisie.",
+    "step_2": "Sélectionnez les options de nettoyage et copiez le texte propre instantanément.",
+    "why_use_title": "Pourquoi utiliser cet outil ?",
+    "why_use_intro": "Notre outil de formatage de texte a été conçu pour vous faire gagner du temps lors de la manipulation de textes copiés depuis des PDF, des e-mails ou des sites mal formatés.",
+    "benefit_1_title": "100 % Gratuit",
+    "benefit_1_text": "Utilisez toutes les fonctionnalités librement, sans frais ni limites d'utilisation.",
+    "benefit_2_title": "Sans Inscription",
+    "benefit_2_text": "Aucun compte à créer, ni connexion, ni adresse e-mail requise.",
+    "benefit_3_title": "Confidentialité Totale",
+    "benefit_3_text": "Le traitement s'effectue entièrement dans votre navigateur. Aucune donnée n'est envoyée à des serveurs externes.",
+    "benefit_4_title": "Rapide et Pratique",
+    "benefit_4_text": "Nettoyez les sauts de ligne et les espaces en quelques secondes d'un simple clic.",
+    "footer_text": "Tap to Tool — Outils en ligne rapides, gratuits et sécurisés pour votre quotidien."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "Text Online Formatieren und Bereinigen - Tap to Tool",
+    "description": "Entfernen Sie überflüssige Zeilenumbrüche, bereinigen Sie Formatierungen und passen Sie Textabstände sofort im Browser an. Kostenlos und ohne Registrierung.",
+    "keywords": "text formatieren, text bereinigen, zeilenumbrüche entfernen, abstände anpassen, formatierung online entfernen"
+  },
+  "schema": {
+    "app_name": "Text-Formatierer",
+    "app_description": "Kostenloses Online-Tool zum Bereinigen von Formatierungen, Entfernen überflüssiger Zeilenumbrüche und Anpassen von Textabständen.",
+    "howto_name": "So verwenden Sie den Text-Formatierer",
+    "howto_description": "Befolgen Sie diese einfachen Schritte, um eingefügten Text zu bereinigen und zu formatieren.",
+    "breadcrumb_home": "Startseite",
+    "breadcrumb_current": "Text-Formatierer"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "rotulo_entrada": "Fügen Sie Ihren Text hier ein:",
+    "placeholder_entrada": "Unformatierten Text eingeben oder einfügen...",
+    "rotulo_saida": "Sauberer und formatierter Text:",
+    "placeholder_saida": "Der formatierte Text wird hier angezeigt...",
+    "label_remover_quebras": "Überflüssige Zeilenumbrüche entfernen",
+    "label_remover_espacos": "Mehrfache Leerzeichen entfernen",
+    "botao_limpar": "Alles löschen",
+    "botao_copiar": "Text kopieren",
+    "mensagem_copiado": "Erfolgreich kopiert!",
+    "paste_text": "Zum Einfügen klicken",
+    "paste_shortcut": "Strg + V",
+    "error_clipboard": "Versuchen Sie es mit STRG + V oder überprüfen Sie, ob die Anzeige Ihrer Zwischenablage erlaubt ist.",
+    "tooltip_copy": "Text kopieren",
+    "tooltip_delete": "Text löschen"
+  },
+  "content": {
+    "h1_seo": "Text Online Formatieren und Bereinigen",
+    "intro_text": "Fügen Sie Ihren Text unten ein, um unerwünschte Formatierungen, unnötige Zeilenumbrüche und übermäßige Abstände sofort zu entfernen. Alles direkt in Ihrem Browser mit absoluter Privatsphäre.",
+    "usage_title": "So verwenden Sie den Text-Formatierer",
+    "step_1": "Fügen Sie den gewünschten Text in das Eingabefeld ein.",
+    "step_2": "Wählen Sie die Bereinigungsoptionen aus und kopieren Sie den bereinigten Text sofort.",
+    "why_use_title": "Warum dieses Tool verwenden?",
+    "why_use_intro": "Unser Textformatierungstool wurde entwickelt, um Ihnen Zeit zu sparen, wenn Sie mit Texten aus PDFs, E-Mails oder schlecht formatierten Websites arbeiten.",
+    "benefit_1_title": "100% Kostenlos",
+    "benefit_1_text": "Nutzen Sie alle Funktionen frei, ohne Gebühren oder Nutzungsbeschränkungen.",
+    "benefit_2_title": "Keine Registrierung",
+    "benefit_2_text": "Es ist nicht erforderlich, ein Konto zu erstellen, sich anzumelden oder eine E-Mail anzugeben.",
+    "benefit_3_title": "Vollständige Privatsphäre",
+    "benefit_3_text": "Die Verarbeitung erfolgt vollständig in Ihrem Browser. Es werden keine Daten an externe Server gesendet.",
+    "benefit_4_title": "Schnell und Praktisch",
+    "benefit_4_text": "Bereinigen Sie Zeilenumbrüche und Abstände in Sekunden mit nur einem Klick.",
+    "footer_text": "Tap to Tool — Schnelle, kostenlose und sichere Online-Tools für Ihren Alltag."
+  }
+}

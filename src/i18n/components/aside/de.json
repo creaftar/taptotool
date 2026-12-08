@@ -32,6 +32,8 @@
     "contadordecps": "CPS-Test",
     "contadordeerroseacertos": "Fehler- und Richtzähler",
     "bytescounter": "Byte-Zähler",
-    "scorecounter": "Punktezaehler"
+    "scorecounter": "Punktezaehler",
+    "textformatter": "Text-Formatierer",
+    "htmlformatter": "HTML-Formatierer"
   }
 }

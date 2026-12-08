@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "在线文本格式化与清理工具 - Tap to Tool",
+    "description": "在线一键去除多余换行符、清理不需要的格式并调整文本间距。完全免费，无需注册。",
+    "keywords": "文本格式化, 清理文本, 去除换行符, 调整间距, 在线清除格式"
+  },
+  "schema": {
+    "app_name": "文本格式化工具",
+    "app_description": "免费的在线工具，用于清理文本格式、去除多余换行符并调整间距。",
+    "howto_name": "如何使用文本格式化工具",
+    "howto_description": "按照以下简单步骤清理和格式化任何粘贴的文本。",
+    "breadcrumb_home": "首页",
+    "breadcrumb_current": "文本格式化工具"
+  },
+  "ui": {
+    "price_currency": "CNY",
+    "rotulo_entrada": "在此粘贴您的文本：",
+    "placeholder_entrada": "输入或粘贴未格式化的文本...",
+    "rotulo_saida": "清理并格式化后的文本：",
+    "placeholder_saida": "格式化后的文本将显示在此处...",
+    "label_remover_quebras": "去除多余换行符",
+    "label_remover_espacos": "去除多余空格",
+    "botao_limpar": "全部清空",
+    "botao_copiar": "复制文本",
+    "mensagem_copiado": "复制成功！",
+    "paste_text": "点击以粘贴您的文本",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "请尝试使用 CTRL + V 粘贴，或检查是否已允许我们查看您的剪贴板",
+    "tooltip_copy": "复制文本",
+    "tooltip_delete": "清空文本"
+  },
+  "content": {
+    "h1_seo": "在线文本格式化与清理工具",
+    "intro_text": "在下方粘贴您的文本，即可立即去除不需要的格式、不必要的换行符和过多的空格。所有操作均在浏览器中直接完成，充分保障您的隐私。",
+    "usage_title": "如何使用文本格式化工具",
+    "step_1": "将所需文本粘贴到输入框中。",
+    "step_2": "选择清理选项并立即复制干净的文本。",
+    "why_use_title": "为什么使用本工具？",
+    "why_use_intro": "我们的文本格式化工具旨在帮您节省处理从 PDF、电子邮件或排版混乱的网站复制文本时的时间。",
+    "benefit_1_title": "100% 免费",
+    "benefit_1_text": "免费使用所有功能，无任何收费或使用限制。",
+    "benefit_2_title": "无需注册",
+    "benefit_2_text": "无需创建账号、登录或提供电子邮件。",
+    "benefit_3_title": "完全隐私",
+    "benefit_3_text": "处理过程完全在您的浏览器中进行，不会将任何数据发送到外部服务器。",
+    "benefit_4_title": "快速便捷",
+    "benefit_4_text": "只需点击一下，即可在几秒钟内清理换行符和间距。",
+    "footer_text": "Tap to Tool — 为您的日常生活提供快速、免费且安全的在线工具。"
+  }
+}
