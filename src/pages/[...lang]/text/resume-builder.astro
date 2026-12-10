@@ -15,6 +15,7 @@ export async function getStaticPaths() {
     { params: { lang: 'id' } },
     { params: { lang: 'hi' } },
     { params: { lang: 'zh' } },
+    { params: { lang: 'ko' } },
   ];
 }
 
@@ -28,8 +29,9 @@ import ru from "@/i18n/pages/text/resumebuilder/ru.json";
 import id from "@/i18n/pages/text/resumebuilder/id.json";
 import hi from "@/i18n/pages/text/resumebuilder/hi.json";
 import zh from "@/i18n/pages/text/resumebuilder/zh.json";
+import ko from "@/i18n/pages/text/resumebuilder/ko.json";
 
-const locales = { pt, en, es, fr, it, de, ru, id, hi, zh };
+const locales = { pt, en, es, fr, it, de, ru, id, hi, zh, ko };
 
 const { lang: paramLang } = Astro.params;
 const lang = (paramLang === 'en' || !paramLang) ? 'en' : paramLang;

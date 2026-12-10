@@ -24,7 +24,7 @@
 #fmt-app textarea {
   width: 100%;
   max-width: 100%;
-  min-height: 140px;
+  min-height: 300px;
   padding: 12px;
   background-color: var(--fundo-card);
   border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));

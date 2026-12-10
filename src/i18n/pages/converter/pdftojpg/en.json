@@ -1,0 +1,49 @@
+{
+  "seo": {
+    "title": "PDF to PNG - Convert PDF to Image Free - Tap to Tool",
+    "description": "Transform your PDF pages into high-quality PNG images online for free. 100% in-browser, no installation required, and total privacy.",
+    "keywords": "pdf to png, convert pdf to image, transform pdf to png, online pdf converter"
+  },
+  "schema": {
+    "app_name": "PDF to PNG",
+    "app_description": "Free online tool to convert PDF file pages into PNG images directly in your browser.",
+    "howto_name": "How to convert PDF to PNG",
+    "howto_description": "Step-by-step guide to quickly and securely turn any PDF document into PNG image files.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "PDF to PNG"
+  },
+  "ui": {
+    "price_currency": "USD",
+    "titulo_pagina": "PDF to PNG Converter",
+    "rotulo_instrucao": "Drag and drop your PDF file here or click to browse",
+    "rotulo_qualidade": "Image Resolution:",
+    "opcao_qualidade_1": "Normal (1x)",
+    "opcao_qualidade_2": "High (2x)",
+    "opcao_qualidade_3": "Very High (3x)",
+    "botao_converter": "Convert to PNG",
+    "botao_baixar_individual": "Download PNG",
+    "botao_baixar_todos": "Download All Images (ZIP)",
+    "mensagem_processando": "Converting page {atual} of {total}...",
+    "mensagem_sucesso": "Conversion completed successfully!",
+    "erro_arquivo_invalido": "Please upload a valid PDF file.",
+    "erro_leitura": "Could not read the PDF file. It may be corrupted or password-protected."
+  },
+  "content": {
+    "h1_seo": "Online PDF to PNG Converter",
+    "intro_text": "Need to extract pages from a PDF document and turn them into images? Our tool converts your file to PNG instantly, preserving visual quality while keeping your data completely secure.",
+    "usage_title": "How to use the PDF to PNG converter",
+    "step_1": "Select the PDF file on your computer or drag it into the designated area.",
+    "step_2": "Choose the desired resolution and click convert to generate the images for each page.",
+    "why_use_title": "Advantages of using our tool",
+    "why_use_intro": "We designed a practical, fast experience focused on the complete privacy of your information.",
+    "benefit_1_title": "Local Processing",
+    "benefit_1_text": "Everything happens right in your browser. Your confidential files are never uploaded to any server.",
+    "benefit_2_title": "100% Free",
+    "benefit_2_text": "No hidden limits, no registration required, and no fees to use all features.",
+    "benefit_3_title": "Adjustable Quality",
+    "benefit_3_text": "Select different resolution scales to ensure crisp images just the way you need them.",
+    "benefit_4_title": "Total Convenience",
+    "benefit_4_text": "Download images individually or as a zip archive with a single click.",
+    "footer_text": "100% free browser-based tool. Your files never leave your device."
+  }
+}

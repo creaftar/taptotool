@@ -51,7 +51,9 @@
     "converter_tools": {
       "pngtopdf": "PNG в PDF",
       "linkgenerator": "Генератор ссылок",
-      "bytescounter": "Счетчик байтов"
+      "bytescounter": "Счетчик байтов",
+      "pdftojpg": "PDF в PNG",
+      "pdftopng": "PDF в PNG"
     },
     "date_tools": {
       "daycounter": "Счетчик дней"
@@ -60,7 +62,8 @@
       "scorecounter": "Счетчик очков"
     },
     "code_tools": {
-      "htmlformatter": "HTML-форматтер"
+      "htmlformatter": "HTML Форматтер",
+      "cssformater": "CSS Форматтер"
     }
   }
 }

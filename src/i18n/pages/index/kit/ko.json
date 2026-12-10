@@ -1,0 +1,20 @@
+{
+  "kit_section": {
+    "header": {
+      "main_title": "도구 모음 찾기"
+    },
+    "text_kit": {
+      "title": "텍스트",
+      "alt_text": "텍스트 도구 모음"
+    },
+    "math_kit": {
+      "title": "수학",
+      "alt_text": "수학 도구 모음"
+    },
+    "creaftar_promo": {
+      "alt_logo": "Creaftar 로고",
+      "description": "Creaftar는 온라인에서 십자말풀이를 만들고, 편집하고, 삭제할 수 있는 공간입니다. 친구에게 도전하고 커뮤니티의 독창적인 작품을 즐겨보세요.",
+      "button_text": "지금 Creaftar 이용하기!"
+    }
+  }
+}

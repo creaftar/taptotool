@@ -1,0 +1,69 @@
+{
+  "seo": {
+    "title": "온라인 대소문자 변환기 - Tap to Tool",
+    "description": "텍스트를 소문자, 대문자, 문장 첫 글자 대문자 또는 톤털 스타일로 즉시 변환하세요. Tap to Tool로 빠르고 쉽게 이용할 수 있습니다.",
+    "keywords": "대소문자 변환기, 대문자 변환, 소문자 변환, 텍스트 대소문자 변경, 텍스트 변환, 대문자화"
+  },
+  "schema": {
+    "app_name": "온라인 대소문자 변환기",
+    "app_description": "텍스트를 소문자, 대문자, 문장 첫 글자 대문자 또는 톤털 스타일로 즉시 변환하세요. Tap to Tool로 빠르고 쉽게 이용할 수 있습니다.",
+    "howto_name": "온라인 대소문자 변환기 사용 방법",
+    "howto_description": "텍스트 대소문자 변환기는 입력하거나 붙여넣은 텍스트의 대소문자를 변경할 수 있는 무료 온라인 도구입니다.",
+    "step1_name": "텍스트 입력",
+    "step1_text": "도구의 입력 필드에 텍스트를 복사하여 붙여넣거나 직접 입력하세요.",
+    "step2_name": "형식 선택",
+    "step2_text": "원하는 텍스트 형식을 나타내는 아이콘을 클릭합니다 (소문자, 대문자, 문장 첫 글자 대문자, 톤털).",
+    "step3_name": "결과 복사",
+    "step3_text": "변환된 텍스트 결과 필드에서 내용을 복사합니다.",
+    "breadcrumb_home": "홈",
+    "breadcrumb_current": "대소문자 변환기"
+  },
+  "ui": {
+    "h1_main": "대소문자 변환기",
+    "placeholder_input": "변환할 텍스트를 입력하거나 붙여넣으세요...",
+    "paste_text": "텍스트 붙여넣기",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "CTRL + V로 붙여넣기를 시도하거나 클립보드 접근 권한이 허용되어 있는지 확인하세요.",
+    "tooltip_copy": "텍스트 복사",
+    "tooltip_delete": "텍스트 지우기",
+    "tooltip_copy_results": "결과 복사",
+    "price_currency": "KRW"
+  },
+  "content": {
+    "h1_seo": "온라인 대소문자 변환기",
+    "intro_text": "텍스트의 대소문자를 가장 빠르고 간단하게 형식화하는 도구입니다.",
+    "usage_title": "대소문자 변환기 사용 방법은?",
+    "step_1": "텍스트 입력: 형식화하려는 텍스트를 지정된 텍스트 영역에 복사하여 붙여넣거나 입력합니다.",
+    "step_2": "형식 선택: 원하는 스타일에 해당하는 아이콘을 클릭합니다:",
+    "type_lower_title": "소문자 (abcd)",
+    "type_lower_text": "모든 텍스트를 소문자로 변환합니다.",
+    "type_upper_title": "대문자 (ABCD)",
+    "type_upper_text": "모든 텍스트를 대문자로 변환합니다.",
+    "type_sentence_title": "문장 첫 글자 대문자 (Ab. C)",
+    "type_sentence_text": "각 문장의 첫 글자를 대문자로 변환합니다.",
+    "type_troll_title": "톤털 스타일 (AbCd)",
+    "type_troll_text": "대문자와 소문자를 번갈아가며 텍스트를 변환합니다.",
+    "step_3": "결과 복사: 형식화된 텍스트가 옆의 필드에 즉시 표시되므로 복사해서 사용할 수 있습니다.",
+    "benefits_title": "텍스트 대소문자 변환기의 장점은 무엇인가요?",
+    "benefits_intro": "텍스트 대소문자 변환기는 다음과 같은 경우에 매우 유용합니다:",
+    "benefit_1_title": "빠른 표준화",
+    "benefit_1_text": "문서 전체가 필요한 표준 형식(예: 제목은 대문자, 본문은 소문자)을 따르도록 보장합니다.",
+    "benefit_2_title": "오류 수정",
+    "benefit_2_text": "Caps Lock이 켜진 상태로 실수로 입력되었거나 문장 시작 부분에 대문자가 적용되지 않은 텍스트를 빠르게 수정합니다.",
+    "benefit_3_title": "마케팅 및 소셜 미디어",
+    "benefit_3_text": "참여도를 높이기 위해 주목을끄는 제목(대문자 사용)이나 독특한 스타일의 게시물(트롤 스타일)을 만듭니다.",
+    "benefit_4_title": "콘텐츠 최적화",
+    "benefit_4_text": "가독성과 시각적 정리를 개선하기 위해 텍스트 블록을 서식화합니다.",
+    "footer_text": "대소문자 변환기로 글쓰기를 표준화하고 편집 시간을 절약하세요!"
+  },
+  "dynamic": {
+    "standard_phrase": "안녕하세요, 환영합니다. 여기에 텍스트를 입력하세요...",
+    "result_phrase": "안녕하세요, 환영합니다. 여기에 텍스트를 입력하세요..."
+  },
+  "menu": {
+    "abcd": "abcd",
+    "ABCD": "ABCD",
+    "AbC": "Ab. C",
+    "aBcD": "aBcD"
+  }
+}

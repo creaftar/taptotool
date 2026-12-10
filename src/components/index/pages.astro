@@ -17,8 +17,9 @@ import ru from "@/i18n/pages/index/pages/ru.json";
 import id from "@/i18n/pages/index/pages/id.json";
 import hi from "@/i18n/pages/index/pages/hi.json";
 import zh from "@/i18n/pages/index/pages/zh.json";
+import ko from "@/i18n/pages/index/pages/ko.json";
 
-const locales = { pt, en, es, fr, it, de, ru, id, hi, zh };
+const locales = { pt, en, es, fr, it, de, ru, id, hi, zh, ko };
 
 // Padronização da detecção do idioma
 const { lang: propLang } = Astro.props;
@@ -338,6 +339,15 @@ const url = (path: string) => getRelativeLocaleUrl(lang, path);
           <i class="fa-solid fa-code"></i>
         </div>
         <p class="page-text-icon">{d.tools_list.code_tools.htmlformatter}</p>
+      </a>
+    </div>
+
+    <div class="opcaoPage">
+      <a href={url("/code/css-formater")}>
+        <div class="page-icon page-code">
+          <i class="fa-solid fa-paintbrush"></i>
+        </div>
+        <p class="page-text-icon">{d.tools_list.code_tools.cssformater}</p>
       </a>
     </div>
 

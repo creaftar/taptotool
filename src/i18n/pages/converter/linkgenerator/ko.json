@@ -1,0 +1,59 @@
+{
+  "seo": {
+    "title": "WhatsApp, 이메일, SMS 및 웹사이트 링크 생성기 - Tap to Tool",
+    "description": "브라우저에서 바로 WhatsApp, 이메일, 전화번호, 웹사이트 링크를 즉시 생성하세요. 회원가입과 광고가 없는 100% 무료 도구입니다.",
+    "keywords": "whatsapp 링크 생성기, wa me 링크 만들기, mailto 생성기, 빠른 링크 생성기, 웹사이트 링크 만들기"
+  },
+  "schema": {
+    "app_name": "링크 생성기",
+    "app_description": "브라우저에서 직접 WhatsApp, 이메일, 전화번호, 웹사이트의 형식화된 링크를 생성할 수 있는 무료 온라인 도구입니다.",
+    "howto_name": "맞춤형 링크를 생성하는 방법",
+    "howto_description": "메시지와 웹사이트에 바로 사용할 수 있는 링크를 만드는 간단한 단계별 가이드입니다.",
+    "breadcrumb_home": "홈",
+    "breadcrumb_current": "링크 생성기"
+  },
+  "ui": {
+    "price_currency": "KRW",
+    "rotulo_tipo": "대상 유형",
+    "opcao_site": "웹사이트 또는 웹페이지",
+    "opcao_email": "이메일",
+    "opcao_telefone": "WhatsApp / 전화번호",
+    "opcao_sms": "SMS 메시지",
+    "rotulo_destino": "대상",
+    "placeholder_destino": "주소, 번호 또는 이메일을 입력하세요",
+    "rotulo_assunto": "이메일 제목",
+    "placeholder_assunto": "선택 사항 제목을 입력하세요",
+    "rotulo_mensagem": "사전 작성된 메시지",
+    "placeholder_mensagem": "선택 사항 메시지를 입력하세요",
+    "botao_gerar": "링크 생성",
+    "rotulo_resultado": "생성된 링크",
+    "placeholder_resultado": "생성된 링크가 여기에 표시됩니다",
+    "botao_copiar": "링크 복사",
+    "mensagem_copiado": "링크가 성공적으로 복사되었습니다!",
+    "erro_destino_vazio": "대상 필드를 입력해주세요.",
+    "botao_qrcode": "QR 코드 생성기로 이동",
+    "paste_text": "텍스트를 붙여넣으려면 클릭하세요",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "CTRL + V로 붙여넣거나 클립보드 접근이 허용되어 있는지 확인하세요",
+    "tooltip_copy": "텍스트 복사",
+    "tooltip_delete": "텍스트 지우기"
+  },
+  "content": {
+    "h1_seo": "WhatsApp, 이메일 및 웹사이트 링크 생성기",
+    "intro_text": "클릭 가능한 링크를 빠르게 만드세요. 대상 유형을 선택하고 필요한 정보를 입력하면 설치 없이 즉시 형식화된 링크를 얻을 수 있습니다.",
+    "usage_title": "링크 생성기 사용 방법",
+    "step_1": "WhatsApp, 이메일, SMS 또는 웹사이트 주소 등 원하는 대상 유형을 선택하세요.",
+    "step_2": "번호, 주소 또는 메시지 필드를 채우고 생성 버튼을 클릭하여 링크를 복사하세요.",
+    "why_use_title": "링크 생성기를 사용해야 하는 이유",
+    "why_use_intro": "저희 도구는 복잡한 절차 없이 커뮤니케이션 단축키를 쉽게 만들 수 있도록 개발되었습니다.",
+    "benefit_1_title": "100% 브라우저 기반",
+    "benefit_1_text": "모든 처리가 사용자의 기기에서 이루어져 빠른 속도와 완벽한 프라이버시를 보장합니다.",
+    "benefit_2_title": "회원가입 없음",
+    "benefit_2_text": "계정을 만들거나 로그인할 필요 없이 도구를 열고 바로 사용하세요.",
+    "benefit_3_title": "보장된 프라이버시",
+    "benefit_3_text": "입력한 데이터나 번호는 외부 서버로 전송되지 않습니다.",
+    "benefit_4_title": "무료",
+    "benefit_4_text": "비용이나 숨겨진 제한 없이 필요한 만큼 마음껏 사용하세요.",
+    "footer_text": "Tap to Tool 생태계의 도구입니다. 완벽한 보안을 위해 로컬에서 실행됩니다."
+  }
+}

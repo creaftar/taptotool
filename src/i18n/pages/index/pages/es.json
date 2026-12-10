@@ -51,7 +51,9 @@
     "converter_tools": {
       "pngtopdf": "PNG a PDF",
       "linkgenerator": "Generador de Enlaces",
-      "bytescounter": "Contador de Bytes"
+      "bytescounter": "Contador de Bytes",
+      "pdftojpg": "PDF a PNG",
+      "pdftopng": "PDF a PNG"
     },
     "date_tools": {
       "daycounter": "Contador de Días"
@@ -60,7 +62,8 @@
       "scorecounter": "Contador de Puntos"
     },
     "code_tools": {
-      "htmlformatter": "Formateador HTML"
+      "htmlformatter": "Formateador de HTML",
+      "cssformater": "Formateador de CSS"
     }
   }
 }

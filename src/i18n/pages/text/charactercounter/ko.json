@@ -1,0 +1,55 @@
+{
+  "seo": {
+    "title": "온라인 글자 수 세기 - Tap to Tool",
+    "description": "모든 텍스트의 글자, 문자, 단어, 줄, 문단 수를 빠르고 간편하게 계산해 주는 무료 온라인 도구입니다.",
+    "keywords": "글자 수 세기, 단어 수 세기, 문장 수 세기, 문단 수 세기, 줄 수 세기, 공백 제외 글자 수, 온라인 글자 수 계산기, 단어 및 글자 카운터"
+  },
+  "schema": {
+    "app_name": "온라인 글자 수, 단어 및 줄 수 계산기",
+    "app_description": "공백 포함 및 미포함 여부와 관계없이 모든 텍스트의 글자, 문자, 단어, 줄, 문단을 빠르고 간편하게 계산해 주는 온라인 도구입니다.",
+    "howto_name": "온라인 글자 수 세기 사용 방법",
+    "howto_description": "실시간으로 텍스트를 계산하기 위한 빠른 가이드입니다.",
+    "step1_name": "복사 및 붙여넣기",
+    "step1_text": "원하는 텍스트를 도구의 메인 입력란에 붙여넣으세요.",
+    "step2_name": "즉시 분석",
+    "step2_text": "문자, 단어, 문장, 줄 등의 결과가 실시간으로 자동 계산되어 표시됩니다.",
+    "breadcrumb_home": "홈페이지",
+    "breadcrumb_current": "글자 수 세기"
+  },
+  "ui": {
+    "h1_main": "글자 수 세기",
+    "placeholder_input": "여기에 텍스트를 입력하거나 붙여넣으세요...",
+    "paste_text": "텍스트 붙여넣기 클릭",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "CTRL + V를 사용하여 붙여넣거나 클립보드 접근 권한이 허용되어 있는지 확인하세요.",
+    "tooltip_copy": "텍스트 복사",
+    "tooltip_delete": "텍스트 지우기",
+    "tooltip_copy_results": "결과 복사",
+    "res_chars_no_spaces": "공백 제외 글자 수",
+    "res_chars": "글자 수",
+    "res_words": "단어 수",
+    "res_sentences": "문장 수",
+    "res_lines": "줄 수",
+    "res_paragraphs": "문단 수",
+    "price_currency": "KRW"
+  },
+  "content": {
+    "h1_seo": "글자 수 세기",
+    "intro_text": "글자 수 세기는 입력된 텍스트를 바탕으로 단어, 글자, 문장, 줄, 문단 수를 계산해 주는 도구입니다. 심플하고 사용하기 쉬운 디자인으로, 위 입력란에 텍스트를 입력하거나 붙여넣기만 하면 바로 옆에서 결과를 확인할 수 있습니다!",
+    "usage_title": "글자 수 세기 사용 방법",
+    "step_1": "위의 강조된 영역에 복사한 내용을 입력하거나 붙여넣으세요;",
+    "step_2": "입력란 오른쪽에서 결과를 확인하세요.",
+    "why_use_title": "글자 수 세기를 사용하는 이유는?",
+    "why_use_text": "매우 간편하고 직관적인 글자 수 세기는 예전 같으면 많은 노력이 필요했을 작업들을 유용하게 처리해 줍니다. 직접 사용해 보시고 피드백 도구를 통해 소감을 공유해 주세요. 여러분의 의견을 듣고 싶습니다.",
+    "footer_text": "글자 수 세기로 텍스트 제한을 마스터하고 게시물을 최적화하세요!"
+  },
+  "dynamic": {
+    "standard_phrase": "안녕하세요, 환영합니다. 여기에 텍스트를 입력하세요...",
+    "char_no_spaces": "공백 제외 글자 수",
+    "characters": "글자 수",
+    "words": "단어 수",
+    "sentences": "문장",
+    "lines": "줄",
+    "paragraphs": "문단"
+  }
+}

@@ -34,6 +34,9 @@
     "bytescounter": "बाइट्स काउंटर",
     "scorecounter": "स्कोर काउंटर",
     "textformatter": "टेक्स्ट फ़ॉर्मatter",
-    "htmlformatter": "HTML फ़ॉर्मatटर"
+    "htmlformatter": "HTML फ़อร์मैट",
+    "cssformater": "CSS फॉर्मatter",
+    "pdftojpg": "PDF से PNG",
+    "pdftopng": "PDF से PNG"
   }
 }

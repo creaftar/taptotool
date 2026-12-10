@@ -51,7 +51,9 @@
     "converter_tools": {
       "pngtopdf": "PNG 转 PDF",
       "linkgenerator": "链接生成器",
-      "bytescounter": "字节计数器"
+      "bytescounter": "字节计数器",
+      "pdftojpg": "PDF 转 PNG",
+      "pdftopng": "PDF 转 PNG"
     },
     "date_tools": {
       "daycounter": "日期计算器"
@@ -60,7 +62,8 @@
       "scorecounter": "计分器"
     },
     "code_tools": {
-      "htmlformatter": "HTML 格式化工具"
+      "htmlformatter": "HTML 格式化",
+      "cssformater": "CSS格式化工具"
     }
   }
 }

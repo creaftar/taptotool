@@ -1,0 +1,51 @@
+{
+  "seo": {
+    "title": "Konversi PDF ke PNG Online Gratis - Tap to Tool",
+    "description": "Ubah halaman PDF menjadi gambar PNG secara online dan gratis. 100% di browser, tanpa registrasi, tanpa instalasi, dan tanpa mengunggah file ke server.",
+    "keywords": "pdf ke png, konversi pdf ke gambar, ubah pdf ke png, konverter pdf online, tap to tool"
+  },
+  "schema": {
+    "app_name": "PDF ke PNG",
+    "app_description": "Alat online dan gratis untuk mengonversi halaman file PDF menjadi gambar PNG langsung di browser.",
+    "howto_name": "Cara mengonversi PDF ke PNG",
+    "howto_description": "Panduan langkah demi langkah yang simpel untuk mengubah halaman dokumen PDF menjadi gambar PNG berkualitas.",
+    "breadcrumb_home": "Beranda",
+    "breadcrumb_current": "PDF ke PNG"
+  },
+  "ui": {
+    "price_currency": "IDR",
+    "rotulo_arquivo": "Pilih file PDF:",
+    "placeholder_arquivo": "Tidak ada file yang dipilih",
+    "rotulo_pagina": "Halaman untuk dikonversi:",
+    "opcao_todas_paginas": "Semua halaman",
+    "rotulo_resolucao": "Kualitas / Skala:",
+    "opcao_escala_1": "Normal (1x)",
+    "opcao_escala_2": "Tinggi (2x)",
+    "opcao_escala_3": "Sangat Tinggi (3x)",
+    "botao_converter": "Konversi ke PNG",
+    "botao_baixar_todos": "Unduh semua gambar (ZIP)",
+    "botao_baixar_individual": "Unduh PNG",
+    "msg_carregando": "Memproses PDF...",
+    "msg_sucesso": "Konversi berhasil diselesaikan!",
+    "msg_erro_formato": "Silakan pilih file PDF yang valid.",
+    "msg_erro_senha": "PDF ini dilindungi kata sandi dan tidak dapat diproses."
+  },
+  "content": {
+    "h1_seo": "Konverter PDF ke PNG Online dan Gratis",
+    "intro_text": "Ubah halaman dokumen PDF Anda menjadi gambar PNG yang tajam dalam hitungan detik. Semuanya diproses langsung di perangkat Anda, menjamin privasi total.",
+    "usage_title": "Cara menggunakan konverter PDF ke PNG",
+    "step_1": "Klik pilih file dan tentukan dokumen PDF dari komputer atau ponsel Anda.",
+    "step_2": "Pilih apakah Anda ingin mengonversi semua halaman atau halaman tertentu, lalu klik Konversi untuk menghasilkan dan mengunduh gambar PNG Anda.",
+    "why_use_title": "Mengapa menggunakan Tap to Tool untuk mengonversi PDF?",
+    "why_use_intro": "Alat kami dikembangkan untuk menawarkan kemudahan praktis dan keamanan total dalam mengelola file Anda.",
+    "benefit_1_title": "100% Gratis",
+    "benefit_1_text": "Tanpa biaya tersembunyi, tanpa batasan penggunaan, dan tanpa perlu berlangganan.",
+    "benefit_2_title": "Privasi Total",
+    "benefit_2_text": "File Anda tidak pernah meninggalkan komputer Anda. Pemrosesan berjalan 100% di browser Anda.",
+    "benefit_3_title": "Tanpa Instalasi",
+    "benefit_3_text": "Buka di browser perangkat apa pun, baik komputer, tablet, maupun ponsel pintar.",
+    "benefit_4_title": "Cepat dan Praktis",
+    "benefit_4_text": "Antarmuka yang bersih dan lugas untuk mengonversi dokumen Anda tanpa ribet.",
+    "footer_text": "Tap to Tool — Alat yang cepat, gratis, dan aman yang berjalan langsung di browser Anda."
+  }
+}

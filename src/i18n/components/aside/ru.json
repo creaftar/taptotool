@@ -34,6 +34,9 @@
     "bytescounter": "Счетчик байтов",
     "scorecounter": "Счетчик очков",
     "textformatter": "Форматирование текста",
-    "htmlformatter": "HTML-форматтер"
+    "htmlformatter": "HTML Форматтер",
+    "cssformater": "CSS Форматтер",
+    "pdftojpg": "PDF в PNG",
+    "pdftopng": "PDF в PNG"
   }
 }

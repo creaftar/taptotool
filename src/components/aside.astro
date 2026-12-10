@@ -11,8 +11,9 @@ import ru from "@/i18n/components/aside/ru.json";
 import id from "@/i18n/components/aside/id.json";
 import hi from "@/i18n/components/aside/hi.json";
 import zh from "@/i18n/components/aside/zh.json";
+import ko from "@/i18n/components/aside/ko.json";
 
-const locales = { pt, en, es, fr, it, de, ru, id, hi, zh };
+const locales = { pt, en, es, fr, it, de, ru, id, hi, zh, ko };
 
 const { lang = 'en' } = Astro.props;
 const languageCode = lang.split('-')[0] as keyof typeof locales;
@@ -270,6 +271,13 @@ const getActiveId = (idPagina: string) => (paginaCerta === idPagina ? "opcaoAtiv
       <a href={`${urlPrefix}/code/html-formatter/`} aria-label={d.aside.htmlformatter}>
         <i class="fa-solid fa-code aside-icon"></i>
         <p class="aside-text-icon">{d.aside.htmlformatter}</p>
+      </a>
+    </div>
+
+    <div class="opcaoAside" data-pagina="css-formater" id={getActiveId("css-formater")}>
+      <a href={`${urlPrefix}/code/css-formater/`} aria-label={d.aside.cssformater}>
+        <i class="fa-solid fa-paintbrush aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.cssformater}</p>
       </a>
     </div>
     

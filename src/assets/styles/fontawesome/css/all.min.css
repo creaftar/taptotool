@@ -420,3 +420,9 @@
 .fa-rotate-right:before {
     content: "\f2f9";
 }
+.fa-paste:before {
+    content: "\f0ea";
+}
+.fa-file-pdf:before {
+    content: "\f1c1";
+}

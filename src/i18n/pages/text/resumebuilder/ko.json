@@ -1,0 +1,62 @@
+{
+  "seo": {
+    "title": "무료 온라인 이력서 작성기 - Tap to Tool",
+    "description": "간단한 양식을 채워 전문적인 이력서를 빠르게 만드세요. 100% 무료, 브라우저에서 바로 사용, 회원가입 및 데이터 업로드 없음.",
+    "keywords": "이력서 작성기, 온라인 이력서 만들기, 무료 이력서, PDF 이력서 만들기, CV 생성기"
+  },
+  "schema": {
+    "app_name": "이력서 작성기",
+    "app_description": "브라우저에서 직접 전문적인 이력서를 만들고 서식화할 수 있는 무료 온라인 도구입니다.",
+    "howto_name": "온라인 이력서 만드는 법",
+    "howto_description": "양식 필드에 세부 정보를 입력하고 실시간으로 결과를 미리 본 뒤 이력서를 PDF로 저장하세요.",
+    "breadcrumb_home": "홈",
+    "breadcrumb_current": "이력서 작성기"
+  },
+  "ui": {
+    "price_currency": "KRW",
+    "rotulo_nome": "성명",
+    "placeholder_nome": "예: 홍길동",
+    "rotulo_cargo": "지원 직무",
+    "placeholder_cargo": "예: 프론트엔드 개발자",
+    "rotulo_email": "이메일",
+    "placeholder_email": "example@email.com",
+    "rotulo_telefone": "전화번호",
+    "placeholder_telefone": "(11) 99999-9999",
+    "rotulo_local": "위치",
+    "placeholder_local": "서울, 대한민국",
+    "rotulo_resumo": "자기소개",
+    "placeholder_resumo": "경력과 목표에 대한 간단한 설명...",
+    "rotulo_experiencia": "경력 사항",
+    "placeholder_experiencia": "회사명, 직책, 근무 기간 및 주요 업무...",
+    "rotulo_formacao": "학력 사항",
+    "placeholder_formacao": "전공/학과, 학교명 및 졸업 연도...",
+    "rotulo_habilidades": "보유 기술",
+    "placeholder_habilidades": "JavaScript, HTML, CSS, 프로젝트 관리...",
+    "botao_gerar": "이력서 업데이트",
+    "botao_imprimir": "PDF로 저장 / 인쇄",
+    "titulo_preview": "이력서 미리보기",
+    "paste_text": "텍스트를 붙여넣으려면 클릭하세요",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "CTRL + V로 붙여넣기를 시도하거나 클립보드 권한이 허용되어 있는지 확인하세요",
+    "tooltip_copy": "텍스트 복사",
+    "tooltip_delete": "텍스트 지우기"
+  },
+  "content": {
+    "h1_seo": "무료 온라인 이력서 작성기",
+    "intro_text": "빠르고 간편하게 전문적인 이력서를 만드세요. 아래 양식에 정보를 입력하면 PDF로 바로 저장할 수 있는 서식화된 문서가 생성됩니다.",
+    "usage_title": "이력서 작성기 사용법",
+    "step_1": "양식 필드에 개인 정보, 경력 사항, 학력 및 보유 기술을 입력하세요.",
+    "step_2": "화면에서 결과를 즉시 확인하고 버튼을 클릭하여 PDF로 저장하거나 인쇄하세요.",
+    "why_use_title": "왜 이력서 작성기를 사용해야 할까요?",
+    "why_use_intro": "이 도구는 깔끔하고 군더더기 없는 문서를 쉽게 만들 수 있도록 설계되었습니다.",
+    "benefit_1_title": "100% 무료",
+    "benefit_1_text": "숨겨진 수수료가 없고 계정 생성이나 구독이 필요하지 않습니다.",
+    "benefit_2_title": "완벽한 개인정보 보호",
+    "benefit_2_text": "개인 데이터는 컴퓨터 외부로 전송되지 않습니다. 모든 처리가 브라우저에서 로컬로 이루어집니다.",
+    "benefit_3_title": "PDF 즉시 생성",
+    "benefit_3_text": "브라우저의 기본 인쇄 기능을 사용하여 깔끔하고 전문적인 PDF 파일을 생성하세요.",
+    "benefit_4_title": "빠르고 간편함",
+    "benefit_4_text": "불필요한 복잡함 없이, 인사담당자가 원하는 핵심에 집중한 클래식하고 우수한 레이아웃입니다.",
+    "footer_text": "이 도구는 기기 내에서 완전히 실행됩니다. 어떠한 개인 데이터도 서버에 수집되거나 저장되지 않습니다."
+  }
+}

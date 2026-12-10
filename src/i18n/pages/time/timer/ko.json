@@ -1,0 +1,49 @@
+{
+  "seo": {
+    "title": "온라인 타이머 - Tap to Tool",
+    "description": "Tap to Tool의 온라인 타이머로 여러 개의 카운트다운을 생성하세요. 업무, 운동, 요리에 이상적입니다. 설정이 자동으로 저장됩니다.",
+    "keywords": "온라인 타이머, 타이머 online, 카운트다운, 시간 측정, 멀티 타이머, 공부 타이머",
+    "canonical": "https://taptotool.com/timer"
+  },
+  "schema": {
+    "app_name": "온라인 타이머 Tap to Tool",
+    "app_description": "자동 저장 및 맞춤 설정 기능이 있는 여러 개의 온라인 카운트다운 타이머를 만드세요.",
+    "howto_name": "온라인 타이머 사용법",
+    "howto_description": "온라인 타이머는 시간 측정을 위한 무료이고 정확한 도구입니다.",
+    "step1_name": "시작 및 일시정지",
+    "step1_text": "재생/일시정지 아이콘(▶/⏸)을 클릭하여 타이머를 일시정지하거나 다시 시작하세요.",
+    "step2_name": "랩/반복",
+    "step2_text": "랩 버튼을 클릭하여 타이머가 연속으로 5번 울리도록 허용(또는 해제)하세요.",
+    "breadcrumb_home": "홈",
+    "breadcrumb_current": "온라인 타이머"
+  },
+  "ui": {
+    "h1": "온라인 카운트다운 타이머",
+    "intro_text": "Tap to Tool의 온라인 타이머를 사용하면 여러 카운트다운을 동시에 관리할 수 있어 정확성과 체계적인 정리가 필요한 분들에게 이상적입니다.",
+    "new_timer_button": "+ 새 타이머",
+    "current_time_label": "현재 시각",
+    "placeholder_timer_name": "타이머 이름 (예: 집중, 요리)",
+    "unit_currency": "KRW"
+  },
+  "content": {
+    "features_title": "타이머 주요 기능",
+    "feature_1_title": "멀티 타이머",
+    "feature_1_text": "다양한 작업을 위해 여러 카운트다운을 동시에 시작하세요.",
+    "feature_2_title": "맞춤 설정",
+    "feature_2_text": "각 타이머의 이름을 지정하여 용도를 빠르게 파악하세요.",
+    "feature_3_title": "정리 정돈",
+    "feature_3_text": "카드를 드래그하여 먼저 끝나는 타이머의 우선순위를 정하세요.",
+    "feature_4_title": "자동 기억",
+    "feature_4_text": "설정한 타이머는 지속적으로 사용할 수 있도록 브라우저에 저장됩니다.",
+    "usage_title": "사용 방법",
+    "usage_step_1": "1. '+ 새 타이머'를 클릭하여 목록에 새 카운터를 추가합니다.",
+    "usage_step_2": "2. 숫자 필드에 원하는 시간(시, 분, 초)을 설정합니다.",
+    "usage_step_3": "3. 카드 제목을 클릭하여 이름을 변경합니다.",
+    "usage_step_4": "4. 카운트다운을 시작하고 카드를 드래그하여 화면을 정리합니다.",
+    "footer_share_text": "여러 타이머가 필요하신가요? Tap to Tool의 타이머를 이용해 보세요!"
+  },
+  "dynamic": {
+    "default_timer_name": "이름 없는 타이머",
+    "choose_audio": "오디오 선택"
+  }
+}

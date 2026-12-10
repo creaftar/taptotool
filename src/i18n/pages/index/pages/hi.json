@@ -51,7 +51,9 @@
     "converter_tools": {
       "pngtopdf": "PNG से PDF",
       "linkgenerator": "लिंक जनरेटर",
-      "bytescounter": "बाइट्स काउंटर"
+      "bytescounter": "बाइट्स काउंटर",
+      "pdftojpg": "PDF से PNG",
+      "pdftopng": "PDF से PNG"
     },
     "date_tools": {
       "daycounter": "दिनों की गणना"
@@ -60,7 +62,8 @@
       "scorecounter": "स्कोर काउंटर"
     },
     "code_tools": {
-      "htmlformatter": "HTML फ़ॉर्मatटर"
+      "htmlformatter": "HTML फ़อร์मैट",
+      "cssformater": "CSS फॉर्मatter"
     }
   }
 }

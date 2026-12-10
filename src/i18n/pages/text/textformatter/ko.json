@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "온라인 텍스트 포맷터 및 정리 도구 - Tap to Tool",
+    "description": "브라우저에서 즉시 불필요한 줄바꿈을 제거하고, 원치 않는 서식을 정리하며, 텍스트 공백을 조정하세요. 무료이며 회원가입이 필요 없습니다.",
+    "keywords": "텍스트 포맷터, 텍스트 정리, 줄바꿈 제거, 공백 정렬, 온라인 서식 제거"
+  },
+  "schema": {
+    "app_name": "텍스트 포맷터",
+    "app_description": "텍스트 서식을 정리하고, 불필요한 줄바꿈을 제거하며, 공백을 조정할 수 있는 무료 온라인 도구입니다.",
+    "howto_name": "텍스트 포맷터 사용 방법",
+    "howto_description": "간단한 단계를 따라 붙여넣은 텍스트를 정리하고 포맷팅하세요.",
+    "breadcrumb_home": "홈",
+    "breadcrumb_current": "텍스트 포맷터"
+  },
+  "ui": {
+    "price_currency": "KRW",
+    "rotulo_entrada": "여기에 텍스트를 붙여넣으세요:",
+    "placeholder_entrada": "서식이 없는 텍스트를 입력하거나 붙여넣으세요...",
+    "rotulo_saida": "정리 및 포맷된 텍스트:",
+    "placeholder_saida": "포맷된 텍스트가 여기에 표시됩니다...",
+    "label_remover_quebras": "불필요한 줄바꿈 제거",
+    "label_remover_espacos": "중복 공백 제거",
+    "botao_limpar": "모두 지우기",
+    "botao_copiar": "텍스트 복사",
+    "mensagem_copiado": "성공적으로 복사되었습니다!",
+    "paste_text": "텍스트 붙여넣기 클릭",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "CTRL + V를 사용하여 붙여넣거나 클립보드 접근 권한이 허용되어 있는지 확인하세요.",
+    "tooltip_copy": "텍스트 복사",
+    "tooltip_delete": "텍스트 지우기"
+  },
+  "content": {
+    "h1_seo": "온라인 텍스트 포맷터 및 정리 도구",
+    "intro_text": "아래에 텍스트를 붙여넣어 원치 않는 서식, 불필요한 줄바꿈, 과도한 공백을 즉시 제거하세요. 완전한 프라이버시를 유지하며 브라우저에서 바로 처리됩니다.",
+    "usage_title": "텍스트 포맷터 사용 방법",
+    "step_1": "입력창에 원하는 텍스트를 붙여넣습니다.",
+    "step_2": "정리 옵션을 선택하고 정리된 텍스트를 즉시 복사합니다.",
+    "why_use_title": "이 도구를 사용해야 하는 이유",
+    "why_use_intro": "당사의 텍스트 포맷팅 도구는 PDF, 이메일 또는 잘못 포맷된 웹사이트에서 복사한 다룰 때 시간을 절약할 수 있도록 개발되었습니다.",
+    "benefit_1_title": "100% 무료",
+    "benefit_1_text": "요금 청구이나 사용 제한 없이 모든 기능을 자유롭게 이용하세요.",
+    "benefit_2_title": "회원가입 없음",
+    "benefit_2_text": "계정 생성, 로그인, 이메일 제공이 필요하지 않습니다.",
+    "benefit_3_title": "완벽한 프라이버시",
+    "benefit_3_text": "모든 처리가 브라우저 내에서 이루어집니다. 어떠한 데이터도 외부 서버로 전송되지 않습니다.",
+    "benefit_4_title": "빠르고 실용적",
+    "benefit_4_text": "클릭 한 번으로 몇 초 만에 줄바꿈과 공백을 정리하세요.",
+    "footer_text": "Tap to Tool — 일상 업무를 위한 빠르고 무료이며 안전한 온라인 도구 모음."
+  }
+}

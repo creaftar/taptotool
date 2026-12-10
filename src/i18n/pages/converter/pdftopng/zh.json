@@ -1,0 +1,51 @@
+{
+  "seo": {
+    "title": "免费在线 PDF 转 PNG 转换器 - Tap to Tool",
+    "description": "免费在线将 PDF 页面转换为 PNG 图片。100% 在浏览器中运行，无需注册、无需安装、无需上传文件至服务器。",
+    "keywords": "pdf转png, pdf转图片, pdf转png转换器, 在线pdf转换, tap to tool"
+  },
+  "schema": {
+    "app_name": "PDF 转 PNG",
+    "app_description": "免费的在线工具，直接在浏览器中将 PDF 文件页面转换为 PNG 图片。",
+    "howto_name": "如何将 PDF 转为 PNG",
+    "howto_description": "简单步骤，将 PDF 文档页面转换为高清 PNG 图片。",
+    "breadcrumb_home": "首页",
+    "breadcrumb_current": "PDF 转 PNG"
+  },
+  "ui": {
+    "price_currency": "CNY",
+    "rotulo_arquivo": "选择 PDF 文件：",
+    "placeholder_arquivo": "未选择任何文件",
+    "rotulo_pagina": "要转换的页面：",
+    "opcao_todas_paginas": "所有页面",
+    "rotulo_resolucao": "质量 / 缩放：",
+    "opcao_escala_1": "普通 (1x)",
+    "opcao_escala_2": "高清 (2x)",
+    "opcao_escala_3": "超高清 (3x)",
+    "botao_converter": "转换为 PNG",
+    "botao_baixar_todos": "下载所有图片 (ZIP)",
+    "botao_baixar_individual": "下载 PNG",
+    "msg_carregando": "正在处理 PDF...",
+    "msg_sucesso": "转换成功完成！",
+    "msg_erro_formato": "请选择一个有效的 PDF 文件。",
+    "msg_erro_senha": "此 PDF 受密码保护，无法处理。"
+  },
+  "content": {
+    "h1_seo": "在线免费 PDF 转 PNG 转换器",
+    "intro_text": "几秒钟内将您的 PDF 文档页面转换为清晰的 PNG 图片。所有操作均在您的设备上直接处理，确保绝对隐私。",
+    "usage_title": "如何使用 PDF 转 PNG 转换器",
+    "step_1": "点击选择文件，从电脑或手机中选择您的 PDF 文档。",
+    "step_2": "选择转换所有页面还是特定页面，然后点击转换以生成并下载您的 PNG 图片。",
+    "why_use_title": "为什么使用 Tap to Tool 转换 PDF？",
+    "why_use_intro": "我们的工具旨在为您处理文件时提供极致的便利和完全的安全性。",
+    "benefit_1_title": "100% 免费",
+    "benefit_1_text": "无隐藏费用，无使用限制，无需订阅。",
+    "benefit_2_title": "完全隐私",
+    "benefit_2_text": "您的文件永远不会离开您的电脑。处理过程 100% 在您的浏览器中运行。",
+    "benefit_3_title": "无需安装",
+    "benefit_3_text": "在任何设备的浏览器中即可打开，无论是电脑、平板还是智能手机。",
+    "benefit_4_title": "快速便捷",
+    "benefit_4_text": "简洁直观的界面，让您轻松转换文档，毫无压力。",
+    "footer_text": "Tap to Tool — 快速、免费、安全的工具，直接在您的浏览器中运行。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "seo": {
+    "title": "무제한 무료 QR 코드 생성기 - Tap to Tool",
+    "description": "무제한으로 여러 개의 QR 코드를 무료로 만들고 맞춤설정하세요. 색상 변경, 크기 조절, 배경 제거 및 고화질 다운로드를 즉시 이용하세요.",
+    "keywords": "QR 코드 생성기, 무료 QR 코드, 무제한 QR 코드, QR 코드 만들기, 맞춤 QR 코드 생성기, 배경 없는 QR 코드, 여러 QR 코드 만들기"
+  },
+  "schema": {
+    "app_name": "무제한 무료 QR 코드 생성기 - Tap to Tool",
+    "app_description": "색상, 크기, 투명 배경 옵션을 사용하여 무제한으로 여러 QR 코드를 생성하고 맞춤설정할 수 있는 무료 도구입니다.",
+    "howto_name": "QR 코드를 생성하고 맞춤설정하는 방법",
+    "howto_description": "온라인 도구를 사용하여 무제한 맞춤 QR 코드를 만드는 방법을 알아보세요.",
+    "breadcrumb_home": "홈",
+    "breadcrumb_current": "QR 코드 생성기"
+  },
+  "ui": {
+    "h1": "무제한 무료 QR 코드 생성기",
+    "intro_text": "제한 없이 빠르고 무료로 필요한 만큼 QR 코드를 만들고, 맞춤설정하고, 다운로드하세요. 색상을 변경하고, 배경을 제거하며, 코드를 손쉽게 정리하세요.",
+    "price_currency": "KRW"
+  },
+  "content": {
+    "features_title": "주요 기능",
+    "feature_custom": "완벽한 맞춤설정: 코드 및 배경 색상을 선택하거나 배경을 완전히 제거하세요.",
+    "feature_unlimited": "무제한 생성: 제한이나 비용 없이 여러 QR 코드를 동시에 만드세요.",
+    "feature_download": "즉시 다운로드: 인쇄나 디지털 용도로 바로 사용할 수 있는 고해상도 QR 코드를 다운로드하세요.",
+    "feature_privacy": "보장된 프라이버시: 데이터와 링크는 브라우저에서 직접 처리됩니다.",
+    "usage_title": "사용 방법",
+    "usage_step1": "입력란에 원하는 링크, 텍스트 또는 정보를 입력하세요.",
+    "usage_step2": "제목을 맞춤설정하여 QR 코드를 시각적으로 정리하세요.",
+    "usage_step3": "크기를 조절하고, 색상을 선택하거나 배경 제거 옵션을 체크하세요.",
+    "usage_step4": "다운로드 버튼을 클릭하여 QR 코드 이미지를 저장하세요.",
+    "tips_title": "맞춤설정 팁",
+    "tip_colors": "스캐너로 쉽게 읽을 수 있도록 코드와 배경 사이에 대비가 높은 색상을 사용하세요.",
+    "tip_size": "인쇄되거나 표시될 장소에 맞춰 QR 코드 크기를 조절하세요.",
+    "tip_download": "다양한 용도로 여러 QR 코드를 한 번에 만들고 다운로드할 수 있습니다.",
+    "footer_text": "지금 바로 Tap to Tool에서 무제한 QR 코드를 만들고 맞춤설정해 보세요!"
+  },
+  "dynamic": {
+    "remove_bg": "배경 제거",
+    "default_title": "내 QR 코드",
+    "placeholder_link": "https://website.com",
+    "download_btn": "QR 코드 다운로드"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "search_section": {
+    "placeholder": "도구 검색..."
+  },
+  "tools_list": {
+    "text_tools": {
+      "char_counter": "글자 수 계산기",
+      "text_inverter": "텍스트 반전기",
+      "case_converter": "대소문자 변환기",
+      "alphabetical_order": "가나다순 정렬",
+      "resumebuilder": "이력서 생성기",
+      "textformatter": "텍스트 포맷터"
+    },
+    "math_tools": {},
+    "random_tools": {
+      "random_number": "두 숫자 사이 난수 생성기",
+      "name_picker_wheel": "무작위 이름 뽑기 룰렛",
+      "dice": "온라인 주사위",
+      "sortlist": "온라인 무작위 추첨기",
+      "wordbingogenerator": "단어 빙고",
+      "cnpjgenerator": "CNPJ 생성기",
+      "namegenerator": "이름 생성기"
+    },
+    "time_tools": {
+      "alarm_clock": "온라인 알람시계",
+      "stopwatch": "온라인 스톱워치",
+      "timer": "온라인 타이머",
+      "contadordeestudos": "공부 타이머"
+    },
+    "encrypt_tools": {
+      "qrcode": "QR 코드 생성기",
+      "passwordgenerator": "비밀번호 생성기"
+    },
+    "external_links": {
+      "creaftar": "Creaftar - 크로스워드 만들기",
+      "elobetter": "EloBetter - 리그 오브 레전드 티어 올리는 법 배우기"
+    },
+    "game_tools": {
+      "crossword_generator": "온라인 십자말풀이 만들기",
+      "word_search_generator": "온라인 단어 찾기 퍼즐 만들기"
+    },
+    "performance_tools": {
+      "click_counter": "클릭 카운터",
+      "reactiontimetest": "반응 속도 테스트",
+      "contadordecps": "CPS 테스트",
+      "contadordeerroseacertos": "점수 카운터"
+    },
+    "assets_tools": {
+      "icons": "아이콘 라이브러리"
+    },
+    "converter_tools": {
+      "pngtopdf": "PNG를 PDF로",
+      "linkgenerator": "링크 생성기",
+      "bytescounter": "바이트 카운터",
+      "pdftojpg": "PDF PNG 변환",
+      "pdftopng": "PDF PNG 변환"
+    },
+    "date_tools": {
+      "daycounter": "날짜 계산기"
+    },
+    "games_tools": {
+      "scorecounter": "점수 카운터"
+    },
+    "code_tools": {
+      "htmlformatter": "HTML 포맷터",
+      "cssformater": "CSS 포맷터"
+    }
+  }
+}

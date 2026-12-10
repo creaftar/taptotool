@@ -34,6 +34,9 @@
     "bytescounter": "Penghitung Byte",
     "scorecounter": "Penghitung Skor",
     "textformatter": "Penyusun Teks",
-    "htmlformatter": "Formatter HTML"
+    "htmlformatter": "Pewarna HTML",
+    "cssformater": "Pewarna CSS",
+    "pdftojpg": "PDF ke PNG",
+    "pdftopng": "PDF ke PNG"
   }
 }

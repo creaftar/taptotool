@@ -1,27 +1,27 @@
 {
   "seo": {
     "title": "Formatter HTML Online Gratis - Tap to Tool",
-    "description": "Format dan rapikan kode HTML Anda secara online dengan cepat dan gratis. 100% di browser, tanpa registrasi, dan tanpa kirim data.",
-    "keywords": "formatter html, pemformat html, rapikan html berantakan, bersihkan html online, beautifier html"
+    "description": "Format dan rapikan kode HTML Anda secara online dengan cepat dan gratis. 100% di browser, tanpa registrasi dan tanpa pengiriman data.",
+    "keywords": "formatter html, pembersih html, rapikan html acak, perata html online, beautifier html"
   },
   "schema": {
     "app_name": "Formatter HTML",
-    "app_description": "Alat online gratis untuk memformat, membersihkan, dan merapikan kode HTML langsung di browser Anda.",
+    "app_description": "Alat online gratis untuk memformat, membersihkan, dan merapikan kode HTML langsung di browser.",
     "howto_name": "Cara memformat HTML online",
-    "howto_description": "Langkah mudah untuk mengatur dan merapikan kode HTML yang berantakan.",
+    "howto_description": "Langkah-langkah sederhana untuk mengatur dan merapikan kode HTML yang berantakan.",
     "breadcrumb_home": "Beranda",
     "breadcrumb_current": "Formatter HTML"
   },
   "ui": {
     "price_currency": "IDR",
     "titulo_principal": "Formatter HTML",
-    "rotulo_entrada": "Tempel HTML Anda yang berantakan di sini:",
-    "placeholder_entrada": "<div>\n<p>Contoh HTML tidak teratur...</p>\n</div>",
+    "rotulo_entrada": "Tempel kode HTML Anda yang berantakan di sini:",
+    "placeholder_entrada": "<div>\n<p>Contoh HTML yang tidak beraturan...</p>\n</div>",
     "botao_formatar": "Format HTML",
-    "botao_limpar": "Hapus",
+    "botao_limpar": "Bersihkan",
     "rotulo_saida": "HTML yang diformat dan bersih:",
     "botao_copiar": "Salin Kode",
-    "mensagem_copiado": "Kode berhasil disalin!",
+    "botao_copiado": "Tersalin!",
     "mensagem_vazio": "Silakan masukkan beberapa kode HTML untuk diformat.",
     "paste_text": "Klik untuk menempelkan teks",
     "paste_shortcut": "Ctrl + V",
@@ -31,20 +31,20 @@
   },
   "content": {
     "h1_seo": "Formatter HTML Online",
-    "intro_text": "Tempel kode HTML Anda yang berantakan di bawah ini dan buat agar bersih, mudah dibaca, dan tersusun rapi dalam hitungan detik. Semuanya berjalan langsung di browser Anda dengan privasi penuh.",
+    "intro_text": "Tempel kode HTML Anda yang tidak beraturan di bawah ini dan buat menjadi bersih, mudah dibaca, dan tersusun rapi dalam hitungan detik. Semuanya berjalan langsung di browser Anda dengan privasi total.",
     "usage_title": "Cara Menggunakan Formatter HTML",
-    "step_1": "Tempel kode HTML Anda ke dalam kotak teks input.",
-    "step_2": "Klik 'Format HTML' untuk mendapatkan hasil yang bersih dan teratur secara otomatis.",
+    "step_1": "Tempel kode HTML Anda ke dalam kotak teks masukan.",
+    "step_2": "Klik 'Format HTML' untuk mendapatkan hasil yang bersih dan terorganisir secara otomatis.",
     "why_use_title": "Mengapa Menggunakan Formatter HTML Kami?",
-    "why_use_intro": "Dirancang untuk memudahkan hari-hari pengembang dan pelajar, menawarkan pengalaman yang bersih dan aman.",
+    "why_use_intro": "Dirancang untuk memudahkan pekerjaan sehari-hari pengembang dan pelajar, menawarkan pengalaman yang bersih dan aman.",
     "benefit_1_title": "100% Gratis",
-    "benefit_1_text": "Gunakan semua fitur tanpa membayar apa pun dan tanpa batas penggunaan.",
-    "benefit_2_title": "Privasi Penuh",
+    "benefit_1_text": "Gunakan semua fungsi tanpa membayar sepeser pun dan tanpa batasan penggunaan.",
+    "benefit_2_title": "Privasi Total",
     "benefit_2_text": "Kode diproses sepenuhnya di browser Anda. Tidak ada data yang dikirim ke server eksternal.",
     "benefit_3_title": "Tanpa Registrasi",
-    "benefit_3_text": "Buka alat dan langsung mulai gunakan, tanpa perlu membuat akun atau masuk.",
+    "benefit_3_text": "Buka alat dan langsung gunakan tanpa perlu membuat akun atau masuk.",
     "benefit_4_title": "Cepat dan Praktis",
     "benefit_4_text": "Antarmuka intuitif yang dirancang untuk memberikan hasil instan hanya dengan satu klik.",
-    "footer_text": "Alat gratis yang terintegrasi dengan ekosistem Tap to Tool."
+    "footer_text": "Alat gratis yang terintegrasi dalam ekosistem Tap to Tool."
   }
 }

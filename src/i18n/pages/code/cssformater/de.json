@@ -1,0 +1,49 @@
+{
+  "seo": {
+    "title": "CSS Formatter Online Kostenlos - Tap to Tool",
+    "description": "Formatiere und indentiere deinen CSS-Code schnell und kostenlos online. 100% im Browser, ohne Registrierung und ohne Datenversand.",
+    "keywords": "css formatter, css formatieren, css einrücken, stylesheet formatieren, css aufräumen"
+  },
+  "schema": {
+    "app_name": "CSS Formatter - Tap to Tool",
+    "app_description": "Kostenloses Online-Tool zum Formatieren und Indentieren von CSS-Code direkt im Browser.",
+    "howto_name": "Wie man den CSS Formatter benutzt",
+    "howto_description": "Schritt-für-Schritt-Anleitung, um CSS-Code schnell zu organisieren und zu formatieren.",
+    "breadcrumb_home": "Startseite",
+    "breadcrumb_current": "CSS Formatter"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "rotulo_entrada": "Füge dein unformatiertes CSS hier ein:",
+    "rotulo_saida": "Formatiertes und sauberes CSS:",
+    "botao_formatar": "CSS formatieren",
+    "botao_limpar": "Löschen",
+    "botao_copiar": "Code kopieren",
+    "botao_copiado_sucesso": "Kopiert",
+    "mensagem_copiado": "Code erfolgreich kopiert!",
+    "mensagem_vazio": "Bitte gib etwas CSS-Code zum Formatieren ein.",
+    "paste_text": "Klicken zum Einfügen",
+    "paste_shortcut": "Strg + V",
+    "error_clipboard": "Versuchen Sie es mit STRG + V oder überprüfen Sie, ob die Anzeige Ihrer Zwischenablage erlaubt ist.",
+    "tooltip_copy": "Text kopieren",
+    "tooltip_delete": "Text löschen"
+  },
+  "content": {
+    "h1_seo": "Online CSS Formatter",
+    "intro_text": "Füge deinen unformatierten CSS-Code unten ein, um ihn in Sekundenschnelle sauber, lesbar und perfekt eingereiht zu machen. Alles läuft direkt in deinem Browser bei voller Privatsphäre ab.",
+    "usage_title": "Wie man den CSS Formatter benutzt",
+    "step_1": "Füge deinen CSS-Code in das Eingabefeld ein.",
+    "step_2": "Klicke auf 'CSS formatieren', um automatisch das saubere und organisierte Ergebnis zu erhalten.",
+    "why_use_title": "Warum unseren CSS Formatter verwenden?",
+    "why_use_intro": "Entwickelt, um den Alltag von Entwicklern und Studenten zu vereinfachen, mit einer sauberen und sicheren Benutzererfahrung.",
+    "benefit_1_title": "100% Kostenlos",
+    "benefit_1_text": "Nutze alle Funktionen kostenlos und ohne Nutzungslimits.",
+    "benefit_2_title": "Volle Privatsphäre",
+    "benefit_2_text": "Der Code wird vollständig in deinem Browser verarbeitet. Es werden keine Daten an externe Server gesendet.",
+    "benefit_3_title": "Keine Registrierung",
+    "benefit_3_text": "Öffne das Tool und starte sofort, ohne ein Konto erstellen oder dich anmelden zu müssen.",
+    "benefit_4_title": "Schnell und Praktisch",
+    "benefit_4_text": "Intuitive Benutzeroberfläche, die mit nur einem Klick sofortige Ergebnisse liefert.",
+    "footer_text": "Kostenloses Tool, integriert in das Tap to Tool-Ökosystem."
+  }
+}

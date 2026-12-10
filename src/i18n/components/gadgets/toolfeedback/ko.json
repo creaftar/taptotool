@@ -1,0 +1,14 @@
+{
+  "gadget": {
+    "feedback_title": "도구 피드백",
+    "email_placeholder": "example@gmail.com (선택사항)",
+    "textarea_placeholder": "여기에 피드백을 남겨주세요",
+    "send_button": "보내기",
+    "copy_button": "복사"
+  },
+  "dynamic": {
+    "success_message": "피드백이 성공적으로 전송되었습니다!",
+    "error_message": "피드백 전송 중 오류가 발생했습니다. 나중에 다시 시도해 주세요.",
+    "COPIED": "복사됨!"
+  }
+}

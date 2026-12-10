@@ -1,0 +1,46 @@
+{
+  "seo": {
+    "title": "온라인 공부 타이머 & 스톱워치 - Tap to Tool",
+    "description": "브라우저에 기록이 저장되는 과목별 공부 시간을 측정하세요. 무료, 웹 기반, 회원가입 불필요.",
+    "keywords": "공부 타이머, 공부 스톱워치, 학습 시간 측정, 공부 계획 타이머, 과목별 공부 시간 기록"
+  },
+  "schema": {
+    "app_name": "공부 타이머",
+    "app_description": "과목별 공부 시간을 측정하고 로컬 저장소로 투자한 시간을 추적할 수 있는 무료 온라인 도구입니다.",
+    "howto_name": "공부 타이머 사용 방법",
+    "howto_description": "과목별 공부 시간을 측정하는 방법에 대한 단계별 가이드입니다.",
+    "breadcrumb_home": "홈",
+    "breadcrumb_current": "공부 타이머"
+  },
+  "ui": {
+    "price_currency": "KRW",
+    "rotulo_disciplina": "📖 과목 또는 주제:",
+    "placeholder_disciplina": "예: 수학, 역사...",
+    "botao_iniciar": "시작",
+    "botao_pausar": "일시정지",
+    "botao_parar": "블록 종료",
+    "botao_limpar": "세션 초기화",
+    "rotulo_tempo_atual": "현재 블록 시간:",
+    "rotulo_historico": "세션 블록 기록",
+    "rotulo_total_sessao": "총 공부 시간:",
+    "mensagem_sem_registros": "이 세션에 기록된 블록이 없습니다."
+  },
+  "content": {
+    "h1_seo": "공부 타이머",
+    "intro_text": "집중력을 유지하고 학습 시간을 간단하게 관리하세요. 과목별로 공부 블록을 측정하고 브라우저에 저장되는 기록으로 진행 상황을 확인하세요.",
+    "usage_title": "공부 타이머 사용 방법",
+    "step_1": "지정된 입력란에 공부할 과목이나 주제 이름을 입력하세요.",
+    "step_2": "'시작'을 눌러 측정을 시작하고, '일시정지'로 쉬어가며, '블록 종료'를 눌러 세션 동안 공부한 시간을 영구적으로 기록하세요.",
+    "why_use_title": "저희 공부 타이머를 사용해야 하는 이유",
+    "why_use_intro": "복잡함 없이 집중 시간을 관리해야 하는 분들을 위한 가볍고 실용적인 솔루션입니다.",
+    "benefit_1_title": "100% 무료",
+    "benefit_1_text": "숨겨진 비용이나 요금 없이 모든 기능을 자유롭게 사용하세요.",
+    "benefit_2_title": "회원가입 없음",
+    "benefit_2_text": "계정 생성 없이 페이지를 열고 즉시 시간을 측정하세요.",
+    "benefit_3_title": "보장된 프라이버시",
+    "benefit_3_text": "모든 기능은 브라우저에서 실행되며 기록은 외부 서버로 전송되지 않고 IndexedDB에 로컬로 저장됩니다.",
+    "benefit_4_title": "과목 집중",
+    "benefit_4_text": "과목별로 시간을 나누어 각 과목에 얼마나 투자했는지 정확히 확인하세요.",
+    "footer_text": "Tap to Tool — 브라우저에서 바로 사용하는 빠르고 무료인 도구."
+  }
+}

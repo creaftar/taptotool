@@ -1,0 +1,47 @@
+{
+  "seo": {
+    "title": "CPS 테스트: 무료 초당 클릭 수 테스트 - Tap to Tool",
+    "description": "초당 클릭 수를 얼마나 기록할 수 있는지 확인해 보세요. 5초, 10초, 15초 동안 브라우저에서 바로 무료로 즐기는 온라인 CPS 테스트.",
+    "keywords": "cps 테스트, 초당 클릭 수, 클릭 속도 테스트, 온라인 cps 테스트, 클릭 카운터"
+  },
+  "schema": {
+    "app_name": "CPS 테스트 - Tap to Tool",
+    "app_description": "브라우저에서 바로 초당 클릭 속도를 측정할 수 있는 무료 온라인 도구입니다.",
+    "howto_name": "CPS 테스트 방법",
+    "howto_description": "초당 클릭 속도를 테스트하는 간단한 단계별 가이드.",
+    "breadcrumb_home": "홈",
+    "breadcrumb_current": "CPS 테스트"
+  },
+  "ui": {
+    "price_currency": "KRW",
+    "titulo_principal": "CPS 테스트 (초당 클릭 수)",
+    "rotulo_tempo": "시간 선택:",
+    "opcao_5s": "5초",
+    "opcao_10s": "10초",
+    "opcao_15s": "15초",
+    "rotulo_contador_tempo": "남은 시간:",
+    "rotulo_total_cliques": "클릭 수:",
+    "instrucao_clique": "가능한 한 빠르게 여기를 클릭하세요!",
+    "mensagem_inicio": "첫 번째 클릭과 동시에 테스트가 시작됩니다.",
+    "resultado_cps_rotulo": "내 CPS:",
+    "botao_reiniciar": "테스트 다시 시작"
+  },
+  "content": {
+    "h1_seo": "CPS 테스트 - 초당 클릭 수",
+    "intro_text": "빠르고 무료인 이 CPS 테스트로 클릭 속도를 측정해 보세요. 원하는 시간을 선택하고 표시된 영역을 최대한 빠르게 클릭하여 결과를 확인하세요.",
+    "usage_title": "CPS 테스트 사용 방법",
+    "step_1": "옵션 메뉴에서 테스트 지속 시간(5초, 10초 또는 15초)을 선택합니다.",
+    "step_2": "지정된 영역에 커서를 놓고 최대한 빠르게 클릭하기 시작하세요. 타이머가 자동으로 시작됩니다.",
+    "why_use_title": "Tap to Tool의 CPS 테스트를 선택해야 하는 이유",
+    "why_use_intro": "모든 기기에서 빠르고 가볍게 이용할 수 있도록 설계된 도구입니다.",
+    "benefit_1_title": "100% 무료",
+    "benefit_1_text": "비용, 수수료, 유료 버전이 전혀 없습니다.",
+    "benefit_2_title": "완벽한 프라이버시",
+    "benefit_2_text": "브라우저에서 완전히 실행됩니다. 클릭 데이터는 서버로 전송되지 않습니다.",
+    "benefit_3_title": "회원가입 없음",
+    "benefit_3_text": "계정을 만들 필요 없이 페이지를 열고 즉시 테스트를 시작하세요.",
+    "benefit_4_title": "가볍고 빠른 속도",
+    "benefit_4_text": "무거운 라이브러리 없이 개발되어 모든 클릭에 즉각적으로 반응합니다.",
+    "footer_text": "Tap to Tool의 도구 - 브라우저에서 바로 사용하는 무료 유틸리티."
+  }
+}

@@ -21,7 +21,7 @@
     "botao_limpar": "Limpar",
     "rotulo_saida": "HTML formatado e limpo:",
     "botao_copiar": "Copiar Código",
-    "mensagem_copiado": "Código copiado com sucesso!",
+    "botao_copiado": "Copiado!",
     "mensagem_vazio": "Por favor, insira algum código HTML para formatar.",
     "paste_text": "Clique para colar seu texto",
     "paste_shortcut": "Ctrl + V",

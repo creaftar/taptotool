@@ -1,0 +1,45 @@
+{
+  "seo": {
+    "title": "테스트용 유효한 CNPJ 생성기 - Tap to Tool",
+    "description": "양식 및 시스템 테스트를 위해 유효한 CNPJ 번호를 즉시 생성하세요. 100% 무료이며 브라우저에서 바로 실행됩니다.",
+    "keywords": "cnpj 생성기, 유효한 cnpj, 테스트용 cnpj 생성, 서식이 있는 cnpj 생성기"
+  },
+  "schema": {
+    "app_name": "CNPJ 생성기",
+    "app_description": "소프트웨어 테스트를 위해 유효한 CNPJ 번호를 생성하는 무료 온라인 도구입니다.",
+    "howto_name": "유효한 CNPJ를 생성하는 방법",
+    "howto_description": "테스트를 위해 서식이 지정된 CNPJ 또는 숫자만 있는 CNPJ 번호를 생성하는 간단한 단계별 가이드입니다.",
+    "breadcrumb_home": "홈",
+    "breadcrumb_current": "CNPJ 생성기"
+  },
+  "ui": {
+    "price_currency": "KRW",
+    "titulo_pagina": "유효한 CNPJ 생성기",
+    "rotulo_pontuacao": "서식(기호) 포함",
+    "rotulo_quantidade": "CNPJ 개수:",
+    "rotulo_saida": "생성된 CNPJ",
+    "botao_gerar": "CNPJ 생성",
+    "botao_copiar": "CNPJ 복사",
+    "mensagem_copiado": "성공적으로 복사되었습니다!",
+    "mensagem_vazio": "복사하려면 CNPJ를 하나 이상 생성하세요.",
+    "placeholder_saida": "시작하려면 CNPJ 생성을 클릭하세요..."
+  },
+  "content": {
+    "h1_seo": "유효한 CNPJ 생성기",
+    "intro_text": "CNPJ를 검증하는 양식이나 시스템을 테스트해야 하나요? 올바르게 계산된 검증 자릿수를 가진 유효한 CNPJ 번호를 생성하려면 무료 온라인 생성기를 사용하세요.",
+    "usage_title": "CNPJ 생성기 사용 방법",
+    "step_1": "서식(표준 형식)이 포함된 CNPJ를 원하시는지, 아니면 숫자만 있는 CNPJ를 원하시는지 선택하세요.",
+    "step_2": "생성할 CNPJ 개수를 설정하고 버튼을 클릭하여 번호를 즉시 만드세요.",
+    "why_use_title": "CNPJ 생성기를 사용해야 하는 이유는 무엇인가요?",
+    "why_use_intro": "저희 도구는 유효한 더미 데이터가 필요한 개발자, 테스터, 분석가를 위해 개발되었습니다.",
+    "benefit_1_title": "100% 무료",
+    "benefit_1_text": "비용이나 일일 사용량 제한 없이 필요한 만큼 언제든지 사용하세요.",
+    "benefit_2_title": "보장된 개인정보 보호",
+    "benefit_2_text": "모든 기능이 브라우저에서 직접 실행됩니다. 어떠한 데이터도 서버로 전송되거나 저장되지 않습니다.",
+    "benefit_3_title": "정확한 검증",
+    "benefit_3_text": "생성된 모든 번호는 브라질 연방 국세청에서 사용하는 공식 검증 자릿수 계산 알고리즘을 거칩니다.",
+    "benefit_4_title": "편리성",
+    "benefit_4_text": "테스트에 사용할 수 있도록 단 한 번의 클릭으로 생성된 결과를 복사하세요.",
+    "footer_text": "Tap to Tool - 브라우저에서 바로 사용하는 빠르고 무료인 도구."
+  }
+}

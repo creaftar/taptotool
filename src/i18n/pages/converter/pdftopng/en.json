@@ -1,0 +1,51 @@
+{
+  "seo": {
+    "title": "Free Online PDF to PNG Converter - Tap to Tool",
+    "description": "Convert PDF pages into PNG images online for free. 100% in-browser, no registration, no installation, and no file uploads to servers.",
+    "keywords": "pdf to png, convert pdf to image, transform pdf to png, online pdf converter, tap to tool"
+  },
+  "schema": {
+    "app_name": "PDF to PNG",
+    "app_description": "Free online tool to convert PDF document pages into PNG images directly in your browser.",
+    "howto_name": "How to convert PDF to PNG",
+    "howto_description": "Simple step-by-step guide to turn PDF document pages into high-quality PNG images.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "PDF to PNG"
+  },
+  "ui": {
+    "price_currency": "USD",
+    "rotulo_arquivo": "Select PDF file:",
+    "placeholder_arquivo": "No file chosen",
+    "rotulo_pagina": "Pages to convert:",
+    "opcao_todas_paginas": "All pages",
+    "rotulo_resolucao": "Quality / Scale:",
+    "opcao_escala_1": "Normal (1x)",
+    "opcao_escala_2": "High (2x)",
+    "opcao_escala_3": "Very High (3x)",
+    "botao_converter": "Convert to PNG",
+    "botao_baixar_todos": "Download all images (ZIP)",
+    "botao_baixar_individual": "Download PNG",
+    "msg_carregando": "Processing PDF...",
+    "msg_sucesso": "Conversion completed successfully!",
+    "msg_erro_formato": "Please select a valid PDF file.",
+    "msg_erro_senha": "This PDF is password-protected and cannot be processed."
+  },
+  "content": {
+    "h1_seo": "Free Online PDF to PNG Converter",
+    "intro_text": "Turn pages of your PDF documents into sharp PNG images in seconds. Everything is processed directly on your device, ensuring total privacy.",
+    "usage_title": "How to use the PDF to PNG converter",
+    "step_1": "Click select file and choose the PDF document on your computer or mobile device.",
+    "step_2": "Choose whether to convert all pages or a specific page and click Convert to generate and download your PNG images.",
+    "why_use_title": "Why use Tap to Tool to convert PDF?",
+    "why_use_intro": "Our tool was designed to offer convenience and total security when handling your files.",
+    "benefit_1_title": "100% Free",
+    "benefit_1_text": "No hidden fees, no usage limits, and no subscription required.",
+    "benefit_2_title": "Total Privacy",
+    "benefit_2_text": "Your files never leave your computer. Processing runs 100% in your browser.",
+    "benefit_3_title": "No Installation",
+    "benefit_3_text": "Open in the browser on any device, whether computer, tablet, or smartphone.",
+    "benefit_4_title": "Fast and Practical",
+    "benefit_4_text": "Clean and straightforward interface for you to convert your documents without hassle.",
+    "footer_text": "Tap to Tool — Fast, free, and secure tools running directly in your browser."
+  }
+}

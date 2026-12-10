@@ -34,6 +34,9 @@
     "bytescounter": "Compteur d'octets",
     "scorecounter": "Compteur de Points",
     "textformatter": "Formateur de Texte",
-    "htmlformatter": "Formateur HTML"
+    "htmlformatter": "Formateur HTML",
+    "cssformater": "Formateur CSS",
+    "pdftojpg": "PDF en PNG",
+    "pdftopng": "PDF en PNG"
   }
 }

@@ -1,0 +1,51 @@
+{
+  "seo": {
+    "title": "무료 온라인 PDF PNG 변환기 - Tap to Tool",
+    "description": "PDF 페이지를 온라인에서 무료로 PNG 이미지로 변환하세요. 설치나 회원가입 없이 브라우저에서 100% 안전하게 처리됩니다.",
+    "keywords": "pdf png 변환, pdf를 이미지로, pdf png 변환기, 온라인 pdf 변환, tap to tool"
+  },
+  "schema": {
+    "app_name": "PDF PNG 변환",
+    "app_description": "브라우저에서 직접 PDF 파일의 페이지를 PNG 이미지로 변환하는 무료 온라인 도구입니다.",
+    "howto_name": "PDF를 PNG로 변환하는 방법",
+    "howto_description": "PDF 문서 페이지를 고화질 PNG 이미지로 변환하는 간단한 단계별 가이드입니다.",
+    "breadcrumb_home": "홈",
+    "breadcrumb_current": "PDF PNG 변환"
+  },
+  "ui": {
+    "price_currency": "KRW",
+    "rotulo_arquivo": "PDF 파일 선택:",
+    "placeholder_arquivo": "선택된 파일 없음",
+    "rotulo_pagina": "변환할 페이지:",
+    "opcao_todas_paginas": "모든 페이지",
+    "rotulo_resolucao": "화질 / 배율:",
+    "opcao_escala_1": "일반 (1x)",
+    "opcao_escala_2": "고화질 (2x)",
+    "opcao_escala_3": "초고화질 (3x)",
+    "botao_converter": "PNG로 변환",
+    "botao_baixar_todos": "모든 이미지 다운로드 (ZIP)",
+    "botao_baixar_individual": "PNG 다운로드",
+    "msg_carregando": "PDF 처리 중...",
+    "msg_sucesso": "변환이 성공적으로 완료되었습니다!",
+    "msg_erro_formato": "올바른 PDF 파일을 선택해 주세요.",
+    "msg_erro_senha": "이 PDF는 비밀번호로 보호되어 있어 처리할 수 없습니다."
+  },
+  "content": {
+    "h1_seo": "온라인 무료 PDF PNG 변환기",
+    "intro_text": "PDF 문서 페이지를 몇 초 만에 선명한 PNG 이미지로 변환하세요. 모든 과정이 기기 내에서 직접 처리되어 완벽한 프라이버시를 보장합니다.",
+    "usage_title": "PDF PNG 변환기 사용 방법",
+    "step_1": "파일 선택을 클릭하고 컴퓨터나 모바일에서 PDF 문서를 선택하세요.",
+    "step_2": "모든 페이지 또는 특정 페이지를 선택하여 변환한 뒤 PNG 이미지를 생성하고 다운로드하세요.",
+    "why_use_title": "Tap to Tool PDF 변환기를 선택해야 하는 이유",
+    "why_use_intro": "저희 도구는 파일 작업 시 편리함과 완벽한 보안을 제공하도록 설계되었습니다.",
+    "benefit_1_title": "100% 무료",
+    "benefit_1_text": "숨겨진 수수료나 사용량 제한이 없으며 구독도 필요하지 않습니다.",
+    "benefit_2_title": "완벽한 프라이버시",
+    "benefit_2_text": "파일이 컴퓨터 외부로 전송되지 않습니다. 브라우저에서 100% 처리됩니다.",
+    "benefit_3_title": "설치 필요 없음",
+    "benefit_3_text": "컴퓨터, 태블릿, 스마트폰 등 모든 기기의 브라우저에서 바로 사용하세요.",
+    "benefit_4_title": "빠르고 간편함",
+    "benefit_4_text": "복잡함 없이 문서를 변환할 수 있는 깔끔하고 직관적인 인터페이스입니다.",
+    "footer_text": "Tap to Tool — 브라우저에서 바로 실행되는 빠르고 무료이며 안전한 도구 모음."
+  }
+}

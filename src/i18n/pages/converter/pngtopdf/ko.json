@@ -1,0 +1,44 @@
+{
+  "seo": {
+    "title": "PNG를 PDF로 무료 온라인 변환 - Tap to Tool",
+    "description": "브라우저에서 직접 흰색 배경과 상세한 미리보기로 여러 PNG 이미지를 PDF로 변환하세요. 미리기를 클릭하여 다운로드, 회원가입이 필요 없습니다.",
+    "keywords": "png pdf 변환, 여러 png 이미지 pdf로, png를 pdf로 변환, 온라인 png pdf 변환기, 흰색 배경 png pdf"
+  },
+  "schema": {
+    "app_name": "PNG를 PDF로 변환",
+    "app_description": "상세한 미리보기 및 클릭 다운로드 기능으로 여러 PNG 이미지를 브라우저에서 직접 PDF 파일로 변환하는 온라인 도구입니다.",
+    "howto_name": "PNG를 PDF로 변환하는 방법",
+    "howto_description": "여러 PNG 이미지를 흰색 배경의 PDF 문서로 변환하는 간단한 단계별 가이드입니다.",
+    "breadcrumb_home": "홈",
+    "breadcrumb_current": "PNG를 PDF로 변환"
+  },
+  "ui": {
+    "price_currency": "KRW",
+    "titulo_principal": "PNG를 PDF로 변환",
+    "instrucao_colagem": "파일 선택",
+    "legenda_drop": "또는 여기에 파일을 놓으세요",
+    "texto_preview": "이미지를 클릭하여 변환하고 PDF를 다운로드하세요",
+    "texto_contador_paginas": "페이지 1 / 1",
+    "mensagem_sucesso": "PDF가 성공적으로 생성되어 다운로드되었습니다!",
+    "mensagem_erro_formato": "유효한 PNG 이미지를 입력하거나 선택해 주세요.",
+    "mensagem_vazio": "미리보기를 보려면 이미지를 하나 이상 추가하세요."
+  },
+  "content": {
+    "h1_seo": "온라인 PNG를 PDF로 변환",
+    "intro_text": "상세한 미리보기, 흰색 배경, 미리보기 클릭 시 즉시 다운로드 기능으로 여러 PNG 이미지를 PDF 파일로 변환하세요. 모든 과정이 기기 내에서 처리되어 완벽한 프라이버시를 보장합니다.",
+    "usage_title": "PNG를 PDF 변환기 사용 방법",
+    "step_1": "여러 PNG 파일을 선택하거나 표시된 영역에 이미지를 붙여넣으세요.",
+    "step_2": "흰색 배경과 페이지 카운터가 있는 미리보기를 확인하고, 미리보기를 클릭하여 몇 초 만에 준비된 PDF 파일을 변환하고 다운로드하세요.",
+    "why_use_title": "Tap to Tool을 선택해야 하는 이유",
+    "why_use_intro": "저희 도구는 보안을 타협하지 않으면서도 편리함을 제공하도록 개발되었습니다.",
+    "benefit_1_title": "100% 브라우저 내 작동",
+    "benefit_1_text": "파일이 컴퓨터나 모바일 기기를 절대 벗어나지 않습니다.",
+    "benefit_2_title": "회원가입 없음",
+    "benefit_2_text": "계정을 만들거나 로그인할 필요 없이 원하는 만큼 무료로 사용하세요.",
+    "benefit_3_title": "완전 무료",
+    "benefit_3_text": "숨겨진 비용, 구독 또는 제한적인 한도가 없습니다.",
+    "benefit_4_title": "빠르고 가벼움",
+    "benefit_4_text": "서버 대기열이나 인터넷 지연 없이 사용할 수 있습니다.",
+    "footer_text": "Tap to Tool - 브라우저에서 바로 실행되는 무료 온라인 도구."
+  }
+}

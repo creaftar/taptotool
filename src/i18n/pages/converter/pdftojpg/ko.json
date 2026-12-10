@@ -1,0 +1,49 @@
+{
+  "seo": {
+    "title": "PDF PNG 변환 - 무료 PDF 이미지 변환기 - Tap to Tool",
+    "description": "온라인에서 무료로 PDF 페이지를 PNG 이미지로 변환하세요. 프로그램 설치 없이 브라우저에서 100% 안전하고 빠르게 처리됩니다.",
+    "keywords": "pdf png 변환, pdf를 이미지로, pdf png 변환기, 온라인 pdf 변환"
+  },
+  "schema": {
+    "app_name": "PDF PNG 변환",
+    "app_description": "브라우저에서 직접 PDF 파일 페이지를 PNG 이미지로 변환해주는 무료 온라인 도구입니다.",
+    "howto_name": "PDF를 PNG로 변환하는 방법",
+    "howto_description": "모든 PDF 문서를 빠르고 안전하게 PNG 이미지 파일로 변환하는 단계별 안내입니다.",
+    "breadcrumb_home": "홈",
+    "breadcrumb_current": "PDF PNG 변환"
+  },
+  "ui": {
+    "price_currency": "KRW",
+    "titulo_pagina": "PDF PNG 변환기",
+    "rotulo_instrucao": "여기에 PDF 파일을 끌어다 놓거나 클릭하여 선택하세요",
+    "rotulo_qualidade": "이미지 해상도:",
+    "opcao_qualidade_1": "일반 (1x)",
+    "opcao_qualidade_2": "고화질 (2x)",
+    "opcao_qualidade_3": "초고화질 (3x)",
+    "botao_converter": "PNG로 변환",
+    "botao_baixar_individual": "PNG 다운로드",
+    "botao_baixar_todos": "모든 이미지 다운로드 (ZIP)",
+    "mensagem_processando": "{total}개 중 {atual}번째 페이지 변환 중...",
+    "mensagem_sucesso": "변환이 완료되었습니다!",
+    "erro_arquivo_invalido": "유효한 PDF 파일을 업로드해 주세요.",
+    "erro_leitura": "PDF 파일을 읽을 수 없습니다. 손상되었거나 보호된 파일일 수 있습니다."
+  },
+  "content": {
+    "h1_seo": "온라인 PDF PNG 변환기",
+    "intro_text": "PDF 문서에서 페이지를 추출하여 이미지로 변환해야 하나요? 저희 도구는 시각적 품질을 유지하면서 데이터의 완전한 보안을 보장하며 즉시 PNG로 변환해 줍니다.",
+    "usage_title": "PDF PNG 변환기 사용 방법",
+    "step_1": "컴퓨터에서 PDF 파일을 선택하거나 지정된 영역으로 드래그하세요.",
+    "step_2": "원하는 해상도를 선택하고 변환을 클릭하여 각 페이지의 이미지를 생성합니다.",
+    "why_use_title": "저희 도구를 사용해야 하는 이유",
+    "why_use_intro": "정보의 완전한 프라이버시에 초점을 맞춘 실용적이고 빠른 경험을 제공합니다.",
+    "benefit_1_title": "로컬 처리",
+    "benefit_1_text": "모든 작업이 브라우저에서 직접 수행됩니다. 기밀 파일이 서버로 절대 전송되지 않습니다.",
+    "benefit_2_title": "100% 무료",
+    "benefit_2_text": "숨겨진 제한, 가입 절차, 요금 없이 모든 기능을 무료로 이용하세요.",
+    "benefit_3_title": "조절 가능한 품질",
+    "benefit_3_text": "다양한 해상도 배율을 선택하여 필요에 맞는 선명한 이미지를 얻을 수 있습니다.",
+    "benefit_4_title": "완벽한 편리함",
+    "benefit_4_text": "클릭 한 번으로 개별 이미지를 다운로드하거나 압축 파일로 한 번에 다운로드하세요.",
+    "footer_text": "브라우저에서 실행되는 100% 무료 도구입니다. 파일은 기기를 절대 벗어나지 않습니다."
+  }
+}

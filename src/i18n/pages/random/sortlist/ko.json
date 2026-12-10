@@ -1,0 +1,47 @@
+{
+  "seo": {
+    "title": "온라인 이름 및 숫자 추첨기 - Tap to Tool",
+    "description": "이름, 숫자 또는 목록의 모든 항목을 빠르고 무료로 안전하게 추첨하세요. 브라우저에서 100% 로컬로 처리됩니다.",
+    "keywords": "온라인 추첨기, 이름 추첨,랜덤 추첨, 목록 추첨기, 무료 추첨 도구"
+  },
+  "schema": {
+    "app_name": "온라인 추첨기",
+    "app_description": "사용자 지정 목록에서 무작위 추첨을 수행하는 간단한 도구입니다.",
+    "howto_name": "온라인 추첨기 사용 방법",
+    "howto_description": "간단한 단계를 따라 무작위 추첨을 진행해 보세요.",
+    "breadcrumb_home": "홈",
+    "breadcrumb_current": "온라인 추첨기"
+  },
+  "ui": {
+    "price_currency": "KRW",
+    "label_lista": "항목을 입력하세요 (줄바꿈으로 구분):",
+    "placeholder_lista": "예시:\n김철수\n이영희\n박민수\n옵션 A\n옵션 B",
+    "btn_sortear": "추첨하기!",
+    "label_resultado": "추첨 결과:",
+    "msg_erro_vazio": "추첨을 수행하려면 유효한 항목을 하나 이상 입력해 주세요.",
+    "msg_resultado_prefixo": "당첨된 항목: ",
+    "paste_text": "텍스트를 붙여넣으려면 클릭하세요",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "CTRL + V로 붙여넣거나 클립보드 접근 권한이 허용되어 있는지 확인하세요",
+    "tooltip_copy": "텍스트 복사",
+    "tooltip_delete": "텍스트 지우기"
+  },
+  "content": {
+    "h1_seo": "온라인 추첨기: 이름과 항목을 즉시 무작위로 선택하세요",
+    "intro_text": "공정하고 빠른 방법으로 누군가나 무언가를 선택해야 하시나요? 저희 온라인 추첨기를 사용하면 나만의 목록을 입력하고 클릭 한 번으로 무작위 항목을 고를 수 있습니다.",
+    "usage_title": "작동 방식",
+    "step_1": "텍스트 상자에 이름, 숫자 또는 옵션 목록을 입력하거나 붙여넣고, 각 항목을 새 줄에 입력하세요.",
+    "step_2": "'추첨하기!' 버튼을 클릭하면 시스템이 목록에서 항목 중 하나를 즉시 선택합니다.",
+    "why_use_title": "저희 추첨기를 사용해야 하는 이유",
+    "why_use_intro": "개인 보호와 속도에 중점을 둔 미니멀한 도구입니다.",
+    "benefit_1_title": "100% 개인 보호",
+    "benefit_1_text": "데이터가 컴퓨터 밖으로 유출되지 않습니다. 추첨은 브라우저 내에서 완전히 이루어집니다.",
+    "benefit_2_title": "회원가입 없음",
+    "benefit_2_text": "이메일, 비밀번호 또는 개인 정보를 요구하지 않습니다. 열어서 바로 사용하세요.",
+    "benefit_3_title": "완전 무료",
+    "benefit_3_text": "추첨 횟수 제한, 방해되는 광고 및 숨겨진 비용이 없습니다.",
+    "benefit_4_title": "다양한 활용도",
+    "benefit_4_text": "경품 추첨, 설거지 담당자 정하기, 발표 순서 지정 등에 안성맞춤입니다.",
+    "footer_text": "온라인 추첨기 - 무작위로 결정하는 가장 간단한 방법."
+  }
+}

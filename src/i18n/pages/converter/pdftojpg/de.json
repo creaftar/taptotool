@@ -1,0 +1,49 @@
+{
+  "seo": {
+    "title": "PDF in PNG - PDF kostenlos in Bilder umwandeln - Tap to Tool",
+    "description": "Wandeln Sie Ihre PDF-Seiten online und kostenlos in PNG-Bilder um. 100% im Browser, ohne Installation und mit absoluter Privatsphäre.",
+    "keywords": "pdf zu png, pdf in bild umwandeln, pdf in png konvertieren, online pdf konverter"
+  },
+  "schema": {
+    "app_name": "PDF zu PNG",
+    "app_description": "Kostenloses Online-Tool zum Konvertieren von PDF-Dateiseiten in PNG-Bilder direkt im Browser.",
+    "howto_name": "Wie man PDF in PNG umwandelt",
+    "howto_description": "Schritt-für-Schritt-Anleitung, um jedes PDF-Dokument schnell und sicher in PNG-Bilddateien zu verwandeln.",
+    "breadcrumb_home": "Startseite",
+    "breadcrumb_current": "PDF zu PNG"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_pagina": "PDF-zu-PNG-Konverter",
+    "rotulo_instrucao": "Ziehen Sie Ihre PDF-Datei hierher oder klicken Sie zum Auswählen",
+    "rotulo_qualidade": "Bildauflösung:",
+    "opcao_qualidade_1": "Normal (1x)",
+    "opcao_qualidade_2": "Hoch (2x)",
+    "opcao_qualidade_3": "Sehr hoch (3x)",
+    "botao_converter": "In PNG umwandeln",
+    "botao_baixar_individual": "PNG herunterladen",
+    "botao_baixar_todos": "Alle Bilder herunterladen (ZIP)",
+    "mensagem_processando": "Konprimiere Seite {atual} von {total}...",
+    "mensagem_sucesso": "Konvertierung erfolgreich abgeschlossen!",
+    "erro_arquivo_invalido": "Bitte laden Sie eine gültige PDF-Datei hoch.",
+    "erro_leitura": "Die PDF-Datei konnte nicht gelesen werden. Sie ist möglicherweise beschädigt oder geschützt."
+  },
+  "content": {
+    "h1_seo": "Online PDF-zu-PNG-Konverter",
+    "intro_text": "Müssen Sie Seiten aus einem PDF-Dokument extrahieren und in Bilder umwandeln? Unser Tool konvertiert Ihre Datei sofort in PNG, behält dabei die visuelle Qualität bei und sorgt dafür, dass Ihre Daten stets sicher bleiben.",
+    "usage_title": "So verwenden Sie den PDF-zu-PNG-Konverter",
+    "step_1": "Wählen Sie die PDF-Datei auf Ihrem Computer aus oder ziehen Sie sie in den markierten Bereich.",
+    "step_2": "Wählen Sie die gewünschte Auflösung und klicken Sie auf Konvertieren, um die Bilder für jede Seite zu generieren.",
+    "why_use_title": "Vorteile der Nutzung unseres Tools",
+    "why_use_intro": "Wir haben eine praktische, schnelle und auf absolute Privatsphäre Ihrer Daten ausgerichtete Erfahrung geschaffen.",
+    "benefit_1_title": "Lokale Verarbeitung",
+    "benefit_1_text": "Alles wird direkt in Ihrem Browser erledigt. Ihre vertraulichen Dateien werden niemals an einen Server gesendet.",
+    "benefit_2_title": "100% Kostenlos",
+    "benefit_2_text": "Keine versteckten Limits, keine Registrierung erforderlich und keine Gebühren für die Nutzung aller Funktionen.",
+    "benefit_3_title": "Einstellbare Qualität",
+    "benefit_3_text": "Wählen Sie verschiedene Auflösungsskalen, um gestochen scharfe Bilder nach Ihren Wünschen zu erhalten.",
+    "benefit_4_title": "Absolute Praktikabilität",
+    "benefit_4_text": "Laden Sie die Bilder einzeln oder als ZIP-Archiv mit nur einem Klick herunter.",
+    "footer_text": "100 % kostenloses Tool, das im Browser ausgeführt wird. Ihre Dateien verlassen niemals Ihr Gerät."
+  }
+}

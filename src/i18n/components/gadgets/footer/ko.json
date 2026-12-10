@@ -1,0 +1,24 @@
+{
+  "footer": {
+    "tagline": "위대한 아이디어를 위한 간편한 도구.",
+    "description_p1": "<strong>Tap to Tool</strong>은 생산성을 추구하는 분들을 위한 디지털 스위스 아미 나이프입니다. 가볍고 무료이며 전 세계 어디서나 접속할 수 있도록 개발되었습니다.",
+    "description_p2": "정밀함과 속도를 제공하도록 설계된 유틸리티 허브인 당사의 도구는 프라이버시, 성능, 접근성에 초점을 맞춰 제작되어, 복잡한 과정 없이 언제 어디서나 필요한 기능을 이용할 수 있습니다.",
+    "links": {
+      "about": "소개",
+      "contact": "문의",
+      "privacy": "개인정보 처리방침",
+      "terms": "이용약관"
+    },
+    "copyright": "© 2025 - {data} | Tap to Tool - All rights reserved.",
+    "alt_tap_to_tool": "Tap to Tool 로고",
+    "alt_creaftar": "Creaftar 로고",
+    "share": {
+      "x": "X에 공유",
+      "facebook": "Facebook에 공유",
+      "reddit": "Reddit에 공유",
+      "bluesky": "Bluesky에 공유",
+      "whatsapp": "WhatsApp에 공유",
+      "telegram": "Telegram에 공유"
+    }
+  }
+}

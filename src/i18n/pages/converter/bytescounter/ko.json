@@ -1,0 +1,51 @@
+{
+  "seo": {
+    "title": "온라인 바이트 카운터 - 텍스트 및 파일 용량 확인 - Tap to Tool",
+    "description": "브라우저에서 텍스트나 로컬 파일의 정확한 용량을 바이트, KB, MB 단위로 즉시 확인하세요. 100% 무료 및 안전한 도구.",
+    "keywords": "바이트 카운터, 텍스트 바이트 계산, 바이트를 kb mb로 변환, 온라인 글자수 계산, 파일 용량 바이트 확인"
+  },
+  "schema": {
+    "app_name": "바이트 카운터",
+    "app_description": "브라우저에서 직접 텍스트와 파일의 정확한 용량을 바이트, 킬로바이트, 메가바이트로 계산해주는 무료 도구입니다.",
+    "howto_name": "텍스트나 파일의 바이트를 계산하는 방법",
+    "howto_description": "모든 디지털 콘텐츠의 용량을 즉시 측정하는 단계별 가이드.",
+    "breadcrumb_home": "홈",
+    "breadcrumb_current": "바이트 카운터"
+  },
+  "ui": {
+    "price_currency": "KRW",
+    "titulo_ferramenta": "바이트 카운터",
+    "rotulo_texto": "여기에 텍스트를 입력하거나 붙여넣으세요:",
+    "placeholder_texto": "여기에 입력하거나 붙여넣으세요...",
+    "rotulo_arquivo": "또는 컴퓨터에서 파일을 선택하세요:",
+    "botao_limpar": "지우기",
+    "rotulo_bytes": "바이트 (Bytes):",
+    "rotulo_kb": "킬로바이트 (KB):",
+    "rotulo_mb": "메가바이트 (MB):",
+    "rotulo_caracteres": "글자 수:",
+    "rotulo_linhas": "줄 수:",
+    "paste_text": "텍스트 붙여넣기 클릭",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "CTRL + V를 사용하여 붙여넣거나 클립보드 접근 권한이 허용되어 있는지 확인하세요.",
+    "tooltip_copy": "텍스트 복사",
+    "tooltip_delete": "텍스트 지우기"
+  },
+  "content": {
+    "h1_seo": "온라인 바이트 카운터",
+    "intro_text": "텍스트나 로컬 파일의 정확한 용량을 바이트, 킬로바이트(KB), 메가바이트(MB) 단위로 확인하세요. 모든 작업은 브라우저에서 직접 실행되어 완벽한 개인 보호를 보장합니다.",
+    "usage_title": "바이트 카운터 사용 방법",
+    "step_1": "지정된 칸에 텍스트를 입력하거나 붙여넣거나, 기기에서 파일을 선택합니다.",
+    "step_2": "바이트, KB, MB 단위의 계산된 용량과 총 글자 수 및 줄 수를 즉시 확인합니다.",
+    "why_use_title": "바이트 카운터를 선택해야 하는 이유",
+    "why_use_intro": "프로그래머, 콘텐츠 크리에이터, 학생을 위한 간단하고 빠르며 필수적인 도구입니다.",
+    "benefit_1_title": "100% 브라우저 기반",
+    "benefit_1_text": "데이터가 컴퓨터 외부로 유출되지 않으며, 서버로 어떠한 정보도 전송되지 않습니다.",
+    "benefit_2_title": "실시간 계산",
+    "benefit_2_text": "불필요한 클릭 없이 입력하는 동안 측정값이 실시간으로 업데이트됩니다.",
+    "benefit_3_title": "파일 지원",
+    "benefit_3_text": "로컬 파일을 업로드하여 정확한 바이트 용량을 빠르게 확인할 수 있습니다.",
+    "benefit_4_title": "무료 및 회원가입 없음",
+    "benefit_4_text": "계정 생성이나 비용 부담 없이 필요한 만큼 자유롭게 사용하세요.",
+    "footer_text": "Tap to Tool - 브라우저에서 100% 실행되는 무료 온라인 도구 모음."
+  }
+}

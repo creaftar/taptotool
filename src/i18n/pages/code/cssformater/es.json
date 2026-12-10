@@ -1,0 +1,49 @@
+{
+  "seo": {
+    "title": "Formateador de CSS Online Gratis - Tap to Tool",
+    "description": "Formatea e indenta tu código CSS online de forma rápida y gratuita. 100% en el navegador, sin registros ni envío de datos.",
+    "keywords": "formateador css, identar css, ordenar css online, formatear hoja de estilos, limpiar css"
+  },
+  "schema": {
+    "app_name": "Formateador de CSS - Tap to Tool",
+    "app_description": "Herramienta online gratuita para formatear e identar códigos CSS directamente en el navegador.",
+    "howto_name": "Cómo usar el Formateador de CSS",
+    "howto_description": "Paso a paso para organizar y formatear códigos CSS rápidamente.",
+    "breadcrumb_home": "Inicio",
+    "breadcrumb_current": "Formateador de CSS"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "rotulo_entrada": "Pega tu CSS desorganizado aquí:",
+    "rotulo_saida": "CSS formateado y limpio:",
+    "botao_formatar": "Formatear CSS",
+    "botao_limpar": "Limpiar",
+    "botao_copiar": "Copiar Código",
+    "botao_copiado_sucesso": "Copiado",
+    "mensagem_copiado": "¡Código copiado con éxito!",
+    "mensagem_vazio": "Por favor, introduce algún código CSS para formatear.",
+    "paste_text": "Haz clic para pegar el texto",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Intenta pegar con CTRL + V o verifica si se permite que veamos tu área de transferencia",
+    "tooltip_copy": "Copiar el texto",
+    "tooltip_delete": "Borrar texto"
+  },
+  "content": {
+    "h1_seo": "Formateador de CSS Online",
+    "intro_text": "Pega tu código CSS desorganizado a continuación para hacerlo limpio, legible y perfectamente indentado en segundos. Todo se ejecuta directamente en tu navegador con total privacidad.",
+    "usage_title": "Cómo usar el Formateador de CSS",
+    "step_1": "Pega tu código CSS en el cuadro de texto de entrada.",
+    "step_2": "Haz clic en 'Formatear CSS' para obtener el resultado limpio y organizado automáticamente.",
+    "why_use_title": "¿Por qué usar nuestro Formateador de CSS?",
+    "why_use_intro": "Diseñado para simplificar el día a día de desarrolladores y estudiantes, ofreciendo una experiencia limpia y segura.",
+    "benefit_1_title": "100% Gratuito",
+    "benefit_1_text": "Usa todas las funciones sin pagar nada y sin límites de uso.",
+    "benefit_2_title": "Privacidad Total",
+    "benefit_2_text": "El código se procesa enteramente dentro de tu navegador. Ningún dato se envía a servidores externos.",
+    "benefit_3_title": "Sin Registro",
+    "benefit_3_text": "Abre la herramienta y empieza a usarla de inmediato, sin necesidad de crear cuentas ni iniciar sesión.",
+    "benefit_4_title": "Rápido y Práctico",
+    "benefit_4_text": "Interfaz intuitiva diseñada para ofrecer resultados instantáneos con un solo clic.",
+    "footer_text": "Herramienta gratuita integrada en el ecosistema Tap to Tool."
+  }
+}

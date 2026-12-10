@@ -1,0 +1,49 @@
+{
+  "seo": {
+    "title": "무료 온라인 CSS 포맷터 - Tap to Tool",
+    "description": "온라인에서 빠르고 무료로 CSS 코드를 포맷팅하고 들여쓰기하세요. 브라우저에서 100% 실행되며, 회원가입이나 데이터 전송이 없습니다.",
+    "keywords": "css 포맷터, css 들여쓰기, css 정리 온라인, 스타일시트 포맷, css 클리너"
+  },
+  "schema": {
+    "app_name": "CSS 포맷터 - Tap to Tool",
+    "app_description": "브라우저에서 직접 CSS 코드를 포맷팅하고 들여쓰기할 수 있는 무료 온라인 도구입니다.",
+    "howto_name": "CSS 포맷터 사용 방법",
+    "howto_description": "CSS 코드를 빠르게 정리하고 포맷팅하는 단계별 가이드.",
+    "breadcrumb_home": "홈",
+    "breadcrumb_current": "CSS 포맷터"
+  },
+  "ui": {
+    "price_currency": "KRW",
+    "rotulo_entrada": "정리되지 않은 CSS를 여기에 붙여넣으세요:",
+    "rotulo_saida": "포맷팅되고 깔끔한 CSS:",
+    "botao_formatar": "CSS 포맷팅",
+    "botao_limpar": "지우기",
+    "botao_copiar": "코드 복사",
+    "botao_copiado_sucesso": "복사됨",
+    "mensagem_copiado": "코드가 성공적으로 복사되었습니다!",
+    "mensagem_vazio": "포맷팅할 CSS 코드를 입력해주세요.",
+    "paste_text": "클릭하여 텍스트 붙여넣기",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "CTRL + V를 사용하여 붙여넣거나 클립보드 접근 권한이 허용되어 있는지 확인하세요.",
+    "tooltip_copy": "텍스트 복사",
+    "tooltip_delete": "텍스트 지우기"
+  },
+  "content": {
+    "h1_seo": "온라인 CSS 포맷터",
+    "intro_text": "아래에 정돈되지 않은 CSS 코드를 붙여넣어 몇 초 만에 깔끔하고 읽기 쉬우며 완벽하게 들여쓰기된 코드로 만드세요. 완전한 개인 보호 기능과 함께 브라우저에서 직접 실행됩니다.",
+    "usage_title": "CSS 포맷터 사용 방법",
+    "step_1": "입력 텍스트 상자에 CSS 코드를 붙여넣습니다.",
+    "step_2": "'CSS 포맷팅'을 클릭하여 자동으로 정리된 결과를 얻습니다.",
+    "why_use_title": "왜 당사의 CSS 포맷터를 사용해야 할까요?",
+    "why_use_intro": "개발자와 학생들의 일상을 단순화하도록 설계되었으며, 깔끔하고 안전한 경험을 제공합니다.",
+    "benefit_1_title": "100% 무료",
+    "benefit_1_text": "비용이나 사용 제한 없이 모든 기능을 사용하세요.",
+    "benefit_2_title": "완벽한 개인정보 보호",
+    "benefit_2_text": "코드는 브라우저 내부에서 전적으로 처리됩니다. 어떠한 데이터도 외부 서버로 전송되지 않습니다.",
+    "benefit_3_title": "회원가입 없음",
+    "benefit_3_text": "계정을 만들거나 로그인할 필요 없이 도구를 열고 즉시 사용을 시작하세요.",
+    "benefit_4_title": "빠르고 실용적임",
+    "benefit_4_text": "단 한 번의 클릭으로 즉각적인 결과를 제공하도록 설계된 직관적인 인터페이스.",
+    "footer_text": "Tap to Tool 생태계에 통합된 무료 도구입니다."
+  }
+}

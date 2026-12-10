@@ -34,6 +34,9 @@
     "bytescounter": "Byte Counter",
     "scorecounter": "Score Counter",
     "textformatter": "Text Formatter",
-    "htmlformatter": "HTML Formatter"
+    "htmlformatter": "HTML Formatter",
+    "cssformater": "CSS Formatter",
+    "pdftojpg": "PDF to PNG",
+    "pdftopng": "PDF to PNG"
   }
 }

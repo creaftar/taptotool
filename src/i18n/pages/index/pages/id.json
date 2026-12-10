@@ -51,7 +51,9 @@
     "converter_tools": {
       "pngtopdf": "PNG ke PDF",
       "linkgenerator": "Pembuat Tautan",
-      "bytescounter": "Penghitung Byte"
+      "bytescounter": "Penghitung Byte",
+      "pdftojpg": "PDF ke PNG",
+      "pdftopng": "PDF ke PNG"
     },
     "date_tools": {
       "daycounter": "Penghitung Hari"
@@ -60,7 +62,8 @@
       "scorecounter": "Penghitung Skor"
     },
     "code_tools": {
-      "htmlformatter": "Formatter HTML"
+      "htmlformatter": "Pewarna HTML",
+      "cssformater": "Pewarna CSS"
     }
   }
 }

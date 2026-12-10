@@ -1,0 +1,49 @@
+{
+  "seo": {
+    "title": "Free Online CSS Formatter - Tap to Tool",
+    "description": "Format and indent your CSS code online quickly and for free. 100% in your browser, no registration and no data upload.",
+    "keywords": "css formatter, beautify css, format css online, css beautifier, clean css"
+  },
+  "schema": {
+    "app_name": "CSS Formatter - Tap to Tool",
+    "app_description": "Free online tool to format and indent CSS code directly in your browser.",
+    "howto_name": "How to use the CSS Formatter",
+    "howto_description": "Step-by-step guide to quickly organize and format CSS code.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "CSS Formatter"
+  },
+  "ui": {
+    "price_currency": "USD",
+    "rotulo_entrada": "Paste your unformatted CSS here:",
+    "rotulo_saida": "Formatted and cleaned CSS:",
+    "botao_formatar": "Format CSS",
+    "botao_limpar": "Clear",
+    "botao_copiar": "Copy Code",
+    "botao_copiado_sucesso": "Copied",
+    "mensagem_copiado": "Code successfully copied!",
+    "mensagem_vazio": "Please enter some CSS code to format.",
+    "paste_text": "Click to paste text",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Try pasting with CTRL + V or check if clipboard access is allowed",
+    "tooltip_copy": "Copy Text",
+    "tooltip_delete": "Clear Text"
+  },
+  "content": {
+    "h1_seo": "Online CSS Formatter",
+    "intro_text": "Paste your messy CSS code below to make it clean, readable, and perfectly indented in seconds. Everything runs directly in your browser with total privacy.",
+    "usage_title": "How to use the CSS Formatter",
+    "step_1": "Paste your CSS code into the input text box.",
+    "step_2": "Click 'Format CSS' to get the clean and automatically organized result.",
+    "why_use_title": "Why use our CSS Formatter?",
+    "why_use_intro": "Designed to simplify the daily work of developers and students, offering a clean and secure experience.",
+    "benefit_1_title": "100% Free",
+    "benefit_1_text": "Use all features without paying anything and with no usage limits.",
+    "benefit_2_title": "Total Privacy",
+    "benefit_2_text": "The code is processed entirely within your browser. No data is sent to external servers.",
+    "benefit_3_title": "No Registration",
+    "benefit_3_text": "Open the tool and start using it immediately, with no need to create accounts or log in.",
+    "benefit_4_title": "Fast and Practical",
+    "benefit_4_text": "Intuitive interface designed to deliver instant results with just one click.",
+    "footer_text": "Free tool integrated into the Tap to Tool ecosystem."
+  }
+}

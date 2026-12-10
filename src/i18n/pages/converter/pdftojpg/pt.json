@@ -1,0 +1,49 @@
+{
+  "seo": {
+    "title": "PDF para PNG - Converter PDF em Imagem Grátis - Tap to Tool",
+    "description": "Transforme páginas do seu PDF em imagens PNG online e de graça. 100% no navegador, sem instalação e com total privacidade.",
+    "keywords": "pdf para png, converter pdf em imagem, transformar pdf em png, conversor de pdf online"
+  },
+  "schema": {
+    "app_name": "PDF para PNG",
+    "app_description": "Ferramenta online e gratuita para converter páginas de arquivos PDF em imagens PNG diretamente no navegador.",
+    "howto_name": "Como converter PDF para PNG",
+    "howto_description": "Passo a passo para transformar qualquer documento PDF em arquivos de imagem PNG com rapidez e segurança.",
+    "breadcrumb_home": "Página Inicial",
+    "breadcrumb_current": "PDF para PNG"
+  },
+  "ui": {
+    "price_currency": "BRL",
+    "titulo_pagina": "Conversor de PDF para PNG",
+    "rotulo_instrucao": "Arraste e solte seu arquivo PDF aqui ou clique para selecionar",
+    "rotulo_qualidade": "Resolução da Imagem:",
+    "opcao_qualidade_1": "Normal (1x)",
+    "opcao_qualidade_2": "Alta (2x)",
+    "opcao_qualidade_3": "Muito Alta (3x)",
+    "botao_converter": "Converter para PNG",
+    "botao_baixar_individual": "Baixar PNG",
+    "botao_baixar_todos": "Baixar Todas as Imagens (ZIP)",
+    "mensagem_processando": "Convertendo página {atual} de {total}...",
+    "mensagem_sucesso": "Conversão concluída com sucesso!",
+    "erro_arquivo_invalido": "Por favor, envie um arquivo PDF válido.",
+    "erro_leitura": "Não foi possível ler o arquivo PDF. Ele pode estar corrompido ou protegido."
+  },
+  "content": {
+    "h1_seo": "Conversor de PDF para PNG Online",
+    "intro_text": "Precisa extrair páginas de um documento PDF e transformá-las em imagens? Nossa ferramenta converte seu arquivo para PNG de forma instantânea, mantendo a qualidade visual e garantindo que seus dados fiquem sempre seguros.",
+    "usage_title": "Como usar o conversor de PDF para PNG",
+    "step_1": "Selecione o arquivo PDF no seu computador ou arraste-o para a área indicada.",
+    "step_2": "Escolha a resolução desejada e clique em converter para gerar as imagens de cada página.",
+    "why_use_title": "Vantagens de usar nossa ferramenta",
+    "why_use_intro": "Criamos uma experiência prática, rápida e focada na total privacidade das suas informações.",
+    "benefit_1_title": "Processamento Local",
+    "benefit_1_text": "Tudo é feito direto no seu navegador. Seus arquivos confidenciais nunca são enviados para nenhum servidor.",
+    "benefit_2_title": "100% Gratuito",
+    "benefit_2_text": "Sem limites ocultos, sem necessidade de cadastros e sem taxas para usar todas as funções.",
+    "benefit_3_title": "Qualidade Ajustável",
+    "benefit_3_text": "Selecione diferentes escalas de resolução para garantir imagens nítidas do jeito que você precisa.",
+    "benefit_4_title": "Praticidade Total",
+    "benefit_4_text": "Baixe as imagens de forma individual ou em um pacote compactado com um único clique.",
+    "footer_text": "Ferramenta 100% gratuita executada no navegador. Seus arquivos nunca saem do seu dispositivo."
+  }
+}

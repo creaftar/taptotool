@@ -1,0 +1,46 @@
+{
+  "seo": {
+    "title": "무료 온라인 화면 클릭 카운터 | Tap to Tool",
+    "description": "무료 온라인 클릭 카운터로 화면 클릭 수를 쉽게 세어보세요. 키보드 단축키(스페이스바, 엔터, 백스페이스) 및 반응형 인터페이스를 지원합니다.",
+    "keywords": "클릭 카운터, 클릭 수 세기, 화면 카운터, 온라인 클릭 카운터, 탭 카운터, 수동 카운터 온라인, 횟수 측정기"
+  },
+  "schema": {
+    "alternate_name": "온라인 클릭 카운터",
+    "app_description": "화면이나 키보드로 클릭 횟수를 세는 온라인 도구입니다. 간단하고 정확하며 무료입니다.",
+    "howto_name": "클릭 카운터 사용법",
+    "howto_description": "마우스, 터치스크린 또는 키보드 단축키를 사용하여 클릭 횟수를 세는 방법을 알아보세요.",
+    "breadcrumb_home": "홈"
+  },
+  "ui": {
+    "h1": "화면 클릭 카운터",
+    "intro_text": "브라우저에서 실시간으로 클릭 횟수를 세는 간단하고 효율적인 도구입니다. 빠른 카운팅, 클릭 테스트, 반복 횟수 관리에 이상적입니다.",
+    "clicked_prefix": "총",
+    "clicked_suffix": "회 클릭했습니다",
+    "aria_add": "클릭 추가",
+    "aria_remove": "클릭 제거",
+    "aria_reset": "카운터 초기화",
+    "price_currency": "KRW"
+  },
+  "content": {
+    "features_title": "클릭 카운터 주요 기능",
+    "feature_keyboard": "키보드 단축키:스페이스바나 엔터 키로 숫자를 올리고 백스페이스 키로 내릴 수 있습니다.",
+    "feature_modes": "크로스 플랫폼:컴퓨터, 태블릿, 스마트폰에서 완벽하게 작동합니다.",
+    "feature_realtime": "즉시 카운팅:지연 없이 카운터가 즉시 업데이트됩니다.",
+    "feature_responsive": "깔끔한 인터페이스:사용성에 집중한 미니멀하고 산만함 없는 디자인.",
+    "usage_title": "카운터 사용 방법",
+    "usage_step1": "화면의 플러스(+) 버튼을 클릭하거나 키보드의 스페이스바/엔터를 눌러 클릭을 추가합니다.",
+    "usage_step2": "화면의 마이너스(-) 버튼이나 백스페이스 키를 사용하여 카운트에서 1을 뺍니다.",
+    "usage_step3": "언제든지 초기화 버튼을 눌러 카운트를 0으로 재설정할 수 있습니다.",
+    "usage_step4": "패널 중앙에 실시간으로 표시되는 총 숫자를 확인하세요.",
+    "shortcuts_title": "지원되는 키보드 단축키",
+    "shortcut_space_enter": "스페이스 / 엔터: 카운터에 +1 추가",
+    "shortcut_backspace": "백스페이스: 카운터에서 -1 차감",
+    "shortcut_reset": "초기화 버튼: 누적된 숫자 초기화",
+    "footer_text": "이 도구가 마음에 드시나요? 친구들과 공유해 보세요!"
+  },
+  "dynamic": {
+    "singular_label": "회",
+    "plural_label": "회",
+    "reset_confirm": "카운터가 성공적으로 초기화되었습니다!"
+  }
+}

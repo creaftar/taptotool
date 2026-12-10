@@ -1,27 +1,27 @@
 {
   "seo": {
     "title": "免费在线 HTML 格式化工具 - Tap to Tool",
-    "description": "快速免费在线格式化和缩进您的 HTML 代码。100% 在浏览器中运行，无需注册，不上传任何数据。",
-    "keywords": "html 格式化, html 缩进, 整理混乱 html, 在线清理 html, html 美化器"
+    "description": "快速、免费在线格式化和缩进您的 HTML 代码。100% 在浏览器中运行，无需注册，不上传任何数据。",
+    "keywords": "html格式化, html缩进, 整理混乱html, 在线html清理, html beautifier"
   },
   "schema": {
-    "app_name": "HTML 格式化工具",
-    "app_description": "免费的在线工具，可直接在浏览器中格式化、清理和缩进 HTML 代码。",
+    "app_name": "HTML 格式化",
+    "app_description": "免费的在线工具，可在浏览器中直接格式化、清理和缩进 HTML 代码。",
     "howto_name": "如何在线格式化 HTML",
-    "howto_description": "轻松整理和缩进凌乱 HTML 代码的简单步骤。",
+    "howto_description": "整理和缩进杂乱 HTML 代码的简单步骤。",
     "breadcrumb_home": "首页",
-    "breadcrumb_current": "HTML 格式化工具"
+    "breadcrumb_current": "HTML 格式化"
   },
   "ui": {
     "price_currency": "CNY",
-    "titulo_principal": "HTML 格式化工具",
-    "rotulo_entrada": "在此处粘贴您的混乱 HTML 代码：",
-    "placeholder_entrada": "<div>\n<p>未整理的 HTML 示例...</p>\n</div>",
+    "titulo_principal": "HTML 格式化",
+    "rotulo_entrada": "在此粘贴您的 HTML 代码：",
+    "placeholder_entrada": "<div>\n<p>未排版的 HTML 示例...</p>\n</div>",
     "botao_formatar": "格式化 HTML",
     "botao_limpar": "清空",
-    "rotulo_saida": "格式化后的干净 HTML：",
+    "rotulo_saida": "格式化并清理后的 HTML：",
     "botao_copiar": "复制代码",
-    "mensagem_copiado": "代码复制成功！",
+    "botao_copiado": "已复制！",
     "mensagem_vazio": "请输入要格式化的 HTML 代码。",
     "paste_text": "点击以粘贴您的文本",
     "paste_shortcut": "Ctrl + V",
@@ -31,20 +31,20 @@
   },
   "content": {
     "h1_seo": "在线 HTML 格式化工具",
-    "intro_text": "在下方粘贴您杂乱无章的 HTML 代码，几秒钟内即可使其变得干净、易读且完美缩进。所有处理均直接在您的浏览器中运行，确保绝对隐私。",
+    "intro_text": "在下方粘贴您杂乱的 HTML 代码，几秒钟内即可使其干净、易读且完美缩进。所有处理均直接在您的浏览器中运行，确保完全隐私。",
     "usage_title": "如何使用 HTML 格式化工具",
     "step_1": "将您的 HTML 代码粘贴到输入文本框中。",
-    "step_2": "点击“格式化 HTML”以自动获得干净且条理清晰的结果。",
+    "step_2": "点击“格式化 HTML”以自动获得干净且有条理的结果。",
     "why_use_title": "为什么使用我们的 HTML 格式化工具？",
     "why_use_intro": "专为简化开发人员和学生的日常工作而设计，提供干净且安全的体验。",
     "benefit_1_title": "100% 免费",
-    "benefit_1_text": "使用所有功能完全免费，无任何使用限制。",
+    "benefit_1_text": "无需支付任何费用，无使用限制，尽情使用所有功能。",
     "benefit_2_title": "完全隐私",
     "benefit_2_text": "代码完全在您的浏览器中处理。不会将任何数据发送到外部服务器。",
-    "benefit_3_title": "无需注册",
+    "benefit_3_title": "免注册",
     "benefit_3_text": "打开工具即可立即使用，无需创建账户或登录。",
-    "benefit_4_title": "快速便捷",
+    "benefit_4_title": "快速实用",
     "benefit_4_text": "直观的界面设计，只需点击一下即可立即获得结果。",
-    "footer_text": "集成在 Tap to Tool 生态系统中的免费工具。"
+    "footer_text": "集成于 Tap to Tool 生态系统的免费工具。"
   }
 }

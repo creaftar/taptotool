@@ -1,5 +1,5 @@
 #container-paste-text{
-    min-width: 200px;
+    min-width: 230px;
     position: absolute;
     top: 50%;
     left: 50%;
@@ -7,11 +7,11 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    background-color: rgba(var(--fundo-body-rgb), 0.9);
+    background-color: var(--fundo-card);
     border-radius: 6px;
     padding: 18px;
-    border: dashed 1px rgba(var(--borda-copy), 1);
-    font-family: "titulo", Bahnschrift, Cascadia Code, Courier New, Bazooka, CG Times, AvantGard Md BT, Moderna, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border: 2px dashed rgba(var(--padrao), var(--opacidade-media));
+    font-family: "Segoe UI", "titulo", Bahnschrift, Cascadia Code, Courier New, Bazooka, CG Times, AvantGard Md BT, Moderna, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 	box-shadow: 0px 0px 12px rgba(var(--shadow), 0.1);
     user-select: none;
     cursor: pointer;
@@ -20,11 +20,16 @@
 #container-paste-text > i{
     font-size: 2em;
     margin-bottom: 9px;
+    color: rgba(var(--padrao), 0.7);
 }
 
 #ctrlv{
     font-size: 0.8em;
     margin-top: 9px;
+    padding: 3px 8px;
+    background-color: rgba(var(--padrao), 0.1);
+    border-radius: 4px;
+    color: rgba(var(--padrao), 0.8);
 }
 
 #container-bloco-error{

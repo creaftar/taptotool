@@ -3,7 +3,7 @@ import sitemap from '@astrojs/sitemap';
 
 const supportedLanguages = [
   'en', 'pt', 'es', 'fr', 'it', 'de', 'id', 'hi', 'ru',
-  'zh',
+  'zh', 'ko',
   'en-us', 'en-gb', 'en-au', 'en-sg', 'en-ph',
   'pt-br', 'es-mx', 'es-es', 'ko-kr', 'ja-jp',
   'tr-tr', 'vi-vn', 'de-de', 'fr-fr', 'it-it',
@@ -42,6 +42,7 @@ export default defineConfig({
           hi: 'hi',
           ru: 'ru',
           zh: 'zh',
+          ko: 'ko',
           'en-us': 'en-US',
           'en-gb': 'en-GB',
           'en-au': 'en-AU',

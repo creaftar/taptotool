@@ -1,0 +1,49 @@
+{
+  "seo": {
+    "title": "Formatto CSS Online Gratuito - Tap to Tool",
+    "description": "Formatta e indenta il tuo codice CSS online in modo rapido e gratuito. 100% nel browser, senza registrazione e senza invio di dati.",
+    "keywords": "formatta css, indentare css, pulire css online, formattare foglio di stile, sistema css"
+  },
+  "schema": {
+    "app_name": "Formatto CSS - Tap to Tool",
+    "app_description": "Strumento online gratuito per formattare e indentare codice CSS direttamente nel browser.",
+    "howto_name": "Come usare il Formatto CSS",
+    "howto_description": "Guida passo dopo passo per organizzare e formattare rapidamente il codice CSS.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Formatto CSS"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "rotulo_entrada": "Incolla qui il tuo CSS disorganizzato:",
+    "rotulo_saida": "CSS formattato e pulito:",
+    "botao_formatar": "Formatta CSS",
+    "botao_limpar": "Pulisci",
+    "botao_copiar": "Copia Codice",
+    "botao_copiado_sucesso": "Copiato",
+    "mensagem_copiado": "Codice copiato con successo!",
+    "mensagem_vazio": "Inserisci del codice CSS da formattare.",
+    "paste_text": "Clicca per incollare il testo",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Prova a incollare con CTRL + V oppure verifica se è consentito che visualizziamo la tua area di trasferimento",
+    "tooltip_copy": "Copia il testo",
+    "tooltip_delete": "Cancella il testo"
+  },
+  "content": {
+    "h1_seo": "Formatto CSS Online",
+    "intro_text": "Incolla il tuo codice CSS disordinato qui sotto per renderlo pulito, leggibile e perfettamente indentato in pochi secondi. Tutto viene eseguito direttamente nel tuo browser con totale privacy.",
+    "usage_title": "Come usare il Formatto CSS",
+    "step_1": "Incolla il tuo codice CSS nella casella di testo di input.",
+    "step_2": "Clicca su 'Formatta CSS' per ottenere automaticamente il risultato pulito e organizzato.",
+    "why_use_title": "Perché usare il nostro Formatto CSS?",
+    "why_use_intro": "Progettato per semplificare la vita quotidiana di sviluppatori e studenti, offrendo un'esperienza pulita e sicura.",
+    "benefit_1_title": "100% Gratuito",
+    "benefit_1_text": "Usa tutte le funzioni senza pagare nulla e senza limiti di utilizzo.",
+    "benefit_2_title": "Privacy Totale",
+    "benefit_2_text": "Il codice viene elaborato interamente all'interno del tuo browser. Nessun dato viene inviato a server esterni.",
+    "benefit_3_title": "Senza Registrazione",
+    "benefit_3_text": "Apri lo strumento e inizia a usarlo immediatamente, senza bisogno di creare account o effettuare il login.",
+    "benefit_4_title": "Rapido e Pratico",
+    "benefit_4_text": "Interfaccia intuitiva progettata per offrire risultati istantanei con un solo clic.",
+    "footer_text": "Strumento gratuito integrato nell'ecosistema Tap to Tool."
+  }
+}

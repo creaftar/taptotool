@@ -1,27 +1,27 @@
 {
   "seo": {
-    "title": "Formatte HTML Online e Gratuito - Tap to Tool",
+    "title": "Formatto HTML Online Gratuito - Tap to Tool",
     "description": "Formatta e indenta il tuo codice HTML online in modo rapido e gratuito. 100% nel browser, senza registrazione e senza inviare dati.",
-    "keywords": "formatta html, indentatore html, sistema html disordinato, pulisci html online, html beautifier"
+    "keywords": "formatto html, indentatore html, sistema html disordinato, pulisci html online, html beautifier"
   },
   "schema": {
-    "app_name": "Formatte HTML",
-    "app_description": "Strumento online gratuito per formattare, pulire e indentare codici HTML direttamente nel browser.",
+    "app_name": "Formatto HTML",
+    "app_description": "Strumento online gratuito per formattare, pulire e indentare codice HTML direttamente nel browser.",
     "howto_name": "Come formattare HTML online",
-    "howto_description": "Semplici passaggi per organizzare e indentare codici HTML disordinati.",
+    "howto_description": "Semplici passaggi per organizzare e indentare codice HTML disordinato.",
     "breadcrumb_home": "Home",
-    "breadcrumb_current": "Formatte HTML"
+    "breadcrumb_current": "Formatto HTML"
   },
   "ui": {
     "price_currency": "EUR",
-    "titulo_principal": "Formatte HTML",
+    "titulo_principal": "Formatto HTML",
     "rotulo_entrada": "Incolla qui il tuo HTML disordinato:",
     "placeholder_entrada": "<div>\n<p>Esempio di HTML disorganizzato...</p>\n</div>",
     "botao_formatar": "Formatta HTML",
     "botao_limpar": "Pulisci",
     "rotulo_saida": "HTML formattato e pulito:",
     "botao_copiar": "Copia Codice",
-    "mensagem_copiado": "Codice copiato con successo!",
+    "botao_copiado": "Copiato!",
     "mensagem_vazio": "Inserisci del codice HTML da formattare.",
     "paste_text": "Clicca per incollare il tuo testo",
     "paste_shortcut": "Ctrl + V",
@@ -30,19 +30,19 @@
     "tooltip_delete": "Cancella il testo"
   },
   "content": {
-    "h1_seo": "Formatte HTML Online",
-    "intro_text": "Incolla il tuo codice HTML disorganizzato qui sotto e rendilo pulito, leggibile e perfettamente indentato in pochi secondi. Tutto viene eseguito direttamente nel tuo browser con totale privacy.",
-    "usage_title": "Come usare il Formattatore HTML",
+    "h1_seo": "Formatto HTML Online",
+    "intro_text": "Incolla il tuo codice HTML disorganizzato qui sotto per renderlo pulito, leggibile e perfettamente indentato in pochi secondi. Tutto viene eseguito direttamente nel tuo browser in totale privacy.",
+    "usage_title": "Come usare il Formatto HTML",
     "step_1": "Incolla il tuo codice HTML nella casella di testo di input.",
-    "step_2": "Clicca su 'Formatta HTML' per ottenere il risultato pulito e organizzato automaticamente.",
-    "why_use_title": "Perché usare il nostro Formattatore HTML?",
+    "step_2": "Clicca su 'Formatta HTML' per ottenere automaticamente il risultato pulito e organizzato.",
+    "why_use_title": "Perché usare il nostro Formatto HTML?",
     "why_use_intro": "Progettato per semplificare il lavoro quotidiano di sviluppatori e studenti, offrendo un'esperienza pulita e sicura.",
     "benefit_1_title": "100% Gratuito",
     "benefit_1_text": "Utilizza tutte le funzioni senza pagare nulla e senza limiti di utilizzo.",
     "benefit_2_title": "Privacy Totale",
     "benefit_2_text": "Il codice viene elaborato interamente nel tuo browser. Nessun dato viene inviato a server esterni.",
     "benefit_3_title": "Senza Registrazione",
-    "benefit_3_text": "Apri lo strumento e inizia a usarlo immediatamente, senza dover creare account o effettuare il login.",
+    "benefit_3_text": "Apri lo strumento e inizia a usarlo immediatamente, senza bisogno di creare account o effettuare il login.",
     "benefit_4_title": "Rapido e Pratico",
     "benefit_4_text": "Interfaccia intuitiva progettata per offrire risultati istantanei con un solo clic.",
     "footer_text": "Strumento gratuito integrato nell'ecosistema Tap to Tool."

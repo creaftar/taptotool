@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "보드게임 온라인 점수판 - Tap to Tool",
+    "description": "보드게임과 모임을 위한 무료 디지털 점수판. 회원가입 없이 브라우저에서 바로 플레이어 수 제한 없이 점수를 기록하세요.",
+    "keywords": "점수판, 점수계산기, 디지털 점수판, 보드게임 점수판, 온라인 점수 기록"
+  },
+  "schema": {
+    "app_name": "점수판",
+    "app_description": "플레이어 수를 자유롭게 조절할 수 있는 보드게임 및 모임용 미니멀 디지털 점수판.",
+    "howto_name": "점수판 사용 방법",
+    "howto_description": "웹 브라우저를 사용하여 게임 점수를 간편하게 관리하는 방법입니다.",
+    "breadcrumb_home": "홈",
+    "breadcrumb_current": "점수판"
+  },
+  "ui": {
+    "price_currency": "KRW",
+    "titulo_pagina": "점수판",
+    "rotulo_jogadores": "플레이어 수:",
+    "placeholder_nome": "플레이어 이름",
+    "botao_menos": "-",
+    "botao_mais": "+",
+    "botao_reiniciar": "점수 초기화",
+    "jogador_1_padrao": "플레이어 1",
+    "jogador_2_padrao": "플레이어 2",
+    "jogador_3_padrao": "플레이어 3",
+    "jogador_4_padrao": "플레이어 4",
+    "jogador_5_padrao": "플레이어 5",
+    "jogador_6_padrao": "플레이어 6",
+    "jogador_7_padrao": "플레이어 7",
+    "jogador_8_padrao": "플레이어 8"
+  },
+  "content": {
+    "h1_seo": "디지털 점수판",
+    "intro_text": "보드게임, 카드게임 또는 친구들과의 모든 게임에서 점수를 간편하게 기록할 수 있는 빠르고 미니멀한 점수판입니다.",
+    "usage_title": "점수판 사용 방법",
+    "step_1": "숫자 입력란에 게임에 참여할 플레이어 수를 입력하세요.",
+    "step_2": "원하는 경우 이름을 수정하고 더하기, 빼기 버튼을 사용하여 실시간으로 점수를 업데이트하세요.",
+    "why_use_title": "이 점수판을 선택해야 하는 이유",
+    "why_use_intro": "종이 점수판을 깜빡했거나 깔끔하고 방해 없는 인터페이스를 원할 때 안성맞춤입니다.",
+    "benefit_1_title": "100% 무료",
+    "benefit_1_text": "비용, 구독, 이용 제한이 전혀 없습니다.",
+    "benefit_2_title": "회원가입 없음",
+    "benefit_2_text": "페이지를 열고 바로 사용하세요. 계정을 만들 필요가 없습니다.",
+    "benefit_3_title": "완벽한 프라이버시",
+    "benefit_3_text": "브라우저에서 직접 실행됩니다. 점수 데이터는 외부 서버로 전송되지 않습니다.",
+    "benefit_4_title": "가볍고 빠른 속도",
+    "benefit_4_text": "휴대폰, 태블릿, 컴퓨터에서 즉시 로드되는 미니멀한 인터페이스.",
+    "footer_text": "100% 브라우저에서 실행되는 무료 도구입니다. 어떠한 데이터도 저장되거나 공유되지 않습니다."
+  }
+}

@@ -34,6 +34,9 @@
     "bytescounter": "字节计数器",
     "scorecounter": "计分器",
     "textformatter": "文本格式化工具",
-    "htmlformatter": "HTML 格式化工具"
+    "htmlformatter": "HTML 格式化",
+    "cssformater": "CSS格式化工具",
+    "pdftojpg": "PDF 转 PNG",
+    "pdftopng": "PDF 转 PNG"
   }
 }

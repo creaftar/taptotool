@@ -1,0 +1,227 @@
+#p2p-app {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  color: rgba(var(--padrao), 1);
+  font-family: "texto", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+#p2p-app .p2p-container-principal {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+#p2p-app .p2p-cabecalho-ferramenta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+#p2p-app .p2p-titulo-principal {
+  font-weight: 700;
+  font-family: "titulo", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1.25rem;
+}
+
+#p2p-app .p2p-rotulo-instrucao {
+  font-weight: 600;
+  font-family: "titulo", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1rem;
+}
+
+#p2p-app .p2p-drop-zone {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background-color: var(--fundo-card);
+  border: 2px dashed rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 8px;
+  padding: 32px 16px;
+  cursor: pointer;
+  min-height: 120px;
+  box-sizing: border-box;
+  text-align: center;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+#p2p-app .p2p-drop-zone:hover,
+#p2p-app .p2p-drop-zone.p2p-dragover {
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+  background-color: rgba(var(--padrao), 0.03);
+}
+
+#p2p-app .p2p-drop-zone:focus-within {
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.1);
+}
+
+#p2p-app .p2p-drop-zone i {
+  font-size: 2.5rem;
+  color: rgba(var(--padrao), var(--opacidade-media));
+  pointer-events: none;
+}
+
+#p2p-app #p2p-nome-arquivo {
+  font-size: 0.9rem;
+  font-weight: 600;
+  pointer-events: none;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#p2p-app input[type="file"] {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+#p2p-app .p2p-controles-linha {
+  display: flex;
+  gap: 16px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+#p2p-app .p2p-grupo-qualidade {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+  min-width: 200px;
+}
+
+#p2p-app label {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+#p2p-app select {
+  background-color: var(--fundo-card);
+  color: inherit;
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 7px;
+  padding: 10px 12px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  min-height: 40px;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+#p2p-app select:focus-visible {
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+  outline: none;
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.1);
+}
+
+#p2p-app button {
+  background-color: var(--destaque);
+  color: rgba(var(--padrao), 1);
+  border: none;
+  border-radius: 7px;
+  padding: 10px 20px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  min-height: 40px;
+  font-size: 0.95rem;
+  transition: opacity 0.2s ease;
+}
+
+#p2p-app button:hover {
+  opacity: 0.9;
+}
+
+#p2p-app button:focus-visible {
+  outline: 2px solid rgba(var(--padrao), var(--opacidade-media));
+  outline-offset: 2px;
+}
+
+#p2p-app #p2p-botao-converter,
+#p2p-app #p2p-botao-baixar-todos {
+  width: 100%;
+  font-size: 1rem;
+  padding: 12px 20px;
+  min-height: 44px;
+}
+
+#p2p-app #p2p-progresso,
+#p2p-app #p2p-erro {
+  padding: 12px 16px;
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 7px;
+  font-size: 0.95rem;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+#p2p-app #p2p-erro {
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+}
+
+#p2p-app #p2p-area-resultados {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+#p2p-app .p2p-card-resultado {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 8px;
+  padding: 16px;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+#p2p-app .p2p-label-pagina {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+#p2p-app canvas {
+  max-width: 100%;
+  height: auto;
+  border-radius: 5px;
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  background-color: var(--fundo-card);
+  box-sizing: border-box;
+}
+
+#p2p-app .p2p-botao-baixar-unico {
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  color: inherit;
+}
+
+@media (max-width: 800px) {
+  #p2p-app {
+    gap: 12px;
+  }
+  #p2p-app .p2p-controles-linha {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

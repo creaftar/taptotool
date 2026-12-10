@@ -1,0 +1,51 @@
+{
+  "seo": {
+    "title": "Convertidor de PDF a PNG Gratis Online - Tap to Tool",
+    "description": "Convierte páginas de PDF en imágenes PNG online y gratis. 100% en el navegador, sin registro, sin instalación y sin subir archivos a servidores.",
+    "keywords": "pdf a png, convertir pdf a imagen, transformar pdf en png, conversor de pdf online, tap to tool"
+  },
+  "schema": {
+    "app_name": "PDF a PNG",
+    "app_description": "Herramienta online y gratuita para convertir páginas de archivos PDF en imágenes PNG directamente en el navegador.",
+    "howto_name": "Cómo convertir PDF a PNG",
+    "howto_description": "Paso a paso sencillo para transformar páginas de documentos PDF en imágenes PNG con calidad.",
+    "breadcrumb_home": "Inicio",
+    "breadcrumb_current": "PDF a PNG"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "rotulo_arquivo": "Selecciona el archivo PDF:",
+    "placeholder_arquivo": "Ningún archivo elegido",
+    "rotulo_pagina": "Páginas a convertir:",
+    "opcao_todas_paginas": "Todas las páginas",
+    "rotulo_resolucao": "Calidad / Escala:",
+    "opcao_escala_1": "Normal (1x)",
+    "opcao_escala_2": "Alta (2x)",
+    "opcao_escala_3": "Muy Alta (3x)",
+    "botao_converter": "Convertir a PNG",
+    "botao_baixar_todos": "Descargar todas las imágenes (ZIP)",
+    "botao_baixar_individual": "Descargar PNG",
+    "msg_carregando": "Procesando PDF...",
+    "msg_sucesso": "¡Conversión completada con éxito!",
+    "msg_erro_formato": "Por favor, selecciona un archivo PDF válido.",
+    "msg_erro_senha": "Este PDF está protegido con contraseña y no se puede procesar."
+  },
+  "content": {
+    "h1_seo": "Convertidor de PDF a PNG Online y Gratuito",
+    "intro_text": "Transforma páginas de tus documentos PDF en imágenes PNG nítidas en segundos. Todo se procesa directamente en tu dispositivo, garantizando total privacidad.",
+    "usage_title": "Cómo usar el conversor de PDF a PNG",
+    "step_1": "Haz clic en seleccionar archivo y elige el documento PDF en tu ordenador o móvil.",
+    "step_2": "Elige si deseas convertir todas las páginas o una página específica y haz clic en Convertir para generar y descargar tus imágenes PNG.",
+    "why_use_title": "¿Por qué usar Tap to Tool para convertir PDF?",
+    "why_use_intro": "Nuestra herramienta fue desarrollada para ofrecer comodidad y seguridad total en la manipulación de tus archivos.",
+    "benefit_1_title": "100% Gratuito",
+    "benefit_1_text": "Sin tarifas ocultas, sin límites de uso y sin necesidad de suscripciones.",
+    "benefit_2_title": "Privacidad Total",
+    "benefit_2_text": "Tus archivos nunca salen de tu ordenador. El procesamiento se ejecuta 100% en tu navegador.",
+    "benefit_3_title": "Sin Instalación",
+    "benefit_3_text": "Ábrelo en el navegador de cualquier dispositivo, ya sea ordenador, tableta o smartphone.",
+    "benefit_4_title": "Rápido y Práctico",
+    "benefit_4_text": "Interfaz limpia y objetiva para que conviertas tus documentos sin complicaciones.",
+    "footer_text": "Tap to Tool — Herramientas rápidas, gratuitas y seguras ejecutándose directamente en tu navegador."
+  }
+}

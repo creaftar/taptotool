@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "Formateador de HTML Online y Gratis - Tap to Tool",
-    "description": "Formatea e indenta tu código HTML online de forma rápida y gratuita. 100% en el navegador, sin registros ni envío de datos.",
+    "description": "Formatea e indenta tu código HTML online de forma rápida y gratuita. 100% en el navegador, sin registros y sin enviar datos.",
     "keywords": "formateador html, indentador html, arreglar html desordenado, limpiar html online, beautifier html"
   },
   "schema": {
@@ -20,8 +20,8 @@
     "botao_formatar": "Formatear HTML",
     "botao_limpar": "Limpiar",
     "rotulo_saida": "HTML formateado y limpio:",
-    "botao_copiar": "Copiar código",
-    "mensagem_copiado": "¡Código copiado con éxito!",
+    "botao_copiar": "Copiar Código",
+    "botao_copiado": "¡Copiado!",
     "mensagem_vazio": "Por favor, introduce algún código HTML para formatear.",
     "paste_text": "Haz clic para pegar tu texto",
     "paste_shortcut": "Ctrl + V",
@@ -31,7 +31,7 @@
   },
   "content": {
     "h1_seo": "Formateador de HTML Online",
-    "intro_text": "Pega tu código HTML desorganizado a continuación y déjalo limpio, legible y perfectamente identado en segundos. Todo se ejecuta directamente en tu navegador con total privacidad.",
+    "intro_text": "Pega tu código HTML desorganizado abajo y hazlo limpio, legible y perfectamente identado en segundos. Todo se ejecuta directamente en tu navegador con total privacidad.",
     "usage_title": "Cómo usar el Formateador de HTML",
     "step_1": "Pega tu código HTML en el cuadro de texto de entrada.",
     "step_2": "Haz clic en 'Formatear HTML' para obtener el resultado limpio y organizado automáticamente.",
@@ -39,12 +39,12 @@
     "why_use_intro": "Desarrollado para facilitar el día a día de desarrolladores y estudiantes, ofreciendo una experiencia limpia y segura.",
     "benefit_1_title": "100% Gratuito",
     "benefit_1_text": "Utiliza todas las funciones sin pagar nada y sin límites de uso.",
-    "benefit_2_title": "Privacidad total",
-    "benefit_2_text": "El código se procesa enteramente en tu navegador. Ningún dato se envía a servidores externos.",
-    "benefit_3_title": "Sin registro",
-    "benefit_3_text": "Abre la herramienta y comienza a usarla de inmediato, sin necesidad de crear cuentas ni iniciar sesión.",
-    "benefit_4_title": "Rápido y práctico",
-    "benefit_4_text": "Interfaz intuitiva diseñada para ofrecer resultados instantáneos con un solo clic.",
+    "benefit_2_title": "Privacidad Total",
+    "benefit_2_text": "El código se procesa íntegramente en tu navegador. Ningún dato es enviado a servidores externos.",
+    "benefit_3_title": "Sin Registro",
+    "benefit_3_text": "Abre la herramienta y empieza a usarla de inmediato, sin necesidad de crear cuentas o iniciar sesión.",
+    "benefit_4_title": "Rápido y Práctico",
+    "benefit_4_text": "Interfaz intuitiva diseñada para ofrecer resultados instantáneos con solo un clic.",
     "footer_text": "Herramienta gratuita integrada en el ecosistema Tap to Tool."
   }
 }

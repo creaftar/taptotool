@@ -1,0 +1,54 @@
+{
+  "seo": {
+    "title": "무료 온라인 단어 빙고 카드 3초 완성 - Tap to Tool",
+    "description": "나만의 단어 목록으로 무작위 빙고 카드를 온라인에서 무료로 만드세요. 격자 크기를 선택하고 즉시 인쇄하세요. 회원가입 필요 없음.",
+    "keywords": "빙고 생성기, 단어 빙고, 맞춤형 빙고 카드, 온라인 빙고 만들기, 수업용 빙고"
+  },
+  "schema": {
+    "app_name": "단어 빙고 생성기",
+    "app_description": "단어 목록을 입력하여 나만의 빙고 카드를 만들고 인쇄할 수 있는 무료 온라인 도구입니다.",
+    "howto_name": "단어 빙고 카드 만드는 방법",
+    "howto_description": "브라우저에서 무작위 빙고 카드를 간편하게 생성하는 단계별 가이드.",
+    "breadcrumb_home": "홈",
+    "breadcrumb_current": "단어 빙고 생성기"
+  },
+  "ui": {
+    "price_currency": "KRW",
+    "rotulo_palavras": "단어 목록 (줄당 하나씩):",
+    "placeholder_palavras": "여기에 단어를 입력하거나 붙여넣으세요...\n예시:\n사과\n바나나\n포도\n오렌지\n배",
+    "rotulo_tamanho": "카드 크기:",
+    "opcao_3x3": "3x3 (9칸)",
+    "opcao_4x4": "4x4 (16칸)",
+    "opcao_5x5": "5x5 (25칸)",
+    "rotulo_quantidade": "카드 수량:",
+    "rotulo_espaco_livre": "중앙에 '무료(Free)' 칸 포함",
+    "botao_gerar": "빙고 카드 생성",
+    "botao_imprimir": "카드 인쇄",
+    "erro_palavras_insuficientes": "{tamanho} 카드를 생성하려면 최소 {min}개의 단어가 필요합니다 (무료 칸 포함 시 {min_livre}개 필요).",
+    "cartela_titulo": "빙고 카드",
+    "espaco_livre_texto": "FREE",
+    "paste_text": "텍스트를 붙여넣으려면 클릭하세요",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "CTRL + V를 사용하여 붙여넣거나 클립보드 접근 권한이 허용되어 있는지 확인하세요",
+    "tooltip_copy": "텍스트 복사",
+    "tooltip_delete": "텍스트 지우기"
+  },
+  "content": {
+    "h1_seo": "온라인 단어 빙고 생성기",
+    "intro_text": "나만의 맞춤형 빙고 카드를 빠르고 간편하게 만드세요. 단어 목록을 입력하고 카드 형식을 선택한 뒤, 수업, 파티, 행사에 필요한 만큼 무작위 조합을 생성하세요.",
+    "usage_title": "빙고 생성기 사용 방법",
+    "step_1": "텍스트 필드에 단어 목록을 줄당 하나씩 입력하거나 붙여넣습니다.",
+    "step_2": "격자 크기와 원하는 카드 수량을 선택한 후 '빙고 카드 생성'을 클릭합니다.",
+    "why_use_title": "왜 우리 빙고 생성기를 사용해야 할까요?",
+    "why_use_intro": "저희 도구는 교사, 학부모, 행사 주최자가 빠르고 실용적이며 안전하게 사용할 수 있도록 설계되었습니다.",
+    "benefit_1_title": "100% 무료",
+    "benefit_1_text": "카드를 만드는 데 숨겨진 비용, 구독료, 사용 제한이 없습니다.",
+    "benefit_2_title": "완벽한 프라이버시",
+    "benefit_2_text": "모든 작업이 브라우저에서 직접 처리됩니다. 단어 목록은 절대 서버로 전송되지 않습니다.",
+    "benefit_3_title": "즉시 인쇄 가능",
+    "benefit_3_text": "클릭 한 번으로 여러 개의 고유한 카드를 생성하고 브라우저에서 바로 인쇄하세요.",
+    "benefit_4_title": "간편한 맞춤 설정",
+    "benefit_4_text": "3x3, 4x4 또는 5x5 크기 중에서 선택하고 옵션으로 중앙에 빈 칸을 추가할 수 있습니다.",
+    "footer_text": "100% 브라우저에서 실행되는 도구입니다. 데이터가 저장되거나 공유되지 않습니다."
+  }
+}

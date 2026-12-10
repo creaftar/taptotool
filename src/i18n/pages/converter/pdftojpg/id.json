@@ -1,0 +1,49 @@
+{
+  "seo": {
+    "title": "PDF ke PNG - Ubah PDF jadi Gambar Gratis - Tap to Tool",
+    "description": "Ubah halaman PDF Anda menjadi gambar PNG secara online dan gratis. 100% di browser, tanpa instalasi, dan privasi terjamin.",
+    "keywords": "pdf ke png, ubah pdf jadi gambar, konversi pdf ke png, konverter pdf online"
+  },
+  "schema": {
+    "app_name": "PDF ke PNG",
+    "app_description": "Alat online gratis untuk mengonversi halaman file PDF menjadi gambar PNG langsung di browser.",
+    "howto_name": "Cara Mengonversi PDF ke PNG",
+    "howto_description": "Panduan langkah demi langkah untuk mengubah dokumen PDF apa pun menjadi file gambar PNG dengan cepat dan aman.",
+    "breadcrumb_home": "Beranda",
+    "breadcrumb_current": "PDF ke PNG"
+  },
+  "ui": {
+    "price_currency": "IDR",
+    "titulo_pagina": "Konverter PDF ke PNG",
+    "rotulo_instrucao": "Seret dan letakkan file PDF Anda di sini atau klik untuk memilih",
+    "rotulo_qualidade": "Resolusi Gambar:",
+    "opcao_qualidade_1": "Normal (1x)",
+    "opcao_qualidade_2": "Tinggi (2x)",
+    "opcao_qualidade_3": "Sangat Tinggi (3x)",
+    "botao_converter": "Konversi ke PNG",
+    "botao_baixar_individual": "Unduh PNG",
+    "botao_baixar_todos": "Unduh Semua Gambar (ZIP)",
+    "mensagem_processando": "Mengonversi halaman {atual} dari {total}...",
+    "mensagem_sucesso": "Konversi berhasil diselesaikan!",
+    "erro_arquivo_invalido": "Harap unggah file PDF yang valid.",
+    "erro_leitura": "Tidak dapat membaca file PDF. File mungkin rusak atau dilindungi kata sandi."
+  },
+  "content": {
+    "h1_seo": "Konverter PDF ke PNG Online",
+    "intro_text": "Perlu mengekstrak halaman dari dokumen PDF dan mengubahnya menjadi gambar? Alat kami mengonversi file Anda ke PNG secara instan, menjaga kualitas visual, dan memastikan data Anda tetap aman.",
+    "usage_title": "Cara menggunakan konverter PDF ke PNG",
+    "step_1": "Pilih file PDF di komputer Anda atau seret ke area yang ditentukan.",
+    "step_2": "Pilih resolusi yang diinginkan dan klik konversi untuk menghasilkan gambar dari setiap halaman.",
+    "why_use_title": "Keunggulan menggunakan alat kami",
+    "why_use_intro": "Kami menciptakan pengalaman yang praktis, cepat, dan berfokus pada privasi penuh informasi Anda.",
+    "benefit_1_title": "Pemrosesan Lokal",
+    "benefit_1_text": "Semuanya dilakukan langsung di browser Anda. File rahasia Anda tidak pernah diunggah ke server mana pun.",
+    "benefit_2_title": "100% Gratis",
+    "benefit_2_text": "Tanpa batas tersembunyi, tanpa perlu pendaftaran, dan tanpa biaya untuk menggunakan semua fungsi.",
+    "benefit_3_title": "Kualitas Dapat Disesuaikan",
+    "benefit_3_text": "Pilih berbagai skala resolusi untuk memastikan gambar yang tajam sesuai kebutuhan Anda.",
+    "benefit_4_title": "Kepraktisan Total",
+    "benefit_4_text": "Unduh gambar secara individual atau dalam arsip ZIP terkompresi dengan satu klik.",
+    "footer_text": "Alat 100% gratis yang berjalan di browser. File Anda tidak pernah meninggalkan perangkat Anda."
+  }
+}

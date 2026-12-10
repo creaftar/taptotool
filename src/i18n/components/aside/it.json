@@ -34,6 +34,9 @@
     "bytescounter": "Contatore di Byte",
     "scorecounter": "Segnapunti",
     "textformatter": "Formattatore di Testo",
-    "htmlformatter": "Formatte HTML"
+    "htmlformatter": "Formatto HTML",
+    "cssformater": "Formatto CSS",
+    "pdftojpg": "Da PDF a PNG",
+    "pdftopng": "Da PDF a PNG"
   }
 }

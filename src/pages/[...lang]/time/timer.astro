@@ -17,6 +17,7 @@ export async function getStaticPaths() {
     { params: { lang: 'id' } },
     { params: { lang: 'hi' } },
     { params: { lang: 'zh' } },
+    { params: { lang: 'ko' } },
   ];
 }
 
@@ -30,8 +31,9 @@ import ru from "@/i18n/pages/time/timer/ru.json";
 import id from "@/i18n/pages/time/timer/id.json";
 import hi from "@/i18n/pages/time/timer/hi.json";
 import zh from "@/i18n/pages/time/timer/zh.json";
+import ko from "@/i18n/pages/time/timer/ko.json";
 
-const locales = { pt, en, es, fr, it, de, ru, id, hi, zh };
+const locales = { pt, en, es, fr, it, de, ru, id, hi, zh, ko };
 
 const { lang: paramLang } = Astro.params;
 const lang = paramLang || Astro.currentLocale || 'en'; 

@@ -1,0 +1,48 @@
+{
+  "seo": {
+    "title": "온라인 반응속도 테스트: 반사 신경 측정 - Tap to Tool",
+    "description": "회원가입 없이 5번의 라운드로 무료 반사 신경 속도를 테스트해보세요. 시각적 자극에 대한 평균 밀리초 반응 시간을 확인해보세요.",
+    "keywords": "반응 테스트, 반사 신경 테스트, 반응 시간 측정, human benchmark reaction time, 온라인 반사 신경 도구"
+  },
+  "schema": {
+    "app_name": "반응속도 테스트",
+    "app_description": "5회의 시도와 평균 계산을 통해 인간의 반응 시간과 반사 신경 속도를 측정하는 온라인 도구입니다.",
+    "howto_name": "반응속도 테스트 방법",
+    "howto_description": "이 간단한 단계를 따라 5라운드 동안 반사 신경 속도를 테스트해 보세요.",
+    "breadcrumb_home": "홈",
+    "breadcrumb_current": "반응속도 테스트"
+  },
+  "ui": {
+    "price_currency": "KRW",
+    "titulo_inicial": "반응속도 테스트",
+    "instrucao_inicial": "시작하려면 아무 곳이나 클릭하세요.",
+    "instrucao_espera": "초록색을 기다리세요...",
+    "instrucao_clique": "지금 클릭!",
+    "mensagem_cedo": "너무 빨라요! 너무 일찍 클릭하셨습니다. 시도를 다시 시작합니다.",
+    "mensagem_cedo_curta": "너무 빨라요! 너무 일찍 클릭하셨습니다.",
+    "mensagem_repetindo": "시도를 다시 진행 중입니다",
+    "resultado_tempo": "이번 시도 시간:",
+    "resultado_tentativa": "시도",
+    "resultado_media": "5회 시도 평균:",
+    "unidade_tempo": "ms",
+    "botao_tentar_novamente": "다시 시도"
+  },
+  "content": {
+    "h1_seo": "온라인 반응속도 테스트",
+    "intro_text": "반사 신경 속도가 얼마나 되나요? 이 테스트는 5번의 시도를 통해 화면의 시각적 변화에 반응하는 데 정확히 몇 밀리초가 걸리는지 측정합니다.",
+    "usage_title": "테스트 사용 방법",
+    "step_1": "5라운드 테스트를 시작하려면 시작 영역을 클릭하세요.",
+    "step_2": "화면이 초록색으로 바뀔 때까지 기다리고 각 시도마다 최대한 빨리 클릭하여 최종 평균을 확인하세요.",
+    "why_use_title": "반응 시간을 측정하는 이유는 무엇인가요?",
+    "why_use_intro": "반사 신경 시간은 정신적 민첩성과 집중력의 중요한 지표이며, 게이머, 운동선수, 생산성 애호가들에게 매우 유용합니다.",
+    "benefit_1_title": "100% 무료",
+    "benefit_1_text": "비용이나 계정 생성 없이 원하는 만큼 테스트를 즐기세요.",
+    "benefit_2_title": "완벽한 프라이버시",
+    "benefit_2_text": "외부 서버로 데이터나 점수가 전송되지 않습니다. 모든 것이 브라우저에서 실행됩니다.",
+    "benefit_3_title": "고정밀",
+    "benefit_3_text": "고성능 카운터를 사용하여 매 클릭마다 밀리초 단위의 정확도를 보장합니다.",
+    "benefit_4_title": "간편하고 직관적",
+    "benefit_4_text": "시각적 방해 요소 없이, 당신의 퍼포먼스와 최종 평균에만 온전히 집중할 수 있습니다.",
+    "footer_text": "Tap to Tool • 브라우저에서 바로 실행되는 무료 도구 모음."
+  }
+}

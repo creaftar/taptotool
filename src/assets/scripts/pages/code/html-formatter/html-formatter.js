@@ -6,6 +6,8 @@ const outputHtml = document.getElementById('fh-output-html');
 const btnFormat = document.getElementById('fh-btn-format');
 const btnClear = document.getElementById('fh-btn-clear');
 const btnCopy = document.getElementById('fh-btn-copy');
+const copyIcon = document.getElementById('fh-copy-icon');
+const copyText = document.getElementById('fh-copy-text');
 const msgAlert = document.getElementById('fh-msg-alert');
 
 // Identifica tags que não exigem fechamento no HTML padrão
@@ -92,6 +94,21 @@ btnClear.addEventListener('click', () => {
   inputHtml.focus();
 });
 
+// Gerencia o feedback visual de sucesso ao copiar o conteúdo usando textContent em vez de innerHTML
+const handleCopySuccess = () => {
+  btnCopy.disabled = true;
+  btnCopy.classList.add('fh-btn-copied');
+  copyIcon.className = 'fa-solid fa-check';
+  copyText.textContent = t.botao_copiado;
+  
+  setTimeout(() => {
+    btnCopy.disabled = false;
+    btnCopy.classList.remove('fh-btn-copied');
+    copyIcon.className = 'fa-solid fa-copy';
+    copyText.textContent = t.botao_copiar;
+  }, 2000);
+};
+
 // Copia o conteúdo gerado para a área de transferência
 btnCopy.addEventListener('click', () => {
   hideAlert();
@@ -104,8 +121,7 @@ btnCopy.addEventListener('click', () => {
 
   if (navigator.clipboard && navigator.clipboard.writeText) {
     navigator.clipboard.writeText(textToCopy).then(() => {
-      showAlert(t.mensagem_copiado);
-      setTimeout(hideAlert, 3000);
+      handleCopySuccess();
     }).catch(() => {
       fallbackCopy();
     });
@@ -120,8 +136,7 @@ const fallbackCopy = () => {
   outputHtml.select();
   try {
     document.execCommand('copy');
-    showAlert(t.mensagem_copiado);
-    setTimeout(hideAlert, 3000);
+    handleCopySuccess();
   } catch (err) {
     // Silencia falhas de cópia manual restrita
   }

@@ -1,0 +1,49 @@
+{
+  "seo": {
+    "title": "PDF en PNG - Convertir PDF en Image Gratuit - Tap to Tool",
+    "description": "Transformez les pages de votre PDF en images PNG en ligne et gratuitement. 100% dans le navigateur, sans installation et en toute confidentialité.",
+    "keywords": "pdf en png, convertir pdf en image, transformer pdf en png, convertisseur pdf en ligne"
+  },
+  "schema": {
+    "app_name": "PDF en PNG",
+    "app_description": "Outil en ligne et gratuit pour convertir des pages de fichiers PDF en images PNG directement dans le navigateur.",
+    "howto_name": "Comment convertir un PDF en PNG",
+    "howto_description": "Guide étape par étape pour transformer n'importe quel document PDF en fichiers image PNG rapidement et en toute sécurité.",
+    "breadcrumb_home": "Accueil",
+    "breadcrumb_current": "PDF en PNG"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_pagina": "Convertisseur de PDF en PNG",
+    "rotulo_instrucao": "Glissez-déposez votre fichier PDF ici ou cliquez pour le sélectionner",
+    "rotulo_qualidade": "Résolution de l'image :",
+    "opcao_qualidade_1": "Normale (1x)",
+    "opcao_qualidade_2": "Haute (2x)",
+    "opcao_qualidade_3": "Très haute (3x)",
+    "botao_converter": "Convertir en PNG",
+    "botao_baixar_individual": "Télécharger le PNG",
+    "botao_baixar_todos": "Télécharger toutes les images (ZIP)",
+    "mensagem_processando": "Conversion de la page {atual} sur {total}...",
+    "mensagem_sucesso": "Conversion terminée avec succès !",
+    "erro_arquivo_invalido": "Veuillez télécharger un fichier PDF valide.",
+    "erro_leitura": "Impossible de lire le fichier PDF. Il est peut-être corrompu ou protégé."
+  },
+  "content": {
+    "h1_seo": "Convertisseur de PDF en PNG en Ligne",
+    "intro_text": "Besoin d'extraire des pages d'un document PDF et de les transformer en images ? Notre outil convertit votre fichier en PNG instantanément, tout en conservant la qualité visuelle et en garantissant la sécurité de vos données.",
+    "usage_title": "Comment utiliser le convertisseur de PDF en PNG",
+    "step_1": "Sélectionnez le fichier PDF sur votre ordinateur ou glissez-le dans la zone indiquée.",
+    "step_2": "Choisissez la résolution souhaitée et cliquez sur convertir pour générer les images de chaque page.",
+    "why_use_title": "Avantages de l'utilisation de notre outil",
+    "why_use_intro": "Nous avons créé une expérience pratique, rapide et axée sur la confidentialité totale de vos informations.",
+    "benefit_1_title": "Traitement Local",
+    "benefit_1_text": "Tout se fait directement dans votre navigateur. Vos fichiers confidentiels ne sont jamais envoyés sur aucun serveur.",
+    "benefit_2_title": "100% Gratuit",
+    "benefit_2_text": "Pas de limites cachées, pas besoin de s'inscrire et pas de frais pour utiliser toutes les fonctionnalités.",
+    "benefit_3_title": "Qualité Ajustable",
+    "benefit_3_text": "Sélectionnez différentes échelles de résolution pour garantir des images nettes selon vos besoins.",
+    "benefit_4_title": "Praticité Totale",
+    "benefit_4_text": "Téléchargez les images individuellement ou dans une archive compressée en un seul clic.",
+    "footer_text": "Outil 100% gratuit exécuté dans le navigateur. Vos fichiers ne quittent jamais votre appareil."
+  }
+}

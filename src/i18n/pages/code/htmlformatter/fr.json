@@ -1,27 +1,27 @@
 {
   "seo": {
     "title": "Formateur HTML en Ligne et Gratuit - Tap to Tool",
-    "description": "Formatez et identez votre code HTML en ligne rapidement et gratuitement. 100% dans le navigateur, sans inscription et sans envoi de données.",
-    "keywords": "formateur html, indentateur html, formater html mal structuré, nettoyer html en ligne, beautifier html"
+    "description": "Formatez et indentez votre code HTML en ligne rapidement et gratuitement. 100% dans le navigateur, sans inscription et sans envoi de données.",
+    "keywords": "formateur html, indentateur html, formater html desorganise, nettoyer html en ligne, beautifier html"
   },
   "schema": {
     "app_name": "Formateur HTML",
-    "app_description": "Outil en ligne gratuit pour formater, nettoyer et indenter du code HTML directement dans votre navigateur.",
+    "app_description": "Outil en ligne gratuit pour formater, nettoyer et indenter du code HTML directement dans le navigateur.",
     "howto_name": "Comment formater du HTML en ligne",
-    "howto_description": "Étapes simples pour organiser et indenter du code HTML désordonné.",
+    "howto_description": "Étapes simples pour organiser et indenter du code HTML mal structuré.",
     "breadcrumb_home": "Accueil",
     "breadcrumb_current": "Formateur HTML"
   },
   "ui": {
     "price_currency": "EUR",
     "titulo_principal": "Formateur HTML",
-    "rotulo_entrada": "Collez votre code HTML mal structuré ici :",
+    "rotulo_entrada": "Collez votre code HTML ici :",
     "placeholder_entrada": "<div>\n<p>Exemple de HTML désorganisé...</p>\n</div>",
     "botao_formatar": "Formater le HTML",
     "botao_limpar": "Effacer",
     "rotulo_saida": "HTML formaté et nettoyé :",
-    "botao_copiar": "Copier le Code",
-    "mensagem_copiado": "Code copié avec succès !",
+    "botao_copiar": "Copier le code",
+    "botao_copiado": "Copié !",
     "mensagem_vazio": "Veuillez saisir du code HTML à formater.",
     "paste_text": "Cliquez pour coller votre texte",
     "paste_shortcut": "Ctrl + V",
@@ -31,20 +31,20 @@
   },
   "content": {
     "h1_seo": "Formateur HTML en Ligne",
-    "intro_text": "Collez votre code HTML désorganisé ci-dessous pour l'obtenir propre, lisible et parfaitement indenté en quelques secondes. Tout s'exécute directement dans votre navigateur en toute confidentialité.",
+    "intro_text": "Collez votre code HTML désorganisé ci-dessous pour le rendre propre, lisible et parfaitement indenté en quelques secondes. Tout s'exécute directement dans votre navigateur en toute confidentialité.",
     "usage_title": "Comment utiliser le Formateur HTML",
     "step_1": "Collez votre code HTML dans la zone de texte d'entrée.",
     "step_2": "Cliquez sur 'Formater le HTML' pour obtenir automatiquement un résultat propre et organisé.",
     "why_use_title": "Pourquoi utiliser notre Formateur HTML ?",
-    "why_use_intro": "Conçu pour simplifier le quotidien des développeurs et des étudiants en offrant une expérience fluide et sécurisée.",
+    "why_use_intro": "Conçu pour simplifier le quotidien des développeurs et des étudiants, offrant une expérience épurée et sécurisée.",
     "benefit_1_title": "100% Gratuit",
-    "benefit_1_text": "Profitez de toutes les fonctionnalités sans rien payer et sans aucune limite d'utilisation.",
+    "benefit_1_text": "Utilisez toutes les fonctionnalités sans rien payer et sans aucune limite d'utilisation.",
     "benefit_2_title": "Confidentialité Totale",
     "benefit_2_text": "Le code est entièrement traité dans votre navigateur. Aucune donnée n'est envoyée vers des serveurs externes.",
     "benefit_3_title": "Sans Inscription",
-    "benefit_3_text": "Ouvrez l'outil et commencez à l'utiliser immédiatement, sans avoir à créer de compte ou à vous connecter.",
+    "benefit_3_text": "Ouvrez l'outil et commencez à l'utiliser immédiatement, sans avoir à créer de compte ni à vous connecter.",
     "benefit_4_title": "Rapide et Pratique",
-    "benefit_4_text": "Interface intuitive conçue pour fournir des résultats instantanés en un seul clic.",
+    "benefit_4_text": "Interface intuitive conçue pour offrir des résultats instantanés en un seul clic.",
     "footer_text": "Outil gratuit intégré à l'écosystème Tap to Tool."
   }
 }

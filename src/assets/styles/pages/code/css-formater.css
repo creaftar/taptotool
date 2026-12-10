@@ -1,0 +1,236 @@
+#css-app {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  color: rgba(var(--padrao), 1);
+  font-family: var(--fonte-texto, "Segoe UI", Tahoma, Geneva, Verdana, sans-serif);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+#css-app .css-layout-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  width: 100%;
+}
+
+#css-app .css-coluna {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+#css-app .css-cabecalho-campo {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+#css-app label {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: rgba(var(--padrao), 0.9);
+}
+
+#css-app .css-textarea-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+#css-app textarea {
+  width: 100%;
+  height: 320px;
+  padding: 14px;
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 8px;
+  color: inherit;
+  font-family: monospace;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  resize: vertical;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#css-app textarea:focus-visible {
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.1);
+}
+
+/* Estilo do Overlay de Colar */
+#css-app .css-paste-overlay {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  border: 2px dashed rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 6px;
+  background-color: var(--fundo-card);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+  z-index: 2;
+  pointer-events: auto;
+}
+
+#css-app .css-paste-overlay:hover {
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+}
+
+#css-app .css-paste-overlay.css-oculto {
+  display: none;
+  pointer-events: none;
+}
+
+#css-app .css-paste-overlay i {
+  font-size: 2rem;
+  color: rgba(var(--padrao), 0.7);
+  margin-bottom: 4px;
+}
+
+#css-app .css-paste-text {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: rgba(var(--padrao), 0.9);
+}
+
+#css-app .css-paste-shortcut {
+  font-size: 0.8rem;
+  padding: 3px 8px;
+  background-color: rgba(var(--padrao), 0.1);
+  border-radius: 4px;
+  color: rgba(var(--padrao), 0.8);
+}
+
+#css-app .css-acoes-inferior {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+#css-app .css-acoes-esquerda,
+#css-app .css-acoes-direita {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+#css-app button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 18px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.3s ease, transform 0.1s ease, opacity 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+  min-height: 40px;
+}
+
+#css-app button:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+#css-app #css-botao-formatar {
+  background-color: rgba(var(--padrao), 1);
+  color: var(--fundo-card);
+}
+
+#css-app #css-botao-formatar:hover {
+  opacity: 0.9;
+}
+
+#css-app .css-btn-secundario {
+  background-color: var(--fundo-card);
+  color: rgba(var(--padrao), 1);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+}
+
+#css-app .css-btn-secundario:hover:not(:disabled) {
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+}
+
+#css-app #css-botao-copiar.css-btn-sucesso {
+  background-color: rgba(var(--padrao), 1);
+  color: var(--fundo-card);
+  border-color: rgba(var(--padrao), 1);
+}
+
+#css-app button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+#css-app button:focus-visible {
+  outline: 2px solid var(--destaque);
+  outline-offset: 2px;
+}
+
+#css-app .css-feedback-wrapper {
+  min-height: 24px;
+}
+
+#css-app .css-mensagem {
+  font-size: 0.9rem;
+  margin: 0;
+  padding: 10px 14px;
+  border-left: 3px solid var(--destaque);
+  background-color: var(--fundo-card);
+  border-radius: 4px;
+  color: rgba(var(--padrao), 0.9);
+  border-top: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-right: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-bottom: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+}
+
+@media (max-width: 800px) {
+  #css-app .css-layout-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  #css-app textarea {
+    height: 250px;
+  }
+
+  #css-app .css-acoes-inferior {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  #css-app .css-acoes-esquerda,
+  #css-app .css-acoes-direita {
+    width: 100%;
+    justify-content: stretch;
+  }
+
+  #css-app .css-acoes-esquerda button,
+  #css-app .css-acoes-direita button {
+    flex: 1;
+  }
+}
+
+/* Tap to Tool: moldura do gadget de colar/copiar/apagar do textarea (o visual do gadget vem de addons/copytext.css) */
+.tt-area-wrap { position: relative; width: 100%; }
+.tt-area-wrap > textarea { display: block; width: 100%; box-sizing: border-box; min-height: 160px; padding-right: 48px !important; }
+.tt-area-wrap .container-icones-text { overflow: hidden; }
+.tt-area-wrap [data-tt-erro] { pointer-events: none; }

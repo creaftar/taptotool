@@ -249,3 +249,9 @@
 .fa-code:before {
     content: "\f121";
 }
+.fa-paintbrush:before {
+    content: "\f1fc";
+}
+.fa-file-image:before {
+    content: "\f1c5";
+}

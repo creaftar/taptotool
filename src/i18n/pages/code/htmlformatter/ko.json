@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "무료 온라인 HTML 포맷터 - Tap to Tool",
+    "description": "온라인에서 빠르고 무료로 HTML 코드를 포맷하고 들여쓰기하세요. 100% 브라우저 기반, 회원가입 및 데이터 전송 없음.",
+    "keywords": "HTML 포맷터, HTML 들여쓰기, 지저분한 HTML 정리, HTML 클리너 온라인, HTML 뷰티파이어"
+  },
+  "schema": {
+    "app_name": "HTML 포맷터",
+    "app_description": "브라우저에서 직접 HTML 코드를 포맷하고 정리하며 들여쓰기할 수 있는 무료 온라인 도구입니다.",
+    "howto_name": "온라인에서 HTML을 포맷하는 방법",
+    "howto_description": "지저분한 HTML 코드를 정리하고 들여쓰기하는 간단한 단계입니다.",
+    "breadcrumb_home": "홈",
+    "breadcrumb_current": "HTML 포맷터"
+  },
+  "ui": {
+    "price_currency": "KRW",
+    "titulo_principal": "HTML 포맷터",
+    "rotulo_entrada": "정리되지 않은 HTML을 여기에 붙여넣으세요:",
+    "placeholder_entrada": "<div>\n<p>정렬되지 않은 HTML 예시...</p>\n</div>",
+    "botao_formatar": "HTML 포맷",
+    "botao_limpar": "지우기",
+    "rotulo_saida": "포맷 및 정돈된 HTML:",
+    "botao_copiar": "코드 복사",
+    "botao_copiado": "복사됨!",
+    "mensagem_vazio": "포맷할 HTML 코드를 입력해 주세요.",
+    "paste_text": "텍스트 붙여넣기 클릭",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "CTRL + V를 사용하여 붙여넣거나 클립보드 접근 권한이 허용되어 있는지 확인하세요.",
+    "tooltip_copy": "텍스트 복사",
+    "tooltip_delete": "텍스트 지우기"
+  },
+  "content": {
+    "h1_seo": "온라인 HTML 포맷터",
+    "intro_text": "아래에 정돈되지 않은 HTML 코드를 붙여넣고 몇 초 만에 깨끗하고 가독성 높으며 완벽하게 들여쓰기된 코드로 만드세요. 완전한 개인 보호 기능과 함께 브라우저에서 직접 실행됩니다.",
+    "usage_title": "HTML 포맷터 사용 방법",
+    "step_1": "입력 텍스트 상자에 HTML 코드를 붙여넣습니다.",
+    "step_2": "'HTML 포맷'을 클릭하여 자동으로 정리되고 정돈된결과를 얻습니다.",
+    "why_use_title": "왜 당사의 HTML 포맷터를 사용해야 할까요?",
+    "why_use_intro": "개발자와 학생들의 일상을 더 쉽게 만들기 위해 개발되었으며, 깨끗하고 안전한 경험을 제공합니다.",
+    "benefit_1_title": "100% 무료",
+    "benefit_1_text": "비용이나 사용 제한 없이 모든 기능을 이용하세요.",
+    "benefit_2_title": "완벽한 프라이버시",
+    "benefit_2_text": "코드는 브라우저에서 완전히 처리됩니다. 외부 서버로 어떠한 데이터도 전송되지 않습니다.",
+    "benefit_3_title": "회원가입 없음",
+    "benefit_3_text": "계정을 만들거나 로그인할 필요 없이 도구를 열고 바로 사용하세요.",
+    "benefit_4_title": "빠르고 실용적",
+    "benefit_4_text": "단 한 번의 클릭으로 즉각적인 결과를 제공하도록 설계된 직관적인 인터페이스.",
+    "footer_text": "Tap to Tool 생태계에 통합된 무료 도구입니다."
+  }
+}
