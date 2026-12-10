@@ -37,6 +37,7 @@
     "htmlformatter": "HTML Форматтер",
     "cssformater": "CSS Форматтер",
     "pdftojpg": "PDF в PNG",
-    "pdftopng": "PDF в PNG"
+    "pdftopng": "PDF в PNG",
+    "pomodorotimer": "Метод Помодоро"
   }
 }

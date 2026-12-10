@@ -1,0 +1,51 @@
+{
+  "seo": {
+    "title": "免费在线番茄工作法计时器 - Tap to Tool",
+    "description": "使用番茄工作法高效管理时间。简单易用的计时器，助力学习与工作，无需注册，100%在浏览器中运行。",
+    "keywords": "在线番茄钟, 番茄工作法, 番茄钟计时器, 专注与学习, 时间管理"
+  },
+  "schema": {
+    "app_name": "番茄工作法",
+    "app_description": "基于番茄工作法的免费在线时间管理工具，用于提升学习效率和生产力。",
+    "howto_name": "如何使用番茄工作法",
+    "howto_description": "添加您的任务，设置预计的番茄钟数量，启动25分钟计时器，并通过规律的休息来保持专注。",
+    "breadcrumb_home": "首页",
+    "breadcrumb_current": "番茄工作法"
+  },
+  "ui": {
+    "price_currency": "CNY",
+    "modo_pomodoro": "番茄专注",
+    "modo_pausa_curta": "短休息",
+    "modo_pausa_longa": "长休息",
+    "botao_iniciar": "开始",
+    "botao_pausar": "暂停",
+    "botao_retomar": "继续",
+    "titulo_secao_tarefas": "任务",
+    "botao_adicionar_tarefa": "添加任务",
+    "placeholder_nome_tarefa": "你正在处理什么任务？",
+    "rotulo_estimativa": "预计番茄数",
+    "botao_salvar": "保存",
+    "botao_cancelar": "取消",
+    "tarefa_concluida": "已完成",
+    "tempo_foco": "是时候专注了！",
+    "tempo_pausa": "是时候休息了！"
+  },
+  "content": {
+    "h1_seo": "在线番茄工作法计时器",
+    "intro_text": "使用官方的番茄工作法计时器，提升你的生产力，在学习、编程或写作时保持高度专注。",
+    "usage_title": "如何使用番茄钟计时器",
+    "step_1": "添加你今天需要完成的任务，并为每个任务设置预计的番茄钟时间块。",
+    "step_2": "选择一个任务，启动25分钟计时器，在闹钟响铃前全力专注，随后进行放松休息。",
+    "why_use_title": "为什么要使用番茄工作法？",
+    "why_use_intro": "将工作拆分为易于管理的区间，可以减少精神疲劳并显著提高注意力。",
+    "benefit_1_title": "全神贯注",
+    "benefit_1_text": "通过定义明确的短时间块专注于任务，消除干扰。",
+    "benefit_2_title": "精力管理",
+    "benefit_2_text": "规律的休息可防止一整天下来出现精神透支。",
+    "benefit_3_title": "100% 免费且私密",
+    "benefit_3_text": "无需注册账号或连接外部服务器。你的数据仅保留在你的浏览器中。",
+    "benefit_4_title": "随时随地可用",
+    "benefit_4_text": "直接通过电脑、平板或手机访问，无需安装任何软件。",
+    "footer_text": "来自 Tap to Tool 的免费开源工具。"
+  }
+}

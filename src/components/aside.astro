@@ -126,6 +126,13 @@ const getActiveId = (idPagina: string) => (paginaCerta === idPagina ? "opcaoAtiv
       </a>
     </div>
 
+    <div class="opcaoAside" data-pagina="pomodoro-timer" id={getActiveId("pomodoro-timer")}>
+      <a href={`${urlPrefix}/time/pomodoro-timer/`} aria-label={d.aside.pomodorotimer}>
+        <i class="fa-solid fa-apple-whole aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.pomodorotimer}</p>
+      </a>
+    </div>
+
     <hr class="hr-aside">
 
     <div class="opcaoAside" data-pagina="random-number" id={getActiveId("random-number")}>
@@ -299,7 +306,7 @@ const getActiveId = (idPagina: string) => (paginaCerta === idPagina ? "opcaoAtiv
     <hr class="hr-aside">
 
     <div class="opcaoAside" data-pagina="elobetter" id={getActiveId("elobetter")}>
-        <a href="/guide/elobetter/" target="_blank" aria-label={d.aside.elobetter_text}>
+        <a href="https://elobetter.com/" target="_blank" aria-label={d.aside.elobetter_text}>
           <i class="fa-solid fa-dragon aside-icon"></i>
           <p class="aside-text-icon">{d.aside.elobetter_text}</p>
         </a>

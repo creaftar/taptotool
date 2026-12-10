@@ -1,0 +1,51 @@
+{
+  "seo": {
+    "title": "Teknik Pomodoro Online dan Gratis - Tap to Tool",
+    "description": "Kelola waktu Anda dengan teknik Pomodoro. Timer sederhana, fokus untuk belajar dan kerja, tanpa daftar dan 100% di peramban.",
+    "keywords": "timer pomodoro online, teknik pomodoro, stopwatch pomodoro, fokus belajar, manajemen waktu"
+  },
+  "schema": {
+    "app_name": "Teknik Pomodoro",
+    "app_description": "Alat manajemen waktu online gratis berdasarkan Teknik Pomodoro untuk belajar dan produktivitas.",
+    "howto_name": "Cara Menggunakan Teknik Pomodoro",
+    "howto_description": "Tambahkan tugas Anda, tentukan estimasi pomodoro, mulai timer 25 menit, dan ambil istirahat secara teratur untuk tetap fokus.",
+    "breadcrumb_home": "Beranda",
+    "breadcrumb_current": "Teknik Pomodoro"
+  },
+  "ui": {
+    "price_currency": "IDR",
+    "modo_pomodoro": "Pomodoro",
+    "modo_pausa_curta": "Istirahat Singkat",
+    "modo_pausa_longa": "Istirahat Panjang",
+    "botao_iniciar": "Mulai",
+    "botao_pausar": "Jeda",
+    "botao_retomar": "Lanjutkan",
+    "titulo_secao_tarefas": "Tugas",
+    "botao_adicionar_tarefa": "Tambah Tugas",
+    "placeholder_nome_tarefa": "Apa yang sedang Anda kerjakan?",
+    "rotulo_estimativa": "Estimasi pomodoro",
+    "botao_salvar": "Simpan",
+    "botao_cancelar": "Batal",
+    "tarefa_concluida": "Selesai",
+    "tempo_foco": "Waktunya fokus!",
+    "tempo_pausa": "Waktunya istirahat!"
+  },
+  "content": {
+    "h1_seo": "Teknik Pomodoro Online",
+    "intro_text": "Tingkatkan produktivitas Anda dan jaga fokus pada studi, pemrograman, atau penulisan Anda menggunakan pengatur waktu resmi teknik Pomodoro.",
+    "usage_title": "Cara Menggunakan Timer Pomodoro",
+    "step_1": "Tambahkan tugas yang harus Anda selesaikan hari ini dan tentukan estimasi blok pomodoro untuk masing-masing tugas.",
+    "step_2": "Pilih tugas, mulai timer 25 menit dan fokuslah sepenuhnya hingga alarm berbunyi, diikuti dengan istirahat yang santai.",
+    "why_use_title": "Mengapa Menggunakan Teknik Pomodoro?",
+    "why_use_intro": "Membagi pekerjaan menjadi interval yang dapat dikelola mengurangi kelelahan mental dan secara drastis meningkatkan konsentrasi.",
+    "benefit_1_title": "Fokus Total",
+    "benefit_1_text": "Hilangkan gangguan dengan berfokus pada blok waktu yang singkat dan pasti.",
+    "benefit_2_title": "Manajemen Energi",
+    "benefit_2_text": "Istirahat teratur mencegah kelelahan mental sepanjang hari.",
+    "benefit_3_title": "100% Gratis dan Privat",
+    "benefit_3_text": "Tidak perlu membuat akun atau server eksternal. Data Anda hanya ada di peramban Anda.",
+    "benefit_4_title": "Berfungsi di Mana Saja",
+    "benefit_4_text": "Akses langsung melalui komputer, tablet, atau ponsel Anda tanpa menginstal apa pun.",
+    "footer_text": "Alat sumber terbuka dan gratis dari Tap to Tool."
+  }
+}

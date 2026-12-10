@@ -157,6 +157,15 @@ const url = (path: string) => getRelativeLocaleUrl(lang, path);
       </a>
     </div>
 
+    <div class="opcaoPage">
+      <a href={url("/time/pomodoro-timer")}>
+        <div class="page-icon page-time">
+          <i class="fa-solid fa-apple-whole"></i>
+        </div>
+        <p class="page-text-icon">{d.tools_list.time_tools.pomodorotimer}</p>
+      </a>
+    </div>
+
     <hr class="hr-pages">
   
     <div class="opcaoPage" id="map">
@@ -373,7 +382,7 @@ const url = (path: string) => getRelativeLocaleUrl(lang, path);
     <hr class="hr-pages">
 
     <div class="opcaoPage">
-      <a href="/guide/elobetter/" target="_blank">
+      <a href="https://elobetter.com/" target="_blank">
         <div class="page-icon page-guide">
           <i class="fa-solid fa-dragon"></i>
         </div>

@@ -37,6 +37,7 @@
     "htmlformatter": "HTML 格式化",
     "cssformater": "CSS格式化工具",
     "pdftojpg": "PDF 转 PNG",
-    "pdftopng": "PDF 转 PNG"
+    "pdftopng": "PDF 转 PNG",
+    "pomodorotimer": "番茄工作法"
   }
 }

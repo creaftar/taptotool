@@ -1,0 +1,51 @@
+{
+  "seo": {
+    "title": "Technique Pomodoro en Ligne et Gratuite - Tap to Tool",
+    "description": "Gérez votre temps avec la technique Pomodoro. Minuteur simple, idéal pour les études et le travail, sans inscription et 100% dans le navigateur.",
+    "keywords": "minuteur pomodoro en ligne, technique pomodoro, chrono pomodoro, concentration et etudes, gestion du temps"
+  },
+  "schema": {
+    "app_name": "Technique Pomodoro",
+    "app_description": "Outil de gestion du temps en ligne gratuit basé sur la technique Pomodoro pour les études et la productivité.",
+    "howto_name": "Comment utiliser la technique Pomodoro",
+    "howto_description": "Ajoutez vos tâches, définissez les pomodoros estimés, démarrez le minuteur de 25 minutes et prenez des pauses régulières pour rester concentré.",
+    "breadcrumb_home": "Accueil",
+    "breadcrumb_current": "Technique Pomodoro"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "modo_pomodoro": "Pomodoro",
+    "modo_pausa_curta": "Courte Pause",
+    "modo_pausa_longa": "Longue Pause",
+    "botao_iniciar": "Démarrer",
+    "botao_pausar": "Mettre en pause",
+    "botao_retomar": "Reprendre",
+    "titulo_secao_tarefas": "Tâches",
+    "botao_adicionar_tarefa": "Ajouter une tâche",
+    "placeholder_nome_tarefa": "Sur quoi travaillez-vous ?",
+    "rotulo_estimativa": "Pomodoros estimés",
+    "botao_salvar": "Enregistrer",
+    "botao_cancelar": "Annuler",
+    "tarefa_concluida": "Terminée",
+    "tempo_foco": "C'est l'heure de se concentrer !",
+    "tempo_pausa": "C'est l'heure de se reposer !"
+  },
+  "content": {
+    "h1_seo": "Technique Pomodoro en Ligne",
+    "intro_text": "Augmentez votre productivité et restez concentré sur vos études, vos projets ou vos révisions en utilisant le minuteur officiel de la technique Pomodoro.",
+    "usage_title": "Comment utiliser le minuteur Pomodoro",
+    "step_1": "Ajoutez les tâches que vous devez accomplir aujourd'hui et estimez le nombre de blocs pomodoro pour chacune d'elles.",
+    "step_2": "Sélectionnez une tâche, lancez le minuteur de 25 minutes et concentrez-vous pleinement jusqu'à l'alarme, suivie d'une pause bien méritée.",
+    "why_use_title": "Pourquoi utiliser la technique Pomodoro ?",
+    "why_use_intro": "Diviser le travail en intervalles gérables réduit la fatigue mentale et améliore considérablement la concentration.",
+    "benefit_1_title": "Concentration Maximale",
+    "benefit_1_text": "Éliminez les distractions en vous concentrant sur des blocs de temps courts et définis.",
+    "benefit_2_title": "Gestion de l'Énergie",
+    "benefit_2_text": "Des pauses régulières préviennent l'épuisement mental tout au long de la journée.",
+    "benefit_3_title": "100% Gratuit et Privé",
+    "benefit_3_text": "Aucun compte ni serveur externe requis. Vos données restent uniquement dans votre navigateur.",
+    "benefit_4_title": "Fonctionne Partout",
+    "benefit_4_text": "Accédez-y directement depuis votre ordinateur, tablette ou smartphone sans rien installer.",
+    "footer_text": "Outil gratuit et open source de Tap to Tool."
+  }
+}

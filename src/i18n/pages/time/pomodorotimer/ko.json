@@ -1,0 +1,51 @@
+{
+  "seo": {
+    "title": "무료 온라인 포모도로 타이머 - Tap to Tool",
+    "description": "포모도로 기법으로 시간을 관리하세요. 공부와 업무에 집중하기 좋은 간단한 타이머, 회원가입 없이 브라우저에서 100% 무료로 사용하세요.",
+    "keywords": "온라인 포모도로 타이머, 포모도로 기법, 집중력 향상, 시간 관리, 공부 타이머"
+  },
+  "schema": {
+    "app_name": "포모도로 기법",
+    "app_description": "학습과 생산성을 위한 포모도로 기법 기반의 무료 온라인 시간 관리 도구입니다.",
+    "howto_name": "포모도로 기법 사용 방법",
+    "howto_description": "할 일을 추가하고 예상 포모도로 횟수를 설정한 뒤, 25분 타이머를 시작하고 규칙적인 휴식을 통해 집중력을 유지하세요.",
+    "breadcrumb_home": "홈",
+    "breadcrumb_current": "포모도로 기법"
+  },
+  "ui": {
+    "price_currency": "KRW",
+    "modo_pomodoro": "포모도로",
+    "modo_pausa_curta": "짧은 휴식",
+    "modo_pausa_longa": "긴 휴식",
+    "botao_iniciar": "시작",
+    "botao_pausar": "일시정지",
+    "botao_retomar": "재개",
+    "titulo_secao_tarefas": "할 일",
+    "botao_adicionar_tarefa": "할 일 추가",
+    "placeholder_nome_tarefa": "어떤 작업을 하고 계신가요?",
+    "rotulo_estimativa": "예상 포모도로",
+    "botao_salvar": "저장",
+    "botao_cancelar": "취소",
+    "tarefa_concluida": "완료됨",
+    "tempo_foco": "집중할 시간입니다!",
+    "tempo_pausa": "휴식 시간입니다!"
+  },
+  "content": {
+    "h1_seo": "온라인 포모도로 타이머",
+    "intro_text": "공식 포모도로 기법 타이머를 사용하여 생산성을 높이고 공부, 프로그래밍 또는 글쓰기에 집중하세요.",
+    "usage_title": "포모도로 타이머 사용법",
+    "step_1": "오늘 완료해야 할 작업을 추가하고 각 작업에 필요한 포모도로 블록 수를 예상하여 설정하세요.",
+    "step_2": "작업을 선택하고 25분 타이머를 시작한 후 알람이 울릴 때까지 오직 그 작업에만 집중하세요. 이후 편안한 휴식이 이어집니다.",
+    "why_use_title": "포모도로 기법을 사용해야 하는 이유",
+    "why_use_intro": "작업을 관리 가능한 시간 간격으로 나누면 정신적 피로가 줄어들고 집중력이 극적으로 향상됩니다.",
+    "benefit_1_title": "완벽한 집중",
+    "benefit_1_text": "짧고 명확한 시간 블록에 집중하여 방해 요소를 없애세요.",
+    "benefit_2_title": "에너지 관리",
+    "benefit_2_text": "규칙적인 휴식은 하루 종일 정신적 탈진을 방지합니다.",
+    "benefit_3_title": "100% 무료 및 프라이버시 보호",
+    "benefit_3_text": "계정 생성이나 외부 서버가 필요하지 않습니다. 데이터는 브라우저에만 안전하게 저장됩니다.",
+    "benefit_4_title": "어디서나 사용 가능",
+    "benefit_4_text": "아무것도 설치할 필요 없이 컴퓨터, 태블릿, 모바일에서 바로 접속하세요.",
+    "footer_text": "Tap to Tool의 무료 오픈 소스 도구입니다."
+  }
+}

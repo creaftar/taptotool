@@ -25,7 +25,8 @@
       "alarm_clock": "在线闹钟",
       "stopwatch": "在线秒表",
       "timer": "在线定时器",
-      "contadordeestudos": "学习计时器"
+      "contadordeestudos": "学习计时器",
+      "pomodorotimer": "番茄工作法"
     },
     "encrypt_tools": {
       "qrcode": "二维码生成器",

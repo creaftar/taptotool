@@ -25,7 +25,8 @@
       "alarm_clock": "Jam alarm online",
       "stopwatch": "Stopwatch online",
       "timer": "Timer online",
-      "contadordeestudos": "Penghitung Studi"
+      "contadordeestudos": "Penghitung Studi",
+      "pomodorotimer": "Teknik Pomodoro"
     },
     "encrypt_tools": {
       "qrcode": "Generator Kode QR",

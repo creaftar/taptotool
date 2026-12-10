@@ -1,0 +1,51 @@
+{
+  "seo": {
+    "title": "Tecnica del Pomodoro Online e Gratuita - Tap to Tool",
+    "description": "Gestisci il tuo tempo con la tecnica del Pomodoro. Timer semplice, focus su studio e lavoro, senza registrazione e 100% nel browser.",
+    "keywords": "pomodoro timer online, tecnica del pomodoro, cronometro pomodoro, concentrazione e studio, gestione del tempo"
+  },
+  "schema": {
+    "app_name": "Tecnica del Pomodoro",
+    "app_description": "Strumento online gratuito di gestione del tempo basato sulla Tecnica del Pomodoro per lo studio e la produttività.",
+    "howto_name": "Come usare la Tecnica del Pomodoro",
+    "howto_description": "Aggiungi le tue attività, imposta i pomodori stimati, avvia il timer di 25 minuti e fai pause regolari per mantenere la concentrazione.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Tecnica del Pomodoro"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "modo_pomodoro": "Pomodoro",
+    "modo_pausa_curta": "Pausa Breve",
+    "modo_pausa_longa": "Pausa Lunga",
+    "botao_iniciar": "Avvia",
+    "botao_pausar": "Pausa",
+    "botao_retomar": "Riprendi",
+    "titulo_secao_tarefas": "Attività",
+    "botao_adicionar_tarefa": "Aggiungi Attività",
+    "placeholder_nome_tarefa": "A cosa stai lavorando?",
+    "rotulo_estimativa": "Pomodori stimati",
+    "botao_salvar": "Salva",
+    "botao_cancelar": "Annulla",
+    "tarefa_concluida": "Completata",
+    "tempo_foco": "È ora di concentrarsi!",
+    "tempo_pausa": "È ora di riposare!"
+  },
+  "content": {
+    "h1_seo": "Tecnica del Pomodoro Online",
+    "intro_text": "Aumenta la tua produttività e mantieni il focus sui tuoi studi, programmazioni o testi utilizzando il timer ufficiale della tecnica del Pomodoro.",
+    "usage_title": "Come usare il Timer Pomodoro",
+    "step_1": "Aggiungi le attività che devi svolgere oggi e definisci una stima dei blocchi di pomodoro per ciascuna.",
+    "step_2": "Seleziona un'attività, avvia il timer di 25 minuti e concentrati totalmente su di essa fino al suono della sveglia, seguito da una pausa rilassante.",
+    "why_use_title": "Perché usare la Tecnica del Pomodoro?",
+    "why_use_intro": "Suddividere il lavoro in intervalli gestibili riduce l'affaticamento mentale e migliora drasticamente la concentrazione.",
+    "benefit_1_title": "Focus Totale",
+    "benefit_1_text": "Elimina le distrazioni concentrandoti su blocchi di tempo brevi e definiti.",
+    "benefit_2_title": "Gestione dell'Energia",
+    "benefit_2_text": "Le pause regolari prevengono l'esaurimento mentale durante la giornata.",
+    "benefit_3_title": "100% Gratuito e Privato",
+    "benefit_3_text": "Nessuna necessità di creare account o server esterni. I tuoi dati rimangono solo nel tuo browser.",
+    "benefit_4_title": "Funziona Ovunque",
+    "benefit_4_text": "Accedi direttamente dal tuo computer, tablet o cellulare senza installare nulla.",
+    "footer_text": "Strumento open source e gratuito di Tap to Tool."
+  }
+}

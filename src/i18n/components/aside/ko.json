@@ -37,6 +37,7 @@
     "htmlformatter": "HTML 포맷터",
     "cssformater": "CSS 포맷터",
     "pdftojpg": "PDF PNG 변환",
-    "pdftopng": "PDF PNG 변환"
+    "pdftopng": "PDF PNG 변환",
+    "pomodorotimer": "포모도로 기법"
   }
 }

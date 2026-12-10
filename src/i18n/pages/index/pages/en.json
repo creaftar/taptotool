@@ -25,7 +25,8 @@
       "alarm_clock": "Online alarm clock",
       "stopwatch": "Online stopwatch",
       "timer": "Online timer",
-      "contadordeestudos": "Study Timer"
+      "contadordeestudos": "Study Timer",
+      "pomodorotimer": "Pomodoro Technique"
     },
     "encrypt_tools": {
       "qrcode": "QR Code Generator",

@@ -37,6 +37,7 @@
     "htmlformatter": "HTML Formatter",
     "cssformater": "CSS Formatter",
     "pdftojpg": "PDF to PNG",
-    "pdftopng": "PDF to PNG"
+    "pdftopng": "PDF to PNG",
+    "pomodorotimer": "Pomodoro Technique"
   }
 }

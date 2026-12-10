@@ -1,0 +1,281 @@
+#pom-app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  color: rgba(var(--padrao), 1);
+  font-family: "texto", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+#pom-app .pom-modos {
+  display: flex;
+  gap: 8px;
+  background-color: var(--fundo-card);
+  padding: 6px;
+  border-radius: 8px;
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+}
+
+#pom-app .pom-btn-modo {
+  background: transparent;
+  border: none;
+  color: rgba(var(--padrao), 0.8);
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.2s, color 0.2s;
+  min-height: 40px;
+}
+
+#pom-app .pom-btn-modo:hover,
+#pom-app .pom-btn-modo:focus-visible {
+  color: rgba(var(--padrao), 1);
+  outline: none;
+}
+
+#pom-app .pom-btn-modo.pom-ativo {
+  background-color: var(--destaque);
+  color: rgba(var(--padrao), 1);
+}
+
+#pom-app .pom-card-timer {
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 12px;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.1);
+  box-sizing: border-box;
+}
+
+#pom-app #pom-display-tempo {
+  font-size: 5rem;
+  font-weight: 700;
+  letter-spacing: -2px;
+  line-height: 1;
+  font-family: "titulo", "Segoe UI", sans-serif;
+}
+
+#pom-app .pom-controles-timer {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+#pom-app .pom-btn-principal {
+  background-color: var(--destaque);
+  color: rgba(var(--padrao), 1);
+  border: none;
+  padding: 12px 36px;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  min-height: 44px;
+  transition: opacity 0.2s;
+}
+
+#pom-app .pom-btn-principal:hover,
+#pom-app .pom-btn-principal:focus-visible {
+  opacity: 0.9;
+  outline: none;
+}
+
+#pom-app .pom-btn-secundario {
+  background-color: transparent;
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  color: rgba(var(--padrao), 1);
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#pom-app .pom-btn-secundario:hover,
+#pom-app .pom-btn-secundario:focus-visible {
+  background-color: rgba(var(--padrao), 0.05);
+  outline: none;
+}
+
+#pom-app #pom-indicador-status {
+  font-size: 1rem;
+  font-weight: 600;
+  opacity: 0.9;
+}
+
+#pom-app .pom-secao-tarefas {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#pom-app .pom-cabecalho-tarefas {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid rgba(var(--padrao), var(--opacidade-fraca));
+  padding-bottom: 8px;
+}
+
+#pom-app .pom-cabecalho-tarefas h2 {
+  font-size: 1.2rem;
+  margin: 0;
+  font-family: "titulo", "Segoe UI", sans-serif;
+}
+
+#pom-app #pom-lista-tarefas {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+#pom-app .pom-item-tarefa {
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-left: 4px solid transparent;
+  padding: 12px 16px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  transition: border-color 0.2s;
+  box-sizing: border-box;
+}
+
+#pom-app .pom-item-tarefa.pom-tarefa-selecionada {
+  border-left-color: var(--destaque);
+}
+
+#pom-app .pom-item-tarefa.pom-concluida .pom-tarefa-info {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+#pom-app .pom-tarefa-info {
+  flex: 1;
+  word-break: break-word;
+}
+
+#pom-app .pom-tarefa-estimativa {
+  opacity: 0.7;
+  margin-left: 8px;
+  font-size: 0.9rem;
+}
+
+#pom-app .pom-tarefa-acoes {
+  display: flex;
+  gap: 6px;
+}
+
+#pom-app .pom-btn-acao {
+  background: transparent;
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  color: rgba(var(--padrao), 0.8);
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#pom-app .pom-btn-acao:hover {
+  background-color: rgba(var(--padrao), 0.1);
+  color: rgba(var(--padrao), 1);
+}
+
+#pom-app .pom-btn-add-tarefa {
+  background-color: rgba(var(--padrao), 0.05);
+  border: 2px dashed rgba(var(--padrao), var(--opacidade-media));
+  color: rgba(var(--padrao), 1);
+  padding: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  width: 100%;
+  text-align: center;
+  min-height: 48px;
+  transition: background-color 0.2s;
+}
+
+#pom-app .pom-btn-add-tarefa:hover,
+#pom-app .pom-btn-add-tarefa:focus-visible {
+  background-color: rgba(var(--padrao), 0.1);
+  outline: none;
+}
+
+#pom-app .pom-formulario {
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  padding: 16px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-sizing: border-box;
+}
+
+#pom-app .pom-formulario[hidden] {
+  display: none !important;
+}
+
+#pom-app .pom-grupo-campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+#pom-app .pom-grupo-campo label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  opacity: 0.8;
+}
+
+#pom-app .pom-formulario input {
+  background-color: transparent;
+  border: 1px solid rgba(var(--padrao), var(--opacidade-media));
+  padding: 10px;
+  border-radius: 6px;
+  color: inherit;
+  font-family: inherit;
+  font-size: 1rem;
+  min-height: 40px;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+#pom-app .pom-formulario input:focus-visible {
+  outline: 2px solid var(--destaque);
+}
+
+#pom-app .pom-acoes-formulario {
+  display: flex;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+@media (max-width: 800px) {
+  #pom-app {
+    padding: 0 12px;
+  }
+  #pom-app #pom-display-tempo {
+    font-size: 4rem;
+  }
+}

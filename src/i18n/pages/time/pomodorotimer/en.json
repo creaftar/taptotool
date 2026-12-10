@@ -1,0 +1,51 @@
+{
+  "seo": {
+    "title": "Free Online Pomodoro Technique Timer - Tap to Tool",
+    "description": "Manage your time effectively with the Pomodoro technique. Simple online timer, focus on studies and work, no registration required, 100% in your browser.",
+    "keywords": "online pomodoro timer, pomodoro technique, study timer, productivity timer, time management"
+  },
+  "schema": {
+    "app_name": "Pomodoro Technique",
+    "app_description": "Free online time management tool based on the Pomodoro Technique for studying and productivity.",
+    "howto_name": "How to use the Pomodoro Technique",
+    "howto_description": "Add your tasks, set estimated pomodoros, start the 25-minute timer, and take regular breaks to stay focused.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Pomodoro Technique"
+  },
+  "ui": {
+    "price_currency": "USD",
+    "modo_pomodoro": "Pomodoro",
+    "modo_pausa_curta": "Short Break",
+    "modo_pausa_longa": "Long Break",
+    "botao_iniciar": "Start",
+    "botao_pausar": "Pause",
+    "botao_retomar": "Resume",
+    "titulo_secao_tarefas": "Tasks",
+    "botao_adicionar_tarefa": "Add Task",
+    "placeholder_nome_tarefa": "What are you working on?",
+    "rotulo_estimativa": "Estimated pomodoros",
+    "botao_salvar": "Save",
+    "botao_cancelar": "Cancel",
+    "tarefa_concluida": "Completed",
+    "tempo_foco": "Time to focus!",
+    "tempo_pausa": "Time for a break!"
+  },
+  "content": {
+    "h1_seo": "Online Pomodoro Technique",
+    "intro_text": "Boost your productivity and stay focused on your studies, coding, or writing using the official Pomodoro technique timer.",
+    "usage_title": "How to Use the Pomodoro Timer",
+    "step_1": "Add the tasks you need to accomplish today and set an estimate of pomodoro blocks for each one.",
+    "step_2": "Select a task, start the 25-minute timer, and focus entirely on it until the alarm rings, followed by a relaxing break.",
+    "why_use_title": "Why Use the Pomodoro Technique?",
+    "why_use_intro": "Dividing your work into manageable intervals reduces mental fatigue and dramatically improves concentration.",
+    "benefit_1_title": "Total Focus",
+    "benefit_1_text": "Eliminate distractions by focusing on short, defined blocks of time.",
+    "benefit_2_title": "Energy Management",
+    "benefit_2_text": "Regular breaks prevent mental burnout throughout the day.",
+    "benefit_3_title": "100% Free and Private",
+    "benefit_3_text": "No accounts or external servers needed. Your data stays right in your browser.",
+    "benefit_4_title": "Works Anywhere",
+    "benefit_4_text": "Access directly from your computer, tablet, or smartphone without installing anything.",
+    "footer_text": "Free and open-source tool by Tap to Tool."
+  }
+}

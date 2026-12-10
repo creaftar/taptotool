@@ -25,7 +25,8 @@
       "alarm_clock": "Онлайн-будильник",
       "stopwatch": "Онлайн-секундомер",
       "timer": "Онлайн-таймер",
-      "contadordeestudos": "Учет учебы"
+      "contadordeestudos": "Учет учебы",
+      "pomodorotimer": "Метод Помодоро"
     },
     "encrypt_tools": {
       "qrcode": "Генератор QR-кода",

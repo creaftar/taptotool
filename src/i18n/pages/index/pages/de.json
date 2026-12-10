@@ -25,7 +25,8 @@
       "alarm_clock": "Online-Wecker",
       "stopwatch": "Online-Stoppuhr",
       "timer": "Online-Timer",
-      "contadordeestudos": "Lernzeitzähler"
+      "contadordeestudos": "Lernzeitzähler",
+      "pomodorotimer": "Pomodoro-Technik"
     },
     "encrypt_tools": {
       "qrcode": "QR-Code-Generator",
