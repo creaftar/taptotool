@@ -63,71 +63,25 @@
   box-shadow: 0 0 9px rgba(var(--padrao), 0.1);
 }
 
-/* Estilo do Overlay de Colar */
-#css-app .css-paste-overlay {
-  position: absolute;
-  top: 12px;
-  left: 12px;
-  right: 12px;
-  bottom: 12px;
-  border: 2px dashed rgba(var(--padrao), var(--opacidade-fraca));
-  border-radius: 6px;
-  background-color: var(--fundo-card);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  cursor: pointer;
-  transition: border-color 0.2s ease, background-color 0.2s ease;
-  z-index: 2;
-  pointer-events: auto;
-}
-
-#css-app .css-paste-overlay:hover {
-  border-color: rgba(var(--padrao), var(--opacidade-media));
-}
-
-#css-app .css-paste-overlay.css-oculto {
-  display: none;
-  pointer-events: none;
-}
-
-#css-app .css-paste-overlay i {
-  font-size: 2rem;
-  color: rgba(var(--padrao), 0.7);
-  margin-bottom: 4px;
-}
-
-#css-app .css-paste-text {
-  font-weight: 600;
-  font-size: 0.95rem;
-  color: rgba(var(--padrao), 0.9);
-}
-
-#css-app .css-paste-shortcut {
-  font-size: 0.8rem;
-  padding: 3px 8px;
-  background-color: rgba(var(--padrao), 0.1);
-  border-radius: 4px;
-  color: rgba(var(--padrao), 0.8);
-}
-
-#css-app .css-acoes-inferior {
+#css-app .css-acoes-container {
   display: flex;
   justify-content: space-between;
-  width: 100%;
   align-items: center;
+  width: 100%;
   flex-wrap: wrap;
   gap: 12px;
 }
 
-#css-app .css-acoes-esquerda,
-#css-app .css-acoes-direita {
+#css-app .css-acoes-esquerda {
   display: flex;
   gap: 12px;
   align-items: center;
   flex-wrap: wrap;
+}
+
+#css-app .css-acoes-direita {
+  display: flex;
+  align-items: center;
 }
 
 #css-app button {
@@ -169,14 +123,8 @@
   border-color: rgba(var(--padrao), var(--opacidade-media));
 }
 
-#css-app #css-botao-copiar.css-btn-sucesso {
-  background-color: rgba(var(--padrao), 1);
-  color: var(--fundo-card);
-  border-color: rgba(var(--padrao), 1);
-}
-
 #css-app button:disabled {
-  opacity: 0.7;
+  opacity: 0.5;
   cursor: not-allowed;
 }
 
@@ -212,19 +160,22 @@
     height: 250px;
   }
 
-  #css-app .css-acoes-inferior {
+  #css-app .css-acoes-container {
     flex-direction: column;
     align-items: stretch;
   }
 
   #css-app .css-acoes-esquerda,
-  #css-app .css-acoes-direita {
+  #css-app .css-acoes-direita,
+  #css-app .css-acoes-direita button {
     width: 100%;
+  }
+
+  #css-app .css-acoes-esquerda {
     justify-content: stretch;
   }
 
-  #css-app .css-acoes-esquerda button,
-  #css-app .css-acoes-direita button {
+  #css-app .css-acoes-esquerda button {
     flex: 1;
   }
 }

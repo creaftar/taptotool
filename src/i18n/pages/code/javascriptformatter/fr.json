@@ -1,0 +1,55 @@
+{
+  "seo": {
+    "title": "Formateur JS En Ligne et Gratuit - Tap to Tool",
+    "description": "Formatez et organisez votre code JavaScript en ligne, rapidement et 100% dans le navigateur. Sans inscription, sans publicité et sécurisé.",
+    "keywords": "formateur js, formater javascript, embellir code js, js beautifier en ligne, indenter javascript"
+  },
+  "schema": {
+    "app_name": "JS Formatter",
+    "app_description": "Outil en ligne gratuit pour formater et indenter du code JavaScript directement dans le navigateur.",
+    "howto_name": "Comment formater du JavaScript en ligne",
+    "howto_description": "Étapes simples pour rendre votre code JS propre et lisible.",
+    "breadcrumb_home": "Accueil",
+    "breadcrumb_current": "JS Formatter"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_principal": "JS Formatter",
+    "rotulo_entrada": "Collez votre code JavaScript ici :",
+    "placeholder_entrada": "const x = function() { console.log(`${x}`); }",
+    "rotulo_indentacao": "Taille de l'indentation :",
+    "opcao_2_espacos": "2 espaces",
+    "opcao_4_espacos": "4 espaces",
+    "opcao_tab": "Tabulation (Tab)",
+    "botao_formatar": "Formater le Code",
+    "botao_limpar": "Effacer",
+    "rotulo_saida": "Code JavaScript Formaté :",
+    "placeholder_saida": "Le code formaté apparaîtra ici...",
+    "botao_copiar": "Copier le Code",
+    "mensagem_sucesso_copia": "Code copié avec succès !",
+    "mensagem_erro_vazio": "Veuillez saisir du code JavaScript à formater.",
+    "paste_text": "Cliquez pour coller votre texte",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Essayez de coller avec CTRL + V ou vérifiez si l'accès au presse-papiers est autorisé",
+    "tooltip_copy": "Copier le texte",
+    "tooltip_delete": "Effacer le texte"
+  },
+  "content": {
+    "h1_seo": "JS Formatter En Ligne",
+    "intro_text": "Collez votre code JavaScript désorganisé, minifié ou confus ci-dessous et rendez-le propre, indenté et lisible en quelques secondes.",
+    "usage_title": "Comment utiliser le JS Formatter",
+    "step_1": "Collez votre code JavaScript dans la zone de texte supérieure.",
+    "step_2": "Choisissez le type d'indentation souhaité et cliquez sur Formater le Code pour voir le résultat propre instantanément.",
+    "why_use_title": "Pourquoi utiliser notre JS Formatter ?",
+    "why_use_intro": "Notre outil a été conçu pour aider les développeurs et les étudiants à organiser rapidement leur code sans complications.",
+    "benefit_1_title": "100% dans le Navigateur",
+    "benefit_1_text": "Votre code ne quitte jamais votre ordinateur. Confidentialité et sécurité totales pour vos projets.",
+    "benefit_2_title": "Totalement Gratuit",
+    "benefit_2_text": "Sans limites d'utilisation, sans inscription ni abonnement requis.",
+    "benefit_3_title": "Rapide et Pratique",
+    "benefit_3_text": "Interface claire et épurée conçue pour fournir le code formaté en un seul clic.",
+    "benefit_4_title": "Indentation Personnalisée",
+    "benefit_4_text": "Choisissez entre 2 espaces, 4 espaces ou des tabulations selon les normes de votre projet.",
+    "footer_text": "Tap to Tool — Outils gratuits et rapides pour votre quotidien."
+  }
+}

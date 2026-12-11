@@ -1,8 +1,8 @@
 {
   "seo": {
     "title": "Formateur CSS en Ligne Gratuit - Tap to Tool",
-    "description": "Formatez et identez votre code CSS en ligne rapidement et gratuitement. 100% dans le navigateur, sans inscription et sans transfert de données.",
-    "keywords": "formateur css, indenter css, embellir css en ligne, formateur de feuille de style, nettoyer css"
+    "description": "Formatez et indentez votre code CSS en ligne rapidement et gratuitement. 100% dans le navigateur, sans inscription et sans transfert de données.",
+    "keywords": "formateur css, indenter css, formater css en ligne, embellir css, nettoyer css"
   },
   "schema": {
     "app_name": "Formateur CSS - Tap to Tool",
@@ -19,10 +19,9 @@
     "botao_formatar": "Formater le CSS",
     "botao_limpar": "Effacer",
     "botao_copiar": "Copier le code",
-    "botao_copiado_sucesso": "Copié",
-    "mensagem_copiado": "Code copié avec succès !",
+    "botao_copiado": "Copié !",
     "mensagem_vazio": "Veuillez entrer du code CSS à formater.",
-    "paste_text": "Cliquez pour coller le texte",
+    "paste_text": "Cliquez pour coller votre texte",
     "paste_shortcut": "Ctrl + V",
     "error_clipboard": "Essayez de coller avec CTRL + V ou vérifiez si l'accès au presse-papiers est autorisé",
     "tooltip_copy": "Copier le texte",
@@ -35,15 +34,15 @@
     "step_1": "Collez votre code CSS dans la zone de texte d'entrée.",
     "step_2": "Cliquez sur 'Formater le CSS' pour obtenir automatiquement un résultat propre et organisé.",
     "why_use_title": "Pourquoi utiliser notre Formateur CSS ?",
-    "why_use_intro": "Conçu pour simplifier le quotidien des développeurs et des étudiants, offrant une expérience épurée et sécurisée.",
+    "why_use_intro": "Conçu pour simplifier le quotidien des développeurs et des étudiants en offrant une expérience propre et sécurisée.",
     "benefit_1_title": "100% Gratuit",
-    "benefit_1_text": "Utilisez toutes les fonctionnalités sans rien payer et sans aucune limite d'utilisation.",
+    "benefit_1_text": "Utilisez toutes les fonctionnalités sans rien payer et sans limite d'utilisation.",
     "benefit_2_title": "Confidentialité Totale",
     "benefit_2_text": "Le code est entièrement traité dans votre navigateur. Aucune donnée n'est envoyée à des serveurs externes.",
     "benefit_3_title": "Sans Inscription",
     "benefit_3_text": "Ouvrez l'outil et commencez à l'utiliser immédiatement, sans avoir à créer de compte ni à vous connecter.",
     "benefit_4_title": "Rapide et Pratique",
-    "benefit_4_text": "Interface intuitive conçue pour fournir des résultats instantanés en un seul clic.",
+    "benefit_4_text": "Interface intuitive conçue pour offrir des résultats instantanés en un seul clic.",
     "footer_text": "Outil gratuit intégré à l'écosystème Tap to Tool."
   }
 }

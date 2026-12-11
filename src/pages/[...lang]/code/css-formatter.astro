@@ -156,7 +156,7 @@ const currentUrl = `https://taptotool.com${urlPath}/code/css-formater/`;
         </div>
         <div class="css-textarea-wrapper" id="css-wrapper-entrada">
           <div class="tt-area-wrap">
-            <textarea id="css-entrada" placeholder={d.ui.paste_text}></textarea>
+            <textarea id="css-entrada" placeholder={d.ui.rotulo_entrada}></textarea>
             <div id="container-paste-text" data-tt-paste>
               <i class="fa-regular fa-clipboard"></i>
               <p>{d.ui.paste_text}</p>
@@ -174,11 +174,6 @@ const currentUrl = `https://taptotool.com${urlPath}/code/css-formater/`;
               </button>
             </div>
           </div>
-          <div class="css-paste-overlay" id="css-paste-overlay">
-            <i class="fa-regular fa-clipboard" aria-hidden="true"></i>
-            <span class="css-paste-text">{d.ui.paste_text}</span>
-            <span class="css-paste-shortcut">{d.ui.paste_shortcut}</span>
-          </div>
         </div>
       </div>
       <div class="css-coluna">
@@ -190,7 +185,7 @@ const currentUrl = `https://taptotool.com${urlPath}/code/css-formater/`;
         </div>
       </div>
     </div>
-    <div class="css-acoes-inferior">
+    <div class="css-acoes-container">
       <div class="css-acoes-esquerda">
         <button id="css-botao-formatar" type="button">
           <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
@@ -202,8 +197,8 @@ const currentUrl = `https://taptotool.com${urlPath}/code/css-formater/`;
         </button>
       </div>
       <div class="css-acoes-direita">
-        <button id="css-botao-copiar" type="button" class="css-btn-secundario">
-          <i class="fa-solid fa-copy" aria-hidden="true"></i>
+        <button id="css-botao-copiar" type="button" class="css-btn-secundario" disabled>
+          <i class="fa-regular fa-copy" aria-hidden="true"></i>
           {d.ui.botao_copiar}
         </button>
       </div>

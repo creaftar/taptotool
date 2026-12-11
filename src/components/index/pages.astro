@@ -352,11 +352,20 @@ const url = (path: string) => getRelativeLocaleUrl(lang, path);
     </div>
 
     <div class="opcaoPage">
-      <a href={url("/code/css-formater")}>
+      <a href={url("/code/css-formatter")}>
         <div class="page-icon page-code">
           <i class="fa-solid fa-paintbrush"></i>
         </div>
         <p class="page-text-icon">{d.tools_list.code_tools.cssformater}</p>
+      </a>
+    </div>
+
+    <div class="opcaoPage">
+      <a href={url("/code/javascript-formatter")}>
+        <div class="page-icon page-code">
+          <i class="fa-brands fa-square-js"></i>
+        </div>
+        <p class="page-text-icon">{d.tools_list.code_tools.javascriptformatter}</p>
       </a>
     </div>
 

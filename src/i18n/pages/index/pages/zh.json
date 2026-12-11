@@ -64,7 +64,8 @@
     },
     "code_tools": {
       "htmlformatter": "HTML 格式化",
-      "cssformater": "CSS格式化工具"
+      "cssformater": "CSS格式化工具",
+      "javascriptformatter": "JS Formatter"
     }
   }
 }

@@ -17,13 +17,18 @@
     cursor: pointer;
 }
 
+#container-paste-text p{
+    font-weight: 600;
+}
+
 #container-paste-text > i{
     font-size: 2em;
     margin-bottom: 9px;
     color: rgba(var(--padrao), 0.7);
 }
 
-#ctrlv{
+p#ctrlv{
+    font-weight: normal;
     font-size: 0.8em;
     margin-top: 9px;
     padding: 3px 8px;

@@ -1,0 +1,55 @@
+{
+  "seo": {
+    "title": "JavaScript Formatter Online & Kostenlos - Tap to Tool",
+    "description": "Formatiere und strukturiere deinen JavaScript-Code online, schnell und direkt im Browser. Ohne Registrierung, ohne Werbung und absolut sicher.",
+    "keywords": "js formatter, javascript formatieren, js code aufräumen, javascript beautifier online, javascript einrücken"
+  },
+  "schema": {
+    "app_name": "JS Formatter",
+    "app_description": "Kostenloses Online-Tool zum Formatieren und Einrücken von JavaScript-Code direkt im Browser.",
+    "howto_name": "Wie man JavaScript online formatiert",
+    "howto_description": "Einfache Schritte, um deinen JS-Code sauber und lesbar zu machen.",
+    "breadcrumb_home": "Startseite",
+    "breadcrumb_current": "JS Formatter"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_principal": "JS Formatter",
+    "rotulo_entrada": "Füge deinen JavaScript-Code hier ein:",
+    "placeholder_entrada": "const x = function() { console.log(`${x}`); }",
+    "rotulo_indentacao": "Einrückung:",
+    "opcao_2_espacos": "2 Leerzeichen",
+    "opcao_4_espacos": "4 Leerzeichen",
+    "opcao_tab": "Tabulator (Tab)",
+    "botao_formatar": "Code formatieren",
+    "botao_limpar": "Löschen",
+    "rotulo_saida": "Formatierten JavaScript-Code anzeigen:",
+    "placeholder_saida": "Der formatierte Code erscheint hier...",
+    "botao_copiar": "Code kopieren",
+    "mensagem_sucesso_copia": "Code erfolgreich kopiert!",
+    "mensagem_erro_vazio": "Bitte gib JavaScript-Code zum Formatieren ein.",
+    "paste_text": "Zum Einfügen klicken",
+    "paste_shortcut": "Strg + V",
+    "error_clipboard": "Versuchen Sie es mit STRG + V oder überprüfen Sie, ob die Anzeige Ihrer Zwischenablage erlaubt ist.",
+    "tooltip_copy": "Text kopieren",
+    "tooltip_delete": "Text löschen"
+  },
+  "content": {
+    "h1_seo": "JS Formatter Online",
+    "intro_text": "Füge deinen unorganisierten, minifizierten oder unübersichtlichen JavaScript-Code unten ein und mache ihn in Sekundenschnelle sauber, eingerückt und gut lesbar.",
+    "usage_title": "So verwendest du den JS Formatter",
+    "step_1": "Füge deinen JavaScript-Code in das obere Eingabefeld ein.",
+    "step_2": "Wähle die gewünschte Einrückung und klicke auf „Code formatieren“, um das saubere Ergebnis sofort zu sehen.",
+    "why_use_title": "Warum unseren JS Formatter verwenden?",
+    "why_use_intro": "Unser Tool wurde entwickelt, um Entwicklern und Studenten zu helfen, Code schnell und unkompliziert zu organisieren.",
+    "benefit_1_title": "100% im Browser",
+    "benefit_1_text": "Dein Code verlässt niemals deinen Computer. Absolute Privatsphäre und Sicherheit für deine Projekte.",
+    "benefit_2_title": "Völlig kostenlos",
+    "benefit_2_text": "Keine Nutzungslimits, keine Registrierung und kein Abonnement erforderlich.",
+    "benefit_3_title": "Schnell und praktisch",
+    "benefit_3_text": "Saubere und zielgerichtete Benutzeroberfläche, die darauf ausgerichtet ist, formatierten Code mit nur einem Klick zu liefern.",
+    "benefit_4_title": "Benutzerdefinierte Einrückung",
+    "benefit_4_text": "Wähle zwischen 2 Leerzeichen, 4 Leerzeichen oder Tabulatoren je nach Projektstandard.",
+    "footer_text": "Tap to Tool — Kostenlose und schnelle Tools für deinen Alltag."
+  }
+}

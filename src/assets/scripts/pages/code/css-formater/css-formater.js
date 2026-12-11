@@ -7,9 +7,6 @@ const botaoFormatar = document.getElementById('css-botao-formatar');
 const botaoLimpar = document.getElementById('css-botao-limpar');
 const botaoCopiar = document.getElementById('css-botao-copiar');
 const msgAviso = document.getElementById('css-mensagem-aviso');
-const pasteOverlay = document.getElementById('css-paste-overlay');
-
-let temporizadorBotaoCopiar = null;
 
 // Exibe mensagem de aviso para o usuário
 function mostrarAviso(texto) {
@@ -22,38 +19,17 @@ function limparMensagens() {
   msgAviso.hidden = true;
 }
 
-// Atualiza a visibilidade do overlay de clique para colar
-function atualizarOverlayColar() {
-  if (entrada.value.trim().length > 0) {
-    pasteOverlay.classList.add('css-oculto');
+// Atualiza o estado do botão de cópia com base no conteúdo da saída
+function atualizarEstadoCopiar() {
+  if (saida.value.trim()) {
+    botaoCopiar.removeAttribute('disabled');
   } else {
-    pasteOverlay.classList.remove('css-oculto');
+    botaoCopiar.setAttribute('disabled', 'true');
   }
 }
 
-// Ao clicar no overlay, foca na textarea ou tenta colar do clipboard
-pasteOverlay.addEventListener('click', async () => {
-  entrada.focus();
-  try {
-    if (navigator.clipboard && navigator.clipboard.readText) {
-      const textoClipboard = await navigator.clipboard.readText();
-      if (textoClipboard) {
-        entrada.value = textoClipboard;
-        atualizarOverlayColar();
-      }
-    }
-  } catch (e) {
-    // Se falhar ou não houver permissão, apenas foca na textarea
-  }
-});
-
 entrada.addEventListener('input', () => {
-  atualizarOverlayColar();
   limparMensagens();
-});
-
-entrada.addEventListener('paste', () => {
-  setTimeout(atualizarOverlayColar, 10);
 });
 
 // Formata e identa o código CSS sem uso de bibliotecas externas
@@ -176,103 +152,55 @@ botaoFormatar.addEventListener('click', () => {
   if (!conteudo.trim()) {
     mostrarAviso(t.mensagem_vazio);
     saida.value = '';
+    atualizarEstadoCopiar();
     return;
   }
 
   try {
     const resultado = formatarCSS(conteudo);
     saida.value = resultado;
+    atualizarEstadoCopiar();
   } catch (e) {
     saida.value = conteudo.trim();
+    atualizarEstadoCopiar();
   }
+});
+
+// Ação de copiar o código formatado
+botaoCopiar.addEventListener('click', async () => {
+  if (!saida.value.trim()) return;
+
+  const textoOriginal = botaoCopiar.innerHTML;
+
+  try {
+    await navigator.clipboard.writeText(saida.value);
+  } catch (err) {
+    saida.focus();
+    saida.select();
+    try {
+      document.execCommand('copy');
+    } catch (e) {
+      return;
+    }
+  }
+
+  botaoCopiar.textContent = t.botao_copiado;
+  botaoCopiar.setAttribute('disabled', 'true');
+
+  setTimeout(() => {
+    botaoCopiar.innerHTML = textoOriginal;
+    atualizarEstadoCopiar();
+  }, 2000);
 });
 
 // Ação de limpar os campos
 botaoLimpar.addEventListener('click', () => {
   entrada.value = '';
   saida.value = '';
-  atualizarOverlayColar();
   limparMensagens();
+  atualizarEstadoCopiar();
   entrada.focus();
 });
-
-// Ação de copiar o resultado para a área de transferência com feedback visual (utilizando t.mensagem_copiado e t.botao_copiado_sucesso)
-botaoCopiar.addEventListener('click', async () => {
-  limparMensagens();
-  const textoParaCopiar = saida.value;
-
-  if (!textoParaCopiar.trim()) {
-    mostrarAviso(t.mensagem_vazio);
-    return;
-  }
-
-  let copiadoComSucesso = false;
-
-  try {
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      await navigator.clipboard.writeText(textoParaCopiar);
-      copiadoComSucesso = true;
-    } else {
-      saida.select();
-      document.execCommand('copy');
-      copiadoComSucesso = true;
-    }
-  } catch (err) {
-    saida.select();
-    try {
-      document.execCommand('copy');
-      copiadoComSucesso = true;
-    } catch (e) {
-      mostrarAviso(t.mensagem_vazio);
-    }
-  }
-
-  if (copiadoComSucesso) {
-    const textoSucessoBotao = t.botao_copiado_sucesso || 'Copiado';
-
-    botaoCopiar.disabled = true;
-    botaoCopiar.classList.add('css-btn-sucesso');
-    
-    const iconeBotao = botaoCopiar.querySelector('i');
-    if (iconeBotao) {
-      iconeBotao.className = 'fa-solid fa-check';
-    }
-    
-    let textoNode = Array.from(botaoCopiar.childNodes).find(node => node.nodeType === Node.TEXT_NODE);
-    if (textoNode) {
-      textoNode.nodeValue = ' ' + textoSucessoBotao;
-    } else {
-      botaoCopiar.appendChild(document.createTextNode(' ' + textoSucessoBotao));
-    }
-
-    // Exibe a mensagem de sucesso definida no plano (t.mensagem_copiado)
-    if (t.mensagem_copiado) {
-      mostrarAviso(t.mensagem_copiado);
-    }
-
-    if (temporizadorBotaoCopiar) {
-      clearTimeout(temporizadorBotaoCopiar);
-    }
-
-    temporizadorBotaoCopiar = setTimeout(() => {
-      botaoCopiar.disabled = false;
-      botaoCopiar.classList.remove('css-btn-sucesso');
-      
-      if (iconeBotao) {
-        iconeBotao.className = 'fa-solid fa-copy';
-      }
-      
-      let nodeAtual = Array.from(botaoCopiar.childNodes).find(node => node.nodeType === Node.TEXT_NODE);
-      if (nodeAtual) {
-        nodeAtual.nodeValue = ' ' + t.botao_copiar;
-      }
-      limparMensagens();
-    }, 2000);
-  }
-});
-
-// Inicialização do estado do overlay
-atualizarOverlayColar();
 
 // ---- Tap to Tool: gadget de colar/copiar/apagar dos textareas (adicionado pelo Integrador; o visual vem de addons/copytext.css) ----
 (() => {

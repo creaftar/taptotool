@@ -35,9 +35,10 @@
     "scorecounter": "स्कोर काउंटर",
     "textformatter": "टेक्स्ट फ़ॉर्मatter",
     "htmlformatter": "HTML फ़อร์मैट",
-    "cssformater": "CSS फॉर्मatter",
+    "cssformater": "CSS formatter",
     "pdftojpg": "PDF से PNG",
     "pdftopng": "PDF से PNG",
-    "pomodorotimer": "पोमोडोरो तकनीक"
+    "pomodorotimer": "पोमोडोरो तकनीक",
+    "javascriptformatter": "JS Formatter"
   }
 }

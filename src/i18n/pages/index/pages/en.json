@@ -64,7 +64,8 @@
     },
     "code_tools": {
       "htmlformatter": "HTML Formatter",
-      "cssformater": "CSS Formatter"
+      "cssformater": "CSS Formatter",
+      "javascriptformatter": "JS Formatter"
     }
   }
 }

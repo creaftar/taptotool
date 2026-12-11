@@ -64,7 +64,8 @@
     },
     "code_tools": {
       "htmlformatter": "Pewarna HTML",
-      "cssformater": "Pewarna CSS"
+      "cssformater": "Pewarna CSS",
+      "javascriptformatter": "JS Formatter"
     }
   }
 }

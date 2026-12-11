@@ -1,0 +1,198 @@
+#jsf-app {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  color: rgba(var(--padrao), 1);
+  font-family: "texto", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+#jsf-app .jsf-config-bloco {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background-color: var(--fundo-card);
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.1);
+}
+
+#jsf-app .jsf-config-bloco label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+#jsf-app select {
+  padding: 8px 12px;
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 6px;
+  color: inherit;
+  font-family: inherit;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+#jsf-app select:focus-visible {
+  outline: none;
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+  box-shadow: 0 0 0 2px rgba(var(--padrao), 0.1);
+}
+
+#jsf-app .jsf-painel-principal {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  width: 100%;
+}
+
+@media (max-width: 800px) {
+  #jsf-app .jsf-painel-principal {
+    grid-template-columns: 1fr;
+  }
+}
+
+#jsf-app .jsf-coluna {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background-color: var(--fundo-card);
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.1);
+}
+
+#jsf-app .jsf-cabecalho-coluna {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 40px;
+}
+
+#jsf-app .jsf-cabecalho-coluna label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+#jsf-app textarea {
+  width: 100%;
+  min-height: 320px;
+  max-height: 600px;
+  padding: 12px;
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 6px;
+  color: inherit;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  resize: vertical;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+
+#jsf-app textarea:focus-visible {
+  outline: none;
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+  box-shadow: 0 0 0 2px rgba(var(--padrao), 0.1);
+}
+
+#jsf-app .jsf-saida-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+#jsf-app .jsf-btn-secundario {
+  background: transparent;
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  color: inherit;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+#jsf-app .jsf-btn-secundario:hover {
+  background-color: rgba(var(--padrao), 0.05);
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+}
+
+#jsf-app .jsf-btn-secundario:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(var(--padrao), 0.1);
+}
+
+#jsf-app .jsf-rodape-acao {
+  display: flex;
+  justify-content: center;
+  margin-top: 4px;
+}
+
+#jsf-app .jsf-btn-principal {
+  background-color: rgba(var(--padrao), 1);
+  color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.1);
+  transition: opacity 0.2s, transform 0.1s;
+}
+
+#jsf-app .jsf-btn-principal:hover {
+  opacity: 0.9;
+}
+
+#jsf-app .jsf-btn-principal:active {
+  transform: scale(0.98);
+}
+
+#jsf-app .jsf-btn-principal:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(var(--padrao), 0.3);
+}
+
+#jsf-app #jsf-aviso {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  background-color: var(--fundo-card);
+  color: rgba(var(--padrao), 1);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-media));
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.15);
+  animation: jsf-fadeIn 0.2s ease-in-out;
+  z-index: 10;
+}
+
+@keyframes jsf-fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Tap to Tool: moldura do gadget de colar/copiar/apagar do textarea (o visual do gadget vem de addons/copytext.css) */
+.tt-area-wrap { position: relative; width: 100%; }
+.tt-area-wrap > textarea { display: block; width: 100%; box-sizing: border-box; min-height: 160px; padding-right: 48px !important; }
+.tt-area-wrap .container-icones-text { overflow: hidden; }
+.tt-area-wrap [data-tt-erro] { pointer-events: none; }

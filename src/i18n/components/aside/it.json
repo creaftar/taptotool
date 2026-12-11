@@ -35,9 +35,10 @@
     "scorecounter": "Segnapunti",
     "textformatter": "Formattatore di Testo",
     "htmlformatter": "Formatto HTML",
-    "cssformater": "Formatto CSS",
+    "cssformater": "Formatte CSS",
     "pdftojpg": "Da PDF a PNG",
     "pdftopng": "Da PDF a PNG",
-    "pomodorotimer": "Tecnica del Pomodoro"
+    "pomodorotimer": "Tecnica del Pomodoro",
+    "javascriptformatter": "JS Formatter"
   }
 }

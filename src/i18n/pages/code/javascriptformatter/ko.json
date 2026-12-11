@@ -1,0 +1,55 @@
+{
+  "seo": {
+    "title": "무료 온라인 JS Formatter - Tap to Tool",
+    "description": "브라우저에서 빠르고 안전하게 온라인으로 자바스크립트 코드를 포맷하고 정리하세요. 회원가입이나 광고 없이 무료로 이용할 수 있습니다.",
+    "keywords": "js 포맷터, 자바스크립트 정렬, js 코드 보기 좋게, js 뷰티파이어 온라인, 자바스크립트 들여쓰기"
+  },
+  "schema": {
+    "app_name": "JS Formatter",
+    "app_description": "브라우저에서 직접 자바스크립트 코드를 포맷하고 들여쓰기할 수 있는 무료 온라인 도구입니다.",
+    "howto_name": "온라인에서 자바스크립트 포맷하는 방법",
+    "howto_description": "JS 코드를 깔끔하고 읽기 쉽게 만드는 간단한 단계입니다.",
+    "breadcrumb_home": "홈",
+    "breadcrumb_current": "JS Formatter"
+  },
+  "ui": {
+    "price_currency": "KRW",
+    "titulo_principal": "JS Formatter",
+    "rotulo_entrada": "여기에 자바스크립트 코드를 붙여넣으세요:",
+    "placeholder_entrada": "const x = function() { console.log(`${x}`); }",
+    "rotulo_indentacao": "들여쓰기 크기:",
+    "opcao_2_espacos": "공백 2개",
+    "opcao_4_espacos": "공백 4개",
+    "opcao_tab": "탭 (Tab)",
+    "botao_formatar": "코드 포맷",
+    "botao_limpar": "지우기",
+    "rotulo_saida": "포맷된 자바스크립트 코드:",
+    "placeholder_saida": "포맷된 코드가 여기에 표시됩니다...",
+    "botao_copiar": "코드 복사",
+    "mensagem_sucesso_copia": "코드가 성공적으로 복사되었습니다!",
+    "mensagem_erro_vazio": "포맷할 자바스크립트 코드를 입력해주세요.",
+    "paste_text": "텍스트 붙여넣기 클릭",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "CTRL + V를 사용하여 붙여넣거나 클립보드 접근 권한이 허용되어 있는지 확인하세요.",
+    "tooltip_copy": "텍스트 복사",
+    "tooltip_delete": "텍스트 지우기"
+  },
+  "content": {
+    "h1_seo": "온라인 JS Formatter",
+    "intro_text": "정리되지 않았거나 압축된, 복잡한 자바스크립트 코드를 아래에 붙여넣고 몇 초 만에 깔끔하고 읽기 쉽게 만드세요.",
+    "usage_title": "JS Formatter 사용 방법",
+    "step_1": "상단 입력 상자에 자바스크립트 코드를 붙여넣습니다.",
+    "step_2": "원하는 들여쓰기 옵션을 선택하고 코드 포맷 버튼을 클릭하여 깔끔한 결과를 즉시 확인하세요.",
+    "why_use_title": "왜 당사의 JS Formatter를 사용해야 할까요?",
+    "why_use_intro": "이 도구는 프로그래머와 학생들이 복잡함 없이 코드를 빠르게 정리할 수 있도록 개발되었습니다.",
+    "benefit_1_title": "100% 브라우저 기반",
+    "benefit_1_text": "코드가 컴퓨터 외부로 전송되지 않습니다. 프로젝트를 위한 완벽한 프라이버시와 보안을 보장합니다.",
+    "benefit_2_title": "완전 무료",
+    "benefit_2_text": "사용량 제한이 없으며 회원가입이나 구독료 결제가 필요하지 않습니다.",
+    "benefit_3_title": "빠르고 실용적임",
+    "benefit_3_text": "클릭 한 번으로 포맷된 코드를 제공하는 데 집중된 깔끔하고 직관적인 인터페이스입니다.",
+    "benefit_4_title": "맞춤형 들여쓰기",
+    "benefit_4_text": "프로젝트 표준에 따라 공백 2개, 공백 4개 또는 탭 중에서 선택하세요.",
+    "footer_text": "Tap to Tool — 일상을 위한 무료 고속 도구 모음."
+  }
+}

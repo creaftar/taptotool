@@ -281,10 +281,17 @@ const getActiveId = (idPagina: string) => (paginaCerta === idPagina ? "opcaoAtiv
       </a>
     </div>
 
-    <div class="opcaoAside" data-pagina="css-formater" id={getActiveId("css-formater")}>
-      <a href={`${urlPrefix}/code/css-formater/`} aria-label={d.aside.cssformater}>
+    <div class="opcaoAside" data-pagina="css-formatter" id={getActiveId("css-formatter")}>
+      <a href={`${urlPrefix}/code/css-formatter/`} aria-label={d.aside.cssformater}>
         <i class="fa-solid fa-paintbrush aside-icon"></i>
         <p class="aside-text-icon">{d.aside.cssformater}</p>
+      </a>
+    </div>
+
+    <div class="opcaoAside" data-pagina="javascript-formatter" id={getActiveId("javascript-formatter")}>
+      <a href={`${urlPrefix}/code/javascript-formatter/`} aria-label={d.aside.javascriptformatter}>
+        <i class="fa-brands fa-square-js aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.javascriptformatter}</p>
       </a>
     </div>
     

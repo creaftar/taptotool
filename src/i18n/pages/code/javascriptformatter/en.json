@@ -1,0 +1,55 @@
+{
+  "seo": {
+    "title": "Free Online JS Formatter - Tap to Tool",
+    "description": "Format and organize your JavaScript code online, fast and 100% in your browser. No registration, ad-free, and secure.",
+    "keywords": "js formatter, format javascript, beautify js code, online js beautifier, indent javascript"
+  },
+  "schema": {
+    "app_name": "JS Formatter",
+    "app_description": "Free online tool to format and indent JavaScript code directly in your browser.",
+    "howto_name": "How to Format JavaScript Online",
+    "howto_description": "Simple steps to make your JS code clean and readable.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "JS Formatter"
+  },
+  "ui": {
+    "price_currency": "USD",
+    "titulo_principal": "JS Formatter",
+    "rotulo_entrada": "Paste your JavaScript code here:",
+    "placeholder_entrada": "const x = function() { console.log(`${x}`); }",
+    "rotulo_indentacao": "Indentation Size:",
+    "opcao_2_espacos": "2 spaces",
+    "opcao_4_espacos": "4 spaces",
+    "opcao_tab": "Tab",
+    "botao_formatar": "Format Code",
+    "botao_limpar": "Clear",
+    "rotulo_saida": "Formatted JavaScript Code:",
+    "placeholder_saida": "The formatted code will appear here...",
+    "botao_copiar": "Copy Code",
+    "mensagem_sucesso_copia": "Code copied successfully!",
+    "mensagem_erro_vazio": "Please enter some JavaScript code to format.",
+    "paste_text": "Click to Paste Text",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Try pasting with CTRL + V or check if clipboard access is allowed",
+    "tooltip_copy": "Copy Text",
+    "tooltip_delete": "Clear Text"
+  },
+  "content": {
+    "h1_seo": "Online JS Formatter",
+    "intro_text": "Paste your messy, minified, or unformatted JavaScript code below to make it clean, indented, and readable in seconds.",
+    "usage_title": "How to Use the JS Formatter",
+    "step_1": "Paste your JavaScript code into the input box above.",
+    "step_2": "Choose your preferred indentation style and click Format Code to instantly view the clean result.",
+    "why_use_title": "Why Use Our JS Formatter?",
+    "why_use_intro": "Our tool is designed to help developers and students organize code quickly and hassle-free.",
+    "benefit_1_title": "100% In-Browser",
+    "benefit_1_text": "Your code never leaves your computer. Complete privacy and security for your projects.",
+    "benefit_2_title": "Completely Free",
+    "benefit_2_text": "No usage limits, no registration required, and no subscription fees.",
+    "benefit_3_title": "Fast and Practical",
+    "benefit_3_text": "Clean and straightforward interface focused on delivering formatted code in just one click.",
+    "benefit_4_title": "Custom Indentation",
+    "benefit_4_text": "Choose between 2 spaces, 4 spaces, or tabs to match your project's coding standards.",
+    "footer_text": "Tap to Tool — Fast and free tools for your daily needs."
+  }
+}

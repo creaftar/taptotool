@@ -1,0 +1,55 @@
+{
+  "seo": {
+    "title": "在线免费JS格式化工具 - Tap to Tool",
+    "description": "在线快速美化和整理JavaScript代码，100%在浏览器中运行。无需注册，无广告，安全可靠。",
+    "keywords": "js格式化工具, 格式化javascript, 美化js代码, js beautifier 在线, 缩进javascript"
+  },
+  "schema": {
+    "app_name": "JS Formatter",
+    "app_description": "免费的在线工具，可直接在浏览器中格式化和缩进JavaScript代码。",
+    "howto_name": "如何在线格式化 JavaScript",
+    "howto_description": "使您的JS代码保持整洁易读的简单步骤。",
+    "breadcrumb_home": "首页",
+    "breadcrumb_current": "JS Formatter"
+  },
+  "ui": {
+    "price_currency": "CNY",
+    "titulo_principal": "JS Formatter",
+    "rotulo_entrada": "在此处粘贴您的 JavaScript 代码：",
+    "placeholder_entrada": "const x = function() { console.log(`${x}`); }",
+    "rotulo_indentacao": "缩进大小：",
+    "opcao_2_espacos": "2 个空格",
+    "opcao_4_espacos": "4 个空格",
+    "opcao_tab": "制表符 (Tab)",
+    "botao_formatar": "格式化代码",
+    "botao_limpar": "清空",
+    "rotulo_saida": "格式化后的 JavaScript 代码：",
+    "placeholder_saida": "格式化后的代码将显示在此处...",
+    "botao_copiar": "复制代码",
+    "mensagem_sucesso_copia": "代码复制成功！",
+    "mensagem_erro_vazio": "请输入要格式化的 JavaScript 代码。",
+    "paste_text": "点击以粘贴您的文本",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "请尝试使用 CTRL + V 粘贴，或检查是否已允许我们查看您的剪贴板",
+    "tooltip_copy": "复制文本",
+    "tooltip_delete": "清空文本"
+  },
+  "content": {
+    "h1_seo": "在线 JS 格式化工具",
+    "intro_text": "在下方粘贴您杂乱无章、压缩过或混乱的 JavaScript 代码，几秒钟内即可使其变得整洁、带缩进且易于阅读。",
+    "usage_title": "如何使用 JS Formatter",
+    "step_1": "将您的 JavaScript 代码粘贴到上方的输入框中。",
+    "step_2": "选择您期望的缩进类型，然后点击“格式化代码”即可立即查看整洁的结果。",
+    "why_use_title": "为什么使用我们的 JS Formatter？",
+    "why_use_intro": "我们的工具旨在帮助程序员和学生快速、轻松地整理代码。",
+    "benefit_1_title": "100% 浏览器端运行",
+    "benefit_1_text": "您的代码绝不会离开您的计算机。为您的项目提供绝对的隐私和安全。",
+    "benefit_2_title": "完全免费",
+    "benefit_2_text": "无使用限制，无需注册或支付订阅费用。",
+    "benefit_3_title": "快速便捷",
+    "benefit_3_text": "界面简洁高效，专注于一键交付格式化代码。",
+    "benefit_4_title": "自定义缩进",
+    "benefit_4_text": "根据您的项目规范，在 2 个空格、4 个空格或制表符之间进行选择。",
+    "footer_text": "Tap to Tool — 为您的日常生活提供免费、快捷的工具。"
+  }
+}
