@@ -60,7 +60,8 @@
       "daycounter": "Penghitung Hari"
     },
     "games_tools": {
-      "scorecounter": "Penghitung Skor"
+      "scorecounter": "Penghitung Skor",
+      "wordle": "Wordle"
     },
     "code_tools": {
       "htmlformatter": "Pewarna HTML",

@@ -60,7 +60,8 @@
       "daycounter": "दिनों की गणना"
     },
     "games_tools": {
-      "scorecounter": "स्कोर काउंटर"
+      "scorecounter": "स्कोर काउंटर",
+      "wordle": "Wordle"
     },
     "code_tools": {
       "htmlformatter": "HTML फ़อร์मैट",

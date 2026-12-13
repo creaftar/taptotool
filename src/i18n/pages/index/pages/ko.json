@@ -60,7 +60,8 @@
       "daycounter": "날짜 계산기"
     },
     "games_tools": {
-      "scorecounter": "점수 카운터"
+      "scorecounter": "점수 카운터",
+      "wordle": "워들"
     },
     "code_tools": {
       "htmlformatter": "HTML 포맷터",

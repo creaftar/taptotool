@@ -1,0 +1,416 @@
+:root, .claro:root{
+  --yellow:#a08447;
+  --green:#2A835F;
+  --red:#843054;
+}
+.escuro:root{
+  --blue:#3E3E75;
+  --green:#2A835F;
+  --red:#843054;
+}
+
+#wd-app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  color: rgba(var(--padrao), 1);
+  font-family: "texto", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  padding: 10px;
+  position: relative;
+}
+
+#wd-app .wd-topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  border-bottom: 1px solid rgba(var(--padrao), 0.3);
+  padding-bottom: 12px;
+}
+
+#wd-app .wd-titulos {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+#wd-app .wd-titulo-jogo {
+  font-family: "titulo", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1.5rem;
+  margin: 0;
+  color: rgba(var(--padrao), 1);
+}
+
+#wd-app .wd-subtitulo-jogo {
+  font-size: 0.85rem;
+  margin: 0;
+  color: rgba(var(--padrao), 0.7);
+}
+
+#wd-app .wd-botao {
+  background-color: var(--destaque);
+  color: rgba(var(--padrao), 1);
+  border: none;
+  border-radius: 6px;
+  padding: 8px 16px;
+  font-weight: 600;
+  cursor: pointer;
+  min-height: 40px;
+  transition: opacity 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+#wd-app .wd-botao:hover {
+  opacity: 0.9;
+}
+
+#wd-app .wd-botao:focus-visible {
+  outline: 2px solid rgba(var(--padrao), 1);
+  outline-offset: 2px;
+}
+
+#wd-app .wd-botao-secundario {
+  background-color: rgba(var(--padrao), 1);
+  color: var(--fundo-card);
+}
+
+#wd-app .wd-meio {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+#wd-app .wd-grid {
+  display: grid;
+  grid-template-rows: repeat(6, 1fr);
+  gap: 8px;
+}
+
+#wd-app .wd-linha-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+}
+
+@keyframes wd-flip {
+  0% {
+    transform: rotateX(0deg);
+  }
+  50% {
+    transform: rotateX(90deg);
+  }
+  100% {
+    transform: rotateX(0deg);
+  }
+}
+
+#wd-app .wd-celula {
+  width: 50px;
+  height: 50px;
+  border: 2px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  background-color: var(--fundo-card);
+  color: rgba(var(--padrao), 1);
+  text-transform: uppercase;
+  user-select: none;
+  cursor: pointer;
+  transition: transform 0.1s ease, background-color 0.3s ease, border-color 0.3s ease;
+}
+
+#wd-app .wd-celula.wd-revelando {
+  animation: wd-flip 0.3s ease forwards;
+}
+
+#wd-app .wd-celula.wd-preenchida {
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+}
+
+#wd-app .wd-celula.wd-ativo {
+  border-color: rgba(var(--padrao), 1);
+  box-shadow: 0 0 5px rgba(var(--padrao), 0.3);
+}
+
+#wd-app .wd-celula.wd-correto,
+#wd-app .wd-tecla.wd-correto {
+  background-color: var(--green);
+  color: white;
+  border-color: var(--green);
+  cursor: default;
+}
+
+#wd-app .wd-celula.wd-presente,
+#wd-app .wd-tecla.wd-presente {
+  background-color: var(--yellow);
+  color: white;
+  border-color: var(--yellow);
+  cursor: default;
+}
+
+#wd-app .wd-celula.wd-ausente,
+#wd-app .wd-tecla.wd-ausente {
+  background-color: var(--red);
+  color: white;
+  border-color: var(--red);
+  cursor: default;
+}
+
+#wd-app .wd-abaixo-meio {
+  width: 100%;
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#wd-app .wd-mensagem-status {
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  color: rgba(var(--padrao), 1);
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-align: center;
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.1);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+#wd-app .wd-base {
+  width: 100%;
+}
+
+#wd-app .wd-teclado {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+}
+
+#wd-app .wd-teclado-linha {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  width: 100%;
+}
+
+#wd-app .wd-tecla {
+  flex: 1;
+  height: 48px;
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 4px;
+  color: rgba(var(--padrao), 1);
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  user-select: none;
+  transition: background-color 0.2s ease;
+}
+
+#wd-app .wd-tecla:hover {
+  background-color: rgba(var(--padrao), 0.1);
+}
+
+#wd-app .wd-tecla:focus-visible {
+  outline: 2px solid rgba(var(--padrao), 1);
+  outline-offset: 1px;
+}
+
+#wd-app .wd-tecla-larga {
+  flex: 1.5;
+  font-size: 0.75rem;
+}
+
+#wd-app .wd-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(var(--padrao), 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+#wd-app .wd-modal[hidden] {
+  display: none;
+}
+
+#wd-app .wd-modal-conteudo {
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 10px;
+  padding: 24px;
+  width: 100%;
+  max-width: 380px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 0 15px rgba(var(--padrao), 0.15);
+}
+
+#wd-app .wd-modal-titulo {
+  font-family: "titulo", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1.25rem;
+  margin: 0;
+  color: rgba(var(--padrao), 1);
+}
+
+#wd-app .wd-estatisticas-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  width: 100%;
+}
+
+#wd-app .wd-stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+#wd-app .wd-stat-valor {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: rgba(var(--padrao), 1);
+}
+
+#wd-app .wd-stat-rotulo {
+  font-size: 0.7rem;
+  text-align: center;
+  color: rgba(var(--padrao), 0.7);
+}
+
+/* Gráfico de distribuição refinado estilo term.ooo */
+#wd-app .wd-grafico-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  border-top: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-bottom: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  padding: 12px 0;
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+#wd-app .wd-grafico-linha {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  font-size: 0.85rem;
+}
+
+#wd-app .wd-grafico-rotulo {
+  width: 24px;
+  text-align: right;
+  font-weight: bold;
+  color: rgba(var(--padrao), 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+#wd-app .wd-grafico-barra-externa {
+  flex: 1;
+  background-color: transparent;
+  height: 20px;
+  display: flex;
+  align-items: center;
+}
+
+#wd-app .wd-grafico-barra-interna {
+  background-color: rgba(var(--padrao), 0.9);
+  height: 100%;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 8px;
+  min-width: 24px;
+  width: 0%;
+  transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+#wd-app .wd-grafico-valor {
+  font-size: 0.75rem;
+  font-weight: bold;
+  color: var(--fundo-card);
+  user-select: none;
+}
+
+#wd-app .wd-countdown-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  width: 100%;
+}
+
+#wd-app .wd-countdown-label {
+  font-size: 0.85rem;
+  margin: 0;
+  color: rgba(var(--padrao), var(--opacidade-media));
+}
+
+#wd-app .wd-countdown-timer {
+  font-size: 1.25rem;
+  font-weight: bold;
+  font-family: monospace;
+  color: rgba(var(--padrao), 1);
+}
+
+#wd-app .wd-modal-acoes {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+#wd-app .wd-modal-acoes button {
+  width: 100%;
+}
+
+@media (max-width: 800px) {
+  #wd-app {
+    padding: 5px;
+    gap: 15px;
+  }
+  
+  #wd-app .wd-celula {
+    width: 42px;
+    height: 42px;
+    font-size: 1.2rem;
+  }
+
+  #wd-app .wd-tecla {
+    height: 42px;
+    font-size: 0.75rem;
+  }
+}

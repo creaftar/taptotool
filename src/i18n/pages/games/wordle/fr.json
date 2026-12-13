@@ -1,0 +1,53 @@
+{
+  "seo": {
+    "title": "Wordle Quotidien en Ligne Multilingue - Tap to Tool",
+    "description": "Jouez au Wordle quotidien en ligne et gratuitement en 11 langues. Le même mot pour tous les joueurs, clavier avec accents adaptés et statistiques de partage dans le navigateur.",
+    "keywords": "wordle, wordle quotidien, wordle multilingue, jeu de mots, deviner le mot, puzzle, partager wordle, tap to tool"
+  },
+  "schema": {
+    "app_name": "Wordle Quotidien - Tap to Tool",
+    "app_description": "Jeu en ligne gratuit de devinette de mots quotidiens en plusieurs langues, avec statistiques et partage, sans inscription ni installation.",
+    "howto_name": "Comment jouer à Wordle Quotidien",
+    "howto_description": "Guide étape par étape pour jouer à Wordle quotidien en ligne dans le navigateur.",
+    "breadcrumb_home": "Accueil",
+    "breadcrumb_current": "Wordle"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_jogo": "Wordle",
+    "subtitulo_jogo": "Devinez le mot du jour en 6 essais",
+    "botao_estatisticas": "Statistiques",
+    "tecla_enter": "Entrée",
+    "tecla_apagar": "⌫",
+    "msg_vitoria": "Félicitations ! Vous avez trouvé le mot !",
+    "msg_derrota": "Partie terminée ! Le mot était : ",
+    "msg_poucas_letras": "Entrez un mot de 5 lettres",
+    "msg_palavra_invalida": "Mot non trouvé dans le dictionnaire",
+    "titulo_estatisticas": "Statistiques de Jeu",
+    "rotulo_jogos": "Parties",
+    "rotulo_vitorias": "Victoires %",
+    "rotulo_sequencia": "Série Actuelle",
+    "rotulo_maxima": "Meilleure Série",
+    "proxima_palavra": "Prochain mot dans :",
+    "botao_compartilhar": "Partager le Résultat",
+    "msg_copiado_supr": "Résultat copié dans le presse-papier !"
+  },
+  "content": {
+    "h1_seo": "Wordle Quotidien en Ligne Multilingue",
+    "intro_text": "Mettez votre esprit au défi avec le jeu classique de devinette de mots quotidiens disponible en 11 langues. Le même mot pour tous les utilisateurs chaque jour, avec un clavier virtuel adapté aux accents, des statistiques locales détaillées et une option pour partager vos résultats.",
+    "usage_title": "Comment Jouer",
+    "step_1": "Tapez un mot valide de 5 lettres à l'aide de votre clavier physique ou du clavier virtuel à l'écran, puis appuyez sur Entrée.",
+    "step_2": "Observez les couleurs des lettres : le vert indique une lettre correcte au bon endroit, le jaune indique une lettre correcte au mauvais endroit et le gris indique que la lettre ne fait pas partie du mot.",
+    "why_use_title": "Pourquoi jouer ici ?",
+    "why_use_intro": "Notre version de Wordle a été conçue pour offrir un divertissement quotidien et direct dans votre navigateur en toute confidentialité, avec un support multilingue et la possibilité de partager facilement votre score.",
+    "benefit_1_title": "100 % Gratuit",
+    "benefit_1_text": "Jouez tous les jours sans frais ni abonnement.",
+    "benefit_2_title": "Multilingue et Adapté",
+    "benefit_2_text": "Prise en charge de 11 langues avec des claviers virtuels spécifiques et des mots quotidiens dédiés.",
+    "benefit_3_title": "Confidentialité et Partage",
+    "benefit_3_text": "Vos statistiques sont enregistrées localement dans votre navigateur et vous pouvez partager vos performances en un clic.",
+    "benefit_4_title": "Prêt pour le Navigateur",
+    "benefit_4_text": "Fonctionne parfaitement sur ordinateurs et mobiles sans rien installer.",
+    "footer_text": "Tap to Tool — Outils rapides et gratuits directement dans votre navigateur."
+  }
+}

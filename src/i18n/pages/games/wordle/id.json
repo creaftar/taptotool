@@ -1,0 +1,53 @@
+{
+  "seo": {
+    "title": "Wordle Harian Online Multi-bahasa - Tap to Tool",
+    "description": "Mainkan Wordle harian secara online dan gratis dalam 11 bahasa. Kata yang sama untuk semua pemain, papan ketik yang disesuaikan, dan statistik dengan fitur berbagi.",
+    "keywords": "wordle, wordle harian, wordle multi-bahasa, permainan kata, tebak kata, puzzle, bagikan wordle, tap to tool"
+  },
+  "schema": {
+    "app_name": "Wordle Harian - Tap to Tool",
+    "app_description": "Permainan tebak kata harian gratis secara online dalam berbagai bahasa, lengkap dengan statistik dan fitur berbagi, tanpa perlu pendaftaran atau instalasi.",
+    "howto_name": "Cara Bermain Wordle Harian",
+    "howto_description": "Panduan langkah demi langkah untuk bermain Wordle harian secara online di browser.",
+    "breadcrumb_home": "Beranda",
+    "breadcrumb_current": "Wordle"
+  },
+  "ui": {
+    "price_currency": "IDR",
+    "titulo_jogo": "Wordle",
+    "subtitulo_jogo": "Tebak kata harian dalam 6 kesempatan",
+    "botao_estatisticas": "Statistik",
+    "tecla_enter": "Enter",
+    "tecla_apagar": "⌫",
+    "msg_vitoria": "Selamat! Anda berhasil menebak kata!",
+    "msg_derrota": "Permainan selesai! Kata yang benar adalah: ",
+    "msg_poucas_letras": "Masukkan kata dengan 5 huruf",
+    "msg_palavra_invalida": "Kata tidak ditemukan dalam kamus",
+    "titulo_estatisticas": "Statistik Permainan",
+    "rotulo_jogos": "Dimainkan",
+    "rotulo_vitorias": "Kemenangan %",
+    "rotulo_sequencia": "Beruntun Saat Ini",
+    "rotulo_maxima": "Beruntun Terpanjang",
+    "proxima_palavra": "Kata berikutnya dalam:",
+    "botao_compartilhar": "Bagikan Hasil",
+    "msg_copiado_supr": "Hasil berhasil disalin ke papan klip!"
+  },
+  "content": {
+    "h1_seo": "Wordle Harian Online Multi-bahasa",
+    "intro_text": "Tantang pikiran Anda dengan permainan tebak kata harian klasik yang tersedia dalam 11 bahasa. Kata yang sama untuk semua pengguna setiap harinya, dilengkapi dengan papan ketik virtual yang disesuaikan, statistik lokal yang mendetail, and opsi untuk membagikan hasil Anda.",
+    "usage_title": "Cara Bermain",
+    "step_1": "Ketik kata yang valid dengan 5 huruf menggunakan papan ketik fisik atau papan ketik virtual di layar, lalu tekan Enter.",
+    "step_2": "Perhatikan warna hurufnya: hijau berarti huruf benar di tempat yang benar, kuning berarti huruf ada tetapi di tempat yang salah, dan abu-abu berarti huruf tidak ada dalam kata tersebut.",
+    "why_use_title": "Mengapa Bermain di Sini?",
+    "why_use_intro": "Versi Wordle kami dirancang untuk memberikan hiburan harian secara langsung di browser Anda dengan privasi penuh, dukungan multi-bahasa, dan kemudahan untuk membagikan skor Anda.",
+    "benefit_1_title": "100% Gratis",
+    "benefit_1_text": "Mainkan setiap hari tanpa biaya atau langganan.",
+    "benefit_2_title": "Multi-bahasa & Disesuaikan",
+    "benefit_2_text": "Mendukung 11 bahasa dengan papan ketik virtual khusus dan kata harian yang relevan.",
+    "benefit_3_title": "Privasi & Berbagi",
+    "benefit_3_text": "Statistik Anda disimpan secara lokal di browser Anda dan Anda dapat membagikan performa Anda dengan satu klik.",
+    "benefit_4_title": "Siap di Browser",
+    "benefit_4_text": "Berjalan sempurna di komputer dan ponsel tanpa perlu menginstal apa pun.",
+    "footer_text": "Tap to Tool — Alat cepat dan gratis langsung di browser Anda."
+  }
+}

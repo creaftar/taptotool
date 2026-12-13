@@ -60,7 +60,8 @@
       "daycounter": "Day Counter"
     },
     "games_tools": {
-      "scorecounter": "Score Counter"
+      "scorecounter": "Score Counter",
+      "wordle": "Wordle"
     },
     "code_tools": {
       "htmlformatter": "HTML Formatter",

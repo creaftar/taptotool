@@ -60,7 +60,8 @@
       "daycounter": "Счетчик дней"
     },
     "games_tools": {
-      "scorecounter": "Счетчик очков"
+      "scorecounter": "Счетчик очков",
+      "wordle": "Wordle"
     },
     "code_tools": {
       "htmlformatter": "HTML Форматтер",

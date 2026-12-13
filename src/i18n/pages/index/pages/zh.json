@@ -60,7 +60,8 @@
       "daycounter": "日期计算器"
     },
     "games_tools": {
-      "scorecounter": "计分器"
+      "scorecounter": "计分器",
+      "wordle": "Wordle"
     },
     "code_tools": {
       "htmlformatter": "HTML 格式化",

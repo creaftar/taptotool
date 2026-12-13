@@ -1,0 +1,53 @@
+{
+  "seo": {
+    "title": "온라인 다국어 데일리 워들 - Tap to Tool",
+    "description": "11개 언어로 제공되는 무료 온라인 데일리 워들을 즐겨보세요. 모든 플레이어에게 동일한 단어가 제공되며, 가상 키보드와 브라우저 통계 공유 기능을 지원합니다.",
+    "keywords": "워들, 데일리 워들, 다국어 워들, 단어 게임, 단어 맞추기, 퍼즐, 워들 공유, tap to tool"
+  },
+  "schema": {
+    "app_name": "데일리 워들 - Tap to Tool",
+    "app_description": "설치나 회원가입 없이 다양한 언어로 즐기는 무료 온라인 단어 맞추기 게임으로, 통계 및 공유 기능을 제공합니다.",
+    "howto_name": "데일리 워들 플레이 방법",
+    "howto_description": "브라우저에서 온라인으로 데일리 워들을 플레이하는 단계별 안내입니다.",
+    "breadcrumb_home": "홈",
+    "breadcrumb_current": "워들"
+  },
+  "ui": {
+    "price_currency": "KRW",
+    "titulo_jogo": "워들",
+    "subtitulo_jogo": "6번의 기회 안에 오늘의 단어를 맞추세요",
+    "botao_estatisticas": "통계",
+    "tecla_enter": "입력",
+    "tecla_apagar": "⌫",
+    "msg_vitoria": "축하합니다! 정답을 맞추셨습니다!",
+    "msg_derrota": "게임 종료! 정답은 다음과 같습니다: ",
+    "msg_poucas_letras": "5글자 단어를 입력하세요",
+    "msg_palavra_invalida": "사전에 없는 단어입니다",
+    "titulo_estatisticas": "게임 통계",
+    "rotulo_jogos": "플레이",
+    "rotulo_vitorias": "승률 %",
+    "rotulo_sequencia": "현재 연승",
+    "rotulo_maxima": "최고 연승",
+    "proxima_palavra": "다음 단어까지:",
+    "botao_compartilhar": "결과 공유",
+    "msg_copiado_supr": "결과가 클립보드에 복사되었습니다!"
+  },
+  "content": {
+    "h1_seo": "온라인 다국어 데일리 워들",
+    "intro_text": "11개 언어로 제공되는 클래식 데일리 단어 맞추기 게임으로 두뇌를 단련하세요. 매일 모든 사용자에게 동일한 단어가 제공되며, 특수 문자가 지원되는 가상 키보드, 상세한 로컬 통계 및 결과 공유 옵션을 제공합니다.",
+    "usage_title": "게임 방법",
+    "step_1": "물리적 키보드나 화면의 가상 키보드를 사용하여 유효한 5글자 단어를 입력하고 Enter를 누르세요.",
+    "step_2": "글자 색상을 확인하세요: 초록색은 올바른 위치의 정답 글자, 노란색은 다른 위치에 포함된 글자, 회색은 단어에 포함되지 않은 글자를 의미합니다.",
+    "why_use_title": "왜 여기서 플레이해야 할까요?",
+    "why_use_intro": "저희 워들 버전을 통해 완전한 개인정보 보호, 다국어 지원 및 간편한 점수 공유와 함께 브라우저에서 매일 간편하게 즐거움을 누려보세요.",
+    "benefit_1_title": "100% 무료",
+    "benefit_1_text": "비용이나 구독료 없이 매일 플레이하세요.",
+    "benefit_2_title": "다국어 및 맞춤 지원",
+    "benefit_2_text": "전용 가상 키보드와 맞춤형 일일 단어가 포함된 11개 언어를 지원합니다.",
+    "benefit_3_title": "프라이버시 및 공유",
+    "benefit_3_text": "통계는 브라우저에 로컬로 저장되며 클릭 한 번으로 성적을 공유할 수 있습니다.",
+    "benefit_4_title": "브라우저 즉시 실행",
+    "benefit_4_text": "별도의 설치 없이 PC와 모바일에서 완벽하게 작동합니다.",
+    "footer_text": "Tap to Tool — 브라우저에서 바로 사용하는 빠르고 무료인 도구들."
+  }
+}

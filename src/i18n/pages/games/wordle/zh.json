@@ -1,0 +1,53 @@
+{
+  "seo": {
+    "title": "每日在线 Wordle 猜词游戏 - Tap to Tool",
+    "description": "免费在线畅玩每日 Wordle 游戏，支持多种语言。全球玩家共享同一谜题，带重音符号适配键盘，支持浏览器统计与成绩分享。",
+    "keywords": "wordle, 每日wordle, 多语言wordle, 文字游戏, 猜单词, 益智游戏, 分享wordle, tap to tool"
+  },
+  "schema": {
+    "app_name": "每日 Wordle - Tap to Tool",
+    "app_description": "免费的多语言在线每日猜词小游戏，提供统计与分享功能，无需注册或安装。",
+    "howto_name": "如何玩每日 Wordle",
+    "howto_description": "在浏览器中在线畅玩每日 Wordle 的分步指南。",
+    "breadcrumb_home": "首页",
+    "breadcrumb_current": "Wordle"
+  },
+  "ui": {
+    "price_currency": "CNY",
+    "titulo_jogo": "Wordle",
+    "subtitulo_jogo": "在 6 次机会内猜出每日单词",
+    "botao_estatisticas": "统计数据",
+    "tecla_enter": "确定",
+    "tecla_apagar": "⌫",
+    "msg_vitoria": "恭喜你！猜对了！",
+    "msg_derrota": "游戏结束！正确单词是：",
+    "msg_poucas_letras": "请输入一个 5 个字母的单词",
+    "msg_palavra_invalida": "词典中未找到该单词",
+    "titulo_estatisticas": "游戏统计",
+    "rotulo_jogos": "已玩局数",
+    "rotulo_vitorias": "胜率 %",
+    "rotulo_sequencia": "当前连胜",
+    "rotulo_maxima": "最高连胜",
+    "proxima_palavra": "下一个单词倒计时：",
+    "botao_compartilhar": "分享成绩",
+    "msg_copiado_supr": "成绩已复制到剪贴板！"
+  },
+  "content": {
+    "h1_seo": "多语言每日在线 Wordle 游戏",
+    "intro_text": "用经典的每日猜词游戏挑战你的思维，提供多种语言支持。全球用户每天共享同一个单词，配备带重音符号的虚拟键盘、详细的本地统计数据以及成绩分享功能。",
+    "usage_title": "游戏玩法",
+    "step_1": "使用物理键盘或屏幕上的虚拟键盘输入一个有效的 5 个字母单词，然后按回车键。",
+    "step_2": "观察字母的颜色：绿色表示字母正确且位置正确，黄色表示字母存在但位置错误，灰色表示单词中不包含该字母。",
+    "why_use_title": "为什么选择这里？",
+    "why_use_intro": "我们的 Wordle 版本旨在为您提供直接在浏览器中进行的日常趣味体验，具有完全的隐私保护、多语言支持以及便捷的成绩分享功能。",
+    "benefit_1_title": "100% 免费",
+    "benefit_1_text": "天天畅玩，无任何收费或订阅。",
+    "benefit_2_title": "多语言与本地化适配",
+    "benefit_2_text": "支持多种语言，配有专属虚拟键盘和每日精选单词。",
+    "benefit_3_title": "隐私与分享",
+    "benefit_3_text": "您的游戏统计数据安全地保存在浏览器本地，一键即可分享您的游戏表现。",
+    "benefit_4_title": "即开即用",
+    "benefit_4_text": "完美适配电脑和手机端，无需安装任何应用。",
+    "footer_text": "Tap to Tool — 浏览器专属的高效免费工具箱。"
+  }
+}

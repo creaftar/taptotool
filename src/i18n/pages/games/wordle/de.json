@@ -1,0 +1,53 @@
+{
+  "seo": {
+    "title": "Tägliches Wordle Online Spiel - Tap to Tool",
+    "description": "Spiele das tägliche Wordle kostenlos online auf Deutsch. Finde das gesuchte 5-Buchstaben-Wort in 6 Versuchen, mit Statistiken und Teilen-Funktion.",
+    "keywords": "wordle, tägliches wordle, wortspiel, wort erraten, rätsel, wordle auf deutsch, tap to tool"
+  },
+  "schema": {
+    "app_name": "Tägliches Wordle - Tap to Tool",
+    "app_description": "Kostenloses tägliches Wort-Rätselspiel online in mehreren Sprachen, mit Statistiken und Teilen-Funktion, ohne Registrierung oder Installation.",
+    "howto_name": "Wie man tägliches Wordle spielt",
+    "howto_description": "Schritt-für-Schritt-Anleitung zum Spielen des täglichen Wordle im Browser.",
+    "breadcrumb_home": "Startseite",
+    "breadcrumb_current": "Wordle"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_jogo": "Wordle",
+    "subtitulo_jogo": "Errate das tägliche Wort in 6 Versuchen",
+    "botao_estatisticas": "Statistik",
+    "tecla_enter": "Enter",
+    "tecla_apagar": "⌫",
+    "msg_vitoria": "Glückwunsch! Du hast das Wort erraten!",
+    "msg_derrota": "Spiel vorbei! Das gesuchte Wort war: ",
+    "msg_poucas_letras": "Gib ein 5-Buchstaben-Wort ein",
+    "msg_palavra_invalida": "Wort nicht im Wörterbuch gefunden",
+    "titulo_estatisticas": "Spielstatistik",
+    "rotulo_jogos": "Gespielt",
+    "rotulo_vitorias": "Gewonnen %",
+    "rotulo_sequencia": "Aktuelle Serie",
+    "rotulo_maxima": "Längste Serie",
+    "proxima_palavra": "Nächstes Wort in:",
+    "botao_compartilhar": "Ergebnis teilen",
+    "msg_copiado_supr": "Ergebnis in die Zwischenablage kopiert!"
+  },
+  "content": {
+    "h1_seo": "Tägliches Wordle Online",
+    "intro_text": "Fordere deinen Verstand mit dem klassischen täglichen Wort-Rätselspiel heraus. Dasselbe Wort für alle Spieler jeden Tag, mit detaillierten lokalen Statistiken und der Möglichkeit, deine Ergebnisse zu teilen.",
+    "usage_title": "Spielanleitung",
+    "step_1": "Gib ein gültiges 5-Buchstaben-Wort über die physische oder virtuelle Bildschirmtastatur ein und drücke Enter.",
+    "step_2": "Beachte die Farben der Buchstaben: Grün zeigt den richtigen Buchstaben an der richtigen Stelle, Gelb zeigt den richtigen Buchstaben an der falschen Stelle und Grau bedeutet, dass der Buchstabe nicht im Wort vorkommt.",
+    "why_use_title": "Warum hier spielen?",
+    "why_use_intro": "Unsere Wordle-Version wurde entwickelt, um täglichen Spielspaß direkt in deinem Browser zu bieten – mit absoluter Privatsphäre, Sprachunterstützung und einfachem Teilen deiner Punktzahl.",
+    "benefit_1_title": "100% Kostenlos",
+    "benefit_1_text": "Spiele jeden Tag ohne Gebühren oder Abonnements.",
+    "benefit_2_title": "Mehrsprachig und Angepasst",
+    "benefit_2_text": "Unterstützung für mehrere Sprachen mit spezifischen virtuellen Tastaturen und eigens gewählten täglichen Wörtern.",
+    "benefit_3_title": "Privatsphäre und Teilen",
+    "benefit_3_text": "Deine Statistiken werden lokal in deinem Browser gespeichert und du kannst deine Leistung mit einem Klick teilen.",
+    "benefit_4_title": "Browserbasiert",
+    "benefit_4_text": "Funktioniert einwandfrei auf Computern und Mobilgeräten, ohne etwas zu installieren.",
+    "footer_text": "Tap to Tool — Schnelle und kostenlose Tools direkt in deinem Browser."
+  }
+}

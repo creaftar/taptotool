@@ -60,7 +60,8 @@
       "daycounter": "Contador de Días"
     },
     "games_tools": {
-      "scorecounter": "Contador de Puntos"
+      "scorecounter": "Contador de Puntos",
+      "wordle": "Wordle"
     },
     "code_tools": {
       "htmlformatter": "Formateador de HTML",

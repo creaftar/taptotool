@@ -1,0 +1,53 @@
+{
+  "seo": {
+    "title": "Daily Wordle Online Multi-language - Tap to Tool",
+    "description": "Play the daily Wordle online for free in 11 languages. The same word for all players, adapted keyboard with accents, and browser statistics with sharing.",
+    "keywords": "wordle, daily wordle, multilingual wordle, word game, guess the word, puzzle, share wordle, tap to tool"
+  },
+  "schema": {
+    "app_name": "Daily Wordle - Tap to Tool",
+    "app_description": "Free online daily word guessing game in multiple languages, featuring stats and sharing, with no registration or installation required.",
+    "howto_name": "How to Play Daily Wordle",
+    "howto_description": "Step-by-step guide on how to play the daily Wordle online in your browser.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Wordle"
+  },
+  "ui": {
+    "price_currency": "USD",
+    "titulo_jogo": "Wordle",
+    "subtitulo_jogo": "Guess the daily word in 6 tries",
+    "botao_estatisticas": "Statistics",
+    "tecla_enter": "Enter",
+    "tecla_apagar": "⌫",
+    "msg_vitoria": "Congratulations! You got the word!",
+    "msg_derrota": "Game over! The word was: ",
+    "msg_poucas_letras": "Enter a 5-letter word",
+    "msg_palavra_invalida": "Word not found in dictionary",
+    "titulo_estatisticas": "Game Statistics",
+    "rotulo_jogos": "Played",
+    "rotulo_vitorias": "Win %",
+    "rotulo_sequencia": "Current Streak",
+    "rotulo_maxima": "Max Streak",
+    "proxima_palavra": "Next word in:",
+    "botao_compartilhar": "Share Result",
+    "msg_copiado_supr": "Result copied to clipboard!"
+  },
+  "content": {
+    "h1_seo": "Daily Online Multi-language Wordle",
+    "intro_text": "Challenge your mind with the classic daily word guessing game available in 11 languages. The same word for all users every day, featuring a virtual keyboard adapted for accents, detailed local statistics, and an option to share your results.",
+    "usage_title": "How to Play",
+    "step_1": "Type a valid 5-letter word using your physical keyboard or the on-screen virtual keyboard and press Enter.",
+    "step_2": "Observe the letter colors: green indicates the correct letter in the correct spot, yellow indicates the correct letter in the wrong spot, and gray indicates the letter is not in the word.",
+    "why_use_title": "Why Play Here?",
+    "why_use_intro": "Our version of Wordle was designed to provide daily, straightforward fun right in your browser with complete privacy, multilingual support, and easy score sharing.",
+    "benefit_1_title": "100% Free",
+    "benefit_1_text": "Play every day with no fees or subscriptions.",
+    "benefit_2_title": "Multilingual & Adapted",
+    "benefit_2_text": "Support for 11 languages with specific virtual keyboards and dedicated daily words.",
+    "benefit_3_title": "Privacy & Sharing",
+    "benefit_3_text": "Your statistics are saved locally in your browser and you can share your performance with one click.",
+    "benefit_4_title": "Browser Ready",
+    "benefit_4_text": "Works seamlessly on computers and mobile devices without installing anything.",
+    "footer_text": "Tap to Tool — Fast and free tools right in your browser."
+  }
+}
