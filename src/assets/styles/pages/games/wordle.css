@@ -52,6 +52,12 @@
   color: rgba(var(--padrao), 0.7);
 }
 
+#wd-app .wd-topo-botoes {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
 #wd-app .wd-botao {
   background-color: var(--destaque);
   color: rgba(var(--padrao), 1);
@@ -264,12 +270,14 @@
   border-radius: 10px;
   padding: 24px;
   width: 100%;
-  max-width: 380px;
+  max-width: 420px;
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 16px;
   box-shadow: 0 0 15px rgba(var(--padrao), 0.15);
+  max-height: 90vh;
+  overflow-y: auto;
 }
 
 #wd-app .wd-modal-titulo {
@@ -277,6 +285,44 @@
   font-size: 1.25rem;
   margin: 0;
   color: rgba(var(--padrao), 1);
+}
+
+#wd-app .wd-modal-texto {
+  font-size: 0.9rem;
+  line-height: 1.4;
+  text-align: center;
+  margin: 0;
+  color: rgba(var(--padrao), 0.7);
+}
+
+#wd-app .wd-exemplo-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  border-top: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-bottom: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  padding: 12px 0;
+}
+
+#wd-app .wd-exemplo-linha {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+}
+
+#wd-app .wd-exemplo-grid {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+}
+
+#wd-app .wd-exemplo-grid .wd-celula {
+  width: 36px;
+  height: 36px;
+  font-size: 1.1rem;
+  cursor: default;
 }
 
 #wd-app .wd-estatisticas-grid {
@@ -305,7 +351,6 @@
   color: rgba(var(--padrao), 0.7);
 }
 
-/* Gráfico de distribuição refinado estilo term.ooo */
 #wd-app .wd-grafico-container {
   display: flex;
   flex-direction: column;
@@ -314,7 +359,7 @@
   border-top: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
   border-bottom: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
   padding: 12px 0;
-  max-height: 240px;
+  max-height: 200px;
   overflow-y: auto;
 }
 

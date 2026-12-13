@@ -143,6 +143,9 @@ let statusTeclas = {};
 const gridEl = document.getElementById('wd-grid');
 const tecladoEl = document.getElementById('wd-teclado');
 const mensagemEl = document.getElementById('wd-mensagem-status');
+const botaoAjuda = document.getElementById('wd-botao-ajuda');
+const modalAjuda = document.getElementById('wd-modal-ajuda');
+const botaoFecharAjuda = document.getElementById('wd-botao-fechar-ajuda');
 const botaoEstatisticas = document.getElementById('wd-botao-estatisticas');
 const modalEstatisticas = document.getElementById('wd-modal-estatisticas');
 const botaoFecharModal = document.getElementById('wd-botao-fechar-modal');
@@ -665,6 +668,14 @@ document.addEventListener('keydown', (e) => {
   } else if (/^[A-ZÑÇЙ-Я]$/.test(key)) {
     tratarEntradaLetra(key);
   }
+});
+
+botaoAjuda.addEventListener('click', () => {
+  modalAjuda.hidden = false;
+});
+
+botaoFecharAjuda.addEventListener('click', () => {
+  modalAjuda.hidden = true;
 });
 
 botaoEstatisticas.addEventListener('click', () => {

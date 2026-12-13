@@ -153,7 +153,14 @@ const currentUrl = `https://taptotool.com${urlPath}/games/wordle/`;
         <h2 class="wd-titulo-jogo">{d.ui.titulo_jogo}</h2>
         <p class="wd-subtitulo-jogo">{d.ui.subtitulo_jogo}</p>
       </div>
-      <button id="wd-botao-estatisticas" type="button" class="wd-botao">{d.ui.botao_estatisticas}</button>
+      <div class="wd-topo-botoes">
+        <button id="wd-botao-ajuda" type="button" class="wd-botao wd-botao-secundario" aria-label={d.ui.botao_ajuda}>
+          <i class="fa-solid fa-question" aria-hidden="true"></i>
+        </button>
+        <button id="wd-botao-estatisticas" type="button" class="wd-botao" aria-label={d.ui.botao_estatisticas}>
+          <i class="fa-solid fa-chart-simple" aria-hidden="true"></i> {d.ui.botao_estatisticas}
+        </button>
+      </div>
     </div>
 
     <div class="wd-meio">
@@ -166,6 +173,49 @@ const currentUrl = `https://taptotool.com${urlPath}/games/wordle/`;
 
     <div class="wd-base">
       <div id="wd-teclado" class="wd-teclado" aria-label={d.ui.subtitulo_jogo}></div>
+    </div>
+
+    <div id="wd-modal-ajuda" class="wd-modal" hidden>
+      <div class="wd-modal-conteudo">
+        <h3 class="wd-modal-titulo">{d.ui.titulo_ajuda}</h3>
+        <p class="wd-modal-texto">{d.ui.texto_ajuda}</p>
+        
+        <div class="wd-exemplo-container">
+          <div class="wd-exemplo-linha">
+            <div class="wd-exemplo-grid">
+              <div class="wd-celula wd-correto">C</div>
+              <div class="wd-celula">R</div>
+              <div class="wd-celula">A</div>
+              <div class="wd-celula">N</div>
+              <div class="wd-celula">E</div>
+            </div>
+          </div>
+
+          <div class="wd-exemplo-linha">
+            <div class="wd-exemplo-grid">
+              <div class="wd-celula">P</div>
+              <div class="wd-celula wd-presente">I</div>
+              <div class="wd-celula">L</div>
+              <div class="wd-celula">O</div>
+              <div class="wd-celula">T</div>
+            </div>
+          </div>
+
+          <div class="wd-exemplo-linha">
+            <div class="wd-exemplo-grid">
+              <div class="wd-celula">M</div>
+              <div class="wd-celula">O</div>
+              <div class="wd-celula wd-ausente">N</div>
+              <div class="wd-celula">E</div>
+              <div class="wd-celula">Y</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="wd-modal-acoes">
+          <button id="wd-botao-fechar-ajuda" type="button" class="wd-botao">{d.ui.botao_fechar}</button>
+        </div>
+      </div>
     </div>
 
     <div id="wd-modal-estatisticas" class="wd-modal" hidden>
@@ -200,7 +250,7 @@ const currentUrl = `https://taptotool.com${urlPath}/games/wordle/`;
           <button id="wd-botao-compartilhar" type="button" class="wd-botao">
             <i class="fa-solid fa-share-nodes" aria-hidden="true"></i> {d.ui.botao_compartilhar}
           </button>
-          <button id="wd-botao-fechar-modal" type="button" class="wd-botao wd-botao-secundario">{d.ui.tecla_enter}</button>
+          <button id="wd-botao-fechar-modal" type="button" class="wd-botao wd-botao-secundario">{d.ui.botao_fechar}</button>
         </div>
       </div>
     </div>
