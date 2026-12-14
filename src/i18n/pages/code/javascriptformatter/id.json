@@ -5,22 +5,22 @@
     "keywords": "formatter js, format javascript, rapikan kode js, beautifier js online, indentasi javascript"
   },
   "schema": {
-    "app_name": "JS Formatter",
+    "app_name": "Formatter JS",
     "app_description": "Alat online gratis untuk memformat dan mengindentasi kode JavaScript langsung di browser.",
-    "howto_name": "Cara Memformat JavaScript Online",
+    "howto_name": "Cara memformat JavaScript online",
     "howto_description": "Langkah-langkah sederhana untuk membuat kode JS Anda bersih dan mudah dibaca.",
     "breadcrumb_home": "Beranda",
-    "breadcrumb_current": "JS Formatter"
+    "breadcrumb_current": "Formatter JS"
   },
   "ui": {
     "price_currency": "IDR",
-    "titulo_principal": "JS Formatter",
+    "titulo_principal": "Formatter JS",
     "rotulo_entrada": "Tempel kode JavaScript Anda di sini:",
-    "placeholder_entrada": "const x = function() { console.log(`${x}`); }",
+    "placeholder_entrada": "const soma = function(a, b) { return a + b; }",
     "rotulo_indentacao": "Ukuran Indentasi:",
     "opcao_2_espacos": "2 spasi",
     "opcao_4_espacos": "4 spasi",
-    "opcao_tab": "Tab (Tabulasi)",
+    "opcao_tab": "Tabulasi (Tab)",
     "botao_formatar": "Format Kode",
     "botao_limpar": "Hapus",
     "rotulo_saida": "Kode JavaScript yang Diformat:",
@@ -35,21 +35,21 @@
     "tooltip_delete": "Hapus semua"
   },
   "content": {
-    "h1_seo": "JS Formatter Online",
-    "intro_text": "Tempel kode JavaScript Anda yang berantakan, diminifikasi, atau membingungkan di bawah ini dan buat menjadi bersih, terindentasi, dan mudah dibaca dalam hitungan detik.",
-    "usage_title": "Cara Menggunakan JS Formatter",
+    "h1_seo": "Formatter JS Online",
+    "intro_text": "Tempel kode JavaScript Anda yang berantakan, diminifikasi, atau membingungkan di bawah ini agar bersih, terindentasi, dan mudah dibaca dalam hitungan detik.",
+    "usage_title": "Cara Menggunakan Formatter JS",
     "step_1": "Tempel kode JavaScript Anda di kotak masukan di atas.",
-    "step_2": "Pilih jenis indentasi yang diinginkan dan klik Format Kode untuk langsung melihat hasil yang rapi.",
-    "why_use_title": "Mengapa Menggunakan JS Formatter Kami?",
+    "step_2": "Pilih jenis indentasi yang diinginkan dan klik Format Kode untuk langsung melihat hasil yang bersih.",
+    "why_use_title": "Mengapa Menggunakan Formatter JS Kami?",
     "why_use_intro": "Alat kami dikembangkan untuk membantu programmer dan pelajar mengatur kode dengan cepat tanpa kerumitan.",
     "benefit_1_title": "100% di Browser",
     "benefit_1_text": "Kode Anda tidak pernah meninggalkan komputer Anda. Privasi dan keamanan total untuk proyek Anda.",
     "benefit_2_title": "Sepenuhnya Gratis",
-    "benefit_2_text": "Tanpa batasan penggunaan, tidak perlu registrasi atau berlangganan.",
+    "benefit_2_text": "Tanpa batas penggunaan, tanpa perlu registrasi atau pembayaran langganan.",
     "benefit_3_title": "Cepat dan Praktis",
-    "benefit_3_text": "Antarmuka yang bersih dan objektif berfokus untuk menghasilkan kode yang diformat dalam satu klik.",
+    "benefit_3_text": "Antarmuka yang bersih dan objektif, berfokus pada penyediaan kode yang diformat dalam satu klik.",
     "benefit_4_title": "Indentasi Kustom",
-    "benefit_4_text": "Pilih antara 2 spasi, 4 spasi, atau tab sesuai dengan standar proyek Anda.",
+    "benefit_4_text": "Pilih antara 2 spasi, 4 spasi, atau tabulasi sesuai dengan standar proyek Anda.",
     "footer_text": "Tap to Tool — Alat gratis dan cepat untuk aktivitas harian Anda."
   }
 }

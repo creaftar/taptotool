@@ -147,6 +147,23 @@
   gap: 16px;
 }
 
+/* Animação de surgimento ultra suave sem conflito de escala no hover */
+@keyframes gpFadeInScale {
+  0% {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#gp-app .gp-animar-surgimento {
+  animation: gpFadeInScale 0.5s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+  opacity: 0;
+}
+
 /* Grid dinâmico e responsivo para múltiplos containers de paletas inspirado estritamente em [R1] */
 #gp-app #gp-container-paleta.gp-grid-multiplas {
   display: grid;
@@ -164,7 +181,7 @@
   width: 100%;
 }
 
-/* Container de paleta individual horizontal com tamanho máximo de 200px (definido 130px de altura para excelente proporção visual) */
+/* Container de paleta individual horizontal com tamanho máximo de 200px */
 #gp-app .gp-container-item {
   display: flex;
   flex-direction: row;
@@ -176,12 +193,11 @@
   max-height: 200px;
   width: 100%;
   box-shadow: 0 4px 12px rgba(var(--padrao), 0.05);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  transition: box-shadow 0.2s ease;
   box-sizing: border-box;
 }
 
 #gp-app .gp-container-item:hover {
-  transform: translateY(-2px);
   box-shadow: 0 6px 16px rgba(var(--padrao), 0.12);
 }
 
@@ -244,20 +260,20 @@
   background-color: rgba(var(--padrao), 0.03);
 }
 
-/* Bloco de cor individual com expansão suave ao passar o mouse */
+/* Bloco de cor individual com expansão isolada ao passar o mouse (sem conflito com animação de entrada) */
 #gp-app .gp-bloco-cor {
   flex: 1;
   width: 100%;
   height: 100%;
   cursor: pointer;
   position: relative;
-  transition: flex 0.3s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.2s ease;
+  transition: flex 0.3s cubic-bezier(0.25, 1, 0.5, 1), filter 0.2s ease;
   box-sizing: border-box;
 }
 
 #gp-app .gp-bloco-cor:hover {
-  flex: 2;
-  opacity: 0.95;
+  flex: 2.2;
+  filter: brightness(1.05);
   z-index: 2;
 }
 
@@ -303,6 +319,16 @@
   #gp-app .gp-botoes-acao button {
     width: 100%;
     min-width: unset;
+    min-height: 48px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+  }
+  #gp-app .gp-btn-copiar-paleta {
+    width: 100%;
+    align-self: center;
+    min-height: 48px;
+    padding-top: 12px;
+    padding-bottom: 12px;
   }
   #gp-app #gp-container-paleta.gp-grid-multiplas {
     grid-template-columns: 1fr;
@@ -313,9 +339,5 @@
   }
   #gp-app .gp-container-item-unico {
     height: 220px;
-  }
-  #gp-app .gp-btn-copiar-paleta {
-    width: 100%;
-    align-self: center;
   }
 }

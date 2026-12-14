@@ -1,22 +1,22 @@
 {
   "seo": {
-    "title": "JS Formatter Online e Gratuito - Tap to Tool",
+    "title": "Formatador de JS Online e Gratuito - Tap to Tool",
     "description": "Formate e organize seu código JavaScript online, rápido e 100% no navegador. Sem cadastro, sem propagandas e seguro.",
     "keywords": "formatador js, formatar javascript, arrumar codigo js, beautifier js online, indentar javascript"
   },
   "schema": {
-    "app_name": "JS Formatter",
+    "app_name": "Formatador de JS",
     "app_description": "Ferramenta online gratuita para formatar e indentar códigos JavaScript diretamente no navegador.",
     "howto_name": "Como formatar JavaScript online",
     "howto_description": "Passos simples para deixar seu código JS limpo e legível.",
     "breadcrumb_home": "Página Inicial",
-    "breadcrumb_current": "JS Formatter"
+    "breadcrumb_current": "Formatador de JS"
   },
   "ui": {
     "price_currency": "BRL",
-    "titulo_principal": "JS Formatter",
+    "titulo_principal": "Formatador de JS",
     "rotulo_entrada": "Cole seu código JavaScript aqui:",
-    "placeholder_entrada": "const x = function() { console.log(`${x}`); }",
+    "placeholder_entrada": "const soma = function(a, b) { return a + b; }",
     "rotulo_indentacao": "Tamanho da Indentação:",
     "opcao_2_espacos": "2 espaços",
     "opcao_4_espacos": "4 espaços",
@@ -35,12 +35,12 @@
     "tooltip_delete": "Limpar texto"
   },
   "content": {
-    "h1_seo": "JS Formatter Online",
+    "h1_seo": "Formatador de JS Online",
     "intro_text": "Cole seu código JavaScript desorganizado, minificado ou confuso abaixo e deixe-o limpo, indentado e legível em segundos.",
-    "usage_title": "Como usar o JS Formatter",
+    "usage_title": "Como usar o Formatador de JS",
     "step_1": "Cole seu código JavaScript na caixa de entrada superior.",
     "step_2": "Escolha o tipo de indentação desejada e clique em Formatar Código para ver o resultado limpo instantaneamente.",
-    "why_use_title": "Por que usar nosso JS Formatter?",
+    "why_use_title": "Por que usar nosso Formatador de JS?",
     "why_use_intro": "Nossa ferramenta foi desenvolvida para ajudar programadores e estudantes a organizarem códigos rapidamente sem complicação.",
     "benefit_1_title": "100% no Navegador",
     "benefit_1_text": "Seu código nunca sai do seu computador. Total privacidade e segurança para seus projetos.",

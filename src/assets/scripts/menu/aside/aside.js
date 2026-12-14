@@ -2,6 +2,7 @@ import('./pesquisar.js');
 import('./definirDivAtiva.js');
 
 let bloco0El = document.getElementById("bloco0");
+let menuLateral = document.getElementById("menuLateral")
 let menuLateralEl = document.getElementById("container-opcaoAside");
 let containerConteudoEl = document.getElementById("container-conteudo");
 let cardElements = containerConteudoEl.querySelectorAll('.card');
@@ -29,31 +30,54 @@ function AlternarMenu() {
     }
 }
 
+if(isMobile){
+    AlternarMenu();
+}
 // Vinculando os eventos aos botões de controle
 bloco0El.addEventListener("click", AlternarMenu);
 lupaAsideEl.addEventListener("click", FecharMenu);
 
-function AbrirMenu(){
-    if(isMobile){
+function fecharAoClicarFora(event) {
+    const clicouDentroDoMenu = menuLateralEl.contains(event.target);
+    const clicouNoBotaoToggle = bloco0El.contains(event.target);
+    const clicouNaLupa = placeholderAsideEl && placeholderAsideEl.contains(event.target);
+
+    if (!clicouDentroDoMenu && !clicouNoBotaoToggle && !clicouNaLupa) {
+        FecharMenu();
+    }
+}
+
+function AbrirMenu() {
+    if (isMobile) {
         hrAside.forEach(hr => hr.style.visibility = "visible");
-        menuLateralEl.style.visibility = "visible";    
+        menuLateralEl.style.visibility = "visible";
+        placeholderAsideEl.style.visibility = "visible";
     }
     menuLateralEl.style.width = "250px";
+    menuLateral.style.zIndex = "99999";
     placeholderAsideEl.style.width = "250px";
     DesabilitarCards();
     HabilitarTextIcons();
-    pesquisarFerramentaInp.focus();
+    //pesquisarFerramentaInp.focus();
+
+    // Registra o clique fora apenas enquanto o menu está aberto
+    document.addEventListener("click", fecharAoClicarFora);
 }
 
-function FecharMenu(){
+function FecharMenu() {
+    // Remove o listener assim que o menu fecha
+    document.removeEventListener("click", fecharAoClicarFora);
+
     menuLateralEl.style.width = "64px";
+    menuLateral.style.zIndex = "-1";
     placeholderAsideEl.style.width = "64px";
     containerConteudoEl.style.opacity = "1";
     HabilitarCards();
     DesabilitarTextIcons();
-    if(isMobile){
+    if (isMobile) {
         hrAside.forEach(hr => hr.style.visibility = "hidden");
         menuLateralEl.style.visibility = "hidden";
+        placeholderAsideEl.style.visibility = "hidden";
     }
 }
 

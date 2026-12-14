@@ -174,7 +174,7 @@ function gerarPaletaHarmoniosaGrid(qtdCores) {
   return paleta;
 }
 
-// Renderiza no mínimo 16 containers de paletas de cores em grid (Modo Aleatório Harmonioso)
+// Renderiza no mínimo 16 containers de paletas de cores em grid com animações suaves
 function exibirMultiplasPaletas() {
   containerPaleta.className = '';
   containerPaleta.classList.add('gp-grid-multiplas');
@@ -187,12 +187,13 @@ function exibirMultiplasPaletas() {
     const paletaHex = gerarPaletaHarmoniosaGrid(qtdCores);
     
     const wrapperItem = document.createElement('div');
-    wrapperItem.className = 'gp-wrapper-item';
+    wrapperItem.className = 'gp-wrapper-item gp-animar-surgimento';
+    wrapperItem.style.animationDelay = `${i * 0.03}s`;
 
     const containerItem = document.createElement('div');
     containerItem.className = 'gp-container-item';
     
-    paletaHex.forEach(hex => {
+    paletaHex.forEach((hex) => {
       const blocoCor = document.createElement('div');
       blocoCor.className = 'gp-bloco-cor';
       blocoCor.style.backgroundColor = hex;
@@ -276,12 +277,12 @@ function exibirPaletaUnica(paletaHex) {
   containerPaleta.textContent = '';
 
   const wrapperItem = document.createElement('div');
-  wrapperItem.className = 'gp-wrapper-item-unico';
+  wrapperItem.className = 'gp-wrapper-item-unico gp-animar-surgimento';
 
   const containerItem = document.createElement('div');
   containerItem.className = 'gp-container-item-unico';
 
-  paletaHex.forEach(hex => {
+  paletaHex.forEach((hex) => {
     const blocoCor = document.createElement('div');
     blocoCor.className = 'gp-bloco-cor';
     blocoCor.style.backgroundColor = hex;
@@ -305,6 +306,7 @@ function exibirPaletaUnica(paletaHex) {
   btnCopiarPaleta.type = 'button';
   btnCopiarPaleta.className = 'gp-btn-copiar-paleta';
   btnCopiarPaleta.innerHTML = `<i class="fa-solid fa-copy" aria-hidden="true"></i><span>${t.botao_copiar_paleta}</span>`;
+  
   btnCopiarPaleta.addEventListener('click', () => {
     copiarPaletaInteira(paletaHex, btnCopiarPaleta, wrapperItem);
   });

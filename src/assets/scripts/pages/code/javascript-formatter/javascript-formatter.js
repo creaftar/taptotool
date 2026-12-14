@@ -94,7 +94,6 @@ function formatarJavaScript(codigo, tipoIndentacao) {
       else importFim += 1;
       
       let blocoImport = limpo.substring(i, importFim);
-      // Normaliza espaços múltiplos dentro da linha do import mas preserva a estrutura de linha única se desejado
       let importNormalizado = blocoImport.replace(/\s+/g, ' ').trim();
       formatado = formatado.trimEnd();
       formatado += '\n' + indentStr.repeat(Math.max(0, nivel)) + importNormalizado + '\n' + indentStr.repeat(nivel);

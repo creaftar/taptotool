@@ -1,23 +1,23 @@
 {
   "seo": {
-    "title": "JS Formatter Online e Gratuito - Tap to Tool",
+    "title": "Formatto JS Online e Gratuito - Tap to Tool",
     "description": "Formatta e organizza il tuo codice JavaScript online, velocemente e al 100% nel browser. Senza registrazione, senza pubblicità e sicuro.",
-    "keywords": "formatta js, formatta javascript, sistema codice js, beautifier js online, indenta javascript"
+    "keywords": "formatto js, formatta javascript, sistema codice js, beautifier js online, indenta javascript"
   },
   "schema": {
-    "app_name": "JS Formatter",
-    "app_description": "Strumento online gratuito per formattare e indentare codici JavaScript direttamente nel browser.",
+    "app_name": "Formatto JS",
+    "app_description": "Strumento online gratuito per formattare e indentare codice JavaScript direttamente nel browser.",
     "howto_name": "Come formattare JavaScript online",
     "howto_description": "Semplici passaggi per rendere il tuo codice JS pulito e leggibile.",
     "breadcrumb_home": "Home",
-    "breadcrumb_current": "JS Formatter"
+    "breadcrumb_current": "Formatto JS"
   },
   "ui": {
     "price_currency": "EUR",
-    "titulo_principal": "JS Formatter",
+    "titulo_principal": "Formatto JS",
     "rotulo_entrada": "Incolla il tuo codice JavaScript qui:",
-    "placeholder_entrada": "const x = function() { console.log(`${x}`); }",
-    "rotulo_indentacao": "Dimensione dell'indentazione:",
+    "placeholder_entrada": "const somma = function(a, b) { return a + b; }",
+    "rotulo_indentacao": "Dimensione Indentazione:",
     "opcao_2_espacos": "2 spazi",
     "opcao_4_espacos": "4 spazi",
     "opcao_tab": "Tabulazione (Tab)",
@@ -35,21 +35,21 @@
     "tooltip_delete": "Cancella il testo"
   },
   "content": {
-    "h1_seo": "JS Formatter Online",
-    "intro_text": "Incolla qui sotto il tuo codice JavaScript disorganizzato, minificato o confuso e rendilo pulito, indentato e leggibile in pochi secondi.",
-    "usage_title": "Come usare il JS Formatter",
+    "h1_seo": "Formatto JS Online",
+    "intro_text": "Incolla il tuo codice JavaScript disorganizzato, minificato o confuso qui sotto e rendilo pulito, indentato e leggibile in pochi secondi.",
+    "usage_title": "Come usare il Formatto JS",
     "step_1": "Incolla il tuo codice JavaScript nella casella di input in alto.",
     "step_2": "Scegli il tipo di indentazione desiderato e clicca su Formatta Codice per vedere subito il risultato pulito.",
-    "why_use_title": "Perché usare il nostro JS Formatter?",
+    "why_use_title": "Perché usare il nostro Formatto JS?",
     "why_use_intro": "Il nostro strumento è stato sviluppato per aiutare programmatori e studenti a organizzare rapidamente il codice senza complicazioni.",
-    "benefit_1_title": "Al 100% nel Browser",
+    "benefit_1_title": "100% nel Browser",
     "benefit_1_text": "Il tuo codice non lascia mai il tuo computer. Totale privacy e sicurezza per i tuoi progetti.",
     "benefit_2_title": "Completamente Gratuito",
-    "benefit_2_text": "Nessun limite di utilizzo, nessuna registrazione richiesta o pagamento di abbonamenti.",
+    "benefit_2_text": "Nessun limite di utilizzo, nessuna registrazione richiesta o abbonamento da pagare.",
     "benefit_3_title": "Veloce e Pratico",
-    "benefit_3_text": "Interfaccia pulita e mirata, focalizzata a consegnare il codice formattato con un clic.",
+    "benefit_3_text": "Interfaccia pulita e intuitiva focalizzata sulla consegna del codice formattato in un solo clic.",
     "benefit_4_title": "Indentazione Personalizzata",
     "benefit_4_text": "Scegli tra 2 spazi, 4 spazi o tabulazione in base allo standard del tuo progetto.",
-    "footer_text": "Tap to Tool — Strumenti gratuiti e veloci per la tua vita quotidiana."
+    "footer_text": "Tap to Tool — Strumenti gratuiti e veloci per la tua giornata lavorativa."
   }
 }

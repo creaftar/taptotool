@@ -1,22 +1,22 @@
 {
   "seo": {
-    "title": "在线免费JS格式化工具 - Tap to Tool",
-    "description": "在线快速美化和整理JavaScript代码，100%在浏览器中运行。无需注册，无广告，安全可靠。",
-    "keywords": "js格式化工具, 格式化javascript, 美化js代码, js beautifier 在线, 缩进javascript"
+    "title": "在线免费 JS 格式化工具 - Tap to Tool",
+    "description": "在线格式化和整理您的 JavaScript 代码，快速且 100% 在浏览器中运行。无需注册，无广告，安全可靠。",
+    "keywords": "js格式化, 格式化javascript, 整理js代码, js beautifier 在线, javascript缩进"
   },
   "schema": {
-    "app_name": "JS Formatter",
-    "app_description": "免费的在线工具，可直接在浏览器中格式化和缩进JavaScript代码。",
+    "app_name": "JS 格式化工具",
+    "app_description": "直接在浏览器中格式化和缩进 JavaScript 代码的免费在线工具。",
     "howto_name": "如何在线格式化 JavaScript",
-    "howto_description": "使您的JS代码保持整洁易读的简单步骤。",
+    "howto_description": "使您的 JS 代码保持整洁易读的简单步骤。",
     "breadcrumb_home": "首页",
-    "breadcrumb_current": "JS Formatter"
+    "breadcrumb_current": "JS 格式化工具"
   },
   "ui": {
     "price_currency": "CNY",
-    "titulo_principal": "JS Formatter",
-    "rotulo_entrada": "在此处粘贴您的 JavaScript 代码：",
-    "placeholder_entrada": "const x = function() { console.log(`${x}`); }",
+    "titulo_principal": "JS 格式化工具",
+    "rotulo_entrada": "在此粘贴您的 JavaScript 代码：",
+    "placeholder_entrada": "const soma = function(a, b) { return a + b; }",
     "rotulo_indentacao": "缩进大小：",
     "opcao_2_espacos": "2 个空格",
     "opcao_4_espacos": "4 个空格",
@@ -24,7 +24,7 @@
     "botao_formatar": "格式化代码",
     "botao_limpar": "清空",
     "rotulo_saida": "格式化后的 JavaScript 代码：",
-    "placeholder_saida": "格式化后的代码将显示在此处...",
+    "placeholder_saida": "格式化后的代码将显示在这里...",
     "botao_copiar": "复制代码",
     "mensagem_sucesso_copia": "代码复制成功！",
     "mensagem_erro_vazio": "请输入要格式化的 JavaScript 代码。",
@@ -36,20 +36,20 @@
   },
   "content": {
     "h1_seo": "在线 JS 格式化工具",
-    "intro_text": "在下方粘贴您杂乱无章、压缩过或混乱的 JavaScript 代码，几秒钟内即可使其变得整洁、带缩进且易于阅读。",
-    "usage_title": "如何使用 JS Formatter",
+    "intro_text": "在下方粘贴您杂乱无章、压缩过或混乱的 JavaScript 代码，数秒内即可使其变得整洁、缩进规范且易于阅读。",
+    "usage_title": "如何使用 JS 格式化工具",
     "step_1": "将您的 JavaScript 代码粘贴到上方的输入框中。",
     "step_2": "选择您期望的缩进类型，然后点击“格式化代码”即可立即查看整洁的结果。",
-    "why_use_title": "为什么使用我们的 JS Formatter？",
+    "why_use_title": "为什么使用我们的 JS 格式化工具？",
     "why_use_intro": "我们的工具旨在帮助程序员和学生快速、轻松地整理代码。",
-    "benefit_1_title": "100% 浏览器端运行",
-    "benefit_1_text": "您的代码绝不会离开您的计算机。为您的项目提供绝对的隐私和安全。",
+    "benefit_1_title": "100% 在浏览器中运行",
+    "benefit_1_text": "您的代码永远不会离开您的电脑。为您的项目提供完全的隐私和安全保障。",
     "benefit_2_title": "完全免费",
     "benefit_2_text": "无使用限制，无需注册或支付订阅费用。",
     "benefit_3_title": "快速便捷",
-    "benefit_3_text": "界面简洁高效，专注于一键交付格式化代码。",
+    "benefit_3_text": "界面简洁直观，专注于一键交付格式化代码。",
     "benefit_4_title": "自定义缩进",
     "benefit_4_text": "根据您的项目规范，在 2 个空格、4 个空格或制表符之间进行选择。",
-    "footer_text": "Tap to Tool — 为您的日常生活提供免费、快捷的工具。"
+    "footer_text": "Tap to Tool — 为您的日常生活提供免费、快速的工具。"
   }
 }
