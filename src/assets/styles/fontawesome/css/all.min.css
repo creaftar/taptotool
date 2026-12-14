@@ -226,3 +226,6 @@
 .fa-skull:before {
     content: "\f54c";
 }
+.fa-palette:before {
+    content: "\f53f";
+}

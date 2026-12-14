@@ -67,6 +67,9 @@
       "htmlformatter": "Formateador de HTML",
       "cssformater": "Formateador de CSS",
       "javascriptformatter": "JS Formatter"
+    },
+    "art_tools": {
+      "colorpalettegenerator": "Generador de Paletas"
     }
   }
 }

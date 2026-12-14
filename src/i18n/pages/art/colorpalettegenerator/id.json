@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "Generator Palet Warna Online Gratis - Tap to Tool",
+    "description": "Hasilkan palet warna acak di beberapa kontainer atau buat kombinasi harmonis berdasarkan ilmu warna secara gratis.",
+    "keywords": "generator palet warna, palet warna online, penggabung warna, harmoni warna, warna desain"
+  },
+  "schema": {
+    "app_name": "Generator Palet Warna",
+    "app_description": "Alat online gratis untuk menghasilkan palet warna acak dalam grid atau berdasarkan teori warna.",
+    "howto_name": "Cara membuat palet warna",
+    "howto_description": "Pelajari cara membuat kombinasi warna yang sempurna untuk proyek seni dan desain Anda.",
+    "breadcrumb_home": "Beranda",
+    "breadcrumb_current": "Generator Palet Warna"
+  },
+  "ui": {
+    "price_currency": "IDR",
+    "titulo_principal": "Generator Palet Warna",
+    "subtitulo": "Buat kombinasi yang harmonis dan profesional untuk proyek Anda dengan cepat dan gratis.",
+    "rotulo_cor_base": "Warna dasar (Hexadesimal):",
+    "placeholder_cor": "Cth: #FF5733",
+    "rotulo_harmonia": "Jenis Harmoni:",
+    "opcao_analoga": "Analog",
+    "opcao_complementar": "Komplementer",
+    "opcao_triade": "Triad",
+    "opcao_monocromatica": "Monokromatik",
+    "botao_gerar_base": "Hasilkan berdasarkan warna",
+    "botao_aleatorio": "Hasilkan palet acak",
+    "titulo_resultado": "Palet Warna Populer & Hasil Generasi",
+    "botao_copiar": "Salin HEX",
+    "copiado_sucesso": "Warna disalin!",
+    "botao_copiar_paleta": "Salin palet",
+    "copiado_paleta_sucesso": "Palet disalin!"
+  },
+  "content": {
+    "h1_seo": "Generator Palet Warna Gratis",
+    "intro_text": "Temukan kombinasi warna yang sempurna untuk merek, situs web, atau proyek seni Anda menggunakan aturan ilmu warna tanpa ribet.",
+    "usage_title": "Cara Menggunakan Generator Palet",
+    "step_1": "Masukkan warna referensi dalam format heksadesimal atau klik untuk menghasilkan beberapa kontainer palet acak.",
+    "step_2": "Arahkan kursor ke warna untuk melihat kode, klik untuk menyalin satu per satu, atau gunakan tombol untuk menyalin seluruh palet.",
+    "why_use_title": "Mengapa Menggunakan Generator Warna Kami?",
+    "why_use_intro": "Alat praktis yang dirancang untuk membantu para kreator dan profesional dengan privasi penuh.",
+    "benefit_1_title": "100% Gratis & Berbasis Browser",
+    "benefit_1_text": "Berfungsi langsung di peramban Anda, tanpa unduhan berat atau perlu pendaftaran.",
+    "benefit_2_title": "Berdasarkan Ilmu Pengetahuan",
+    "benefit_2_text": "Gunakan konsep harmoni warna untuk memastikan warna cocok dengan sempurna.",
+    "benefit_3_title": "Privasi Penuh",
+    "benefit_3_text": "Tidak ada data atau warna yang dihasilkan dikirim ke server eksternal. Semuanya terjadi di perangkat Anda.",
+    "benefit_4_title": "Penyalinan Cepat",
+    "benefit_4_text": "Salin kode HEX warna individual atau seluruh palet hanya dengan satu klik.",
+    "footer_text": "Tap to Tool — Alat online gratis, cepat, dan aman."
+  }
+}

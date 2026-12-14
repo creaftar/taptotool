@@ -67,6 +67,9 @@
       "htmlformatter": "HTML 格式化",
       "cssformater": "CSS格式化工具",
       "javascriptformatter": "JS Formatter"
+    },
+    "art_tools": {
+      "colorpalettegenerator": "调色板生成器"
     }
   }
 }

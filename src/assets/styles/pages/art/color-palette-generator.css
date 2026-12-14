@@ -1,0 +1,333 @@
+#gp-app {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  color: rgba(var(--padrao), 1);
+  font-family: "texto", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+#gp-app h2, 
+#gp-app h3 {
+  font-family: "titulo", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+}
+
+#gp-app .gp-topo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#gp-app .gp-subtitulo {
+  margin: 0;
+  opacity: 0.8;
+  font-size: 0.95rem;
+}
+
+#gp-app .gp-controles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+#gp-app .gp-grupo-campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+  min-width: 220px;
+}
+
+#gp-app label {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+#gp-app input[type="text"],
+#gp-app select {
+  height: 40px;
+  padding: 0 12px;
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 6px;
+  color: rgba(var(--padrao), 1);
+  font-size: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+#gp-app input[type="text"]:focus-visible,
+#gp-app select:focus-visible,
+#gp-app button:focus-visible {
+  outline: none;
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.15);
+}
+
+#gp-app .gp-botoes-acao {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
+
+#gp-app button {
+  min-height: 40px;
+  height: auto;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: opacity 0.2s ease, border-color 0.2s ease;
+  flex: 1;
+  min-width: 180px;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#gp-app button span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#gp-app button i {
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+#gp-app .gp-btn-primario {
+  background-color: rgba(var(--padrao), 1);
+  color: var(--fundo-card);
+  border: none;
+}
+
+#gp-app .gp-btn-primario:hover {
+  opacity: 0.9;
+}
+
+#gp-app .gp-btn-secundario {
+  background-color: var(--fundo-card);
+  color: rgba(var(--padrao), 1);
+}
+
+#gp-app .gp-btn-secundario:hover {
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+}
+
+#gp-app #gp-erro {
+  margin: 0;
+  padding: 10px 14px;
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-media));
+  color: rgba(var(--padrao), 1);
+  border-radius: 6px;
+  font-size: 0.9rem;
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.1);
+}
+
+#gp-app .gp-base-resultado {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Grid dinâmico e responsivo para múltiplos containers de paletas inspirado estritamente em [R1] */
+#gp-app #gp-container-paleta.gp-grid-multiplas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+  width: 100%;
+}
+
+/* Wrapper individual para cada bloco de paleta e seu respectivo botão de cópia */
+#gp-app .gp-wrapper-item,
+#gp-app .gp-wrapper-item-unico {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+/* Container de paleta individual horizontal com tamanho máximo de 200px (definido 130px de altura para excelente proporção visual) */
+#gp-app .gp-container-item {
+  display: flex;
+  flex-direction: row;
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 8px;
+  overflow: hidden;
+  height: 130px;
+  max-height: 200px;
+  width: 100%;
+  box-shadow: 0 4px 12px rgba(var(--padrao), 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-sizing: border-box;
+}
+
+#gp-app .gp-container-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(var(--padrao), 0.12);
+}
+
+/* Paleta única preenchendo 100% da largura da área de fundo */
+#gp-app #gp-container-paleta.gp-container-paleta-unica {
+  display: flex;
+  width: 100%;
+}
+
+#gp-app .gp-container-item-unico {
+  display: flex;
+  flex-direction: row;
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 8px;
+  overflow: hidden;
+  height: 160px;
+  width: 100%;
+  box-shadow: 0 6px 16px rgba(var(--padrao), 0.08);
+  box-sizing: border-box;
+}
+
+/* Botão individual para copiar a paleta inteira integrado abaixo de cada container */
+#gp-app .gp-btn-copiar-paleta {
+  background-color: var(--fundo-card);
+  color: rgba(var(--padrao), 1);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 6px;
+  font-size: 0.85rem;
+  padding: 6px 12px;
+  cursor: pointer;
+  align-self: flex-start;
+  min-height: 32px;
+  height: 32px;
+  min-width: unset;
+  flex: none;
+  width: auto;
+  box-shadow: 0 2px 4px rgba(var(--padrao), 0.03);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+#gp-app .gp-btn-copiar-paleta span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#gp-app .gp-btn-copiar-paleta i {
+  flex-shrink: 0;
+}
+
+#gp-app .gp-btn-copiar-paleta:hover {
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+  background-color: rgba(var(--padrao), 0.03);
+}
+
+/* Bloco de cor individual com expansão suave ao passar o mouse */
+#gp-app .gp-bloco-cor {
+  flex: 1;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+  position: relative;
+  transition: flex 0.3s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.2s ease;
+  box-sizing: border-box;
+}
+
+#gp-app .gp-bloco-cor:hover {
+  flex: 2;
+  opacity: 0.95;
+  z-index: 2;
+}
+
+/* Rótulo HEX alinhado de forma elegante no canto inferior esquerdo do respectivo bloco de cor */
+#gp-app .gp-rotulo-hex {
+  position: absolute;
+  bottom: 8px;
+  left: 8px;
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  color: rgba(var(--padrao), 1);
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-weight: bold;
+  font-family: monospace;
+  font-size: 0.75rem;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  pointer-events: none;
+  box-shadow: 0 2px 6px rgba(var(--padrao), 0.1);
+}
+
+#gp-app .gp-bloco-cor:hover .gp-rotulo-hex {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Estado de cópia bem-sucedida aplicado exclusivamente ao bloco clicado */
+#gp-app .gp-bloco-cor.gp-copiado-ativo {
+  border-color: var(--destaque) !important;
+}
+
+#gp-app .gp-bloco-cor.gp-copiado-ativo .gp-rotulo-hex {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+}
+
+/* Estado de cópia bem-sucedida para o botão da paleta inteira */
+#gp-app .gp-wrapper-item.gp-paleta-copiada-ativo .gp-btn-copiar-paleta,
+#gp-app .gp-wrapper-item-unico.gp-paleta-copiada-ativo .gp-btn-copiar-paleta {
+  background-color: var(--destaque);
+  border-color: var(--destaque);
+  font-weight: bold;
+}
+
+@media (max-width: 800px) {
+  #gp-app .gp-controles {
+    padding: 14px;
+  }
+  #gp-app .gp-grupo-campo {
+    min-width: 100%;
+  }
+  #gp-app .gp-botoes-acao button {
+    width: 100%;
+    min-width: unset;
+  }
+  #gp-app #gp-container-paleta.gp-grid-multiplas {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  #gp-app .gp-container-item {
+    height: 110px;
+  }
+  #gp-app .gp-container-item-unico {
+    height: 220px;
+  }
+  #gp-app .gp-btn-copiar-paleta {
+    width: 100%;
+    align-self: center;
+  }
+}

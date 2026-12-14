@@ -261,3 +261,6 @@
 .fa-square-full:before {
     content: "\f45c";
 }
+.fa-palette:before {
+    content: "\f53f";
+}

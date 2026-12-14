@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "Gerador de Paleta de Cores Online e Grátis - Tap to Tool",
+    "description": "Gere paletas de cores aleatórias em múltiplos containers ou crie combinações harmoniosas baseadas na ciência das cores de forma gratuita.",
+    "keywords": "gerador de paleta de cores, paleta de cores online, combinador de cores, harmonia de cores, cores para design"
+  },
+  "schema": {
+    "app_name": "Gerador de Paleta de Cores",
+    "app_description": "Ferramenta online gratuita para gerar paletas de cores aleatórias em grid ou baseadas na teoria das cores.",
+    "howto_name": "Como gerar uma paleta de cores",
+    "howto_description": "Aprenda a criar combinações perfeitas de cores para seus projetos artísticos e de design.",
+    "breadcrumb_home": "Página Inicial",
+    "breadcrumb_current": "Gerador de Paleta de Cores"
+  },
+  "ui": {
+    "price_currency": "BRL",
+    "titulo_principal": "Gerador de Paleta de Cores",
+    "subtitulo": "Crie combinações harmônicas e profissionais para os seus projetos de forma rápida e gratuita.",
+    "rotulo_cor_base": "Cor base (Hexadecimal):",
+    "placeholder_cor": "Ex: #FF5733",
+    "rotulo_harmonia": "Tipo de Harmonia:",
+    "opcao_analoga": "Análoga",
+    "opcao_complementar": "Complementar",
+    "opcao_triade": "Tríade",
+    "opcao_monocromatica": "Monocromática",
+    "botao_gerar_base": "Gerar com base na cor",
+    "botao_aleatorio": "Gerar paletas aleatórias",
+    "titulo_resultado": "Paletas de Cores Populares e Geradas",
+    "botao_copiar": "Copiar HEX",
+    "copiado_sucesso": "Cor copiada!",
+    "botao_copiar_paleta": "Copiar paleta",
+    "copiado_paleta_sucesso": "Paleta copiada!"
+  },
+  "content": {
+    "h1_seo": "Gerador de Paleta de Cores Gratuito",
+    "intro_text": "Encontre as combinações de cores perfeitas para a sua marca, site ou projeto artístico usando regras da ciência das cores, sem complicação.",
+    "usage_title": "Como usar o Gerador de Paleta",
+    "step_1": "Digite uma cor de referência no formato hexadecimal ou clique para gerar múltiplos containers de paletas aleatórias.",
+    "step_2": "Passe o mouse sobre as cores para visualizar os códigos, clique para copiar individualmente ou utilize o botão para copiar a paleta inteira.",
+    "why_use_title": "Por que usar o nosso Gerador de Cores?",
+    "why_use_intro": "Ferramentas práticas desenvolvidas para auxiliar criativos e profissionais com total privacidade.",
+    "benefit_1_title": "100% Gratuito e no Navegador",
+    "benefit_1_text": "Funciona direto no seu browser, sem downloads pesados ou necessidade de cadastro.",
+    "benefit_2_title": "Baseado na Ciência",
+    "benefit_2_text": "Utilize conceitos de harmonia cromática para garantir que as cores combinem perfeitamente.",
+    "benefit_3_title": "Privacidade Total",
+    "benefit_3_text": "Nenhum dado ou cor gerada é enviado para servidores externos. Tudo acontece no seu dispositivo.",
+    "benefit_4_title": "Cópia Rápida",
+    "benefit_4_text": "Copie os códigos HEX de cores individuais ou da paleta inteira com apenas um clique.",
+    "footer_text": "Tap to Tool — Ferramentas online gratuitas, rápidas e seguras."
+  }
+}

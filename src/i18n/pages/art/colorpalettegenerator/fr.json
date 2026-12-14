@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "Générateur de Palette de Couleurs en Ligne Gratuit - Tap to Tool",
+    "description": "Générez des palettes de couleurs aléatoires ou créez des harmonies basées sur la science des couleurs gratuitement.",
+    "keywords": "générateur de palette de couleurs, palette de couleurs en ligne, association de couleurs, harmonie des couleurs, couleurs pour design"
+  },
+  "schema": {
+    "app_name": "Générateur de Palette de Couleurs",
+    "app_description": "Outil en ligne gratuit pour générer des palettes de couleurs aléatoires ou basées sur la théorie des couleurs.",
+    "howto_name": "Comment générer une palette de couleurs",
+    "howto_description": "Apprenez à créer des associations de couleurs parfaites pour vos projets artistiques et de design.",
+    "breadcrumb_home": "Accueil",
+    "breadcrumb_current": "Générateur de Palette de Couleurs"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_principal": "Générateur de Palette de Couleurs",
+    "subtitulo": "Créez des combinaisons harmonieuses et professionnelles pour vos projets rapidement et gratuitement.",
+    "rotulo_cor_base": "Couleur de base (Hexadécimal) :",
+    "placeholder_cor": "Ex : #FF5733",
+    "rotulo_harmonia": "Type d'harmonie :",
+    "opcao_analoga": "Analogue",
+    "opcao_complementar": "Complémentaire",
+    "opcao_triade": "Triadique",
+    "opcao_monocromatica": "Monochrome",
+    "botao_gerar_base": "Générer à partir de la couleur",
+    "botao_aleatorio": "Générer des palettes aléatoires",
+    "titulo_resultado": "Palettes de Couleurs Populaires et Générées",
+    "botao_copiar": "Copier HEX",
+    "copiado_sucesso": "Couleur copiée !",
+    "botao_copiar_paleta": "Copier la palette",
+    "copiado_paleta_sucesso": "Palette copiée !"
+  },
+  "content": {
+    "h1_seo": "Générateur de Palette de Couleurs Gratuit",
+    "intro_text": "Trouvez les associations de couleurs idéales pour votre marque, site web ou projet artistique en toute simplicité grâce aux règles de la science des couleurs.",
+    "usage_title": "Comment utiliser le générateur de palette",
+    "step_1": "Saisissez une couleur de référence au format hexadécimal ou cliquez pour générer plusieurs palettes aléatoires.",
+    "step_2": "Survolez les couleurs pour afficher les codes, cliquez pour copier individuellement ou utilisez le bouton pour copier toute la palette.",
+    "why_use_title": "Pourquoi utiliser notre générateur de couleurs ?",
+    "why_use_intro": "Des outils pratiques conçus pour aider les créatifs et les professionnels en toute confidentialité.",
+    "benefit_1_title": "100 % Gratuit et en Ligne",
+    "benefit_1_text": "Fonctionne directement dans votre navigateur, sans téléchargement lourd ni inscription.",
+    "benefit_2_title": "Basé sur la Science",
+    "benefit_2_text": "Utilisez les principes de l'harmonie chromatique pour garantir une association parfaite des couleurs.",
+    "benefit_3_title": "Confidentialité Totale",
+    "benefit_3_text": "Aucune donnée ni couleur générée n'est envoyée à des serveurs externes. Tout se fait sur votre appareil.",
+    "benefit_4_title": "Copie Rapide",
+    "benefit_4_text": "Copiez les codes HEX de couleurs individuelles ou de la palette entière en un seul clic.",
+    "footer_text": "Tap to Tool — Outils en ligne gratuits, rapides et sécurisés."
+  }
+}

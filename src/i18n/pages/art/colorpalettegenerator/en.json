@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "Free Online Color Palette Generator - Tap to Tool",
+    "description": "Generate random color palettes in multiple containers or create harmonious color combinations based on color science for free.",
+    "keywords": "color palette generator, online color palette, color matcher, color harmony, colors for design"
+  },
+  "schema": {
+    "app_name": "Color Palette Generator",
+    "app_description": "Free online tool to generate random grid color palettes or color theory-based palettes.",
+    "howto_name": "How to generate a color palette",
+    "howto_description": "Learn how to create perfect color combinations for your design and art projects.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Color Palette Generator"
+  },
+  "ui": {
+    "price_currency": "USD",
+    "titulo_principal": "Color Palette Generator",
+    "subtitulo": "Create harmonic and professional color combinations for your projects quickly and for free.",
+    "rotulo_cor_base": "Base color (Hex):",
+    "placeholder_cor": "E.g., #FF5733",
+    "rotulo_harmonia": "Harmony Type:",
+    "opcao_analoga": "Analogous",
+    "opcao_complementar": "Complementary",
+    "opcao_triade": "Triadic",
+    "opcao_monocromatica": "Monochromatic",
+    "botao_gerar_base": "Generate from color",
+    "botao_aleatorio": "Generate random palettes",
+    "titulo_resultado": "Popular and Generated Color Palettes",
+    "botao_copiar": "Copy HEX",
+    "copiado_sucesso": "Color copied!",
+    "botao_copiar_paleta": "Copy palette",
+    "copiado_paleta_sucesso": "Palette copied!"
+  },
+  "content": {
+    "h1_seo": "Free Color Palette Generator",
+    "intro_text": "Find the perfect color combinations for your brand, website, or art project using color science rules effortlessly.",
+    "usage_title": "How to Use the Palette Generator",
+    "step_1": "Enter a reference color in hexadecimal format or click to generate multiple random palette containers.",
+    "step_2": "Hover over the colors to view their codes, click to copy individually, or use the button to copy the entire palette.",
+    "why_use_title": "Why Use Our Color Generator?",
+    "why_use_intro": "Practical tools designed to assist creatives and professionals with total privacy.",
+    "benefit_1_title": "100% Free and in Browser",
+    "benefit_1_text": "Works directly in your browser with no heavy downloads or registration required.",
+    "benefit_2_title": "Science-Based",
+    "benefit_2_text": "Use color harmony concepts to ensure your colors match perfectly.",
+    "benefit_3_title": "Total Privacy",
+    "benefit_3_text": "No data or generated colors are sent to external servers. Everything happens on your device.",
+    "benefit_4_title": "Quick Copy",
+    "benefit_4_text": "Copy individual HEX color codes or the entire palette with just one click.",
+    "footer_text": "Tap to Tool — Free, fast, and secure online tools."
+  }
+}

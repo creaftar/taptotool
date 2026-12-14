@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "무료 온라인 색상 팔레트 생성기 - Tap to Tool",
+    "description": "다양한 무작위 색상 팔레트를 생성하거나 색채 과학을 바탕으로 조화로운 배색 조합을 무료로 만들어 보세요.",
+    "keywords": "색상 팔레트 생성기, 온라인 컬러 팔레트, 색상 조합기, 배색 조화, 디자인 컬러"
+  },
+  "schema": {
+    "app_name": "색상 팔레트 생성기",
+    "app_description": "그리드 형태의 무작위 색상 팔레트나 색채 이론 기반의 배색을 생성하는 무료 온라인 도구입니다.",
+    "howto_name": "색상 팔레트를 생성하는 방법",
+    "howto_description": "아트 및 디자인 프로젝트에 완벽한 색상 조합을 만드는 방법을 배워보세요.",
+    "breadcrumb_home": "홈",
+    "breadcrumb_current": "색상 팔레트 생성기"
+  },
+  "ui": {
+    "price_currency": "KRW",
+    "titulo_principal": "색상 팔레트 생성기",
+    "subtitulo": "디자인 프로젝트를 위한 조화롭고 전문적인 배색을 빠르고 무료로 만들어 보세요.",
+    "rotulo_cor_base": "기준 색상 (HEX 코드):",
+    "placeholder_cor": "예: #FF5733",
+    "rotulo_harmonia": "조화 유형:",
+    "opcao_analoga": "유사 색상",
+    "opcao_complementar": "보색",
+    "opcao_triade": "삼색 조화",
+    "opcao_monocromatica": "단색",
+    "botao_gerar_base": "기준 색상으로 생성",
+    "botao_aleatorio": "랜덤 팔레트 생성",
+    "titulo_resultado": "인기 및 생성된 색상 팔레트",
+    "botao_copiar": "HEX 복사",
+    "copiado_sucesso": "색상이 복사되었습니다!",
+    "botao_copiar_paleta": "팔레트 복사",
+    "copiado_paleta_sucesso": "팔레트가 복사되었습니다!"
+  },
+  "content": {
+    "h1_seo": "무료 색상 팔레트 생성기",
+    "intro_text": "색채 과학 원리를 활용하여 브랜드, 웹사이트 또는 예술 프로젝트에 완벽한 색상 조합을 복잡함 없이 찾아보세요.",
+    "usage_title": "팔레트 생성기 사용 방법",
+    "step_1": "16진수(HEX) 형식으로 기준 색상을 입력하거나, 여러 개의 무작위 팔레트 컨테이너를 생성하려면 클릭하세요.",
+    "step_2": "색상 위에 마우스를 올려 코드를 확인하고, 개별적으로 복사하거나 버튼을 눌러 전체 팔레트를 복사하세요.",
+    "why_use_title": "왜 당사의 색상 생성기를 사용해야 할까요?",
+    "why_use_intro": "완벽한 프라이버시를 유지하며 창작자와 전문가를 돕기 위해 개발된 실용적인 도구입니다.",
+    "benefit_1_title": "100% 무료 및 웹 브라우저 지원",
+    "benefit_1_text": "무거운 다운로드나 회원가입 없이 브라우저에서 바로 작동합니다.",
+    "benefit_2_title": "과학적 기반",
+    "benefit_2_text": "색채 조화 개념을 활용하여 색상들이 완벽하게 어우러지도록 보장합니다.",
+    "benefit_3_title": "완벽한 프라이버시",
+    "benefit_3_text": "어떠한 데이터나 생성된 색상도 외부 서버로 전송되지 않습니다. 모든 과정은 사용자의 기기에서 이루어집니다.",
+    "benefit_4_title": "빠른 복사",
+    "benefit_4_text": "클릭 한 번으로 개별 색상 HEX 코드나 팔레트 전체를 복사할 수 있습니다.",
+    "footer_text": "Tap to Tool — 빠르고 안전하며 무료인 온라인 도구 모음."
+  }
+}

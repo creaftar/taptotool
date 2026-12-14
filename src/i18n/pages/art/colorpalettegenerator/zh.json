@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "免费在线配色方案与调色板生成器 - Tap to Tool",
+    "description": "免费生成多个随机调色板，或基于色彩科学原理创建和谐专业的配色方案，轻松用于您的设计项目。",
+    "keywords": "调色板生成器, 在线配色, 颜色搭配, 色彩和谐, 设计配色"
+  },
+  "schema": {
+    "app_name": "调色板生成器",
+    "app_description": "免费的在线工具，用于生成网格状随机调色板或基于色彩理论的配色方案。",
+    "howto_name": "如何生成调色板",
+    "howto_description": "了解如何为您的艺术和设计项目创建完美的色彩搭配。",
+    "breadcrumb_home": "首页",
+    "breadcrumb_current": "调色板生成器"
+  },
+  "ui": {
+    "price_currency": "CNY",
+    "titulo_principal": "调色板生成器",
+    "subtitulo": "快速、免费为您的设计项目创建和谐专业的色彩搭配。",
+    "rotulo_cor_base": "基础颜色 (Hex)：",
+    "placeholder_cor": "例: #FF5733",
+    "rotulo_harmonia": "色彩和谐类型：",
+    "opcao_analoga": "类似色",
+    "opcao_complementar": "互补色",
+    "opcao_triade": "三色组",
+    "opcao_monocromatica": "单色",
+    "botao_gerar_base": "基于颜色生成",
+    "botao_aleatorio": "生成随机调色板",
+    "titulo_resultado": "热门与生成的调色板",
+    "botao_copiar": "复制 HEX",
+    "copiado_sucesso": "颜色已复制！",
+    "botao_copiar_paleta": "复制调色板",
+    "copiado_paleta_sucesso": "调色板已复制！"
+  },
+  "content": {
+    "h1_seo": "免费调色板生成器",
+    "intro_text": "遵循色彩科学原理，轻松为您的品牌、网站或艺术项目找到完美的配色方案。",
+    "usage_title": "如何使用调色板生成器",
+    "step_1": "输入十六进制格式的参考颜色，或点击生成多个随机调色板容器。",
+    "step_2": "将鼠标悬停在颜色上查看代码，点击单独复制，或使用按钮复制整个调色板。",
+    "why_use_title": "为什么使用我们的颜色生成器？",
+    "why_use_intro": "旨在以绝对的隐私保护协助创意人员和专业人士的实用工具。",
+    "benefit_1_title": "100% 免费且在浏览器运行",
+    "benefit_1_text": "直接在浏览器中运行，无需下载大文件，也无需注册账号。",
+    "benefit_2_title": "基于色彩科学",
+    "benefit_2_text": "利用色彩和谐概念，确保颜色完美搭配。",
+    "benefit_3_title": "完全隐私保护",
+    "benefit_3_text": "任何数据或生成的颜色都不会发送到外部服务器。所有操作都在您的设备上完成。",
+    "benefit_4_title": "快速复制",
+    "benefit_4_text": "只需点击一下，即可复制单个颜色或整个调色板的 HEX 代码。",
+    "footer_text": "Tap to Tool — 免费、快速、安全的在线工具。"
+  }
+}

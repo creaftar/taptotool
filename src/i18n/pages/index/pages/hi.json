@@ -67,6 +67,9 @@
       "htmlformatter": "HTML फ़อร์मैट",
       "cssformater": "CSS formatter",
       "javascriptformatter": "JS Formatter"
+    },
+    "art_tools": {
+      "colorpalettegenerator": "कलर पैलेट जेनरेटर"
     }
   }
 }

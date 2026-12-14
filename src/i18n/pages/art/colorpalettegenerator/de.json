@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "Kostenloser Online Farbpaletten-Generator - Tap to Tool",
+    "description": "Generieren Sie zufällige Farbpaletten oder erstellen Sie wissenschaftlich basierte, harmonische Farbkombinationen für Ihre Designs kostenlos.",
+    "keywords": "Farbpaletten Generator, Farbpalette online, Farbkombinationen erstellen, Farbharmonie, Design Farben"
+  },
+  "schema": {
+    "app_name": "Farbpaletten-Generator",
+    "app_description": "Kostenloses Online-Tool zum Generieren zufälliger Farbpaletten im Raster oder basierend auf der Farblehre.",
+    "howto_name": "Wie man eine Farbpalette generiert",
+    "howto_description": "Lernen Sie, perfekte Farbkombinationen für Ihre Kunst- und Designprojekte zu erstellen.",
+    "breadcrumb_home": "Startseite",
+    "breadcrumb_current": "Farbpaletten-Generator"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_principal": "Farbpaletten-Generator",
+    "subtitulo": "Erstellen Sie schnell und kostenlos harmonische und professionelle Farbkombinationen für Ihre Projekte.",
+    "rotulo_cor_base": "Basisfarbe (Hexadezimal):",
+    "placeholder_cor": "Z. B.: #FF5733",
+    "rotulo_harmonia": "Harmonie-Typ:",
+    "opcao_analoga": "Analog",
+    "opcao_complementar": "Komplementär",
+    "opcao_triade": "Triade",
+    "opcao_monocromatica": "Monochrom",
+    "botao_gerar_base": "Basierend auf Farbe generieren",
+    "botao_aleatorio": "Zufällige Paletten generieren",
+    "titulo_resultado": "Beliebte und generierte Farbpaletten",
+    "botao_copiar": "HEX kopieren",
+    "copiado_sucesso": "Farbe kopiert!",
+    "botao_copiar_paleta": "Palette kopieren",
+    "copiado_paleta_sucesso": "Palette kopiert!"
+  },
+  "content": {
+    "h1_seo": "Kostenloser Farbpaletten-Generator",
+    "intro_text": "Finden Sie die perfekten Farbkombinationen für Ihre Marke, Website oder Ihr Kunstprojekt mithilfe wissenschaftlicher Farbgesetze – ganz unkompliziert.",
+    "usage_title": "So verwenden Sie den Paletten-Generator",
+    "step_1": "Geben Sie eine Referenzfarbe im Hexadezimalformat ein oder klicken Sie, um mehrere Container mit zufälligen Paletten zu generieren.",
+    "step_2": "Fahren Sie mit der Maus über die Farben, um die Codes anzuzeigen, klicken Sie zum individuellen Kopieren oder verwenden Sie die Schaltfläche, um die gesamte Palette zu kopieren.",
+    "why_use_title": "Warum unseren Farbgenerator nutzen?",
+    "why_use_intro": "Praktische Tools zur Unterstützung von Kreativen und Profis bei absolutem Datenschutz.",
+    "benefit_1_title": "100% Kostenlos und im Browser",
+    "benefit_1_text": "Funktioniert direkt in Ihrem Browser, ohne schwere Downloads oder Registrierung.",
+    "benefit_2_title": "Wissenschaftlich fundiert",
+    "benefit_2_text": "Nutzen Sie Konzepte der Farbharmonie, um sicherzustellen, etliche Farben perfekt zueinander passen.",
+    "benefit_3_title": "Vollständiger Datenschutz",
+    "benefit_3_text": "Es werden keine Daten oder generierten Farben an externe Server gesendet. Alles passiert auf Ihrem Gerät.",
+    "benefit_4_title": "Schnelles Kopieren",
+    "benefit_4_text": "Kopieren Sie HEX-Codes einzelner Farben oder der gesamten Palette mit nur einem Klick.",
+    "footer_text": "Tap to Tool — Kostenlose, schnelle und sichere Online-Tools."
+  }
+}
