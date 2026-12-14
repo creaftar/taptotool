@@ -138,6 +138,7 @@ let linhaAtual = 0;
 let colunaAtual = 0;
 let tentativas = Array(6).fill("").map(() => Array(5).fill(""));
 let jogoTerminado = false;
+let animando = false; // Flag para bloquear novas interações durante a animação/avaliação
 let statusTeclas = {};
 
 const gridEl = document.getElementById('wd-grid');
@@ -179,6 +180,7 @@ function inicializarTecladoVisual() {
       }
 
       botao.addEventListener('click', () => {
+        if (animando) return; // Bloqueia cliques durante animação
         if (teclaStr === 'ENTER') {
           tratarEnter();
         } else if (teclaStr === 'BACKSPACE') {
@@ -432,7 +434,7 @@ function inicializarGrid() {
       celulaDiv.id = `wd-celula-${r}-${c}`;
       
       celulaDiv.addEventListener('click', () => {
-        if (jogoTerminado || r !== linhaAtual) return;
+        if (jogoTerminado || animando || r !== linhaAtual) return;
         colunaAtual = c;
         atualizarGridVisual();
       });
@@ -458,7 +460,7 @@ function atualizarGridVisual() {
           celula.classList.remove('wd-preenchida');
         }
 
-        if (!jogoTerminado && r === linhaAtual && c === colunaAtual) {
+        if (!jogoTerminado && !animando && r === linhaAtual && c === colunaAtual) {
           celula.classList.add('wd-ativo');
         }
       }
@@ -479,7 +481,7 @@ function mostrarMensagem(texto, duracao = 3000) {
 }
 
 function tratarEntradaLetra(letra) {
-  if (jogoTerminado) return;
+  if (jogoTerminado || animando) return;
   if (linhaAtual >= 6) return;
   
   tentativas[linhaAtual][colunaAtual] = letra.toUpperCase();
@@ -493,7 +495,7 @@ function tratarEntradaLetra(letra) {
 }
 
 function tratarApagar() {
-  if (jogoTerminado) return;
+  if (jogoTerminado || animando) return;
   if (linhaAtual >= 6) return;
 
   if (tentativas[linhaAtual][colunaAtual] !== "") {
@@ -509,7 +511,7 @@ function tratarApagar() {
 }
 
 function tratarEnter() {
-  if (jogoTerminado) return;
+  if (jogoTerminado || animando) return;
   
   const palavraTentada = tentativas[linhaAtual].join("");
 
@@ -522,6 +524,10 @@ function tratarEnter() {
     mostrarMensagem(t.msg_palavra_invalida);
     return;
   }
+
+  // Ativa a flag de animação para bloquear novas entradas e cliques enquanto avalia
+  animando = true;
+  atualizarGridVisual(); // Remove destaque da célula ativa durante animação
 
   avaliarLinhaVisual(linhaAtual, palavraTentada, true);
 
@@ -540,6 +546,7 @@ function tratarEnter() {
 
     if (palavraTentada === palavraOculta) {
       jogoTerminado = true;
+      animando = false;
       atualizarEstatisticasDB(true, linhaAtual + 1);
       salvarProgressoNoDB();
       mostrarMensagem(t.msg_vitoria, 0);
@@ -551,6 +558,7 @@ function tratarEnter() {
 
     linhaAtual++;
     colunaAtual = 0;
+    animando = false; // Libera novas entradas após a animação concluir
     salvarProgressoNoDB();
 
     if (linhaAtual === 6) {
@@ -660,6 +668,7 @@ setInterval(atualizarCountdown, 1000);
 atualizarCountdown();
 
 document.addEventListener('keydown', (e) => {
+  if (animando) return; // Bloqueia teclado físico durante animação
   const key = e.key.toUpperCase();
   if (key === 'ENTER') {
     tratarEnter();

@@ -50,6 +50,11 @@
     align-items: center;
 }
 
+#tap-icon-effect{
+	margin-right: 4px;
+	fill: rgba(var(--padrao), 0.7);
+}
+
 .tapto-letras{
 	fill: rgba(var(--padrao), 1);
 }
