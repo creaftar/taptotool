@@ -69,7 +69,7 @@ function FecharMenu() {
     document.removeEventListener("click", fecharAoClicarFora);
 
     menuLateralEl.style.width = "64px";
-    menuLateral.style.zIndex = "-1";
+    menuLateral.style.zIndex = "0";
     placeholderAsideEl.style.width = "64px";
     containerConteudoEl.style.opacity = "1";
     HabilitarCards();

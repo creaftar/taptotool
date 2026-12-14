@@ -11,6 +11,10 @@ footer{
     justify-content: center;
 }
 
+#gadget-positioner, #container-conteudo{
+    z-index: 1;
+}
+
 button{
     font-family: "titulo";
 }
