@@ -287,22 +287,10 @@
   transform: translateY(0);
 }
 
-/* Estado de cópia bem-sucedida aplicado exclusivamente ao bloco clicado */
-#gp-app .gp-bloco-cor.gp-copiado-ativo {
-  border-color: var(--destaque) !important;
-}
 
 #gp-app .gp-bloco-cor.gp-copiado-ativo .gp-rotulo-hex {
   opacity: 1 !important;
   transform: translateY(0) !important;
-}
-
-/* Estado de cópia bem-sucedida para o botão da paleta inteira */
-#gp-app .gp-wrapper-item.gp-paleta-copiada-ativo .gp-btn-copiar-paleta,
-#gp-app .gp-wrapper-item-unico.gp-paleta-copiada-ativo .gp-btn-copiar-paleta {
-  background-color: var(--destaque);
-  border-color: var(--destaque);
-  font-weight: bold;
 }
 
 @media (max-width: 800px) {
