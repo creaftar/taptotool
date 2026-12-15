@@ -33,6 +33,7 @@ const glyphs = `
   \uf1e0
   \uf54c
   \uf53f
+  \ue4e2
 `;
 
 const rootPath = path.resolve('./'); 

@@ -1,0 +1,55 @@
+{
+  "seo": {
+    "title": "在线色轮与配色方案生成器 - Tap to Tool",
+    "description": "使用免费的交互式色轮创建和谐的配色方案。调整色相、饱和度、亮度，通过按钮选择色彩搭配，并在浏览器中轻松复制 HEX 代码。",
+    "keywords": "色轮, 配色方案生成器, 色彩和谐, 色相, 饱和度, 亮度, HEX颜色, 在线调色板"
+  },
+  "schema": {
+    "app_name": "色轮",
+    "app_description": "免费的在线工具，可通过无锯齿交互式色轮、HSL 控制器和色彩和谐规则来创建配色方案。",
+    "howto_name": "如何创建配色方案",
+    "howto_description": "使用色轮和滑块生成专业配色方案的步骤。",
+    "breadcrumb_home": "首页",
+    "breadcrumb_current": "色轮"
+  },
+  "ui": {
+    "price_currency": "CNY",
+    "titulo_ferramenta": "色轮与配色方案生成器",
+    "rotulo_harmonia": "色彩搭配",
+    "rotulo_cor_base": "基准色 (HEX)",
+    "rotulo_matiz": "色相 (Hue)",
+    "rotulo_saturacao": "饱和度",
+    "rotulo_luz": "亮度 (Lightness)",
+    "rotulo_paleta": "生成的调色板",
+    "botao_copiar": "复制调色板",
+    "botao_aleatorio": "生成随机色",
+    "msg_copiado": "调色板已复制到剪贴板！",
+    "harmonia_custom": "自定义",
+    "harmonia_analogous": "类似色",
+    "harmonia_complementary": "互补色",
+    "harmonia_split_complementary": "分裂互补色",
+    "harmonia_triad": "三色搭配",
+    "harmonia_square": "四方色",
+    "harmonia_compound": "复合色",
+    "harmonia_shades": "阴影/色调",
+    "harmonia_monochromatic": "单色"
+  },
+  "content": {
+    "h1_seo": "色轮与色彩搭配生成器",
+    "intro_text": "使用我们高清的交互式色轮和 HSL 调整功能，为您的设计、艺术或网页开发项目创建完美的色彩组合。",
+    "usage_title": "如何使用色轮",
+    "step_1": "通过在色轮上移动选择器、调整色相、饱和度、亮度控件，或者直接输入 HEX 代码来选择基准色。",
+    "step_2": "点击相应按钮选择所需的和谐色彩类型，自动生成调色板，然后点击复制。",
+    "why_use_title": "为什么使用我们的色轮？",
+    "why_use_intro": "100% 免费工具，直接在浏览器中运行，完全保护您的隐私。",
+    "benefit_1_title": "100% 纯网页端",
+    "benefit_1_text": "您的数据和色彩选择绝不会离开您的电脑，确保绝对的隐私安全。",
+    "benefit_2_title": "完整的 HSL 控制",
+    "benefit_2_text": "精准调整色相、饱和度和亮度，涵盖从纯色到黑白的各种色彩。",
+    "benefit_3_title": "免注册",
+    "benefit_3_text": "打开即用，无需创建账号、登录或安装任何扩展程序。",
+    "benefit_4_title": "快速导出",
+    "benefit_4_text": "一键复制 HEX 代码，方便在您的编辑软件或 CSS 代码中使用。",
+    "footer_text": "Tap to Tool 的免费工具。无服务器，无追踪。"
+  }
+}

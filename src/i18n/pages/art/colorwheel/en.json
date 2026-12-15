@@ -1,0 +1,55 @@
+{
+  "seo": {
+    "title": "Online Color Wheel & Palette Generator - Tap to Tool",
+    "description": "Create harmonious color palettes with a free interactive color wheel. Adjust hue, saturation, lightness, choose harmonies and copy HEX codes instantly.",
+    "keywords": "color wheel, palette generator, color harmonies, hue, saturation, lightness, hex colors, online color palette"
+  },
+  "schema": {
+    "app_name": "Color Wheel",
+    "app_description": "Free online tool to create color palettes using an interactive color wheel, HSL controls, and color harmony rules.",
+    "howto_name": "How to create a color palette",
+    "howto_description": "Steps to generate professional color palettes using the color wheel and sliders.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Color Wheel"
+  },
+  "ui": {
+    "price_currency": "USD",
+    "titulo_ferramenta": "Color Wheel & Palette Generator",
+    "rotulo_harmonia": "Color harmonies",
+    "rotulo_cor_base": "Base Color (HEX)",
+    "rotulo_matiz": "Hue",
+    "rotulo_saturacao": "Saturation",
+    "rotulo_luz": "Lightness",
+    "rotulo_paleta": "Generated Palette",
+    "botao_copiar": "Copy Palette",
+    "botao_aleatorio": "Generate Random",
+    "msg_copiado": "Palette copied to clipboard!",
+    "harmonia_custom": "Custom",
+    "harmonia_analogous": "Analogous",
+    "harmonia_complementary": "Complementary",
+    "harmonia_split_complementary": "Split complementary",
+    "harmonia_triad": "Triad",
+    "harmonia_square": "Square",
+    "harmonia_compound": "Compound",
+    "harmonia_shades": "Shades",
+    "harmonia_monochromatic": "Monochromatic"
+  },
+  "content": {
+    "h1_seo": "Color Wheel & Color Palette Generator",
+    "intro_text": "Create perfect color combinations for your design, art, or web development projects using our high-definition interactive color wheel and HSL adjustments.",
+    "usage_title": "How to use the Color Wheel",
+    "step_1": "Select a base color by moving the picker on the color wheel, adjusting the hue, saturation, and lightness controls, or by typing the HEX code directly.",
+    "step_2": "Choose your desired harmony type by clicking the corresponding buttons to automatically generate the palette, then click copy.",
+    "why_use_title": "Why use our Color Wheel?",
+    "why_use_intro": "100% free tool, running directly in your browser with complete privacy.",
+    "benefit_1_title": "100% in Browser",
+    "benefit_1_text": "Your data and color choices never leave your computer, ensuring total privacy.",
+    "benefit_2_title": "Complete HSL Controls",
+    "benefit_2_text": "Precise adjustment of hue, saturation, and lightness to cover everything from pure tones to black and white.",
+    "benefit_3_title": "No Registration",
+    "benefit_3_text": "Open and use immediately, with no need to create accounts, log in, or install extensions.",
+    "benefit_4_title": "Quick Export",
+    "benefit_4_text": "Copy HEX codes with one click to use in your editing software or CSS code.",
+    "footer_text": "Free tool by Tap to Tool. No servers, no tracking."
+  }
+}

@@ -69,7 +69,8 @@
       "javascriptformatter": "Formatter JS"
     },
     "art_tools": {
-      "colorpalettegenerator": "Generator Palet"
+      "colorpalettegenerator": "Generator Palet",
+      "colorwheel": "Roda Warna"
     }
   }
 }

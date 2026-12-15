@@ -69,7 +69,8 @@
       "javascriptformatter": "JS 포맷터"
     },
     "art_tools": {
-      "colorpalettegenerator": "팔레트 생성기"
+      "colorpalettegenerator": "팔레트 생성기",
+      "colorwheel": "컬러 휠"
     }
   }
 }

@@ -1,0 +1,55 @@
+{
+  "seo": {
+    "title": "Roda Warna Online dan Pembuat Palet - Tap to Tool",
+    "description": "Buat palet warna harmonis dengan roda warna interaktif gratis. Sesuaikan corak, saturasi, cahaya, pilih harmoni, dan salin kode HEX di browser.",
+    "keywords": "roda warna, pembuat palet, harmoni warna, corak, saturasi, cahaya, warna hex, palet warna online"
+  },
+  "schema": {
+    "app_name": "Roda Warna",
+    "app_description": "Alat online gratis untuk membuat palet warna menggunakan roda warna interaktif yang mulus, kontrol HSL, dan aturan harmoni.",
+    "howto_name": "Cara membuat palet warna",
+    "howto_description": "Langkah-langkah untuk menghasilkan palet warna profesional menggunakan roda warna dan penggeser.",
+    "breadcrumb_home": "Beranda",
+    "breadcrumb_current": "Roda Warna"
+  },
+  "ui": {
+    "price_currency": "IDR",
+    "titulo_ferramenta": "Roda Warna dan Pembuat Palet",
+    "rotulo_harmonia": "Color harmonies",
+    "rotulo_cor_base": "Warna Dasar (HEX)",
+    "rotulo_matiz": "Corak (Hue)",
+    "rotulo_saturacao": "Saturasi",
+    "rotulo_luz": "Cahaya (Lightness)",
+    "rotulo_paleta": "Palet yang Dihasilkan",
+    "botao_copiar": "Salin Palet",
+    "botao_aleatorio": "Buat Acak",
+    "msg_copiado": "Palet berhasil disalin ke papan klip!",
+    "harmonia_custom": "Custom",
+    "harmonia_analogous": "Analogous",
+    "harmonia_complementary": "Complementary",
+    "harmonia_split_complementary": "Split complementary",
+    "harmonia_triad": "Triad",
+    "harmonia_square": "Square",
+    "harmonia_compound": "Compound",
+    "harmonia_shades": "Shades",
+    "harmonia_monochromatic": "Monochromatic"
+  },
+  "content": {
+    "h1_seo": "Roda Warna dan Pembuat Palet Warna",
+    "intro_text": "Buat kombinasi warna yang sempurna untuk proyek desain, seni, atau pengembangan web Anda menggunakan roda warna interaktif definisi tinggi dan penyesuaian HSL kami.",
+    "usage_title": "Cara Menggunakan Roda Warna",
+    "step_1": "Pilih warna dasar dengan menggerakkan pemilih pada roda warna, menyesuaikan kontrol corak, saturasi, dan cahaya, atau mengetik kode HEX secara langsung.",
+    "step_2": "Pilih jenis harmoni yang diinginkan dengan mengklik tombol yang sesuai untuk menghasilkan palet secara otomatis dan klik salin.",
+    "why_use_title": "Mengapa Menggunakan Roda Warna Kami?",
+    "why_use_intro": "Alat 100% gratis, berjalan langsung di browser Anda dengan privasi total.",
+    "benefit_1_title": "100% di Browser",
+    "benefit_1_text": "Data dan pilihan warna Anda tidak pernah meninggalkan komputer Anda, menjamin privasi penuh.",
+    "benefit_2_title": "Kontrol HSL Lengkap",
+    "benefit_2_text": "Penyesuaian presisi untuk corak, saturasi, dan tingkat kecerahan mulai dari warna murni hingga hitam putih.",
+    "benefit_3_title": "Tanpa Registrasi",
+    "benefit_3_text": "Buka dan langsung gunakan, tanpa perlu membuat akun, masuk, atau menginstal ekstensi.",
+    "benefit_4_title": "Ekspor Cepat",
+    "benefit_4_text": "Salin kode HEX dengan satu klik untuk digunakan dalam perangkat lunak pengeditan atau kode CSS Anda.",
+    "footer_text": "Alat gratis dari Tap to Tool. Tanpa server, tanpa pelacakan."
+  }
+}

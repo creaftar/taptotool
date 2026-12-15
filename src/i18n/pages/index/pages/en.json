@@ -69,7 +69,8 @@
       "javascriptformatter": "JS Beautifier"
     },
     "art_tools": {
-      "colorpalettegenerator": "Palette Generator"
+      "colorpalettegenerator": "Palette Generator",
+      "colorwheel": "Color Wheel"
     }
   }
 }

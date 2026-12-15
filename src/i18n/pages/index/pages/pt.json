@@ -69,7 +69,8 @@
       "javascriptformatter": "Formatador de JS"
     },
     "art_tools": {
-      "colorpalettegenerator": "Gerador de Paleta"
+      "colorpalettegenerator": "Gerador de Paleta",
+      "colorwheel": "Círculo Cromático"
     }
   }
 }

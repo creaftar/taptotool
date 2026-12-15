@@ -69,7 +69,8 @@
       "javascriptformatter": "JS फ़ॉर्मatters"
     },
     "art_tools": {
-      "colorpalettegenerator": "कलर पैलेट जेनरेटर"
+      "colorpalettegenerator": "कलर पैलेट जेनरेटर",
+      "colorwheel": "कलर व्हील"
     }
   }
 }

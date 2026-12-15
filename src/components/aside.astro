@@ -310,6 +310,13 @@ const getActiveId = (idPagina: string) => (paginaCerta === idPagina ? "opcaoAtiv
         <p class="aside-text-icon">{d.aside.colorpalettegenerator}</p>
       </a>
     </div>
+
+    <div class="opcaoAside" data-pagina="color-wheel" id={getActiveId("color-wheel")}>
+      <a href={`${urlPrefix}/art/color-wheel/`} aria-label={d.aside.colorwheel}>
+        <i class="fa-solid fa-circle-nodes aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.colorwheel}</p>
+      </a>
+    </div>
     
     <hr class="hr-aside">
 

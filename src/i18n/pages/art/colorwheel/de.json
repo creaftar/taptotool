@@ -1,0 +1,55 @@
+{
+  "seo": {
+    "title": "Farbkreis Online & Paletten-Generator - Tap to Tool",
+    "description": "Erstellen Sie harmonische Farbpaletten mit einem kostenlosen interaktiven Farbkreis. Passen Sie Farbton, Sättigung und Helligkeit an, wählen Sie Harmonien und kopieren Sie HEX-Codes.",
+    "keywords": "farbkreis, paletten generator, farbharmonie, farbton, saettigung, helligkeit, hex farben, farbpalette online"
+  },
+  "schema": {
+    "app_name": "Farbkreis",
+    "app_description": "Kostenloses Online-Tool zum Erstellen von Farbpaletten mit einem interaktiven Farbkreis, HSL-Reglern und Harmonieregeln.",
+    "howto_name": "Wie man eine Farbpalette erstellt",
+    "howto_description": "Schritte zum Generieren professioneller Farbpaletten mithilfe des Farbkreises und der Schieberegler.",
+    "breadcrumb_home": "Startseite",
+    "breadcrumb_current": "Farbkreis"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_ferramenta": "Farbkreis & Paletten-Generator",
+    "rotulo_harmonia": "Color harmonies",
+    "rotulo_cor_base": "Basisfarbe (HEX)",
+    "rotulo_matiz": "Farbton (Hue)",
+    "rotulo_saturacao": "Sättigung",
+    "rotulo_luz": "Helligkeit (Lightness)",
+    "rotulo_paleta": "Generierte Palette",
+    "botao_copiar": "Palette kopieren",
+    "botao_aleatorio": "Zufällig generieren",
+    "msg_copiado": "Palette in die Zwischenablage kopiert!",
+    "harmonia_custom": "Custom",
+    "harmonia_analogous": "Analogous",
+    "harmonia_complementary": "Complementary",
+    "harmonia_split_complementary": "Split complementary",
+    "harmonia_triad": "Triad",
+    "harmonia_square": "Square",
+    "harmonia_compound": "Compound",
+    "harmonia_shades": "Shades",
+    "harmonia_monochromatic": "Monochromatic"
+  },
+  "content": {
+    "h1_seo": "Farbkreis und Farbpaletten-Generator",
+    "intro_text": "Erstellen Sie perfekte Farbkombinationen für Ihre Design-, Kunst- oder Webentwicklungsprojekte mit unserem hochauflösenden, interaktiven Farbkreis und den HSL-Einstellungen.",
+    "usage_title": "So verwenden Sie den Farbkreis",
+    "step_1": "Wählen Sie eine Basisfarbe, indem Sie den Regler im Farbkreis bewegen, Farbton, Sättigung und Helligkeit anpassen oder den HEX-Code direkt eingeben.",
+    "step_2": "Wählen Sie den gewünschten Harmoniestyp durch Klick auf die entsprechenden Schaltflächen, um die Palette automatisch zu generieren, und klicken Sie auf Kopieren.",
+    "why_use_title": "Warum unseren Farbkreis nutzen?",
+    "why_use_intro": "100 % kostenloses Tool, das direkt in Ihrem Browser mit voller Privatsphäre ausgeführt wird.",
+    "benefit_1_title": "100 % im Browser",
+    "benefit_1_text": "Ihre Daten und Farbauswahlen verlassen niemals Ihren Computer und garantieren absolute Privatsphäre.",
+    "benefit_2_title": "Vollständige HSL-Steuerung",
+    "benefit_2_text": "Präzise Anpassung von Farbton, Sättigung und Helligkeit, um alles von reinen Tönen bis hin zu Schwarz und Weiß abzudecken.",
+    "benefit_3_title": "Keine Registrierung",
+    "benefit_3_text": "Öffnen und sofort verwenden – ohne Kontoerstellung, Logins oder Installation von Erweiterungen.",
+    "benefit_4_title": "Schneller Export",
+    "benefit_4_text": "Kopieren Sie HEX-Codes mit einem Klick zur Verwendung in Ihren Bearbeitungsprogrammen oder im CSS-Code.",
+    "footer_text": "Kostenloses Tool von Tap to Tool. Keine Server, kein Tracking."
+  }
+}

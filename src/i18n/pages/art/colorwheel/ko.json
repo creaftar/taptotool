@@ -1,0 +1,55 @@
+{
+  "seo": {
+    "title": "온라인 컬러 휠 및 팔레트 생성기 - Tap to Tool",
+    "description": "무료 대화형 컬러 휠로 조화로운 색상 팔레트를 만드세요. 색조, 채도, 명도를 조절하고 버튼으로 조화 규칙을 선택하며 브라우저에서 HEX 코드를 복사하세요.",
+    "keywords": "컬러 휠, 팔레트 생성기, 색상 조화, 색조, 채도, 명도, HEX 색상, 온라인 색상 팔레트"
+  },
+  "schema": {
+    "app_name": "컬러 휠",
+    "app_description": "부드러운 인터랙티브 컬러 휠, HSL 컨트롤 및 색상 조화 규칙을 사용하여 색상 팔레트를 생성하는 무료 온라인 도구입니다.",
+    "howto_name": "색상 팔레트를 만드는 방법",
+    "howto_description": "컬러 휠과 슬라이더를 사용하여 전문가 수준의 색상 팔레트를 생성하는 단계입니다.",
+    "breadcrumb_home": "홈",
+    "breadcrumb_current": "컬러 휠"
+  },
+  "ui": {
+    "price_currency": "KRW",
+    "titulo_ferramenta": "컬러 휠 및 팔레트 생성기",
+    "rotulo_harmonia": "Color harmonies",
+    "rotulo_cor_base": "기본 색상 (HEX)",
+    "rotulo_matiz": "색조 (Hue)",
+    "rotulo_saturacao": "채도",
+    "rotulo_luz": "명도 (Lightness)",
+    "rotulo_paleta": "생성된 팔레트",
+    "botao_copiar": "팔레트 복사",
+    "botao_aleatorio": "랜덤 생성",
+    "msg_copiado": "팔레트가 클립보드에 복사되었습니다!",
+    "harmonia_custom": "Custom",
+    "harmonia_analogous": "Analogous",
+    "harmonia_complementary": "Complementary",
+    "harmonia_split_complementary": "Split complementary",
+    "harmonia_triad": "Triad",
+    "harmonia_square": "Square",
+    "harmonia_compound": "Compound",
+    "harmonia_shades": "Shades",
+    "harmonia_monochromatic": "Monochromatic"
+  },
+  "content": {
+    "h1_seo": "컬러 휠 및 색상 팔레트 생성기",
+    "intro_text": "고화질 인터랙티브 컬러 휠과 HSL 조절 기능을 사용하여 디자인, 아트 또는 웹 개발 프로젝트에 완벽한 색상 조합을 만드세요.",
+    "usage_title": "컬러 휠 사용 방법",
+    "step_1": "컬러 휠에서 선택기를 이동하거나 색조, 채도, 명도 컨트롤을 조정하거나 HEX 코드를 직접 입력하여 기본 색상을 선택하세요.",
+    "step_2": "해당 버튼을 클릭하여 원하는 색상 조화 유형을 선택하면 팔레트가 자동으로 생성되며 복사 버튼을 클릭하세요.",
+    "why_use_title": "왜 당사의 컬러 휠을 사용해야 할까요?",
+    "why_use_intro": "완벽한 프라이버시를 보장하며 브라우저에서 직접 실행되는 100% 무료 도구입니다.",
+    "benefit_1_title": "100% 브라우저 기반",
+    "benefit_1_text": "사용자의 데이터와 색상 선택은 컴퓨터를 벗어나지 않으므로 완벽한 프라이버시가 보장됩니다.",
+    "benefit_2_title": "완벽한 HSL 컨트롤",
+    "benefit_2_text": "순수한 색상부터 흑백까지 커버할 수 있도록 색조, 채도, 밝기를 정밀하게 조정하세요.",
+    "benefit_3_title": "가입 불필요",
+    "benefit_3_text": "계정 생성, 로그인 또는 확장 프로그램 설치 없이 즉시 열고 사용할 수 있습니다.",
+    "benefit_4_title": "빠른 내보내기",
+    "benefit_4_text": "클릭 한 번으로 HEX 코드를 복사하여 편집 소프트웨어나 CSS 코드에 사용할 수 있습니다.",
+    "footer_text": "Tap to Tool의 무료 도구입니다. 서버 없음, 추적 없음."
+  }
+}

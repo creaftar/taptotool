@@ -69,7 +69,8 @@
       "javascriptformatter": "JS Форматтер"
     },
     "art_tools": {
-      "colorpalettegenerator": "Палитра цветов"
+      "colorpalettegenerator": "Палитра цветов",
+      "colorwheel": "Цветовой круг"
     }
   }
 }

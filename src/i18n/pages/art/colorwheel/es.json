@@ -1,0 +1,55 @@
+{
+  "seo": {
+    "title": "Círculo Cromático Online y Generador de Paletas - Tap to Tool",
+    "description": "Crea paletas de colores armoniosas con un círculo cromático interactivo gratuito. Ajusta tono, saturación, luz, elige armonías y copia códigos HEX en el navegador.",
+    "keywords": "circulo cromatico, generador de paletas, armonia de colores, tono, saturacion, luz, colores hex, paleta de colores online"
+  },
+  "schema": {
+    "app_name": "Círculo Cromático",
+    "app_description": "Herramienta online gratuita para crear paletas de colores usando un círculo cromático interactivo, controles HSL y reglas de armonía.",
+    "howto_name": "Cómo crear una paleta de colores",
+    "howto_description": "Pasos para generar paletas de colores profesionales usando el círculo cromático y controles deslizantes.",
+    "breadcrumb_home": "Inicio",
+    "breadcrumb_current": "Círculo Cromático"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_ferramenta": "Círculo Cromático y Generador de Paletas",
+    "rotulo_harmonia": "Color harmonies",
+    "rotulo_cor_base": "Color Base (HEX)",
+    "rotulo_matiz": "Tono (Hue)",
+    "rotulo_saturacao": "Saturación",
+    "rotulo_luz": "Luz (Lightness)",
+    "rotulo_paleta": "Paleta Generada",
+    "botao_copiar": "Copiar Paleta",
+    "botao_aleatorio": "Generar Aleatorio",
+    "msg_copiado": "¡Paleta copiada al portapapeles!",
+    "harmonia_custom": "Custom",
+    "harmonia_analogous": "Analogous",
+    "harmonia_complementary": "Complementary",
+    "harmonia_split_complementary": "Split complementary",
+    "harmonia_triad": "Triad",
+    "harmonia_square": "Square",
+    "harmonia_compound": "Compound",
+    "harmonia_shades": "Shades",
+    "harmonia_monochromatic": "Monochromatic"
+  },
+  "content": {
+    "h1_seo": "Círculo Cromático y Generador de Paletas de Colores",
+    "intro_text": "Crea combinaciones de colores perfectas para tus proyectos de diseño, arte o desarrollo web usando nuestro círculo cromático interactivo de alta definición y ajustes HSL.",
+    "usage_title": "Cómo usar el Círculo Cromático",
+    "step_1": "Selecciona un color base moviendo el selector en el círculo cromático, ajustando los controles de tono, saturación y luz, o escribiendo el código HEX directamente.",
+    "step_2": "Elige el tipo de armonía deseada haciendo clic en los botones correspondientes para generar la paleta automáticamente y haz clic en copiar.",
+    "why_use_title": "¿Por qué usar nuestro Círculo Cromático?",
+    "why_use_intro": "Herramienta 100% gratuita, ejecutada directamente en tu navegador con total privacidad.",
+    "benefit_1_title": "100% en el Navegador",
+    "benefit_1_text": "Tus datos y elecciones de colores nunca salen de tu ordenador, garantizando total privacidad.",
+    "benefit_2_title": "Controles Completos de HSL",
+    "benefit_2_text": "Ajuste preciso de tono, saturación y luminosidade para cubrir desde tonos puros hasta blanco y negro.",
+    "benefit_3_title": "Sin Registro",
+    "benefit_3_text": "Ábrelo y úsalo de inmediato, sin necesidad de crear cuentas, inicios de sesión o instalar extensiones.",
+    "benefit_4_title": "Exportación Rápida",
+    "benefit_4_text": "Copia códigos HEX con un solo clic para usarlos en tus programas de edición o código CSS.",
+    "footer_text": "Herramienta gratuita de Tap to Tool. Sin servidores, sin rastreo."
+  }
+}
