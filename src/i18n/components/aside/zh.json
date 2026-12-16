@@ -30,7 +30,7 @@
     "reactiontimetest": "反应测试",
     "contadordeestudos": "学习计时器",
     "contadordecps": "CPS测试",
-    "contadordeerroseacertos": "对错计数器",
+    "errorandsuccesscounter": "对错计数器",
     "bytescounter": "字节计数器",
     "scorecounter": "计分器",
     "textformatter": "文本格式化工具",
@@ -42,6 +42,7 @@
     "javascriptformatter": "JS 格式化工具",
     "wordle": "Wordle",
     "colorpalettegenerator": "调色板生成器",
-    "colorwheel": "色轮"
+    "colorwheel": "色轮",
+    "guidedmeditation": "引导冥想"
   }
 }

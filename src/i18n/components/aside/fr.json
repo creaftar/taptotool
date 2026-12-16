@@ -30,7 +30,7 @@
     "reactiontimetest": "Test de Réaction",
     "contadordeestudos": "Chronomètre d'études",
     "contadordecps": "Test CPS",
-    "contadordeerroseacertos": "Compteur de Bonnes et Mauvaises Réponses",
+    "errorandsuccesscounter": "Compteur de Bonnes et Mauvaises Réponses",
     "bytescounter": "Compteur d'octets",
     "scorecounter": "Compteur de Points",
     "textformatter": "Formateur de Texte",
@@ -42,6 +42,7 @@
     "javascriptformatter": "Formateur JS",
     "wordle": "Wordle",
     "colorpalettegenerator": "Générateur de Palette",
-    "colorwheel": "Cercle Chromatique"
+    "colorwheel": "Cercle Chromatique",
+    "guidedmeditation": "Méditation Guidée"
   }
 }

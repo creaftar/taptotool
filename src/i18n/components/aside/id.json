@@ -30,7 +30,7 @@
     "reactiontimetest": "Tes Kecepatan Reaksi",
     "contadordeestudos": "Penghitung Studi",
     "contadordecps": "Tes CPS",
-    "contadordeerroseacertos": "Penghitung Benar dan Salah",
+    "errorandsuccesscounter": "Penghitung Benar dan Salah",
     "bytescounter": "Penghitung Byte",
     "scorecounter": "Penghitung Skor",
     "textformatter": "Penyusun Teks",
@@ -42,6 +42,7 @@
     "javascriptformatter": "Formatter JS",
     "wordle": "Wordle",
     "colorpalettegenerator": "Generator Palet",
-    "colorwheel": "Roda Warna"
+    "colorwheel": "Roda Warna",
+    "guidedmeditation": "Meditasi Terpandu"
   }
 }

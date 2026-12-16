@@ -44,7 +44,7 @@
       "click_counter": "Счетчик кликов",
       "reactiontimetest": "Тест на реакцию",
       "contadordecps": "CPS Тест",
-      "contadordeerroseacertos": "Счетчик побед и ошибок"
+      "errorandsuccesscounter": "Счетчик побед и ошибок"
     },
     "assets_tools": {
       "icons": "Библиотека иконок"
@@ -71,6 +71,9 @@
     "art_tools": {
       "colorpalettegenerator": "Палитра цветов",
       "colorwheel": "Цветовой круг"
+    },
+    "health_tools": {
+      "guidedmeditation": "Управляемая медитация"
     }
   }
 }

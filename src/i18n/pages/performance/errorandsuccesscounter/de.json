@@ -1,0 +1,43 @@
+{
+  "seo": {
+    "title": "Online Fehler- und Richtzähler - Tap to Tool",
+    "description": "Zählen Sie ganz einfach Richtiges und Falsches in Echtzeit. Kostenloses, schnelles Online-Tool ohne Registrierung für Punkte und Zählungen.",
+    "keywords": "richtig fehler zähler, punktezähler online, fehlerzähler, score counter online, erfolgsquote rechner"
+  },
+  "schema": {
+    "app_name": "Fehler- und Richtzähler",
+    "app_description": "Online-Tool zum Zählen von richtig und falsch in Echtzeit direkt im Browser.",
+    "howto_name": "Wie man den Fehler- und Richtzähler benutzt",
+    "howto_description": "Erfahren Sie, wie Sie mit unserem Webtool schnell Punkte, Erfolge und Fehler erfassen.",
+    "breadcrumb_home": "Startseite",
+    "breadcrumb_current": "Fehler- und Richtzähler"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_principal": "Fehler- und Richtzähler",
+    "rotulo_acertos": "Richtig",
+    "rotulo_erros": "Fehler",
+    "botao_acerto": "+ Richtig",
+    "botao_erro": "+ Fehler",
+    "botao_zerar_aria": "Zähler zurücksetzen",
+    "taxa_aproveitamento": "Erfolgsquote:"
+  },
+  "content": {
+    "h1_seo": "Online Fehler- und Richtzähler",
+    "intro_text": "Verwenden Sie dieses praktische Tool, um bei Spielen, Tests, Trainings oder schnellen Zählungen Erfolge und Fehler zu erfassen. Alles funktioniert direkt in Ihrem Browser, völlig kostenlos und privat.",
+    "usage_title": "So verwenden Sie den Zähler",
+    "step_1": "Klicken Sie immer dann auf die Richtig- oder Fehler-Schaltfläche, wenn Sie ein Ereignis erfassen müssen.",
+    "step_2": "Verfolgen Sie die Gesamtzahl und die Erfolgsquote in Echtzeit und klicken Sie auf die Reset-Schaltfläche (rundes Pfeilsymbol), wenn Sie von vorne beginnen möchten.",
+    "why_use_title": "Warum dieses Tool verwenden?",
+    "why_use_intro": "Unser Tool wurde entwickelt, um einfach, direkt und auf Produktivität ausgerichtet zu sein.",
+    "benefit_1_title": "100% Kostenlos",
+    "benefit_1_text": "Nutzen Sie es so oft Sie wollen, ohne Bezahlung und ohne Klick-Limits.",
+    "benefit_2_title": "Volle Privatsphäre",
+    "benefit_2_text": "Es werden keine Zähldaten an externe Server gesendet. Alles läuft auf Ihrem Gerät.",
+    "benefit_3_title": "Keine Registrierung",
+    "benefit_3_text": "Seite öffnen und sofort loslegen. Kein Konto oder Login erforderlich.",
+    "benefit_4_title": "Schnell und Praktisch",
+    "benefit_4_text": "Große Schaltflächen und ein übersichtliches Layout für die einfache Bedienung auf Computern, Tablets oder Smartphones.",
+    "footer_text": "Tap to Tool — Schnelle, kostenlose Online-Tools, die Ihre Privatsphäre respektieren."
+  }
+}

@@ -224,10 +224,10 @@ const getActiveId = (idPagina: string) => (paginaCerta === idPagina ? "opcaoAtiv
       </a>
     </div>
 
-    <div class="opcaoAside" data-pagina="contador-de-erros-e-acertos" id={getActiveId("contador-de-erros-e-acertos")}>
-      <a href={`${urlPrefix}/performance/contador-de-erros-e-acertos/`} aria-label={d.aside.contadordeerroseacertos}>
+    <div class="opcaoAside" data-pagina="error-and-success-counter" id={getActiveId("error-and-success-counter")}>
+      <a href={`${urlPrefix}/performance/error-and-success-counter/`} aria-label={d.aside.errorandsuccesscounter}>
         <i class="fa-solid fa-square-check aside-icon"></i>
-        <p class="aside-text-icon">{d.aside.contadordeerroseacertos}</p>
+        <p class="aside-text-icon">{d.aside.errorandsuccesscounter}</p>
       </a>
     </div>
 
@@ -315,6 +315,15 @@ const getActiveId = (idPagina: string) => (paginaCerta === idPagina ? "opcaoAtiv
       <a href={`${urlPrefix}/art/color-wheel/`} aria-label={d.aside.colorwheel}>
         <i class="fa-solid fa-circle-nodes aside-icon"></i>
         <p class="aside-text-icon">{d.aside.colorwheel}</p>
+      </a>
+    </div>
+
+    <hr class="hr-aside">
+
+    <div class="opcaoAside" data-pagina="guided-meditation" id={getActiveId("guided-meditation")}>
+      <a href={`${urlPrefix}/health/guided-meditation/`} aria-label={d.aside.guidedmeditation}>
+        <i class="fa-solid fa-spa aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.guidedmeditation}</p>
       </a>
     </div>
     

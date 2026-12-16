@@ -44,7 +44,7 @@
       "click_counter": "क्लिक काउंटर",
       "reactiontimetest": "प्रतिक्रिया परीक्षण",
       "contadordecps": "CPS टेस्ट",
-      "contadordeerroseacertos": "सही और गलत काउंटर"
+      "errorandsuccesscounter": "सही और गलत काउंटर"
     },
     "assets_tools": {
       "icons": "आइकन लाइब्रेरी"
@@ -71,6 +71,9 @@
     "art_tools": {
       "colorpalettegenerator": "कलर पैलेट जेनरेटर",
       "colorwheel": "कलर व्हील"
+    },
+    "health_tools": {
+      "guidedmeditation": "निर्देशित ध्यान"
     }
   }
 }

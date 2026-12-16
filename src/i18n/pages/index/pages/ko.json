@@ -44,7 +44,7 @@
       "click_counter": "클릭 카운터",
       "reactiontimetest": "반응 속도 테스트",
       "contadordecps": "CPS 테스트",
-      "contadordeerroseacertos": "점수 카운터"
+      "errorandsuccesscounter": "점수 카운터"
     },
     "assets_tools": {
       "icons": "아이콘 라이브러리"
@@ -71,6 +71,9 @@
     "art_tools": {
       "colorpalettegenerator": "팔레트 생성기",
       "colorwheel": "컬러 휠"
+    },
+    "health_tools": {
+      "guidedmeditation": "가이드 명상"
     }
   }
 }

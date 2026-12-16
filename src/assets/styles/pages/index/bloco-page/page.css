@@ -205,3 +205,6 @@
 .fa-circle-nodes:before {
     content: "\e4e2";
 }
+.fa-spa:before {
+    content: "\f5bb";
+}

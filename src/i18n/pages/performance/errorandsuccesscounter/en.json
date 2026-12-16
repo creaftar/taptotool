@@ -1,0 +1,43 @@
+{
+  "seo": {
+    "title": "Online Score & Tally Counter - Tap to Tool",
+    "description": "Easily track hits and misses in real time. Free online tally counter, fast, private, and no signup needed for keeping score.",
+    "keywords": "hit miss counter, score counter, tally counter online, click counter, simple scoreboard"
+  },
+  "schema": {
+    "app_name": "Score & Error Counter",
+    "app_description": "Online tool to track hits, misses, and scores in real time directly in your browser.",
+    "howto_name": "How to Use the Score & Error Counter",
+    "howto_description": "Learn how to quickly record points, correct answers, and errors using our web tally tool.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Score & Error Counter"
+  },
+  "ui": {
+    "price_currency": "USD",
+    "titulo_principal": "Score & Error Counter",
+    "rotulo_acertos": "Correct",
+    "rotulo_erros": "Errors",
+    "botao_acerto": "+ Correct",
+    "botao_erro": "+ Error",
+    "botao_zerar_aria": "Reset Counters",
+    "taxa_aproveitamento": "Accuracy Rate:"
+  },
+  "content": {
+    "h1_seo": "Online Score & Error Counter",
+    "intro_text": "Use this handy tally counter to track hits and misses during games, tests, practice sessions, or quick counts. Everything works right in your browser, completely free and private.",
+    "usage_title": "How to Use the Counter",
+    "step_1": "Click the Correct or Error button whenever you need to record an entry.",
+    "step_2": "Monitor your total count and accuracy percentage in real time, and click the reset button (circular arrow) whenever you want to start over.",
+    "why_use_title": "Why Use This Tool?",
+    "why_use_intro": "Our tool is designed to be clean, responsive, and focused on usability.",
+    "benefit_1_title": "100% Free",
+    "benefit_1_text": "Use it as much as you need at no cost, with no click limits.",
+    "benefit_2_title": "Complete Privacy",
+    "benefit_2_text": "No counting data is ever sent to external servers. Everything runs entirely on your device.",
+    "benefit_3_title": "No Registration",
+    "benefit_3_text": "Just open the page and start counting. No accounts, signups, or logins required.",
+    "benefit_4_title": "Fast and Convenient",
+    "benefit_4_text": "Large buttons and a clean layout engineered for seamless use on desktops, tablets, or mobile phones.",
+    "footer_text": "Tap to Tool — Fast, free, privacy-friendly online tools."
+  }
+}

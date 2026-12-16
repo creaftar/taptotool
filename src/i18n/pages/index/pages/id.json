@@ -44,7 +44,7 @@
       "click_counter": "Penghitung klik",
       "reactiontimetest": "Tes Kecepatan Reaksi",
       "contadordecps": "Tes CPS",
-      "contadordeerroseacertos": "Penghitung Benar dan Salah"
+      "errorandsuccesscounter": "Penghitung Benar dan Salah"
     },
     "assets_tools": {
       "icons": "Perpustakaan Ikon"
@@ -71,6 +71,9 @@
     "art_tools": {
       "colorpalettegenerator": "Generator Palet",
       "colorwheel": "Roda Warna"
+    },
+    "health_tools": {
+      "guidedmeditation": "Meditasi Terpandu"
     }
   }
 }

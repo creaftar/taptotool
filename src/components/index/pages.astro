@@ -281,11 +281,11 @@ const url = (path: string) => getRelativeLocaleUrl(lang, path);
     </div>
 
     <div class="opcaoPage">
-      <a href={url("/performance/contador-de-erros-e-acertos")}>
+      <a href={url("/performance/error-and-success-counter")}>
         <div class="page-icon page-performance">
           <i class="fa-solid fa-square-check"></i>
         </div>
-        <p class="page-text-icon">{d.tools_list.performance_tools.contadordeerroseacertos}</p>
+        <p class="page-text-icon">{d.tools_list.performance_tools.errorandsuccesscounter}</p>
       </a>
     </div>
     
@@ -395,6 +395,17 @@ const url = (path: string) => getRelativeLocaleUrl(lang, path);
           <i class="fa-solid fa-circle-nodes"></i>
         </div>
         <p class="page-text-icon">{d.tools_list.art_tools.colorwheel}</p>
+      </a>
+    </div>
+
+    <hr class="hr-pages">
+
+    <div class="opcaoPage">
+      <a href={url("/health/guided-meditation")}>
+        <div class="page-icon page-health">
+          <i class="fa-solid fa-spa"></i>
+        </div>
+        <p class="page-text-icon">{d.tools_list.health_tools.guidedmeditation}</p>
       </a>
     </div>
 

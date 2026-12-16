@@ -1,0 +1,43 @@
+{
+  "seo": {
+    "title": "Contatore di Corretti ed Errori Online - Tap to Tool",
+    "description": "Conta facilmente successi ed errori in tempo reale. Strumento online gratuito, veloce e senza registrazione per punteggi e conteggi.",
+    "keywords": "contatore successi, contatore errori, contatore punti, contatore online, segnapunti semplice, contatore risposte corrette"
+  },
+  "schema": {
+    "app_name": "Contatore di Corretti ed Errori",
+    "app_description": "Strumento online per conteggiare successi ed errori in tempo reale direttamente nel browser.",
+    "howto_name": "Come usare il Contatore di Corretti ed Errori",
+    "howto_description": "Scopri come registrare punti, risposte corrette ed errori rapidamente con il nostro strumento web.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Contatore di Corretti ed Errori"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_principal": "Contatore di Corretti ed Errori",
+    "rotulo_acertos": "Corretti",
+    "rotulo_erros": "Errori",
+    "botao_acerto": "+ Corretto",
+    "botao_erro": "+ Errore",
+    "botao_zerar_aria": "Azzera contatori",
+    "taxa_aproveitamento": "Percentuale di Successo:"
+  },
+  "content": {
+    "h1_seo": "Contatore di Corretti ed Errori Online",
+    "intro_text": "Usa questo pratico strumento per contare successi ed errori durante partite, test, allenamenti o conteggi rapidi. Funziona tutto direttamente nel tuo browser, in modo completamente gratuito e privato.",
+    "usage_title": "Come usare il contatore",
+    "step_1": "Fai clic sul pulsante Corretto o Errore ogni volta che devi registrare un evento.",
+    "step_2": "Monitora il totale e la percentuale di successo in tempo reale e fai clic sul pulsante di ripristino (freccia circolare) quando desideri azzerare il conteggio.",
+    "why_use_title": "Perché usare questo strumento?",
+    "why_use_intro": "Il nostro strumento è stato progettato per essere semplice, immediato e focalizzato sulla produttività.",
+    "benefit_1_title": "100% Gratuito",
+    "benefit_1_text": "Utilizzalo tutte le volte che vuoi senza pagare nulla, senza limiti di clic.",
+    "benefit_2_title": "Privacy Totale",
+    "benefit_2_text": "Nessun dato di conteggio viene inviato a server esterni. Tutto viene elaborato sul tuo dispositivo.",
+    "benefit_3_title": "Senza Registrazione",
+    "benefit_3_text": "Apri la pagina e inizia subito a usarlo. Nessuna necessità di creare account o effettuare l'accesso.",
+    "benefit_4_title": "Veloce e Pratico",
+    "benefit_4_text": "Pulsanti grandi e interfaccia pulita progettati per facilitare l'uso su computer, tablet o smartphone.",
+    "footer_text": "Tap to Tool — Strumenti online veloci, gratuiti e rispettosi della tua privacy."
+  }
+}

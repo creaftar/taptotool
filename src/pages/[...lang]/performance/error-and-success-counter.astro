@@ -1,10 +1,10 @@
 ---
 import ToolLayout from "@/layout/ToolLayout.astro";
-import '@/assets/styles/pages/performance/contador-de-erros-e-acertos.css';
+import '@/assets/styles/pages/performance/error-and-success-counter.css';
 
 export async function getStaticPaths() {
   return [
-    { params: { lang: undefined } }, // /performance/contador-de-erros-e-acertos (en, padrão)
+    { params: { lang: undefined } }, // /performance/error-and-success-counter (en, padrão)
     { params: { lang: 'pt' } },
     { params: { lang: 'es' } },
     { params: { lang: 'fr' } },
@@ -18,17 +18,17 @@ export async function getStaticPaths() {
   ];
 }
 
-import pt from "@/i18n/pages/performance/contadordeerroseacertos/pt.json";
-import en from "@/i18n/pages/performance/contadordeerroseacertos/en.json";
-import es from "@/i18n/pages/performance/contadordeerroseacertos/es.json";
-import fr from "@/i18n/pages/performance/contadordeerroseacertos/fr.json";
-import it from "@/i18n/pages/performance/contadordeerroseacertos/it.json";
-import de from "@/i18n/pages/performance/contadordeerroseacertos/de.json";
-import ru from "@/i18n/pages/performance/contadordeerroseacertos/ru.json";
-import id from "@/i18n/pages/performance/contadordeerroseacertos/id.json";
-import hi from "@/i18n/pages/performance/contadordeerroseacertos/hi.json";
-import zh from "@/i18n/pages/performance/contadordeerroseacertos/zh.json";
-import ko from "@/i18n/pages/performance/contadordeerroseacertos/ko.json";
+import pt from "@/i18n/pages/performance/errorandsuccesscounter/pt.json";
+import en from "@/i18n/pages/performance/errorandsuccesscounter/en.json";
+import es from "@/i18n/pages/performance/errorandsuccesscounter/es.json";
+import fr from "@/i18n/pages/performance/errorandsuccesscounter/fr.json";
+import it from "@/i18n/pages/performance/errorandsuccesscounter/it.json";
+import de from "@/i18n/pages/performance/errorandsuccesscounter/de.json";
+import ru from "@/i18n/pages/performance/errorandsuccesscounter/ru.json";
+import id from "@/i18n/pages/performance/errorandsuccesscounter/id.json";
+import hi from "@/i18n/pages/performance/errorandsuccesscounter/hi.json";
+import zh from "@/i18n/pages/performance/errorandsuccesscounter/zh.json";
+import ko from "@/i18n/pages/performance/errorandsuccesscounter/ko.json";
 
 const locales = { pt, en, es, fr, it, de, ru, id, hi, zh, ko };
 
@@ -38,7 +38,7 @@ const lang = (paramLang === 'en' || !paramLang) ? 'en' : paramLang;
 const d = locales[lang as keyof typeof locales] || locales.en;
 
 const urlPath = lang === 'en' ? '' : `/${lang}`;
-const currentUrl = `https://taptotool.com${urlPath}/performance/contador-de-erros-e-acertos/`;
+const currentUrl = `https://taptotool.com${urlPath}/performance/error-and-success-counter/`;
 ---
 
 <ToolLayout
@@ -207,6 +207,6 @@ const currentUrl = `https://taptotool.com${urlPath}/performance/contador-de-erro
   </article>
 
   <script>
-    import '@/assets/scripts/imports/contadordeerroseacertos.js';
+    import '@/assets/scripts/imports/errorandsuccesscounter.js';
   </script>
 </ToolLayout>

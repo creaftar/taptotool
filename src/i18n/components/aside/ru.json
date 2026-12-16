@@ -30,7 +30,7 @@
     "reactiontimetest": "Тест на реакцию",
     "contadordeestudos": "Учет учебы",
     "contadordecps": "CPS Тест",
-    "contadordeerroseacertos": "Счетчик побед и ошибок",
+    "errorandsuccesscounter": "Счетчик побед и ошибок",
     "bytescounter": "Счетчик байтов",
     "scorecounter": "Счетчик очков",
     "textformatter": "Форматирование текста",
@@ -42,6 +42,7 @@
     "javascriptformatter": "JS Форматтер",
     "wordle": "Wordle",
     "colorpalettegenerator": "Палитра цветов",
-    "colorwheel": "Цветовой круг"
+    "colorwheel": "Цветовой круг",
+    "guidedmeditation": "Управляемая медитация"
   }
 }

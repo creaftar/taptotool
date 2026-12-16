@@ -44,7 +44,7 @@
       "click_counter": "Klickzähler",
       "reactiontimetest": "Reaktionstest",
       "contadordecps": "CPS-Test",
-      "contadordeerroseacertos": "Fehler- und Richtzähler"
+      "errorandsuccesscounter": "Fehler- und Richtzähler"
     },
     "assets_tools": {
       "icons": "Icon-Bibliothek"
@@ -71,6 +71,9 @@
     "art_tools": {
       "colorpalettegenerator": "Farben-Generator",
       "colorwheel": "Farbkreis"
+    },
+    "health_tools": {
+      "guidedmeditation": "Geführte Meditation"
     }
   }
 }

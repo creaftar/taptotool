@@ -30,7 +30,7 @@
     "reactiontimetest": "반응 속도 테스트",
     "contadordeestudos": "공부 타이머",
     "contadordecps": "CPS 테스트",
-    "contadordeerroseacertos": "정오답 카운터",
+    "errorandsuccesscounter": "정오답 카운터",
     "bytescounter": "바이트 카운터",
     "scorecounter": "점수판 카운터",
     "textformatter": "텍스트 포맷터",
@@ -42,6 +42,7 @@
     "javascriptformatter": "JS 포맷터",
     "wordle": "Wordle",
     "colorpalettegenerator": "팔레트 생성기",
-    "colorwheel": "컬러 휠"
+    "colorwheel": "컬러 휠",
+    "guidedmeditation": "가이드 명상"
   }
 }

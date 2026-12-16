@@ -44,7 +44,7 @@
       "click_counter": "Compteur de clics",
       "reactiontimetest": "Test de Réaction",
       "contadordecps": "Test CPS",
-      "contadordeerroseacertos": "Compteur de Bonnes et Mauvaises Réponses"
+      "errorandsuccesscounter": "Compteur de Bonnes et Mauvaises Réponses"
     },
     "assets_tools": {
       "icons": "Bibliothèque d'icônes"
@@ -71,6 +71,9 @@
     "art_tools": {
       "colorpalettegenerator": "Générateur de Palette",
       "colorwheel": "Cercle Chromatique"
+    },
+    "health_tools": {
+      "guidedmeditation": "Méditation Guidée"
     }
   }
 }

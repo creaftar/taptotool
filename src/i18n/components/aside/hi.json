@@ -30,7 +30,7 @@
     "reactiontimetest": "प्रतिक्रिया परीक्षण",
     "contadordeestudos": "अध्ययन टाइमर",
     "contadordecps": "CPS टेस्ट",
-    "contadordeerroseacertos": "सही और गलत काउंटर",
+    "errorandsuccesscounter": "सही और गलत काउंटर",
     "bytescounter": "बाइट्स काउंटर",
     "scorecounter": "स्कोर काउंटर",
     "textformatter": "टेक्स्ट फ़ॉर्मatter",
@@ -42,6 +42,7 @@
     "javascriptformatter": "JS फ़ॉर्मatters",
     "wordle": "Wordle",
     "colorpalettegenerator": "कलर पैलेट जेनरेटर",
-    "colorwheel": "कलर व्हील"
+    "colorwheel": "कलर व्हील",
+    "guidedmeditation": "निर्देशित ध्यान"
   }
 }

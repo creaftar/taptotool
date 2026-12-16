@@ -1,0 +1,275 @@
+---
+import ToolLayout from "@/layout/ToolLayout.astro";
+import '@/assets/styles/pages/health/guided-meditation.css';
+
+export async function getStaticPaths() {
+  return [
+    { params: { lang: undefined } }, // /health/guided-meditation (en, padrão)
+    { params: { lang: 'pt' } },
+    { params: { lang: 'es' } },
+    { params: { lang: 'fr' } },
+    { params: { lang: 'it' } },
+    { params: { lang: 'de' } },
+    { params: { lang: 'ru' } },
+    { params: { lang: 'id' } },
+    { params: { lang: 'hi' } },
+    { params: { lang: 'zh' } },
+    { params: { lang: 'ko' } },
+  ];
+}
+
+import pt from "@/i18n/pages/health/guidedmeditation/pt.json";
+import en from "@/i18n/pages/health/guidedmeditation/en.json";
+import es from "@/i18n/pages/health/guidedmeditation/es.json";
+import fr from "@/i18n/pages/health/guidedmeditation/fr.json";
+import it from "@/i18n/pages/health/guidedmeditation/it.json";
+import de from "@/i18n/pages/health/guidedmeditation/de.json";
+import ru from "@/i18n/pages/health/guidedmeditation/ru.json";
+import id from "@/i18n/pages/health/guidedmeditation/id.json";
+import hi from "@/i18n/pages/health/guidedmeditation/hi.json";
+import zh from "@/i18n/pages/health/guidedmeditation/zh.json";
+import ko from "@/i18n/pages/health/guidedmeditation/ko.json";
+
+const locales = { pt, en, es, fr, it, de, ru, id, hi, zh, ko };
+
+const { lang: paramLang } = Astro.params;
+const lang = (paramLang === 'en' || !paramLang) ? 'en' : paramLang;
+
+const d = locales[lang as keyof typeof locales] || locales.en;
+
+const urlPath = lang === 'en' ? '' : `/${lang}`;
+const currentUrl = `https://taptotool.com${urlPath}/health/guided-meditation/`;
+---
+
+<ToolLayout
+  title={d.seo.title}
+  description={d.seo.description}
+  keywords={d.seo.keywords}
+  lang={lang}
+  canonical={currentUrl}
+>
+<script type="application/ld+json" slot="ld-json" set:html={JSON.stringify({
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": `${currentUrl}#software`,
+      "name": d.schema.app_name,
+      "alternateName": en.schema.app_name,
+      "url": currentUrl,
+      "applicationCategory": "UtilityApplication",
+      "operatingSystem": "Any",
+      "inLanguage": lang,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": d.ui.price_currency || "USD",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": { "@id": "https://taptotool.com/#organization" },
+      "description": d.schema.app_description
+    },
+    {
+      "@type": "HowTo",
+      "@id": `${currentUrl}#howto`,
+      "name": d.schema.howto_name,
+      "description": d.schema.howto_description,
+      "mainEntityOfPage": { "@id": `${currentUrl}#webpage` },
+      "totalTime": "PT1M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": d.content.step_1,
+          "text": d.content.step_1
+        },
+        {
+          "@type": "HowToStep",
+          "name": d.content.step_2,
+          "text": d.content.step_2
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": `${currentUrl}#webpage`,
+      "url": currentUrl,
+      "name": d.seo.title,
+      "isPartOf": { "@id": "https://taptotool.com/#website" },
+      "description": d.seo.description,
+      "breadcrumb": { "@id": `${currentUrl}#breadcrumb` },
+      "inLanguage": lang,
+      "mainEntity": { "@id": `${currentUrl}#software` }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": `${currentUrl}#breadcrumb`,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": d.schema.breadcrumb_home,
+          "item": "https://taptotool.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": d.schema.breadcrumb_current,
+          "item": currentUrl
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://taptotool.com/#website",
+      "url": "https://taptotool.com/",
+      "name": "Tap to Tool",
+      "publisher": { "@id": "https://taptotool.com/#organization" },
+      "inLanguage": lang
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://taptotool.com/#organization",
+      "name": "Tap to Tool",
+      "url": "https://taptotool.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://taptotool.com/web-app-manifest-512x512.png",
+        "width": "512",
+        "height": "512"
+      },
+      "sameAs": [
+        "https://www.youtube.com/@TaptoTool",
+        "https://www.youtube.com/@TaptoTool-English"
+      ]
+    }
+  ]
+})}>
+</script>
+
+  <div id="mg-app" data-i18n={JSON.stringify(d.ui)}>
+    <div class="mg-coluna-principal">
+      <div class="mg-config-container">
+        <h2 class="mg-titulo-ferramenta"><i class="fa-solid fa-spa" aria-hidden="true"></i> {d.ui.titulo_ferramenta}</h2>
+        
+        <div class="mg-grupo-campo">
+          <label for="mg-seletor-tecnica">{d.ui.label_tecnica}</label>
+          <select id="mg-seletor-tecnica">
+            <option value="quadrada">{d.ui.opcao_quadrada}</option>
+            <option value="478">{d.ui.opcao_478}</option>
+            <option value="coerencia">{d.ui.opcao_coerencia}</option>
+            <option value="calmante">{d.ui.opcao_calmante}</option>
+            <option value="triangular">{d.ui.opcao_triangular}</option>
+            <option value="wimhof">{d.ui.opcao_wimhof}</option>
+          </select>
+        </div>
+
+        <p id="mg-aviso-wimhof" class="mg-aviso mg-aviso-seguranca" role="alert" hidden>{d.ui.aviso_seguranca_wimhof}</p>
+
+        <div class="mg-grupo-campo">
+          <label for="mg-seletor-duracao">{d.ui.label_duracao}</label>
+          <select id="mg-seletor-duracao">
+            <option value="1">{d.ui.duracao_1_rodada}</option>
+            <option value="3">{d.ui.duracao_3_rodadas}</option>
+            <option value="5" selected>{d.ui.duracao_5_rodadas}</option>
+            <option value="10">{d.ui.duracao_10_rodadas}</option>
+            <option value="15">{d.ui.duracao_15_rodadas}</option>
+            <option value="personalizado">{d.ui.duracao_personalizada}</option>
+          </select>
+        </div>
+
+        <div class="mg-grupo-campo" id="mg-container-input-rodadas" hidden>
+          <label for="mg-input-rodadas-personalizadas">{d.ui.label_duracao}</label>
+          <input id="mg-input-rodadas-personalizadas" type="number" min="1" max="100" value="5" placeholder={d.ui.placeholder_rodadas_personalizadas}>
+        </div>
+
+        <div class="mg-grupo-checkbox">
+          <label>
+            <input type="checkbox" id="mg-voz-ativa" checked>
+            {d.ui.label_voz}
+          </label>
+          <label>
+            <input type="checkbox" id="mg-som-sino" checked>
+            {d.ui.label_sino}
+          </label>
+        </div>
+
+        <p id="mg-aviso-voz" class="mg-aviso" role="alert" hidden>{d.ui.aviso_sem_voz}</p>
+
+        <div class="mg-botoes-acao">
+          <button id="mg-btn-iniciar" type="button" class="mg-btn-principal">{d.ui.btn_iniciar}</button>
+          <button id="mg-btn-parar" type="button" class="mg-btn-secundario" hidden>{d.ui.btn_parar}</button>
+        </div>
+      </div>
+
+      <div class="mg-painel-meditacao" aria-live="polite">
+        <div class="mg-fundo-decorativo">
+          <div class="mg-onda mg-onda-1"></div>
+          <div class="mg-onda mg-onda-2"></div>
+        </div>
+        <div id="mg-circulo-visual" class="mg-circulo">
+          <div class="mg-circulo-conteudo">
+            <span id="mg-texto-fase">{d.ui.fase_prepare}</span>
+            <span id="mg-contagem-fase"></span>
+          </div>
+        </div>
+        
+        <div class="mg-info-tempo">
+          <span>{d.ui.tempo_restante_label}</span>
+          <span id="mg-tempo-restante">0</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="mg-secao-diario">
+      <h3>{d.ui.titulo_diario}</h3>
+      <div class="mg-estatisticas">
+        <div class="mg-stat-card">
+          <span id="mg-stat-minutos">0</span>
+          <span class="mg-stat-label">{d.ui.total_minutos_label}</span>
+        </div>
+        <div class="mg-stat-card">
+          <span id="mg-stat-sessoes">0</span>
+          <span class="mg-stat-label">{d.ui.total_sessoes_label}</span>
+        </div>
+      </div>
+
+      <div id="mg-lista-diario" class="mg-lista"></div>
+
+      <button id="mg-btn-limpar-diario" type="button" class="mg-btn-perigo">{d.ui.btn_limpar_diario}</button>
+    </div>
+  </div>
+
+  <article id="description-area" slot="SEO">
+      <header>
+          <h1>{d.content.h1_seo}</h1>
+          <p>{d.content.intro_text}</p>
+      </header>
+      <section>
+          <h2>{d.content.usage_title}</h2>
+          <ol>
+              <li>{d.content.step_1}</li>
+              <li>{d.content.step_2}</li>
+          </ol>
+      </section>
+      <section>
+          <h2>{d.content.why_use_title}</h2>
+          <p>{d.content.why_use_intro}</p>
+          <ul>
+              <li><span class="title-list">{d.content.benefit_1_title}</span><p>- {d.content.benefit_1_text}</p></li>
+              <li><span class="title-list">{d.content.benefit_2_title}</span><p>- {d.content.benefit_2_text}</p></li>
+              <li><span class="title-list">{d.content.benefit_3_title}</span><p>- {d.content.benefit_3_text}</p></li>
+              <li><span class="title-list">{d.content.benefit_4_title}</span><p>- {d.content.benefit_4_text}</p></li>
+          </ul>
+      </section>
+      <footer>
+          <div class="share-buttons">
+              <p>{d.content.footer_text}</p>
+          </div>
+      </footer>
+  </article>
+
+  <script>
+    import '@/assets/scripts/imports/guidedmeditation.js';
+  </script>
+</ToolLayout>

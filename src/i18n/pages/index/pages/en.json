@@ -44,7 +44,7 @@
       "click_counter": "Click counter",
       "reactiontimetest": "Reaction Test",
       "contadordecps": "CPS Test",
-      "contadordeerroseacertos": "Score Counter"
+      "errorandsuccesscounter": "Score Counter"
     },
     "assets_tools": {
       "icons": "Icons Library"
@@ -71,6 +71,9 @@
     "art_tools": {
       "colorpalettegenerator": "Palette Generator",
       "colorwheel": "Color Wheel"
+    },
+    "health_tools": {
+      "guidedmeditation": "Guided Meditation"
     }
   }
 }

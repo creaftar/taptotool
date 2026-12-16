@@ -44,7 +44,7 @@
       "click_counter": "点击计数器",
       "reactiontimetest": "反应测试",
       "contadordecps": "CPS测试",
-      "contadordeerroseacertos": "对错计数器"
+      "errorandsuccesscounter": "对错计数器"
     },
     "assets_tools": {
       "icons": "图标资源库"
@@ -71,6 +71,9 @@
     "art_tools": {
       "colorpalettegenerator": "调色板生成器",
       "colorwheel": "色轮"
+    },
+    "health_tools": {
+      "guidedmeditation": "引导冥想"
     }
   }
 }
