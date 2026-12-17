@@ -25,7 +25,7 @@
       "alarm_clock": "ऑनलाइन अलार्म घड़ी",
       "stopwatch": "ऑनलाइन स्टॉपवॉच",
       "timer": "ऑनलाइन टाइमर",
-      "contadordeestudos": "अध्ययन टाइमर",
+      "studytimer": "अध्ययन टाइमर",
       "pomodorotimer": "पोमोडोरो तकनीक"
     },
     "encrypt_tools": {
@@ -57,7 +57,8 @@
       "pdftopng": "PDF से PNG"
     },
     "date_tools": {
-      "daycounter": "दिनों की गणना"
+      "daycounter": "दिन काउंटर",
+      "calendar": "कैलेंडर"
     },
     "games_tools": {
       "scorecounter": "स्कोर काउंटर",

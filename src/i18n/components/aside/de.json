@@ -18,7 +18,7 @@
     "crossword": "Kreuzworträtsel online erstellen",
     "word_search": "Wortsuche online erstellen",
     "passwordgenerator": "Passwort-Generator",
-    "dice": "Online-Würfel",
+    "dice": "Online Würfel",
     "sortlist": "Online-Zufallsgenerator",
     "pngtopdf": "PNG zu PDF",
     "linkgenerator": "Link-Generator",
@@ -28,7 +28,7 @@
     "namegenerator": "Namensgenerator",
     "daycounter": "Tagezähler",
     "reactiontimetest": "Reaktionstest",
-    "contadordeestudos": "Lernzeitzähler",
+    "studytimer": "Lernzeitzähler",
     "contadordecps": "CPS-Test",
     "errorandsuccesscounter": "Fehler- und Richtzähler",
     "bytescounter": "Byte-Zähler",
@@ -43,6 +43,7 @@
     "wordle": "Wordle",
     "colorpalettegenerator": "Farben-Generator",
     "colorwheel": "Farbkreis",
-    "guidedmeditation": "Geführte Meditation"
+    "guidedmeditation": "Geführte Meditation",
+    "calendar": "Kalender"
   }
 }

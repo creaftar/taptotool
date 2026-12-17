@@ -18,7 +18,7 @@
     "crossword": "Create crosswords online",
     "word_search": "Create word search online",
     "passwordgenerator": "Password Generator",
-    "dice": "Online Dice Roller",
+    "dice": "Online Dice",
     "sortlist": "Online Random Picker",
     "pngtopdf": "PNG to PDF",
     "linkgenerator": "Link Generator",
@@ -28,7 +28,7 @@
     "namegenerator": "Name Generator",
     "daycounter": "Day Counter",
     "reactiontimetest": "Reaction Test",
-    "contadordeestudos": "Study Timer",
+    "studytimer": "Study Timer",
     "contadordecps": "CPS Test",
     "errorandsuccesscounter": "Score Counter",
     "bytescounter": "Byte Counter",
@@ -43,6 +43,7 @@
     "wordle": "Wordle",
     "colorpalettegenerator": "Palette Generator",
     "colorwheel": "Color Wheel",
-    "guidedmeditation": "Guided Meditation"
+    "guidedmeditation": "Guided Meditation",
+    "calendar": "Calendars"
   }
 }

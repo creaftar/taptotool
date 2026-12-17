@@ -1,0 +1,46 @@
+{
+  "seo": {
+    "title": "Timer per lo Studio Online - Tap to Tool",
+    "description": "Cronometra i blocchi di studio per materia con cronologia salvata nel database del browser. Gratuito, direttamente online e senza registrazione.",
+    "keywords": "timer per lo studio, cronometro studio, organizzare tempo di studio, controllo tempo per materia"
+  },
+  "schema": {
+    "app_name": "Timer per lo Studio",
+    "app_description": "Strumento online gratuito per cronometrare blocchi di studio per materia e tracciare il tempo investito con salvataggio locale in IndexedDB.",
+    "howto_name": "Come usare il Timer per lo Studio",
+    "howto_description": "Guida passo passo per cronometrare le ore di studio per materia.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Timer per lo Studio"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "rotulo_disciplina": "📖 Materia o Disciplina:",
+    "placeholder_disciplina": "Es: Matematica, Storia...",
+    "botao_iniciar": "Avvia",
+    "botao_pausar": "Pausa",
+    "botao_parar": "Termina Blocco",
+    "botao_limpar": "Azzera Sessione",
+    "rotulo_tempo_atual": "Tempo del Blocco:",
+    "rotulo_historico": "Cronologia Blocchi della Sessione",
+    "rotulo_total_sessao": "Tempo Totale di Studio:",
+    "mensagem_sem_registros": "Nessun blocco registrato in questa sessione."
+  },
+  "content": {
+    "h1_seo": "Timer per lo Studio",
+    "intro_text": "Mantieni la concentrazione e gestisci le tue ore di studio in modo semplice. Cronometra i blocchi di studio per materia e monitora i tuoi progressi con una cronologia salvata in sicurezza nel database locale del tuo browser.",
+    "usage_title": "Come usare il cronometro da studio",
+    "step_1": "Digita il nome della materia o della disciplina che intendi studiare nell'apposito campo.",
+    "step_2": "Usa 'Avvia' per iniziare il conteggio, 'Pausa' per le interruzioni e 'Termina Blocco' per registrare e salvare in modo permanente il tempo studiato nel tuo browser.",
+    "why_use_title": "Perché usare il nostro timer per lo studio?",
+    "why_use_intro": "Una soluzione leggera e pratica per chi ha bisogno di organizzare il proprio tempo di concentrazione senza complicazioni.",
+    "benefit_1_title": "100% Gratuito",
+    "benefit_1_text": "Usa tutte le funzioni liberamente, senza costi o commissioni nascoste.",
+    "benefit_2_title": "Senza Registrazione",
+    "benefit_2_text": "Apri la pagina e inizia subito a cronometrare, senza dover creare account.",
+    "benefit_3_title": "Privacy Garantita",
+    "benefit_3_text": "Tutto viene eseguito nel tuo browser e la cronologia viene salvata localmente in IndexedDB, senza inviare dati a server esterni.",
+    "benefit_4_title": "Focus sulla Materia",
+    "benefit_4_text": "Suddividi il tuo tempo per materia e scopri esattamente quanto tempo hai dedicato a ciascuna.",
+    "footer_text": "Tap to Tool — Strumenti rapidi e gratuiti direttamente nel tuo browser."
+  }
+}

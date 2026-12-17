@@ -25,7 +25,7 @@
       "alarm_clock": "온라인 알람시계",
       "stopwatch": "온라인 스톱워치",
       "timer": "온라인 타이머",
-      "contadordeestudos": "공부 타이머",
+      "studytimer": "공부 타이머",
       "pomodorotimer": "포모도로 기법"
     },
     "encrypt_tools": {
@@ -57,7 +57,8 @@
       "pdftopng": "PDF PNG 변환"
     },
     "date_tools": {
-      "daycounter": "날짜 계산기"
+      "daycounter": "날짜 계산기",
+      "calendar": "달력"
     },
     "games_tools": {
       "scorecounter": "점수 카운터",

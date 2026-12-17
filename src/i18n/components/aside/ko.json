@@ -18,7 +18,7 @@
     "crossword": "온라인 십자말풀이 만들기",
     "word_search": "온라인 단어 찾기 만들기",
     "passwordgenerator": "비밀번호 생성기",
-    "dice": "온라인 주사위 굴리기",
+    "dice": "온라인 주사위",
     "sortlist": "온라인 랜덤 추첨기",
     "pngtopdf": "PNG를 PDF로 변환",
     "linkgenerator": "링크 생성기",
@@ -28,7 +28,7 @@
     "namegenerator": "이름 생성기",
     "daycounter": "날짜 계산기",
     "reactiontimetest": "반응 속도 테스트",
-    "contadordeestudos": "공부 타이머",
+    "studytimer": "공부 타이머",
     "contadordecps": "CPS 테스트",
     "errorandsuccesscounter": "정오답 카운터",
     "bytescounter": "바이트 카운터",
@@ -43,6 +43,7 @@
     "wordle": "Wordle",
     "colorpalettegenerator": "팔레트 생성기",
     "colorwheel": "컬러 휠",
-    "guidedmeditation": "가이드 명상"
+    "guidedmeditation": "가이드 명상",
+    "calendar": "달력"
   }
 }

@@ -28,7 +28,7 @@
     "namegenerator": "Gerador de Nomes",
     "daycounter": "Contador de Dias",
     "reactiontimetest": "Teste de Reação",
-    "contadordeestudos": "Contador de Estudos",
+    "studytimer": "Contador de Estudos",
     "contadordecps": "Teste de CPS",
     "errorandsuccesscounter": "Contador de Erros e Acertos",
     "bytescounter": "Contador de Bytes",
@@ -43,6 +43,7 @@
     "wordle": "Wordle",
     "colorpalettegenerator": "Gerador de Paleta",
     "colorwheel": "Círculo Cromático",
-    "guidedmeditation": "Meditação Guiada"
+    "guidedmeditation": "Meditação Guiada",
+    "calendar": "Calendários"
   }
 }

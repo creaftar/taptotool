@@ -25,7 +25,7 @@
       "alarm_clock": "Sveglia online",
       "stopwatch": "Cronometro online",
       "timer": "Timer online",
-      "contadordeestudos": "Timer Studio",
+      "studytimer": "Timer Studio",
       "pomodorotimer": "Tecnica del Pomodoro"
     },
     "encrypt_tools": {
@@ -57,7 +57,8 @@
       "pdftopng": "Da PDF a PNG"
     },
     "date_tools": {
-      "daycounter": "Contatore di Giorni"
+      "daycounter": "Contatore di Giorni",
+      "calendar": "Calendari"
     },
     "games_tools": {
       "scorecounter": "Segnapunti",

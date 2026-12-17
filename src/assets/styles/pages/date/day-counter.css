@@ -52,8 +52,15 @@
   font-weight: 500;
 }
 
+#dc-app .dc-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
 #dc-app input[type="date"] {
   padding: 12px;
+  padding-right: 40px;
   background-color: var(--fundo-card);
   border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
   border-radius: 8px;
@@ -63,6 +70,30 @@
   width: 100%;
   box-sizing: border-box;
   transition: border-color 0.2s;
+}
+
+/* Oculta o ícone nativo do navegador para usar o ícone customizado do Font Awesome */
+#dc-app input[type="date"]::-webkit-calendar-picker-indicator {
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 40px;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+#dc-app .dc-input-icon {
+  position: absolute;
+  right: 14px;
+  color: rgba(var(--padrao), 1);
+  pointer-events: none;
+  font-size: 16px;
+}
+
+#dc-app input[type="date"]:focus-visible + .dc-input-icon {
+  color: var(--destaque);
 }
 
 #dc-app input[type="date"]:focus-visible {

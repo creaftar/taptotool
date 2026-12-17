@@ -1,0 +1,46 @@
+{
+  "seo": {
+    "title": "Online Lernzeitzähler - Tap to Tool",
+    "description": "Lerneinheiten nach Fach stoppen mit im Browser gespeicherten Verlauf. Kostenlos, direkt im Browser und ohne Registrierung.",
+    "keywords": "lernzeitzähler, lerneinheiten stoppen, lernzeit erfassen, studienzeit timer, lernzeit nach fach"
+  },
+  "schema": {
+    "app_name": "Lernzeitzähler",
+    "app_description": "Kostenloses Online-Tool zum Stoppen von Lerneinheiten nach Fach und zur Überwachung der investierten Zeit mit lokaler Speicherung.",
+    "howto_name": "Wie man den Lernzeitzähler benutzt",
+    "howto_description": "Schritt-für-Schritt-Anleitung zum Messen deiner Lernzeit nach Fächern.",
+    "breadcrumb_home": "Startseite",
+    "breadcrumb_current": "Lernzeitzähler"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "rotulo_disciplina": "📖 Fach oder Thema:",
+    "placeholder_disciplina": "Z. B. Mathematik, Geschichte...",
+    "botao_iniciar": "Starten",
+    "botao_pausar": "Pausieren",
+    "botao_parar": "Einheit beenden",
+    "botao_limpar": "Sitzung zurücksetzen",
+    "rotulo_tempo_atual": "Zeit der Einheit:",
+    "rotulo_historico": "Verlauf der Sitzungseinheiten",
+    "rotulo_total_sessao": "Gesamte Lernzeit:",
+    "mensagem_sem_registros": "Noch keine Einheiten in dieser Sitzung aufgezeichnet."
+  },
+  "content": {
+    "h1_seo": "Lernzeitzähler",
+    "intro_text": "Behalte den Fokus und verwalte deine Lernstunden ganz einfach. Stoppe Lerneinheiten nach Fach und verfolge deine Leistung mit einem sicher im lokalen Browser-Datenbank gespeicherten Verlauf.",
+    "usage_title": "Wie man den Lerntimer benutzt",
+    "step_1": "Gib den Namen des Faches oder Themas, das du lernen möchtest, in das angegebene Feld ein.",
+    "step_2": "Verwende 'Starten', um die Zeit zu messen, 'Pausieren' für Pausen und 'Einheit beenden', um die lernzeit dauerhaft in deinem Browser zu erfassen und zu speichern.",
+    "why_use_title": "Warum unseren Lernzeitzähler nutzen?",
+    "why_use_intro": "Eine leichte und praktische Lösung für alle, die ihre Fokuszeit unkompliziert organisieren möchten.",
+    "benefit_1_title": "100% Kostenlos",
+    "benefit_1_text": "Nutze alle Funktionen frei, ohne versteckte Kosten oder Gebühren.",
+    "benefit_2_title": "Ohne Registrierung",
+    "benefit_2_text": "Öffne die Seite und beginne sofort mit der Zeitmessung, ohne ein Konto erstellen zu müssen.",
+    "benefit_3_title": "Garantierte Privatsphäre",
+    "benefit_3_text": "Alles läuft in deinem Browser und der Verlauf wird lokal in IndexedDB gespeichert, ohne Daten an externe Server zu senden.",
+    "benefit_4_title": "Fokus auf das Fach",
+    "benefit_4_text": "Teile deine Zeit nach Fächern auf und sieh genau, wie viel Zeit du in jedes einzelne investiert hast.",
+    "footer_text": "Tap to Tool — Schnelle und kostenlose Tools direkt in deinem Browser."
+  }
+}

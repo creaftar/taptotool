@@ -232,3 +232,15 @@
 .fa-spa:before {
     content: "\f5bb";
 }
+.fa-chevron-left:before {
+    content: "\f053";
+}
+.fa-chevron-right:before {
+    content: "\f054";
+}
+.fa-calendar-days:before {
+    content: "\f073";
+}
+.fa-calendar:before {
+    content: "\f133";
+}

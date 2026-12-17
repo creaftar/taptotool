@@ -28,7 +28,7 @@
     "namegenerator": "Generator Nama",
     "daycounter": "Penghitung Hari",
     "reactiontimetest": "Tes Kecepatan Reaksi",
-    "contadordeestudos": "Penghitung Studi",
+    "studytimer": "Penghitung Studi",
     "contadordecps": "Tes CPS",
     "errorandsuccesscounter": "Penghitung Benar dan Salah",
     "bytescounter": "Penghitung Byte",
@@ -43,6 +43,7 @@
     "wordle": "Wordle",
     "colorpalettegenerator": "Generator Palet",
     "colorwheel": "Roda Warna",
-    "guidedmeditation": "Meditasi Terpandu"
+    "guidedmeditation": "Meditasi Terpandu",
+    "calendar": "Kalender"
   }
 }

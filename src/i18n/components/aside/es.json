@@ -18,7 +18,7 @@
     "crossword": "Crear crucigramas online",
     "word_search": "Crear sopa de letras online",
     "passwordgenerator": "Generador de Contraseñas",
-    "dice": "Dados Online",
+    "dice": "Dados en Línea",
     "sortlist": "Sorteador Online",
     "pngtopdf": "PNG a PDF",
     "linkgenerator": "Generador de Enlaces",
@@ -28,7 +28,7 @@
     "namegenerator": "Generador de Nombres",
     "daycounter": "Contador de Días",
     "reactiontimetest": "Test de Reacción",
-    "contadordeestudos": "Contador de Estudio",
+    "studytimer": "Contador de Estudio",
     "contadordecps": "Test de CPS",
     "errorandsuccesscounter": "Contador de Aciertos y Errores",
     "bytescounter": "Contador de Bytes",
@@ -43,6 +43,7 @@
     "wordle": "Wordle",
     "colorpalettegenerator": "Generador de Paletas",
     "colorwheel": "Círculo Cromático",
-    "guidedmeditation": "Meditación Guiada"
+    "guidedmeditation": "Meditación Guiada",
+    "calendar": "Calendarios"
   }
 }

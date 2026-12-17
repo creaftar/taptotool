@@ -1,46 +1,47 @@
 {
   "seo": {
-    "title": "Dados Online - Tirar Dados Aleatorios - Tap to Tool",
-    "description": "Simula el lanzamiento de dados online de forma gratuita. Elige la cantidad de dados y el número de caras para sorteos rápidos y justos.",
-    "keywords": "dados online, tirar dados, simulador de dados, sorteo de dados, dados aleatorios, d6, d20"
+    "title": "Dados en Línea - Tirar Dados Aleatorios - Tap to Tool",
+    "description": "Simula el lanzamiento de dados en línea de forma gratuita. Elige la cantidad de dados y el número de caras para sorteos rápidos y justos.",
+    "keywords": "dados en línea, tirar dados, simulador de dados, sorteo de dados, dados aleatorios, d6, d20"
   },
   "schema": {
-    "app_name": "Dados Online",
+    "app_name": "Dados en Línea",
     "app_description": "Herramienta sencilla para simular el lanzamiento de múltiples dados con caras personalizables.",
     "howto_name": "Cómo usar el simulador de dados",
     "howto_description": "Define la cantidad de dados y el número de caras, haz clic en lanzar y mira los resultados al instante.",
     "breadcrumb_home": "Inicio",
-    "breadcrumb_current": "Dados Online"
+    "breadcrumb_current": "Dados en Línea"
   },
   "ui": {
     "price_currency": "EUR",
-    "label_qtd_dados": "Cantidad de dados",
-    "label_faces_dado": "Caras por dado",
-    "btn_lancar": "Lanzar dados",
+    "label_qtd_dados": "Cantidad de Dados",
+    "label_faces_dado": "Caras por Dado",
+    "btn_lancar": "Lanzar Dados",
     "btn_limpar": "Limpiar",
-    "resultado_titulo": "Resultado del lanzamiento",
-    "soma_total": "Suma total: ",
+    "resultado_titulo": "Resultado del Lanzamiento",
+    "soma_total": "Suma Total: ",
     "erro_valor_invalido": "Por favor, introduce valores válidos (mínimo 1).",
     "erro_limite_maximo": "Límite máximo de 100 dados por lanzamiento.",
+    "erro_limite_faces": "El número máximo de caras permitido es 10 000.",
     "placeholder_qtd": "Ej: 2",
     "placeholder_faces": "Ej: 6"
   },
   "content": {
-    "h1_seo": "Dados Online: Simulador de Lanzamiento Aleatorio",
-    "intro_text": "¿Necesitas un resultado aleatorio para un juego de mesa o RPG? Nuestra herramienta de dados online te permite lanzar tantos dados como quieras, con cualquier número de caras, todo al instante en tu navegador.",
+    "h1_seo": "Dados en Línea: Simulador de Lanzamiento Aleatorio",
+    "intro_text": "¿Necesitas un resultado aleatorio para un juego de mesa o rol (RPG)? nuestra herramienta de dados en línea te permite lanzar tantos dados como quieras, con cualquier número de caras, todo al instante en tu navegador.",
     "usage_title": "Cómo funciona",
     "step_1": "Elige la cantidad de dados que deseas lanzar simultáneamente.",
-    "step_2": "Define el número de caras de cada dado (por ejemplo, 6 para dados comunes o 20 para RPG).",
+    "step_2": "Define el número de caras de cada dado (por ejemplo, 6 para dados comunes o 20 para RPG, respetando el límite máximo).",
     "why_use_title": "¿Por qué usar nuestro simulador de dados?",
     "why_use_intro": "Una alternativa práctica y digital para quienes no tienen dados físicos a mano.",
-    "benefit_1_title": "Totalmente gratis",
-    "benefit_1_text": "Usa la herramienta tantas veces como quieras sin costes ni registros.",
+    "benefit_1_title": "Totalmente Gratis",
+    "benefit_1_text": "Usa la herramienta tantas veces como quieras sin costos ni registros.",
     "benefit_2_title": "Personalizable",
-    "benefit_2_text": "Crea dados de cualquier tamaño, desde el clásico D6 hasta dados de 100 caras.",
-    "benefit_3_title": "Privacidad total",
+    "benefit_2_text": "Crea dados de cualquier tamaño, desde el clásico D6 hasta dados de 10 000 caras.",
+    "benefit_3_title": "Privacidad Total",
     "benefit_3_text": "Todo se ejecuta localmente en tu navegador; ningún dato se envía a servidores.",
-    "benefit_4_title": "Suma automática",
-    "benefit_4_text": "No pierdas tiempo sumando; la herramienta entrega el total de los lanzamientos al instante.",
+    "benefit_4_title": "Suma Automática",
+    "benefit_4_text": "No pierdas tiempo sumando; la herramienta calcula el total de los lanzamientos al instante.",
     "footer_text": "Herramienta de sorteo aleatorio desarrollada para ser rápida, ligera y segura."
   }
 }

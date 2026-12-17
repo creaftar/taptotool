@@ -119,10 +119,10 @@ const getActiveId = (idPagina: string) => (paginaCerta === idPagina ? "opcaoAtiv
       </a>
     </div>
 
-    <div class="opcaoAside" data-pagina="contador-de-estudos" id={getActiveId("contador-de-estudos")}>
-      <a href={`${urlPrefix}/time/contador-de-estudos/`} aria-label={d.aside.contadordeestudos}>
+    <div class="opcaoAside" data-pagina="study-timer" id={getActiveId("study-timer")}>
+      <a href={`${urlPrefix}/time/study-timer/`} aria-label={d.aside.studytimer}>
         <i class="fa-solid fa-graduation-cap aside-icon"></i>
-        <p class="aside-text-icon">{d.aside.contadordeestudos}</p>
+        <p class="aside-text-icon">{d.aside.studytimer}</p>
       </a>
     </div>
 
@@ -260,6 +260,13 @@ const getActiveId = (idPagina: string) => (paginaCerta === idPagina ? "opcaoAtiv
       <a href={`${urlPrefix}/date/day-counter/`} aria-label={d.aside.daycounter}>
         <i class="fa-solid fa-calendar-days aside-icon"></i>
         <p class="aside-text-icon">{d.aside.daycounter}</p>
+      </a>
+    </div>
+
+    <div class="opcaoAside" data-pagina="calendar" id={getActiveId("calendar")}>
+      <a href={`${urlPrefix}/date/calendar/`} aria-label={d.aside.calendar}>
+        <i class="fa-solid fa-calendar-days aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.calendar}</p>
       </a>
     </div>
 

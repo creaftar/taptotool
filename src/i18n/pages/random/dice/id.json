@@ -1,14 +1,14 @@
 {
   "seo": {
     "title": "Dadu Online - Lempar Dadu Acak - Tap to Tool",
-    "description": "Simulasikan lemparan dadu online secara gratis. Pilih jumlah dadu dan sisi untuk pengundian yang cepat dan adil.",
+    "description": "Simulasikan pelemparan dadu secara online gratis. Pilih jumlah dadu dan sisi untuk undian yang cepat dan adil.",
     "keywords": "dadu online, lempar dadu, simulator dadu, undian dadu, dadu acak, d6, d20"
   },
   "schema": {
     "app_name": "Dadu Online",
-    "app_description": "Alat sederhana untuk mensimulasikan lemparan beberapa dadu dengan jumlah sisi yang dapat disesuaikan.",
-    "howto_name": "Cara menggunakan simulator dadu",
-    "howto_description": "Tentukan jumlah dadu dan jumlah sisi, klik lempar dan lihat hasilnya secara instan.",
+    "app_description": "Alat sederhana untuk mensimulasikan pelemparan beberapa dadu dengan sisi yang dapat disesuaikan.",
+    "howto_name": "Cara Menggunakan Simulator Dadu",
+    "howto_description": "Tentukan jumlah dadu dan jumlah sisi, klik lempar, dan lihat hasilnya secara instan.",
     "breadcrumb_home": "Beranda",
     "breadcrumb_current": "Dadu Online"
   },
@@ -17,30 +17,31 @@
     "label_qtd_dados": "Jumlah Dadu",
     "label_faces_dado": "Sisi per Dadu",
     "btn_lancar": "Lempar Dadu",
-    "btn_limpar": "Bersihkan",
+    "btn_limpar": "Hapus",
     "resultado_titulo": "Hasil Lemparan",
     "soma_total": "Total Jumlah: ",
     "erro_valor_invalido": "Harap masukkan nilai yang valid (minimal 1).",
-    "erro_limite_maximo": "Batas maksimal 100 dadu per lemparan.",
-    "placeholder_qtd": "Contoh: 2",
-    "placeholder_faces": "Contoh: 6"
+    "erro_limite_maximo": "Batas maksimum 100 dadu per lemparan.",
+    "erro_limite_faces": "Jumlah sisi maksimum yang diizinkan adalah 10.000.",
+    "placeholder_qtd": "Cth: 2",
+    "placeholder_faces": "Cth: 6"
   },
   "content": {
-    "h1_seo": "Dadu Online: Simulator Lemparan Acak",
-    "intro_text": "Butuh hasil acak untuk permainan papan atau RPG? Alat dadu online kami memungkinkan Anda melempar dadu sebanyak yang Anda inginkan, dengan jumlah sisi berapa pun, semuanya secara instan di browser Anda.",
-    "usage_title": "Cara kerja",
+    "h1_seo": "Dadu Online: Simulator Pelemparan Acak",
+    "intro_text": "Butuh hasil acak untuk permainan papan atau RPG? Alat dadu online kami memungkinkan Anda melempar dadu sebanyak yang Anda inginkan, dengan jumlah sisi berapa pun, semuanya secara instan di peramban Anda.",
+    "usage_title": "Cara Kerja",
     "step_1": "Pilih jumlah dadu yang ingin Anda lempar secara bersamaan.",
-    "step_2": "Tentukan jumlah sisi setiap dadu (misalnya, 6 untuk dadu biasa atau 20 untuk RPG).",
-    "why_use_title": "Mengapa menggunakan simulator dadu kami?",
-    "why_use_intro": "Alternatif praktis dan digital bagi mereka yang tidak memiliki dadu fisik.",
+    "step_2": "Tentukan jumlah sisi pada setiap dadu (misalnya, 6 untuk dadu biasa atau 20 untuk RPG, sesuai dengan batas maksimum).",
+    "why_use_title": "Mengapa Menggunakan Simulator Dadu Kami?",
+    "why_use_intro": "Alternatif digital yang praktis bagi mereka yang tidak memiliki dadu fisik.",
     "benefit_1_title": "Sepenuhnya Gratis",
-    "benefit_1_text": "Gunakan alat ini sesering yang Anda mau tanpa biaya atau pendaftaran.",
+    "benefit_1_text": "Gunakan alat ini sepuasnya tanpa biaya atau pendaftaran.",
     "benefit_2_title": "Dapat Disesuaikan",
-    "benefit_2_text": "Buat dadu dengan ukuran apa pun, mulai dari D6 klasik hingga dadu 100 sisi.",
-    "benefit_3_title": "Privasi Total",
-    "benefit_3_text": "Semuanya berjalan secara lokal di browser Anda; tidak ada data yang dikirim ke server.",
+    "benefit_2_text": "Buat dadu dengan ukuran apa saja, mulai dari D6 klasik hingga dadu 10.000 sisi.",
+    "benefit_3_title": "Privasi Penuh",
+    "benefit_3_text": "Semuanya berjalan secara lokal di peramban Anda; tidak ada data yang dikirim ke server.",
     "benefit_4_title": "Penjumlahan Otomatis",
-    "benefit_4_text": "Jangan buang waktu menghitung; alat ini memberikan total lemparan secara langsung.",
-    "footer_text": "Alat pengundian acak yang dikembangkan agar cepat, ringan, dan aman."
+    "benefit_4_text": "Jangan buang waktu menghitung; alat ini langsung memberikan total dari lemparan Anda.",
+    "footer_text": "Alat undian acak yang dirancang agar cepat, ringan, dan aman."
   }
 }

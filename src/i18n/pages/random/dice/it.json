@@ -1,12 +1,12 @@
 {
   "seo": {
-    "title": "Dadi Online - Lancio di Dadi Virtuali - Tap to Tool",
-    "description": "Simula il lancio di dadi online gratuitamente. Scegli il numero di dadi e le facce per estrazioni rapide, eque e casuali.",
+    "title": "Dadi Online - Lancia Dadi Casuali - Tap to Tool",
+    "description": "Simula il lancio di dadi online gratuitamente. Scegli la quantità di dadi e il numero di facce per estrazioni rapide e giuste.",
     "keywords": "dadi online, lanciare dadi, simulatore di dadi, estrazione dadi, dadi casuali, d6, d20"
   },
   "schema": {
     "app_name": "Dadi Online",
-    "app_description": "Strumento semplice per simulare il lancio di dadi multipli con facce personalizzabili.",
+    "app_description": "Semplice strumento per simulare il lancio di molteplici dadi con facce personalizzabili.",
     "howto_name": "Come usare il simulatore di dadi",
     "howto_description": "Imposta la quantità di dadi e il numero di facce, clicca su lancia e visualizza i risultati istantaneamente.",
     "breadcrumb_home": "Home",
@@ -16,31 +16,32 @@
     "price_currency": "EUR",
     "label_qtd_dados": "Numero di Dadi",
     "label_faces_dado": "Facce per Dado",
-    "btn_lancar": "Lancia Dadi",
+    "btn_lancar": "Lancia i Dadi",
     "btn_limpar": "Pulisci",
     "resultado_titulo": "Risultato del Lancio",
     "soma_total": "Somma Totale: ",
-    "erro_valor_invalido": "Per favore, inserisci valori validi (minimo 1).",
+    "erro_valor_invalido": "Inserisci valori validi (minimo 1).",
     "erro_limite_maximo": "Limite massimo di 100 dadi per lancio.",
+    "erro_limite_faces": "Il numero massimo di facce consentito è 10.000.",
     "placeholder_qtd": "Es: 2",
     "placeholder_faces": "Es: 6"
   },
   "content": {
     "h1_seo": "Dadi Online: Simulatore di Lancio Casuale",
-    "intro_text": "Hai bisogno di un risultato casuale per un gioco da tavolo o un GDR? Il nostro strumento di dadi online ti permette di lanciare quanti dadi vuoi, con qualsiasi numero di facce, tutto istantaneamente nel tuo browser.",
+    "intro_text": "Hai bisogno di un risultato casuale per un gioco da tavolo o un GDR? Il nostro strumento di dadi online ti permette di lanciare quanti dadi desideri, con qualsiasi numero di facce, il tutto istantaneamente nel tuo browser.",
     "usage_title": "Come funziona",
-    "step_1": "Scegli la quantità di dadi che desideri lanciare simultaneamente.",
-    "step_2": "Definisci il numero di facce di ogni dado (ad esempio, 6 per dadi comuni o 20 per GDR).",
+    "step_1": "Scegli la quantità di dadi che desideri lanciare contemporaneamente.",
+    "step_2": "Imposta il numero di facce di ciascun dado (ad esempio, 6 per i dadi comuni o 20 per i GDR, rispettando il limite massimo).",
     "why_use_title": "Perché usare il nostro simulatore di dadi?",
     "why_use_intro": "Un'alternativa pratica e digitale per chi non ha dadi fisici a portata di mano.",
-    "benefit_1_title": "Totalmente Gratuito",
+    "benefit_1_title": "Completamente Gratuito",
     "benefit_1_text": "Usa lo strumento quante volte vuoi senza costi o registrazioni.",
     "benefit_2_title": "Personalizzabile",
-    "benefit_2_text": "Crea dadi di qualsiasi dimensione, dal classico D6 fino a dadi da 100 facce.",
+    "benefit_2_text": "Crea dadi di qualsiasi dimensione, dal classico D6 ai dadi da 10.000 facce.",
     "benefit_3_title": "Privacy Totale",
     "benefit_3_text": "Tutto viene eseguito localmente nel tuo browser; nessun dato viene inviato ai server.",
     "benefit_4_title": "Somma Automatica",
-    "benefit_4_text": "Non perdere tempo a sommare; lo strumento fornisce il totale dei lanci all'istante.",
-    "footer_text": "Strumento di estrazione casuale sviluppato per essere rapido, leggero e sicuro."
+    "benefit_4_text": "Non perdere tempo a sommare; lo strumento calcola il totale dei lanci all'istante.",
+    "footer_text": "Strumento di estrazione casuale sviluppato per essere veloce, leggero e sicuro."
   }
 }

@@ -25,7 +25,7 @@
       "alarm_clock": "Jam alarm online",
       "stopwatch": "Stopwatch online",
       "timer": "Timer online",
-      "contadordeestudos": "Penghitung Studi",
+      "studytimer": "Penghitung Studi",
       "pomodorotimer": "Teknik Pomodoro"
     },
     "encrypt_tools": {
@@ -57,7 +57,8 @@
       "pdftopng": "PDF ke PNG"
     },
     "date_tools": {
-      "daycounter": "Penghitung Hari"
+      "daycounter": "Penghitung Hari",
+      "calendar": "Kalender"
     },
     "games_tools": {
       "scorecounter": "Penghitung Skor",

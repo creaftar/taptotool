@@ -1,10 +1,10 @@
 ---
 import ToolLayout from "@/layout/ToolLayout.astro";
-import '@/assets/styles/pages/time/contador-de-estudos.css';
+import '@/assets/styles/pages/date/calendar.css';
 
 export async function getStaticPaths() {
   return [
-    { params: { lang: undefined } }, // /time/contador-de-estudos (en, padrão)
+    { params: { lang: undefined } }, // /date/calendar (en, padrão)
     { params: { lang: 'pt' } },
     { params: { lang: 'es' } },
     { params: { lang: 'fr' } },
@@ -18,17 +18,17 @@ export async function getStaticPaths() {
   ];
 }
 
-import pt from "@/i18n/pages/time/contadordeestudos/pt.json";
-import en from "@/i18n/pages/time/contadordeestudos/en.json";
-import es from "@/i18n/pages/time/contadordeestudos/es.json";
-import fr from "@/i18n/pages/time/contadordeestudos/fr.json";
-import it from "@/i18n/pages/time/contadordeestudos/it.json";
-import de from "@/i18n/pages/time/contadordeestudos/de.json";
-import ru from "@/i18n/pages/time/contadordeestudos/ru.json";
-import id from "@/i18n/pages/time/contadordeestudos/id.json";
-import hi from "@/i18n/pages/time/contadordeestudos/hi.json";
-import zh from "@/i18n/pages/time/contadordeestudos/zh.json";
-import ko from "@/i18n/pages/time/contadordeestudos/ko.json";
+import pt from "@/i18n/pages/date/calendar/pt.json";
+import en from "@/i18n/pages/date/calendar/en.json";
+import es from "@/i18n/pages/date/calendar/es.json";
+import fr from "@/i18n/pages/date/calendar/fr.json";
+import it from "@/i18n/pages/date/calendar/it.json";
+import de from "@/i18n/pages/date/calendar/de.json";
+import ru from "@/i18n/pages/date/calendar/ru.json";
+import id from "@/i18n/pages/date/calendar/id.json";
+import hi from "@/i18n/pages/date/calendar/hi.json";
+import zh from "@/i18n/pages/date/calendar/zh.json";
+import ko from "@/i18n/pages/date/calendar/ko.json";
 
 const locales = { pt, en, es, fr, it, de, ru, id, hi, zh, ko };
 
@@ -38,7 +38,7 @@ const lang = (paramLang === 'en' || !paramLang) ? 'en' : paramLang;
 const d = locales[lang as keyof typeof locales] || locales.en;
 
 const urlPath = lang === 'en' ? '' : `/${lang}`;
-const currentUrl = `https://taptotool.com${urlPath}/time/contador-de-estudos/`;
+const currentUrl = `https://taptotool.com${urlPath}/date/calendar/`;
 ---
 
 <ToolLayout
@@ -147,40 +147,65 @@ const currentUrl = `https://taptotool.com${urlPath}/time/contador-de-estudos/`;
 })}>
 </script>
 
-  <div id="cte-app" data-i18n={JSON.stringify(d.ui)}>
-    <div class="cte-painel-controle">
-      <div class="cte-grupo-input">
-        <label for="cte-disciplina">{d.ui.rotulo_disciplina}</label>
-        <input id="cte-disciplina" type="text" placeholder={d.ui.placeholder_disciplina}>
-      </div>
-      
-      <div class="cte-bloco-cronometro">
-        <span class="cte-rotulo-tempo">{d.ui.rotulo_tempo_atual}</span>
-        <div id="cte-tempo-display" aria-live="polite">00:00:00</div>
+  <div id="cal-app" data-i18n={JSON.stringify(d.ui)}>
+    <h2 class="cal-titulo"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i> {d.ui.titulo_pagina}</h2>
+
+    <div class="cal-controles-grid">
+      <div class="cal-grupo-campo">
+        <label for="cal-sistema">{d.ui.rotulo_sistema}</label>
+        <select id="cal-sistema">
+          <option value="gregory">{d.ui.op_gregoriano}</option>
+          <option value="julian">{d.ui.op_juliano}</option>
+          <option value="hebrew">{d.ui.op_judaico}</option>
+          <option value="chinese">{d.ui.op_chines}</option>
+          <option value="islamic">{d.ui.op_islamico}</option>
+          <option value="persian">{d.ui.op_persa}</option>
+          <option value="coptic">{d.ui.op_copta}</option>
+          <option value="ethiopic">{d.ui.op_etiope}</option>
+          <option value="indian">{d.ui.op_indiano}</option>
+        </select>
       </div>
 
-      <div class="cte-grupo-botoes">
-        <button id="cte-iniciar" type="button"><i class="fa-solid fa-book-open-reader" aria-hidden="true"></i>{d.ui.botao_iniciar}</button>
-        <button id="cte-pausar" type="button"><i class="fa-solid fa-pause" aria-hidden="true"></i>{d.ui.botao_pausar}</button>
-        <button id="cte-parar" type="button"><i class="fa-solid fa-book" aria-hidden="true"></i>{d.ui.botao_parar}</button>
+      <div class="cal-grupo-campo" id="cal-grupo-era">
+        <label for="cal-era">{d.ui.rotulo_era}</label>
+        <select id="cal-era">
+          <option value="AD">{d.ui.op_dc}</option>
+          <option value="BC">{d.ui.op_ac}</option>
+        </select>
+      </div>
+
+      <div class="cal-grupo-campo">
+        <label for="cal-ano">{d.ui.rotulo_ano}</label>
+        <input id="cal-ano" type="number" min="1" max="9999" step="1">
+      </div>
+
+      <div class="cal-grupo-campo">
+        <label for="cal-mes">{d.ui.rotulo_mes}</label>
+        <select id="cal-mes"></select>
       </div>
     </div>
 
-    <div class="cte-painel-sessao">
-      <div class="cte-cabecalho-historico">
-        <h2>{d.ui.rotulo_historico}</h2>
-        <button id="cte-limpar" type="button"><i class="fa-solid fa-trash" aria-hidden="true"></i>{d.ui.botao_limpar}</button>
-      </div>
-
-      <ul id="cte-lista-registros">
-        <li class="cte-vazio">{d.ui.mensagem_sem_registros}</li>
-      </ul>
-
-      <div class="cte-total-sessao">
-        <span>{d.ui.rotulo_total_sessao}</span>
-        <div id="cte-tempo-total" aria-live="polite">00:00:00</div>
-      </div>
+    <div class="cal-grupo-botoes">
+      <button id="cal-btn-anterior" type="button">
+        <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+        <span class="cal-btn-texto">{d.ui.btn_anterior}</span>
+        <span class="cal-btn-espacador" aria-hidden="true"></span>
+      </button>
+      <button id="cal-btn-hoje" type="button">
+        {d.ui.btn_hoje}
+      </button>
+      <button id="cal-btn-proximo" type="button">
+        <span class="cal-btn-espacador" aria-hidden="true"></span>
+        <span class="cal-btn-texto">{d.ui.btn_proximo}</span>
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+      </button>
     </div>
+
+    <p id="cal-erro" role="alert" hidden>{d.ui.erro_limite}</p>
+
+    <div id="cal-grade" aria-live="polite"></div>
+
+    <div id="cal-info-detalhes" aria-live="polite"></div>
   </div>
 
   <article id="description-area" slot="SEO">
@@ -213,6 +238,6 @@ const currentUrl = `https://taptotool.com${urlPath}/time/contador-de-estudos/`;
   </article>
 
   <script>
-    import '@/assets/scripts/imports/contadordeestudos.js';
+    import '@/assets/scripts/imports/calendar.js';
   </script>
 </ToolLayout>

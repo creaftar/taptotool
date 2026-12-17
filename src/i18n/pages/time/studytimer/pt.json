@@ -1,12 +1,12 @@
 {
   "seo": {
     "title": "Contador de Tempo de Estudos Online - Tap to Tool",
-    "description": "Cronometre blocos de estudo por disciplina com histórico salvo no navegador. Gratuito, direto no navegador e sem cadastro.",
+    "description": "Cronometre blocos de estudo por disciplina com histórico salvo no banco de dados do navegador. Gratuito, direto no navegador e sem cadastro.",
     "keywords": "contador de tempo de estudos, cronômetro de estudos, organizar tempo de estudo, controle de tempo por matéria"
   },
   "schema": {
     "app_name": "Contador de Tempo de Estudos",
-    "app_description": "Ferramenta online gratuita para cronometrar blocos de estudo por disciplina e acompanhar o tempo investido com salvamento local.",
+    "app_description": "Ferramenta online gratuita para cronometrar blocos de estudo por disciplina e acompanhar o tempo investido com salvamento local no IndexedDB.",
     "howto_name": "Como usar o Contador de Tempo de Estudos",
     "howto_description": "Passo a passo para cronometrar suas horas de estudo por matéria.",
     "breadcrumb_home": "Página Inicial",
@@ -27,10 +27,10 @@
   },
   "content": {
     "h1_seo": "Contador de Tempo de Estudos",
-    "intro_text": "Mantenha o foco e gerencie suas horas de dedicação de forma simples. Cronometre blocos de estudo por disciplina e acompanhe seu rendimento com histórico persistido no seu navegador.",
+    "intro_text": "Mantenha o foco e gerencie suas horas de dedicação de forma simples. Cronometre blocos de estudo por disciplina e acompanhe seu rendimento com histórico persistido com segurança no banco de dados local do seu navegador.",
     "usage_title": "Como usar o cronômetro de estudos",
     "step_1": "Digite o nome da disciplina ou matéria que você vai estudar no campo indicado.",
-    "step_2": "Use 'Iniciar' para começar a contagem, 'Pausar' para pausas e 'Finalizar Bloco' para registrar o tempo estudado de forma permanente na sessão.",
+    "step_2": "Use 'Iniciar' para começar a contagem, 'Pausar' para pausas e 'Finalizar Bloco' para registrar e salvar o tempo estudado de forma permanente no seu navegador.",
     "why_use_title": "Por que usar nosso contador de estudos?",
     "why_use_intro": "Uma solução leve e prática para quem precisa organizar o tempo de foco sem complicações.",
     "benefit_1_title": "100% Gratuito",

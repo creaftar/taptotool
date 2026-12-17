@@ -15,7 +15,7 @@
     "random_tools": {
       "random_number": "两数间随机数生成器",
       "name_picker_wheel": "随机名字转盘",
-      "dice": "在线掷骰子",
+      "dice": "在线骰子",
       "sortlist": "在线抽奖器",
       "wordbingogenerator": "单词宾果生成器",
       "cnpjgenerator": "CNPJ 生成器",
@@ -25,7 +25,7 @@
       "alarm_clock": "在线闹钟",
       "stopwatch": "在线秒表",
       "timer": "在线定时器",
-      "contadordeestudos": "学习计时器",
+      "studytimer": "学习计时器",
       "pomodorotimer": "番茄工作法"
     },
     "encrypt_tools": {
@@ -57,7 +57,8 @@
       "pdftopng": "PDF 转 PNG"
     },
     "date_tools": {
-      "daycounter": "日期计算器"
+      "daycounter": "天数计算器",
+      "calendar": "日历"
     },
     "games_tools": {
       "scorecounter": "计分器",

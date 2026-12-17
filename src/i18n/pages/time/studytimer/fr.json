@@ -1,0 +1,46 @@
+{
+  "seo": {
+    "title": "Chronomètre de Temps d'Étude en Ligne - Tap to Tool",
+    "description": "Chronométrez vos blocs d'étude par matière avec un historique sauvegardé dans la base de données du navigateur. Gratuit, direct et sans inscription.",
+    "keywords": "compteur de temps d'étude, chronomètre d'études, organiser son temps d'étude, suivi du temps par matière"
+  },
+  "schema": {
+    "app_name": "Chronomètre de Temps d'Études",
+    "app_description": "Outil en ligne gratuit pour chronométrer des blocs d'étude par matière et suivre le temps investi avec sauvegarde locale dans IndexedDB.",
+    "howto_name": "Comment utiliser le Chronomètre de Temps d'Études",
+    "howto_description": "Guide étape par étape pour chronométrer vos heures d'étude par matière.",
+    "breadcrumb_home": "Accueil",
+    "breadcrumb_current": "Chronomètre de Temps d'Études"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "rotulo_disciplina": "📖 Discipline ou Matière :",
+    "placeholder_disciplina": "Ex: Mathématiques, Histoire...",
+    "botao_iniciar": "Démarrer",
+    "botao_pausar": "Pause",
+    "botao_parar": "Terminer le bloc",
+    "botao_limpar": "Réinitialiser la session",
+    "rotulo_tempo_atual": "Temps du bloc :",
+    "rotulo_historico": "Historique des blocs de la session",
+    "rotulo_total_sessao": "Temps total d'étude :",
+    "mensagem_sem_registros": "Aucun bloc enregistré pour le moment lors de cette session."
+  },
+  "content": {
+    "h1_seo": "Chronomètre de Temps d'Études",
+    "intro_text": "Restez concentré et gérez vos heures de travail de manière simple. Chronométrez vos blocs d'étude par matière et suivez vos performances grâce à un historique enregistré en toute sécurité dans la base de données locale de votre navigateur.",
+    "usage_title": "Comment utiliser le chronomètre d'études",
+    "step_1": "Tapez le nom de la discipline ou de la matière que vous allez étudier dans le champ prévu à cet effet.",
+    "step_2": "Utilisez « Démarrer » pour lancer le chronomètre, « Pause » pour faire une pause, et « Terminer le bloc » pour enregistrer et sauvegarder définitivement le temps étudié dans votre navigateur.",
+    "why_use_title": "Pourquoi utiliser notre chronomètre d'études ?",
+    "why_use_intro": "Une solution légère et pratique pour ceux qui ont besoin d'organiser leur temps de concentration sans complications.",
+    "benefit_1_title": "100 % Gratuit",
+    "benefit_1_text": "Utilisez toutes les fonctionnalités librement, sans frais ni abonnements cachés.",
+    "benefit_2_title": "Sans Inscription",
+    "benefit_2_text": "Ouvrez la page et commencez à chronométrer immédiatement, sans avoir à créer de compte.",
+    "benefit_3_title": "Confidentialité Garantie",
+    "benefit_3_text": "Tout s'exécute dans votre navigateur et l'historique est enregistré localement dans IndexedDB, sans envoyer de données à des serveurs externes.",
+    "benefit_4_title": "Concentration par Matière",
+    "benefit_4_text": "Séparez votre temps par matière et voyez exactement combien de temps vous avez investi dans chacune d'elles.",
+    "footer_text": "Tap to Tool — Des outils rapides et gratuits directement dans votre navigateur."
+  }
+}

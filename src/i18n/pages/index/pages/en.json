@@ -15,7 +15,7 @@
     "random_tools": {
       "random_number": "Random number generator between 2 numbers",
       "name_picker_wheel": "Random Name Picker Wheel",
-      "dice": "Online Dice Roller",
+      "dice": "Online Dice",
       "sortlist": "Online Random Picker",
       "wordbingogenerator": "Word Bingo",
       "cnpjgenerator": "CNPJ Generator",
@@ -25,7 +25,7 @@
       "alarm_clock": "Online alarm clock",
       "stopwatch": "Online stopwatch",
       "timer": "Online timer",
-      "contadordeestudos": "Study Timer",
+      "studytimer": "Study Timer",
       "pomodorotimer": "Pomodoro Technique"
     },
     "encrypt_tools": {
@@ -57,7 +57,8 @@
       "pdftopng": "PDF to PNG"
     },
     "date_tools": {
-      "daycounter": "Day Counter"
+      "daycounter": "Day Counter",
+      "calendar": "Calendars"
     },
     "games_tools": {
       "scorecounter": "Score Counter",

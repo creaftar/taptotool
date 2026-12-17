@@ -156,11 +156,17 @@ const currentUrl = `https://taptotool.com${urlPath}/date/day-counter/`;
     <div class="dc-grid-datas">
       <div class="dc-campo-grupo">
         <label for="dc-data-inicio">{d.ui.rotulo_data_inicio}</label>
-        <input id="dc-data-inicio" type="date">
+        <div class="dc-input-wrapper">
+          <input id="dc-data-inicio" type="date">
+          <i class="fa-solid fa-calendar dc-input-icon" aria-hidden="true"></i>
+        </div>
       </div>
       <div class="dc-campo-grupo">
         <label for="dc-data-fim">{d.ui.rotulo_data_fim}</label>
-        <input id="dc-data-fim" type="date">
+        <div class="dc-input-wrapper">
+          <input id="dc-data-fim" type="date">
+          <i class="fa-solid fa-calendar dc-input-icon" aria-hidden="true"></i>
+        </div>
       </div>
     </div>
 

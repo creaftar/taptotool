@@ -155,12 +155,12 @@ const currentUrl = `https://taptotool.com${urlPath}/random/dice/`;
       </div>
       <div class="dt-campo">
         <label for="dt-faces-dado">{d.ui.label_faces_dado}</label>
-        <input id="dt-faces-dado" type="number" min="2" placeholder={d.ui.placeholder_faces}>
+        <input id="dt-faces-dado" type="number" min="2" max="10000" placeholder={d.ui.placeholder_faces}>
       </div>
     </div>
 
     <div class="dt-acoes">
-      <button id="dt-btn-lancar" type="button" class="dt-btn-principal">{d.ui.btn_lancar}</button>
+      <button id="dt-btn-lancar" type="button" class="dt-btn-principal"><i class="fa-solid fa-dice" aria-hidden="true"></i>{d.ui.btn_lancar}</button>
       <button id="dt-btn-limpar" type="button" class="dt-btn-secundario">{d.ui.btn_limpar}</button>
     </div>
 

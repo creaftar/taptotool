@@ -18,7 +18,7 @@
     "crossword": "Создать кроссворд онлайн",
     "word_search": "Создать филворд онлайн",
     "passwordgenerator": "Генератор паролей",
-    "dice": "Онлайн-кости",
+    "dice": "Онлайн Кубики",
     "sortlist": "Онлайн-рандомайзер",
     "pngtopdf": "PNG в PDF",
     "linkgenerator": "Генератор ссылок",
@@ -28,7 +28,7 @@
     "namegenerator": "Генератор имен",
     "daycounter": "Счетчик дней",
     "reactiontimetest": "Тест на реакцию",
-    "contadordeestudos": "Учет учебы",
+    "studytimer": "Учет учебы",
     "contadordecps": "CPS Тест",
     "errorandsuccesscounter": "Счетчик побед и ошибок",
     "bytescounter": "Счетчик байтов",
@@ -43,6 +43,7 @@
     "wordle": "Wordle",
     "colorpalettegenerator": "Палитра цветов",
     "colorwheel": "Цветовой круг",
-    "guidedmeditation": "Управляемая медитация"
+    "guidedmeditation": "Управляемая медитация",
+    "calendar": "Календари"
   }
 }

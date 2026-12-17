@@ -15,7 +15,7 @@
     "random_tools": {
       "random_number": "Zufallszahlen-Generator zwischen 2 Zahlen",
       "name_picker_wheel": "Zufälliges Namensrad",
-      "dice": "Online-Würfel",
+      "dice": "Online Würfel",
       "sortlist": "Online-Zufallsgenerator",
       "wordbingogenerator": "Wort-Bingo-Generator",
       "cnpjgenerator": "CNPJ-Generator",
@@ -25,7 +25,7 @@
       "alarm_clock": "Online-Wecker",
       "stopwatch": "Online-Stoppuhr",
       "timer": "Online-Timer",
-      "contadordeestudos": "Lernzeitzähler",
+      "studytimer": "Lernzeitzähler",
       "pomodorotimer": "Pomodoro-Technik"
     },
     "encrypt_tools": {
@@ -57,7 +57,8 @@
       "pdftopng": "PDF in PNG"
     },
     "date_tools": {
-      "daycounter": "Tagezähler"
+      "daycounter": "Tagezähler",
+      "calendar": "Kalender"
     },
     "games_tools": {
       "scorecounter": "Punktezaehler",

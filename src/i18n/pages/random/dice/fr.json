@@ -1,16 +1,16 @@
 {
   "seo": {
-    "title": "Dés en ligne - Lancer des dés aléatoires - Tap to Tool",
-    "description": "Simulez le lancer de dés en ligne gratuitement. Choisissez le nombre de dés et de faces pour des tirages au sort rapides et équitables.",
-    "keywords": "dés en ligne, lancer des dés, simulateur de dés, tirage au sort, dés aléatoires, d6, d20"
+    "title": "Dés en Ligne - Lancer des Dés Virtuels - Tap to Tool",
+    "description": "Simulez le lancer de dés en ligne gratuitement. Choisissez le nombre de dés et de faces pour des tirages rapides et équitables.",
+    "keywords": "dés en ligne, lancer de dés, simulateur de dés, tirage de dés, dés aléatoires, d6, d20"
   },
   "schema": {
-    "app_name": "Dés en ligne",
+    "app_name": "Dés en Ligne",
     "app_description": "Outil simple pour simuler le lancer de plusieurs dés avec des faces personnalisables.",
     "howto_name": "Comment utiliser le simulateur de dés",
-    "howto_description": "Définissez la quantité de dés et le nombre de faces, cliquez sur lancer et voyez les résultats instantanément.",
+    "howto_description": "Définissez le nombre de dés et de faces, cliquez sur lancer et visualisez les résultats instantanément.",
     "breadcrumb_home": "Accueil",
-    "breadcrumb_current": "Dés en ligne"
+    "breadcrumb_current": "Dés en Ligne"
   },
   "ui": {
     "price_currency": "EUR",
@@ -18,29 +18,30 @@
     "label_faces_dado": "Faces par dé",
     "btn_lancar": "Lancer les dés",
     "btn_limpar": "Effacer",
-    "resultado_titulo": "Résultat du lancer",
+    "resultado_titulo": "Résultat du Lancer",
     "soma_total": "Somme totale : ",
-    "erro_valor_invalido": "Veuillez saisir des valeurs valides (minimum 1).",
+    "erro_valor_invalido": "Veuillez entrer des valeurs valides (minimum 1).",
     "erro_limite_maximo": "Limite maximale de 100 dés par lancer.",
+    "erro_limite_faces": "Le nombre maximal de faces autorisé est de 10 000.",
     "placeholder_qtd": "Ex : 2",
     "placeholder_faces": "Ex : 6"
   },
   "content": {
-    "h1_seo": "Dés en ligne : Simulateur de lancer aléatoire",
-    "intro_text": "Besoin d'un résultat aléatoire pour un jeu de société ou un JDR ? Notre outil de dés en ligne vous permet de lancer autant de dés que vous le souhaitez, avec n'importe quel nombre de faces, instantanément dans votre navigateur.",
-    "usage_title": "Comment ça fonctionne",
-    "step_1": "Choisissez la quantité de dés que vous souhaitez lancer simultanément.",
-    "step_2": "Définissez le nombre de faces de chaque dé (par exemple, 6 pour des dés classiques ou 20 pour un JDR).",
+    "h1_seo": "Dés en Ligne : Simulateur de Lancer Aléatoire",
+    "intro_text": "Besoin d'un résultat aléatoire pour un jeu de société ou un JdR ? Notre outil de dés en ligne vous permet de lancer autant de dés que vous le souhaitez, avec n'importe quel nombre de faces, directement depuis votre navigateur.",
+    "usage_title": "Comment ça marche",
+    "step_1": "Choisissez le nombre de dés que vous souhaitez lancer simultanément.",
+    "step_2": "Définissez le nombre de faces de chaque dé (par exemple, 6 pour les dés classiques ou 20 pour le JdR, dans la limite maximale).",
     "why_use_title": "Pourquoi utiliser notre simulateur de dés ?",
-    "why_use_intro": "Une alternative pratique et numérique pour ceux qui n'ont pas de dés physiques sous la main.",
-    "benefit_1_title": "Entièrement gratuit",
-    "benefit_1_text": "Utilisez l'outil autant de fois que vous le souhaitez sans frais ni inscription.",
+    "why_use_intro": "Une alternative pratique et numérique lorsque vous n'avez pas de dés physiques sous la main.",
+    "benefit_1_title": "100 % Gratuit",
+    "benefit_1_text": "Utilisez l'outil autant de fois que vous le voulez, sans frais ni inscription.",
     "benefit_2_title": "Personnalisable",
-    "benefit_2_text": "Créez des dés de n'importe quelle taille, du classique D6 aux dés à 100 faces.",
-    "benefit_3_title": "Confidentialité totale",
-    "benefit_3_text": "Tout fonctionne localement dans votre navigateur ; aucune donnée n'est envoyée vers des serveurs.",
-    "benefit_4_title": "Somme automatique",
-    "benefit_4_text": "Ne perdez pas de temps à calculer ; l'outil affiche le total des lancers instantanément.",
+    "benefit_2_text": "Créez des dés de toutes tailles, du classique D6 aux dés à 10 000 faces.",
+    "benefit_3_title": "Confidentialité Totale",
+    "benefit_3_text": "Tout fonctionne localement dans votre navigateur ; aucune donnée n'est envoyée à des serveurs.",
+    "benefit_4_title": "Somme Automatique",
+    "benefit_4_text": "Ne perdez pas de temps à compter ; l'outil calcule le total de vos lancers instantanément.",
     "footer_text": "Outil de tirage aléatoire conçu pour être rapide, léger et sécurisé."
   }
 }

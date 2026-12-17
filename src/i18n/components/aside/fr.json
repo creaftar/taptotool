@@ -18,7 +18,7 @@
     "crossword": "Créer des mots croisés en ligne",
     "word_search": "Créer des mots mêlés en ligne",
     "passwordgenerator": "Générateur de mots de passe",
-    "dice": "Dés en ligne",
+    "dice": "Dés en Ligne",
     "sortlist": "Tirage au sort",
     "pngtopdf": "PNG en PDF",
     "linkgenerator": "Générateur de liens",
@@ -26,9 +26,9 @@
     "resumebuilder": "Générateur de CV",
     "cnpjgenerator": "Générateur de CNPJ",
     "namegenerator": "Générateur de Noms",
-    "daycounter": "Compteur de jours",
+    "daycounter": "Compteur de Jours",
     "reactiontimetest": "Test de Réaction",
-    "contadordeestudos": "Chronomètre d'études",
+    "studytimer": "Chronomètre d'études",
     "contadordecps": "Test CPS",
     "errorandsuccesscounter": "Compteur de Bonnes et Mauvaises Réponses",
     "bytescounter": "Compteur d'octets",
@@ -43,6 +43,7 @@
     "wordle": "Wordle",
     "colorpalettegenerator": "Générateur de Palette",
     "colorwheel": "Cercle Chromatique",
-    "guidedmeditation": "Méditation Guidée"
+    "guidedmeditation": "Méditation Guidée",
+    "calendar": "Calendriers"
   }
 }

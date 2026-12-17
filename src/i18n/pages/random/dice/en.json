@@ -1,16 +1,16 @@
 {
   "seo": {
-    "title": "Online Dice Roller - Roll Random Dice - Tap to Tool",
-    "description": "Simulate rolling dice online for free. Choose the number of dice and sides for quick, fair, and random results.",
-    "keywords": "online dice roller, roll dice, dice simulator, random dice generator, dice throw, d6, d20"
+    "title": "Online Dice - Roll Random Dice - Tap to Tool",
+    "description": "Simulate rolling dice online for free. Choose the number of dice and sides for quick and fair random rolls.",
+    "keywords": "online dice, roll dice, dice roller simulator, random dice roller, d6, d20"
   },
   "schema": {
-    "app_name": "Online Dice Roller",
-    "app_description": "A simple tool to simulate rolling multiple dice with customizable sides.",
+    "app_name": "Online Dice",
+    "app_description": "Simple tool to simulate rolling multiple dice with customizable sides.",
     "howto_name": "How to use the dice roller",
     "howto_description": "Set the number of dice and sides, click roll, and see the results instantly.",
     "breadcrumb_home": "Home",
-    "breadcrumb_current": "Online Dice Roller"
+    "breadcrumb_current": "Online Dice"
   },
   "ui": {
     "price_currency": "USD",
@@ -22,25 +22,26 @@
     "soma_total": "Total Sum: ",
     "erro_valor_invalido": "Please enter valid values (minimum 1).",
     "erro_limite_maximo": "Maximum limit of 100 dice per roll.",
+    "erro_limite_faces": "The maximum number of sides allowed is 10,000.",
     "placeholder_qtd": "Ex: 2",
     "placeholder_faces": "Ex: 6"
   },
   "content": {
-    "h1_seo": "Online Dice Roller: Random Roll Simulator",
-    "intro_text": "Need a random result for a board game or RPG? Our online dice roller lets you roll as many dice as you want, with any number of sides, all instantly in your browser.",
+    "h1_seo": "Online Dice: Random Roll Simulator",
+    "intro_text": "Need a random result for a board game or RPG? Our online dice tool allows you to roll as many dice as you want, with any number of sides, all instantly in your browser.",
     "usage_title": "How it works",
     "step_1": "Choose the number of dice you want to roll simultaneously.",
-    "step_2": "Set the number of sides for each die (e.g., 6 for standard dice or 20 for RPG).",
+    "step_2": "Set the number of sides for each die (e.g., 6 for standard dice or 20 for RPGs, respecting the maximum limit).",
     "why_use_title": "Why use our dice simulator?",
-    "why_use_intro": "A practical, digital alternative for when you don't have physical dice on hand.",
+    "why_use_intro": "A practical digital alternative for when you don't have physical dice on hand.",
     "benefit_1_title": "Totally Free",
     "benefit_1_text": "Use the tool as many times as you like without costs or registration.",
     "benefit_2_title": "Customizable",
-    "benefit_2_text": "Create dice of any size, from the classic D6 to 100-sided dice.",
+    "benefit_2_text": "Create dice of any size, from the classic D6 to 10,000-sided dice.",
     "benefit_3_title": "Total Privacy",
     "benefit_3_text": "Everything runs locally in your browser; no data is sent to servers.",
     "benefit_4_title": "Automatic Sum",
-    "benefit_4_text": "Don't waste time adding up; the tool provides the total of the rolls instantly.",
-    "footer_text": "Random generator tool designed to be fast, lightweight, and secure."
+    "benefit_4_text": "Don't waste time adding up; the tool delivers the total roll instantly.",
+    "footer_text": "Random drawing tool designed to be fast, lightweight, and secure."
   }
 }

@@ -238,7 +238,7 @@ function atualizarUIEstatisticas() {
       if (s.tecnica === 'wimhof') nomeTecnicaTexto = t.opcao_wimhof;
 
       const nRodadas = s.rodadas || 5;
-      li.textContent = dataFormatada + ' — ' + nomeTecnicaTexto + ' (' + nRodadas + ' rodadas)';
+      li.textContent = dataFormatada + ' — ' + nomeTecnicaTexto + ' (' + nRodadas + 'x)';
       containerHistorico.appendChild(li);
     });
   }

@@ -149,11 +149,11 @@ const url = (path: string) => getRelativeLocaleUrl(lang, path);
     </div>
 
     <div class="opcaoPage">
-      <a href={url("/time/contador-de-estudos")}>
+      <a href={url("/time/study-timer")}>
         <div class="page-icon page-time">
           <i class="fa-solid fa-graduation-cap"></i>
         </div>
-        <p class="page-text-icon">{d.tools_list.time_tools.contadordeestudos}</p>
+        <p class="page-text-icon">{d.tools_list.time_tools.studytimer}</p>
       </a>
     </div>
 
@@ -326,6 +326,15 @@ const url = (path: string) => getRelativeLocaleUrl(lang, path);
           <i class="fa-solid fa-calendar-days"></i>
         </div>
         <p class="page-text-icon">{d.tools_list.date_tools.daycounter}</p>
+      </a>
+    </div>
+
+    <div class="opcaoPage">
+      <a href={url("/date/calendar")}>
+        <div class="page-icon page-date">
+          <i class="fa-solid fa-calendar-days"></i>
+        </div>
+        <p class="page-text-icon">{d.tools_list.date_tools.calendar}</p>
       </a>
     </div>
 

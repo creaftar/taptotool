@@ -15,7 +15,7 @@
     "random_tools": {
       "random_number": "Генератор случайных чисел между 2 числами",
       "name_picker_wheel": "Колесо случайного выбора имен",
-      "dice": "Онлайн-кости",
+      "dice": "Онлайн Кубики",
       "sortlist": "Онлайн-рандомайзер",
       "wordbingogenerator": "Словесное бинго",
       "cnpjgenerator": "Генератор CNPJ",
@@ -25,7 +25,7 @@
       "alarm_clock": "Онлайн-будильник",
       "stopwatch": "Онлайн-секундомер",
       "timer": "Онлайн-таймер",
-      "contadordeestudos": "Учет учебы",
+      "studytimer": "Учет учебы",
       "pomodorotimer": "Метод Помодоро"
     },
     "encrypt_tools": {
@@ -57,7 +57,8 @@
       "pdftopng": "PDF в PNG"
     },
     "date_tools": {
-      "daycounter": "Счетчик дней"
+      "daycounter": "Счетчик дней",
+      "calendar": "Календари"
     },
     "games_tools": {
       "scorecounter": "Счетчик очков",
