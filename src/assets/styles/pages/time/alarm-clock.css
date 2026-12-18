@@ -360,3 +360,30 @@
     z-index: 999;
   cursor: pointer;
 }
+
+#acoes-backup-alarmes{
+    padding: 0 15px;
+    display: flex;
+    gap: 12px;
+}
+
+#acoes-backup-alarmes button{
+    color: var(--fundo-card);
+    border-radius: 3px;
+    border: none;
+    font-weight: bold;
+    padding: 6px 9px;
+    background-color: rgba(var(--padrao), 1);
+    display: flex;
+    gap: 9px;
+    align-items: center;
+}
+
+.fa-file-arrow-down:before,
+.fa-file-download:before {
+    content: "\f56d"
+}
+.fa-file-arrow-up:before,
+.fa-file-upload:before {
+    content: "\f574"
+}

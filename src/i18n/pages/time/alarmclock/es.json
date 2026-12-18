@@ -21,6 +21,8 @@
     "breadcrumb_current": "Despertador Online"
   },
   "ui": {
+    "export_alarms": "Descargar Alarmas",
+    "import_alarms": "Abrir desde el Ordenador",
     "h1": "Despertador Online Personalizable",
     "intro_text": "Organiza tu rutina con el despertador online más intuitivo. Configura recordatorios, despierta con tus canciones favoritas y gestiona tus alarmas.",
     "add_alarm": "+ Nueva Alarma",

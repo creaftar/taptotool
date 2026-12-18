@@ -24,7 +24,9 @@
     "h1": "Despertador Online Personalizável",
     "intro_text": "Organize sua rotina com o despertador online mais intuitivo. Configure lembretes, acorde com suas músicas favoritas e organize seus alarmes.",
     "add_alarm": "+ Novo Alarme",
-    "price_currency": "BRL"
+    "price_currency": "BRL",
+    "export_alarms": "Baixar Alarmes",
+    "import_alarms": "Abrir do Computador"
   },
   "content": {
     "features_title": "Funcionalidades Principais",

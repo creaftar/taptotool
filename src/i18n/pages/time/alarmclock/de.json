@@ -21,6 +21,8 @@
     "breadcrumb_current": "Online-Wecker"
   },
   "ui": {
+    "export_alarms": "Wecker herunterladen",
+    "import_alarms": "Vom Computer öffnen",
     "h1": "Personalisierbarer Online-Wecker",
     "intro_text": "Organisieren Sie Ihren Alltag mit dem intuitivsten Online-Wecker. Konfigurieren Sie Erinnerungen, lassen Sie sich von Ihrer Lieblingsmusik wecken und verwalten Sie Ihre Alarme.",
     "add_alarm": "+ Neuer Wecker",

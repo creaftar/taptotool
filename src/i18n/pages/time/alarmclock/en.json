@@ -21,6 +21,8 @@
     "breadcrumb_current": "Online Alarm Clock"
   },
   "ui": {
+    "export_alarms": "Download Alarms",
+    "import_alarms": "Open from Computer",
     "h1": "Customizable Online Alarm Clock",
     "intro_text": "Streamline your routine with our intuitive online alarm clock. Set reminders, wake up to your favorite tracks, and stay organized.",
     "add_alarm": "+ New Alarm",

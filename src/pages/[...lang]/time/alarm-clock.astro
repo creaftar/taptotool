@@ -165,6 +165,15 @@ const currentUrl = `https://taptotool.com${urlPath}/time/alarm-clock/`;
     <span id="data"></span>
   </div>
 
+  <div id="acoes-backup-alarmes">
+    <button type="button" id="btn-exportar-alarmes">
+      <i class="fa-solid fa-file-arrow-down"></i> <span>{d.ui.export_alarms}</span>
+    </button>
+    <button type="button" id="btn-importar-alarmes">
+      <i class="fa-solid fa-file-arrow-up"></i> <span>{d.ui.import_alarms}</span>
+    </button>
+    <input type="file" id="input-importar-alarmes" accept="application/json,.json" hidden />
+  </div>
   <div id="container-geracao-alarmes" data-i18n={JSON.stringify(d.dynamic)}>
     <div id="container-alarmes"></div>
     <div class="square-alarme-newAlarm" id="addAlarm-container">

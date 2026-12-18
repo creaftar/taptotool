@@ -21,6 +21,8 @@
     "breadcrumb_current": "在线闹钟"
   },
   "ui": {
+    "export_alarms": "下载闹钟",
+    "import_alarms": "从电脑打开",
     "h1": "可自定义在线闹钟",
     "intro_text": "使用最直观的在线闹钟来安排您的日常行程。设置提醒、在喜爱的音乐中醒来，轻松整理您的所有闹钟。",
     "add_alarm": "+ 新闹钟",

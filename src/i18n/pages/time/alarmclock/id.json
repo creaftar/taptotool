@@ -21,6 +21,8 @@
     "breadcrumb_current": "Alarm Online"
   },
   "ui": {
+    "export_alarms": "Unduh Alarm",
+    "import_alarms": "Buka dari Komputer",
     "h1": "Alarm Online Kustom",
     "intro_text": "Kelola rutinitas Anda dengan alarm online yang paling intuitif. Atur pengingat, bangun dengan lagu favorit, dan kelola semua alarm Anda.",
     "add_alarm": "+ Alarm Baru",

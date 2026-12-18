@@ -21,6 +21,8 @@
     "breadcrumb_current": "Réveil en ligne"
   },
   "ui": {
+    "export_alarms": "Télécharger les Alarmes",
+    "import_alarms": "Ouvrir depuis l'Ordinateur",
     "h1": "Réveil en ligne personnalisable",
     "intro_text": "Organisez votre routine avec le réveil en ligne le plus intuitif. Configurez des rappels, réveillez-vous avec vos musiques préférées et gérez vos alarmes.",
     "add_alarm": "+ Nouvelle Alarme",

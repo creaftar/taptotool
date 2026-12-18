@@ -21,6 +21,8 @@
     "breadcrumb_current": "Sveglia Online"
   },
   "ui": {
+    "export_alarms": "Scarica Sveglie",
+    "import_alarms": "Apri dal Computer",
     "h1": "Sveglia Online Personalizzabile",
     "intro_text": "Organizza la tua routine con la sveglia online più intuitiva. Configura promemoria, svegliati con i tuoi brani preferiti e gestisci i tuoi allarmi.",
     "add_alarm": "+ Nuova Sveglia",

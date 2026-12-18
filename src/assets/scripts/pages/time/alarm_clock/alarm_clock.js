@@ -1,6 +1,33 @@
 import('./data.js');
 import { GerarAlarmesSalvos } from './GerenciadorAlarmes.js';
 import { StartRelogio } from './horario.js';
+import { ExportarAlarmesJSON, ImportarAlarmesJSON } from './ExportImportAlarmes.js';
+
+const btnExportar = document.getElementById('btn-exportar-alarmes');
+const btnImportar = document.getElementById('btn-importar-alarmes');
+const inputImportar = document.getElementById('input-importar-alarmes');
+
+btnExportar?.addEventListener('click', () => {
+  ExportarAlarmesJSON();
+});
+
+btnImportar?.addEventListener('click', () => {
+  inputImportar?.click();
+});
+
+inputImportar?.addEventListener('change', async (evento) => {
+  const arquivo = evento.target.files?.[0];
+  if (!arquivo) return;
+
+  try {
+    await ImportarAlarmesJSON(arquivo, { substituir: true });
+  } catch (erro) {
+    console.error('Erro ao importar alarmes:', erro);
+  } finally {
+    // Permite selecionar o mesmo arquivo novamente depois
+    evento.target.value = '';
+  }
+});
 
 StartRelogio();
 
