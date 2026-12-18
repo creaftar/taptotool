@@ -1,0 +1,49 @@
+{
+  "seo": {
+    "title": "PNG in JPG online und kostenlos konvertieren - Tap to Tool",
+    "description": "Konvertieren Sie PNG-Bilder online und kostenlos in JPG. Wählen Sie Qualität und Hintergrundfarbe für Transparenzen, ohne Dateien hochzuladen.",
+    "keywords": "png in jpg umwandeln, png zu jpg, bild in jpg konvertieren, png in jpg online, bild konverter kostenlos"
+  },
+  "schema": {
+    "app_name": "PNG in JPG Konverter",
+    "app_description": "Kostenloses Online-Tool zur Konvertierung von PNG-Bildern in JPG mit Transparenz- und Komprimierungskontrolle, 100% im Browser ausgeführt.",
+    "howto_name": "Wie man ein PNG-Bild in JPG konvertiert",
+    "howto_description": "Einfache Schritt-für-Schritt-Anleitung zur Umwandlung von PNG-Dateien in das JPG-Format ohne Installation und absolut sicher.",
+    "breadcrumb_home": "Startseite",
+    "breadcrumb_current": "PNG in JPG"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_area_upload": "Ziehen Sie Ihre PNG-Datei hierher",
+    "subtitulo_area_upload": "oder klicken Sie, um eine Datei von Ihrem Computer oder Smartphone auszuwählen",
+    "rotulo_qualidade": "JPG-Qualität:",
+    "rotulo_cor_fundo": "Hintergrundfarbe (für Transparenzen):",
+    "ajuda_cor_fundo": "Da JPG keine Transparenz unterstützt, werden leere Bereiche mit dieser Farbe gefüllt.",
+    "info_nome": "Datei:",
+    "info_dimensoes": "Abmessungen:",
+    "info_tamanho_original": "Originalgröße (PNG):",
+    "info_tamanho_novo": "Geschätzte Größe (JPG):",
+    "aviso_clique_previa": "Klicken Sie auf das Vorschaubild, um die Datei herunterzuladen",
+    "erro_formato_invalido": "Bitte wählen Sie eine gültige Bilddatei im PNG-Format aus.",
+    "erro_leitura": "Das Bild konnte nicht geladen werden. Die Datei ist möglicherweise beschädigt.",
+    "status_processando": "Bild wird verarbeitet..."
+  },
+  "content": {
+    "h1_seo": "PNG in JPG Konverter Online und Kostenlos",
+    "intro_text": "Konvertieren Sie Ihre PNG-Dateien in Sekundenschnelle direkt im Browser in das JPG-Format. Passen Sie die Komprimierungsqualität an, um die Dateigröße zu reduzieren, und wählen Sie die Füllfarbe für transparente Bereiche – ganz ohne Programminstallation oder Upload Ihrer Daten auf externe Server.",
+    "usage_title": "So verwenden Sie den PNG-zu-JPG-Konverter",
+    "step_1": "Ziehen Sie das PNG-Bild in den angegebenen Bereich oder klicken Sie, um die Datei von Ihrem Gerät auszuwählen.",
+    "step_2": "Passen Sie die gewünschte Qualitätsstufe und Hintergrundfarbe an, falls Ihr Bild Transparenz aufweist, und klicken Sie auf das Vorschaubild, um das JPG herunterzuladen.",
+    "why_use_title": "Warum unseren PNG-in-JPG-Konverter nutzen?",
+    "why_use_intro": "Tap to Tool wurde entwickelt, um Ihnen bei Ihren täglichen Aufgaben maximale Geschwindigkeit und absolute Privatsphäre zu bieten.",
+    "benefit_1_title": "Absoluter Datenschutz",
+    "benefit_1_text": "Ihre Bilder verlassen niemals Ihren Computer oder Ihr Smartphone. Die Konvertierung erfolgt über die Technologie Ihres eigenen Browsers ohne Server-Upload.",
+    "benefit_2_title": "Transparenzkontrolle",
+    "benefit_2_text": "Das JPG-Format unterstützt keine Transparenz. Hier wählen Sie aus, ob der transparente Hintergrund weiß, schwarz oder in einer Farbe Ihrer Wahl dargestellt wird.",
+    "benefit_3_title": "Feinabstimmung der Qualität",
+    "benefit_3_text": "Bringt visuelle Qualität und Speicherplatzersparnis perfekt ins Gleichgewicht, indem Sie die exakte Komprimierungsrate für Ihre Bedürfnisse wählen.",
+    "benefit_4_title": "Schnell und Unbegrenzt",
+    "benefit_4_text": "Keine Warteschlangen, keine täglichen Konvertierungslimits und keine Registrierung oder Angabe einer E-Mail-Adresse erforderlich.",
+    "footer_text": "Tap to Tool – Nützliche Tools, die sicher direkt in Ihrem Browser ausgeführt werden."
+  }
+}

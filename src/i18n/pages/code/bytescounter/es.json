@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "Contador de Bytes Online - Tamaño de Texto y Archivo - Tap to Tool",
-    "description": "Cuenta el tamaño exacto de cualquier texto o archivo local en bytes, KB y MB al instante en el navegador. 100% gratis y seguro.",
+    "description": "Calcula el tamaño exacto de cualquier texto o archivo local en bytes, KB y MB al instante en el navegador. 100% gratis y seguro.",
     "keywords": "contador de bytes, tamaño de texto en bytes, convertir bytes a kb mb, contar caracteres online, tamaño de archivo en bytes"
   },
   "schema": {
@@ -15,9 +15,9 @@
   "ui": {
     "price_currency": "EUR",
     "titulo_ferramenta": "Contador de Bytes",
-    "rotulo_texto": "Escribe o pega tu texto a continuación:",
+    "rotulo_texto": "Escribe o pega tu texto abajo:",
     "placeholder_texto": "Escribe o pega aquí...",
-    "rotulo_arquivo": "O selecciona un archivo de tu ordenador:",
+    "rotulo_arquivo": "O selecciona un archivo de tu computadora:",
     "botao_limpar": "Limpiar",
     "rotulo_bytes": "Bytes:",
     "rotulo_kb": "Kilobytes (KB):",
@@ -34,18 +34,18 @@
     "h1_seo": "Contador de Bytes Online",
     "intro_text": "Descubre el tamaño exacto de cualquier texto o archivo local en bytes, kilobytes (KB) y megabytes (MB). Todo se ejecuta directamente en tu navegador, con total privacidad.",
     "usage_title": "Cómo usar el Contador de Bytes",
-    "step_1": "Escribe o pega tu texto en el campo indicado, o elige un archivo de tu dispositivo.",
+    "step_1": "Escribe o pega tu texto en el campo indicado, o selecciona un archivo de tu dispositivo.",
     "step_2": "Visualiza al instante el tamaño calculado en bytes, KB, MB, además del total de caracteres y líneas.",
     "why_use_title": "¿Por qué usar nuestro Contador de Bytes?",
     "why_use_intro": "Una herramienta sencilla, rápida y esencial para programadores, creadores de contenido y estudiantes.",
     "benefit_1_title": "100% en el Navegador",
-    "benefit_1_text": "Tus datos nunca salen de tu ordenador. Ninguna información se envía a servidores.",
+    "benefit_1_text": "Tus datos nunca salen de tu computadora. Ninguna información se envía a servidores.",
     "benefit_2_title": "Cálculo en Tiempo Real",
     "benefit_2_text": "Las métricas se actualizan a medida que escribes, sin clics innecesarios.",
     "benefit_3_title": "Soporte de Archivos",
     "benefit_3_text": "Sube archivos locales para verificar rápidamente su tamaño exacto en bytes.",
     "benefit_4_title": "Gratis y sin Registro",
-    "benefit_4_text": "Úsalo tantas veces como necesites, sin necesidad de crear cuentas ni pagar nada.",
+    "benefit_4_text": "Úsalo cuantas veces necesites, sin necesidad de crear cuentas ni pagar nada.",
     "footer_text": "Tap to Tool - Herramientas gratuitas que se ejecutan 100% en tu navegador."
   }
 }

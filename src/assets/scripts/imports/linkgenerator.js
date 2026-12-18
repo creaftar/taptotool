@@ -1,1 +1,1 @@
-import('../pages/converter/link-generator/link-generator.js');
+import('../pages/encrypt/link-generator/link-generator.js');

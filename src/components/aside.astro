@@ -199,6 +199,13 @@ const getActiveId = (idPagina: string) => (paginaCerta === idPagina ? "opcaoAtiv
         <p class="aside-text-icon">{d.aside.passwordgenerator}</p>
       </a>
     </div>
+
+    <div class="opcaoAside" data-pagina="link-generator" id={getActiveId("link-generator")}>
+      <a href={`${urlPrefix}/encrypt/link-generator/`} aria-label={d.aside.linkgenerator}>
+        <i class="fa-solid fa-link aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.linkgenerator}</p>
+      </a>
+    </div>
     
     
     <hr class="hr-aside">
@@ -240,17 +247,10 @@ const getActiveId = (idPagina: string) => (paginaCerta === idPagina ? "opcaoAtiv
       </a>
     </div>
 
-    <div class="opcaoAside" data-pagina="link-generator" id={getActiveId("link-generator")}>
-      <a href={`${urlPrefix}/converter/link-generator/`} aria-label={d.aside.linkgenerator}>
-        <i class="fa-solid fa-link aside-icon"></i>
-        <p class="aside-text-icon">{d.aside.linkgenerator}</p>
-      </a>
-    </div>
-
-    <div class="opcaoAside" data-pagina="bytes-counter" id={getActiveId("bytes-counter")}>
-      <a href={`${urlPrefix}/converter/bytes-counter/`} aria-label={d.aside.bytescounter}>
-        <i class="fa-solid fa-file-lines aside-icon"></i>
-        <p class="aside-text-icon">{d.aside.bytescounter}</p>
+    <div class="opcaoAside" data-pagina="png-to-jpg" id={getActiveId("png-to-jpg")}>
+      <a href={`${urlPrefix}/converter/png-to-jpg/`} aria-label={d.aside.pngtojpg}>
+        <i class="fa-solid fa-file-image aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.pngtojpg}</p>
       </a>
     </div>
 
@@ -306,6 +306,13 @@ const getActiveId = (idPagina: string) => (paginaCerta === idPagina ? "opcaoAtiv
       <a href={`${urlPrefix}/code/javascript-formatter/`} aria-label={d.aside.javascriptformatter}>
         <i class="fa-brands fa-square-js aside-icon"></i>
         <p class="aside-text-icon">{d.aside.javascriptformatter}</p>
+      </a>
+    </div>
+
+    <div class="opcaoAside" data-pagina="bytes-counter" id={getActiveId("bytes-counter")}>
+      <a href={`${urlPrefix}/code/bytes-counter/`} aria-label={d.aside.bytescounter}>
+        <i class="fa-solid fa-file-lines aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.bytescounter}</p>
       </a>
     </div>
 

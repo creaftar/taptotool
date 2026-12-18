@@ -30,7 +30,8 @@
     },
     "encrypt_tools": {
       "qrcode": "Генератор QR-кода",
-      "passwordgenerator": "Генератор паролей"
+      "passwordgenerator": "Генератор паролей",
+      "linkgenerator": "Генератор ссылок"
     },
     "external_links": {
       "creaftar": "Creaftar - Создание кроссвордов",
@@ -51,10 +52,9 @@
     },
     "converter_tools": {
       "pngtopdf": "PNG в PDF",
-      "linkgenerator": "Генератор ссылок",
-      "bytescounter": "Счетчик байтов",
       "pdftojpg": "PDF в PNG",
-      "pdftopng": "PDF в PNG"
+      "pdftopng": "PDF в PNG",
+      "pngtojpg": "PNG в JPG"
     },
     "date_tools": {
       "daycounter": "Счетчик дней",
@@ -67,7 +67,8 @@
     "code_tools": {
       "htmlformatter": "HTML Форматтер",
       "cssformater": "CSS Форматтер",
-      "javascriptformatter": "JS Форматтер"
+      "javascriptformatter": "JS Форматтер",
+      "bytescounter": "Счетчик байтов"
     },
     "art_tools": {
       "colorpalettegenerator": "Палитра цветов",

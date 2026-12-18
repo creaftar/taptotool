@@ -1,0 +1,49 @@
+{
+  "seo": {
+    "title": "在线免费PNG转JPG转换器 - Tap to Tool",
+    "description": "免费在线将PNG图片转换为JPG格式。自由调节画质与透明背景色，无需上传文件，浏览器本地安全处理。",
+    "keywords": "PNG转JPG, png转jpg, 图片格式转换, 在线图片转换器, png转jpeg, 免费图片转换"
+  },
+  "schema": {
+    "app_name": "PNG转JPG转换器",
+    "app_description": "免费在线PNG转JPG工具，支持背景色填充与压缩质量调节，100%在浏览器本地安全运行。",
+    "howto_name": "如何将PNG图片转换为JPG格式",
+    "howto_description": "无需安装软件即可将PNG文件转换为JPG格式的简单步骤，确保您的文件隐私安全。",
+    "breadcrumb_home": "首页",
+    "breadcrumb_current": "PNG转JPG"
+  },
+  "ui": {
+    "price_currency": "CNY",
+    "titulo_area_upload": "拖放PNG图片到此处",
+    "subtitulo_area_upload": "或点击从电脑或手机中选择文件",
+    "rotulo_qualidade": "JPG 图像质量：",
+    "rotulo_cor_fundo": "背景颜色（用于透明区域）：",
+    "ajuda_cor_fundo": "由于JPG格式不支持透明，透明区域将自动填充为此颜色。",
+    "info_nome": "文件名：",
+    "info_dimensoes": "尺寸：",
+    "info_tamanho_original": "原始大小 (PNG)：",
+    "info_tamanho_novo": "预估大小 (JPG)：",
+    "aviso_clique_previa": "点击预览图片即可下载文件",
+    "erro_formato_invalido": "请选择有效的PNG格式图片文件。",
+    "erro_leitura": "无法加载图片，该文件可能已损坏。",
+    "status_processando": "正在处理图片..."
+  },
+  "content": {
+    "h1_seo": "在线免费 PNG 转 JPG 转换器",
+    "intro_text": "直接在浏览器中将PNG文件快速转换为JPG格式。可调节压缩质量以减小文件体积，并自由设置透明区域的填充背景色，无需安装任何软件，文件也无需上传至外部服务器。",
+    "usage_title": "如何使用 PNG 转 JPG 转换器",
+    "step_1": "将PNG图片拖入指定区域，或点击选择设备中的文件。",
+    "step_2": "调整所需的输出画质；若原图包含透明背景，可设置填充颜色，随后点击预览图即可下载JPG文件。",
+    "why_use_title": "为什么选择我们的 PNG 转 JPG 转换器？",
+    "why_use_intro": "Tap to Tool 旨在为您的日常工具需求提供极致的速度与彻底的隐私保护。",
+    "benefit_1_title": "绝对隐私安全",
+    "benefit_1_text": "您的图片绝不会离开您的电脑或手机。转换全程利用浏览器本地技术完成，无需上传至任何服务器。",
+    "benefit_2_title": "透明背景控制",
+    "benefit_2_text": "JPG格式不支持透明通道。在此您可以自由决定将透明区域填充为白色、黑色或任何自选颜色。",
+    "benefit_3_title": "精准画质调节",
+    "benefit_3_text": "自由选择适合您需求的压缩比率，在保持清晰画质与节省存储空间之间取得完美平衡。",
+    "benefit_4_title": "极速且无限制",
+    "benefit_4_text": "无需排队等待，无每日转换次数限制，也无需注册账号或提供电子邮箱。",
+    "footer_text": "Tap to Tool - 直接在浏览器中安全运行的高效实用工具箱。"
+  }
+}

@@ -30,7 +30,8 @@
     },
     "encrypt_tools": {
       "qrcode": "Generator Kode QR",
-      "passwordgenerator": "Generator Kata Sandi"
+      "passwordgenerator": "Generator Kata Sandi",
+      "linkgenerator": "Pembuat Tautan"
     },
     "external_links": {
       "creaftar": "Creaftar - Buat teka-teki silang",
@@ -51,10 +52,9 @@
     },
     "converter_tools": {
       "pngtopdf": "PNG ke PDF",
-      "linkgenerator": "Pembuat Tautan",
-      "bytescounter": "Penghitung Byte",
       "pdftojpg": "PDF ke PNG",
-      "pdftopng": "PDF ke PNG"
+      "pdftopng": "PDF ke PNG",
+      "pngtojpg": "PNG ke JPG"
     },
     "date_tools": {
       "daycounter": "Penghitung Hari",
@@ -67,7 +67,8 @@
     "code_tools": {
       "htmlformatter": "Pewarna HTML",
       "cssformater": "Pewarna CSS",
-      "javascriptformatter": "Formatter JS"
+      "javascriptformatter": "Formatter JS",
+      "bytescounter": "Penghitung Byte"
     },
     "art_tools": {
       "colorpalettegenerator": "Generator Palet",

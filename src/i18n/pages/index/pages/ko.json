@@ -30,7 +30,8 @@
     },
     "encrypt_tools": {
       "qrcode": "QR 코드 생성기",
-      "passwordgenerator": "비밀번호 생성기"
+      "passwordgenerator": "비밀번호 생성기",
+      "linkgenerator": "링크 생성기"
     },
     "external_links": {
       "creaftar": "Creaftar - 크로스워드 만들기",
@@ -51,10 +52,9 @@
     },
     "converter_tools": {
       "pngtopdf": "PNG를 PDF로",
-      "linkgenerator": "링크 생성기",
-      "bytescounter": "바이트 카운터",
       "pdftojpg": "PDF PNG 변환",
-      "pdftopng": "PDF PNG 변환"
+      "pdftopng": "PDF PNG 변환",
+      "pngtojpg": "PNG를 JPG로"
     },
     "date_tools": {
       "daycounter": "날짜 계산기",
@@ -67,7 +67,8 @@
     "code_tools": {
       "htmlformatter": "HTML 포맷터",
       "cssformater": "CSS 포맷터",
-      "javascriptformatter": "JS 포맷터"
+      "javascriptformatter": "JS 포맷터",
+      "bytescounter": "바이트 카운터"
     },
     "art_tools": {
       "colorpalettegenerator": "팔레트 생성기",

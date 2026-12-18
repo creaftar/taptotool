@@ -30,7 +30,8 @@
     },
     "encrypt_tools": {
       "qrcode": "QR-Code-Generator",
-      "passwordgenerator": "Passwort-Generator"
+      "passwordgenerator": "Passwort-Generator",
+      "linkgenerator": "Link-Generator"
     },
     "external_links": {
       "creaftar": "Creaftar - Kreuzworträtsel erstellen",
@@ -51,10 +52,9 @@
     },
     "converter_tools": {
       "pngtopdf": "PNG zu PDF",
-      "linkgenerator": "Link-Generator",
-      "bytescounter": "Byte-Zähler",
       "pdftojpg": "PDF zu PNG",
-      "pdftopng": "PDF in PNG"
+      "pdftopng": "PDF in PNG",
+      "pngtojpg": "PNG in JPG"
     },
     "date_tools": {
       "daycounter": "Tagezähler",
@@ -67,7 +67,8 @@
     "code_tools": {
       "htmlformatter": "HTML Formatter",
       "cssformater": "CSS Formatter",
-      "javascriptformatter": "JS-Formatierer"
+      "javascriptformatter": "JS-Formatierer",
+      "bytescounter": "Byte-Zähler"
     },
     "art_tools": {
       "colorpalettegenerator": "Farben-Generator",

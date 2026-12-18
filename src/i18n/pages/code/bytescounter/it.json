@@ -1,14 +1,14 @@
 {
   "seo": {
     "title": "Contatore di Byte Online - Dimensioni di Testo e File - Tap to Tool",
-    "description": "Conta la dimensione esatta di qualsiasi testo o file locale in byte, KB e MB istantaneamente nel browser. 100% gratuito e sicuro.",
+    "description": "Calcola la dimensione esatta di qualsiasi testo o file locale in byte, KB e MB istantaneamente nel browser. 100% gratuito e sicuro.",
     "keywords": "contatore di byte, dimensione testo in byte, convertire byte in kb mb, contare caratteri online, dimensione file in byte"
   },
   "schema": {
     "app_name": "Contatore di Byte",
     "app_description": "Strumento gratuito per calcolare la dimensione esatta di testi e file in byte, kilobyte e megabyte direttamente nel browser.",
     "howto_name": "Come contare i byte di un testo o file",
-    "howto_description": "Guida passo passo per misurare la dimensione di qualsiasi contenuto digitale istantaneamente.",
+    "howto_description": "Guida passo passo per misurare istantaneamente la dimensione di qualsiasi contenuto digitale.",
     "breadcrumb_home": "Home",
     "breadcrumb_current": "Contatore di Byte"
   },
@@ -17,7 +17,7 @@
     "titulo_ferramenta": "Contatore di Byte",
     "rotulo_texto": "Digita o incolla il tuo testo qui sotto:",
     "placeholder_texto": "Scrivi o incolla qui...",
-    "rotulo_arquivo": "O seleziona un file dal tuo computer:",
+    "rotulo_arquivo": "Oppure seleziona un file dal tuo computer:",
     "botao_limpar": "Cancella",
     "rotulo_bytes": "Byte:",
     "rotulo_kb": "Kilobyte (KB):",
@@ -32,7 +32,7 @@
   },
   "content": {
     "h1_seo": "Contatore di Byte Online",
-    "intro_text": "Scopri la dimensione esatta di qualsiasi testo o file locale in byte, kilobyte (KB) e megabyte (MB). Tutto viene eseguito direttamente nel tuo browser, nel rispetto totale della privacy.",
+    "intro_text": "Scopri la dimensione esatta di qualsiasi testo o file locale in byte, kilobyte (KB) e megabyte (MB). Tutto viene eseguito direttamente nel tuo browser, in totale privacy.",
     "usage_title": "Come usare il Contatore di Byte",
     "step_1": "Digita o incolla il tuo testo nell'apposito campo, oppure seleziona un file dal tuo dispositivo.",
     "step_2": "Visualizza istantaneamente la dimensione calcolata in byte, KB, MB, oltre al totale dei caratteri e delle righe.",
@@ -41,11 +41,11 @@
     "benefit_1_title": "100% nel Browser",
     "benefit_1_text": "I tuoi dati non lasciano mai il tuo computer. Nessuna informazione viene inviata ai server.",
     "benefit_2_title": "Calcolo in Tempo Reale",
-    "benefit_2_text": "Le metriche vengono aggiornate mentre digiti, senza clic non necessari.",
-    "benefit_3_title": "Supporto per i File",
+    "benefit_2_text": "Le metriche si aggiornano man mano che digiti, senza clic non necessari.",
+    "benefit_3_title": "Supporto File",
     "benefit_3_text": "Carica file locali per verificarne rapidamente la dimensione esatta in byte.",
     "benefit_4_title": "Gratuito e Senza Registrazione",
-    "benefit_4_text": "Usalo tutte le volte che ti serve, senza creare account o pagare nulla.",
+    "benefit_4_text": "Utilizzalo tutte le volte che vuoi, senza bisogno di creare account o pagare nulla.",
     "footer_text": "Tap to Tool - Strumenti gratuiti che funzionano al 100% nel tuo browser."
   }
 }

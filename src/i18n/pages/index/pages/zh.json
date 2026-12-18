@@ -30,7 +30,8 @@
     },
     "encrypt_tools": {
       "qrcode": "二维码生成器",
-      "passwordgenerator": "密码生成器"
+      "passwordgenerator": "密码生成器",
+      "linkgenerator": "链接生成器"
     },
     "external_links": {
       "creaftar": "Creaftar - 在线制作填字游戏",
@@ -51,10 +52,9 @@
     },
     "converter_tools": {
       "pngtopdf": "PNG 转 PDF",
-      "linkgenerator": "链接生成器",
-      "bytescounter": "字节计数器",
       "pdftojpg": "PDF 转 PNG",
-      "pdftopng": "PDF 转 PNG"
+      "pdftopng": "PDF 转 PNG",
+      "pngtojpg": "PNG转JPG"
     },
     "date_tools": {
       "daycounter": "天数计算器",
@@ -67,7 +67,8 @@
     "code_tools": {
       "htmlformatter": "HTML 格式化",
       "cssformater": "CSS格式化工具",
-      "javascriptformatter": "JS 格式化工具"
+      "javascriptformatter": "JS 格式化工具",
+      "bytescounter": "字节计数器"
     },
     "art_tools": {
       "colorpalettegenerator": "调色板生成器",

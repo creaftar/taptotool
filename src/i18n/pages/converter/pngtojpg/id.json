@@ -1,0 +1,49 @@
+{
+  "seo": {
+    "title": "Konversi PNG ke JPG Online & Gratis - Tap to Tool",
+    "description": "Ubah gambar PNG ke JPG secara online dan gratis. Pilih kualitas dan warna latar belakang untuk transparansi tanpa mengunggah file Anda ke internet.",
+    "keywords": "konversi png ke jpg, png ke jpg, ubah png jadi jpg, konverter gambar online, konverter gambar gratis, png ke jpg id"
+  },
+  "schema": {
+    "app_name": "Konverter PNG ke JPG",
+    "app_description": "Alat online gratis untuk mengonversi gambar PNG ke JPG dengan kontrol transparansi dan kompresi, berjalan 100% di peramban web.",
+    "howto_name": "Cara mengonversi gambar PNG ke JPG",
+    "howto_description": "Panduan langkah demi langkah untuk mengubah file PNG ke format JPG tanpa menginstal aplikasi dan menjaga keamanan file Anda.",
+    "breadcrumb_home": "Beranda",
+    "breadcrumb_current": "PNG ke JPG"
+  },
+  "ui": {
+    "price_currency": "IDR",
+    "titulo_area_upload": "Seret dan letakkan file PNG Anda di sini",
+    "subtitulo_area_upload": "atau klik untuk memilih file dari komputer atau ponsel Anda",
+    "rotulo_qualidade": "Kualitas JPG:",
+    "rotulo_cor_fundo": "Warna latar belakang (untuk transparansi):",
+    "ajuda_cor_fundo": "Karena JPG tidak mendukung transparansi, area kosong akan diisi dengan warna ini.",
+    "info_nome": "File:",
+    "info_dimensoes": "Dimensi:",
+    "info_tamanho_original": "Ukuran asli (PNG):",
+    "info_tamanho_novo": "Perkiraan ukuran (JPG):",
+    "aviso_clique_previa": "Klik pada gambar pratinjau untuk mengunduh file",
+    "erro_formato_invalido": "Harap pilih file gambar berformat PNG yang valid.",
+    "erro_leitura": "Tidak dapat memuat gambar. File mungkin rusak.",
+    "status_processando": "Memproses gambar..."
+  },
+  "content": {
+    "h1_seo": "Konverter PNG ke JPG Online dan Gratis",
+    "intro_text": "Ubah file PNG Anda ke format JPG dalam hitungan detik langsung melalui peramban. Sesuaikan kualitas kompresi untuk mengurangi ukuran file dan pilih warna latar untuk area transparan, semuanya tanpa perlu menginstal program atau mengirim data Anda ke server eksternal.",
+    "usage_title": "Cara menggunakan konverter PNG ke JPG",
+    "step_1": "Seret gambar PNG ke area yang ditentukan atau klik untuk memilih file dari perangkat Anda.",
+    "step_2": "Sesuaikan tingkat kualitas yang diinginkan dan warna latar belakang jika gambar Anda memiliki transparansi, lalu klik pada gambar pratinjau untuk mengunduh JPG.",
+    "why_use_title": "Mengapa menggunakan konverter PNG ke JPG kami?",
+    "why_use_intro": "Tap to Tool dirancang untuk menawarkan kecepatan maksimum dan privasi total untuk tugas sehari-hari Anda.",
+    "benefit_1_title": "Privasi Mutlak",
+    "benefit_1_text": "Gambar Anda tidak pernah meninggalkan komputer atau ponsel Anda. Konversi menggunakan teknologi peramban Anda sendiri, tanpa diunggah ke server.",
+    "benefit_2_title": "Kontrol Transparansi",
+    "benefit_2_text": "Format JPG tidak mendukung transparansi. Di sini Anda dapat memilih apakah latar belakang transparan berubah menjadi putih, hitam, atau warna lain pilihan Anda.",
+    "benefit_3_title": "Penyesuaian Kualitas Presisi",
+    "benefit_3_text": "Seimbangkan secara sempurna antara kualitas visual dan penghematan ruang dengan memilih tingkat kompresi yang tepat untuk kebutuhan Anda.",
+    "benefit_4_title": "Cepat dan Tanpa Batas",
+    "benefit_4_text": "Tanpa antrean, tanpa batas konversi harian, dan tanpa persyaratan pendaftaran atau alamat email.",
+    "footer_text": "Tap to Tool - Alat utilitas yang berjalan aman langsung di peramban web Anda."
+  }
+}

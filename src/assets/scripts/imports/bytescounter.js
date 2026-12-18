@@ -1,1 +1,1 @@
-import('../pages/converter/bytes-counter/bytes-counter.js');
+import('../pages/code/bytes-counter/bytes-counter.js');

@@ -250,6 +250,15 @@ const url = (path: string) => getRelativeLocaleUrl(lang, path);
         <p class="page-text-icon">{d.tools_list.encrypt_tools.passwordgenerator}</p>
       </a>
     </div>
+
+    <div class="opcaoPage">
+      <a href={url("/encrypt/link-generator")}>
+        <div class="page-icon page-encrypt">
+          <i class="fa-solid fa-link"></i>
+        </div>
+        <p class="page-text-icon">{d.tools_list.encrypt_tools.linkgenerator}</p>
+      </a>
+    </div>
     
     <hr class="hr-pages">
 
@@ -301,20 +310,11 @@ const url = (path: string) => getRelativeLocaleUrl(lang, path);
     </div>
 
     <div class="opcaoPage">
-      <a href={url("/converter/link-generator")}>
+      <a href={url("/converter/png-to-jpg")}>
         <div class="page-icon page-converter">
-          <i class="fa-solid fa-link"></i>
+          <i class="fa-solid fa-file-image"></i>
         </div>
-        <p class="page-text-icon">{d.tools_list.converter_tools.linkgenerator}</p>
-      </a>
-    </div>
-
-    <div class="opcaoPage">
-      <a href={url("/converter/bytes-counter")}>
-        <div class="page-icon page-converter">
-          <i class="fa-solid fa-file-lines"></i>
-        </div>
-        <p class="page-text-icon">{d.tools_list.converter_tools.bytescounter}</p>
+        <p class="page-text-icon">{d.tools_list.converter_tools.pngtojpg}</p>
       </a>
     </div>
 
@@ -384,6 +384,15 @@ const url = (path: string) => getRelativeLocaleUrl(lang, path);
           <i class="fa-brands fa-square-js"></i>
         </div>
         <p class="page-text-icon">{d.tools_list.code_tools.javascriptformatter}</p>
+      </a>
+    </div>
+
+    <div class="opcaoPage">
+      <a href={url("/code/bytes-counter")}>
+        <div class="page-icon page-code">
+          <i class="fa-solid fa-file-lines"></i>
+        </div>
+        <p class="page-text-icon">{d.tools_list.code_tools.bytescounter}</p>
       </a>
     </div>
 

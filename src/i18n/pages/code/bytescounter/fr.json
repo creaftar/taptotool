@@ -1,21 +1,21 @@
 {
   "seo": {
     "title": "Compteur d'octets en ligne - Taille de texte et de fichier - Tap to Tool",
-    "description": "Comptez la taille exacte de n'importe quel texte ou fichier local en octets, Ko et Mo instantanément dans le navigateur. 100% gratuit et sécurisé.",
-    "keywords": "compteur d'octets, taille de texte en octets, convertir octets en ko mo, compter les caractères en ligne, taille de fichier en octets"
+    "description": "Calculez instantanément la taille exacte de n'importe quel texte ou fichier local en octets, Ko et Mo dans votre navigateur. 100 % gratuit et sécurisé.",
+    "keywords": "compteur d'octets, taille de texte en octets, convertir octets en ko mo, compter caractères en ligne, taille de fichier en octets"
   },
   "schema": {
     "app_name": "Compteur d'octets",
     "app_description": "Outil gratuit pour calculer la taille exacte des textes et des fichiers en octets, kilooctets et mégaoctets directement dans le navigateur.",
     "howto_name": "Comment compter les octets d'un texte ou d'un fichier",
-    "howto_description": "Guide étape par étape pour mesurer instantanément la taille de tout contenu numérique.",
+    "howto_description": "Guide étape par étape pour mesurer instantanément la taille de n'importe quel contenu numérique.",
     "breadcrumb_home": "Accueil",
     "breadcrumb_current": "Compteur d'octets"
   },
   "ui": {
     "price_currency": "EUR",
     "titulo_ferramenta": "Compteur d'octets",
-    "rotulo_texto": "Tapez ou collez votre texte ci-dessous :",
+    "rotulo_texto": "Saisissez ou collez votre texte ci-dessous :",
     "placeholder_texto": "Écrivez ou collez ici...",
     "rotulo_arquivo": "Ou sélectionnez un fichier sur votre ordinateur :",
     "botao_limpar": "Effacer",
@@ -34,18 +34,18 @@
     "h1_seo": "Compteur d'octets en ligne",
     "intro_text": "Découvrez la taille exacte de n'importe quel texte ou fichier local en octets, kilooctets (Ko) et mégaoctets (Mo). Tout s'exécute directement dans votre navigateur, en toute confidentialité.",
     "usage_title": "Comment utiliser le compteur d'octets",
-    "step_1": "Tapez ou collez votre texte dans le champ indiqué, ou choisissez un fichier sur votre appareil.",
+    "step_1": "Saisissez ou collez votre texte dans le champ prévu à cet effet, ou choisissez un fichier sur votre appareil.",
     "step_2": "Visualisez instantanément la taille calculée en octets, Ko, Mo, ainsi que le nombre total de caractères et de lignes.",
     "why_use_title": "Pourquoi utiliser notre compteur d'octets ?",
-    "why_use_intro": "Un outil simple, rapide et essentiel pour les développeurs, créateurs de contenu et étudiants.",
-    "benefit_1_title": "100% dans le navigateur",
+    "why_use_intro": "Un outil simple, rapide et essentiel pour les développeurs, les créateurs de contenu et les étudiants.",
+    "benefit_1_title": "100 % dans le navigateur",
     "benefit_1_text": "Vos données ne quittent jamais votre ordinateur. Aucune information n'est envoyée aux serveurs.",
     "benefit_2_title": "Calcul en temps réel",
-    "benefit_2_text": "Les mesures se mettent à jour au fur et à mesure que vous tapez, sans clics superflus.",
+    "benefit_2_text": "Les mesures se mettront à jour au fur et à mesure que vous tapez, sans clics inutiles.",
     "benefit_3_title": "Prise en charge des fichiers",
-    "benefit_3_text": "Importez des fichiers locaux pour vérifier rapidement leur taille exacte en octets.",
+    "benefit_3_text": "Téléchargez des fichiers locaux pour vérifier rapidement leur taille exacte en octets.",
     "benefit_4_title": "Gratuit et sans inscription",
-    "benefit_4_text": "Utilisez-le autant de fois que nécessaire, sans avoir à créer de compte ni à payer quoi que ce soit.",
-    "footer_text": "Tap to Tool - Outils gratuits fonctionnant à 100% dans votre navigateur."
+    "benefit_4_text": "Utilisez-le autant de fois que vous le souhaitez, sans avoir à créer de compte ni à payer quoi que ce soit.",
+    "footer_text": "Tap to Tool - Outils gratuits fonctionnant à 100 % dans votre navigateur."
   }
 }

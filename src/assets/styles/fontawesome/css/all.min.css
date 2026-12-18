@@ -244,3 +244,12 @@
 .fa-calendar:before {
     content: "\f133";
 }
+.fa-cloud-arrow-up:before {
+    content: "\f0ee";
+}
+.fa-download:before {
+    content: "\f019";
+}
+.fa-qrcode:before {
+    content: "\f029";
+}
