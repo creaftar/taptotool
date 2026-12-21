@@ -238,6 +238,13 @@ const getActiveId = (idPagina: string) => (paginaCerta === idPagina ? "opcaoAtiv
       </a>
     </div>
 
+    <div class="opcaoAside" data-pagina="typing-test" id={getActiveId("typing-test")}>
+      <a href={`${urlPrefix}/performance/typing-test/`} aria-label={d.aside.typingtest}>
+        <i class="fa-solid fa-keyboard aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.typingtest}</p>
+      </a>
+    </div>
+
     <hr class="hr-aside">
 
     <div class="opcaoAside" data-pagina="png-to-pdf" id={getActiveId("png-to-pdf")}>

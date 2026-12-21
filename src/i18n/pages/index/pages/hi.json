@@ -45,7 +45,8 @@
       "click_counter": "क्लिक काउंटर",
       "reactiontimetest": "प्रतिक्रिया परीक्षण",
       "contadordecps": "CPS टेस्ट",
-      "errorandsuccesscounter": "सही और गलत काउंटर"
+      "errorandsuccesscounter": "सही और गलत काउंटर",
+      "typingtest": "टाइपिंग टेस्ट"
     },
     "assets_tools": {
       "icons": "आइकन लाइब्रेरी"

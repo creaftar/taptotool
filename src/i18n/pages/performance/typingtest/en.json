@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "Free Online Typing Test - Tap to Tool",
+    "description": "Test your typing speed and accuracy. Discover your Words Per Minute (WPM) and words per second instantly right in your browser.",
+    "keywords": "typing test, typing speed, wpm, words per second, keyboard test, how many words per minute, tap to tool"
+  },
+  "schema": {
+    "app_name": "Typing Test",
+    "app_description": "Free online tool to test your typing speed and accuracy directly in your browser.",
+    "howto_name": "How to Take the Typing Test",
+    "howto_description": "Step-by-step guide to measure your typing speed in WPM and w/s.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Typing Test"
+  },
+  "ui": {
+    "price_currency": "USD",
+    "titulo_ferramenta": "Typing Test",
+    "rotulo_tempo": "Duration:",
+    "tempo_15s": "15 seconds",
+    "tempo_30s": "30 seconds",
+    "tempo_60s": "1 minute",
+    "tempo_120s": "2 minutes",
+    "tempo_180s": "3 minutes",
+    "placeholder_entrada": "Start typing here...",
+    "botao_reiniciar": "Restart Test",
+    "rotulo_ppm": "WPM (w/s)",
+    "rotulo_precisao": "Accuracy",
+    "rotulo_tempo_restante": "Time",
+    "resultado_titulo": "Test Complete!",
+    "resultado_ppm": "Your speed (w/s):",
+    "resultado_precisao": "Your accuracy:",
+    "botao_tentar_novamente": "Try Again"
+  },
+  "content": {
+    "h1_seo": "Online Typing Test",
+    "intro_text": "Measure your typing speed with this quick, free browser-based test. No registration or downloads required.",
+    "usage_title": "How to use the typing test",
+    "step_1": "Choose your desired duration from the time selector.",
+    "step_2": "Start typing the text displayed on the screen into the field below. The timer will start on the first keystroke.",
+    "why_use_title": "Why test your typing?",
+    "why_use_intro": "Practicing your typing improves your productivity at work and in studies, helping you build keyboard agility.",
+    "benefit_1_title": "100% Free",
+    "benefit_1_text": "Use as many times as you like without paying anything.",
+    "benefit_2_title": "No Registration",
+    "benefit_2_text": "Open and start typing immediately.",
+    "benefit_3_title": "Total Privacy",
+    "benefit_3_text": "No typing data is sent to external servers.",
+    "benefit_4_title": "Precise Results",
+    "benefit_4_text": "Track your Words Per Minute (WPM), rate per second (w/s), and accuracy percentage in real time.",
+    "footer_text": "Tool running 100% in your browser by Tap to Tool."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "Kostenloser Online Schreibtest & TIPP-Test - Tap to Tool",
+    "description": "Teste deine Tippgeschwindigkeit und Genauigkeit. Ermittle deine Wörter pro Minute (WPM) und Zeichen sofort direkt im Browser.",
+    "keywords": "schreibtest, tipptest, tippgeschwindigkeit, wpm, wörter pro minute, tastatur testen, tastatur schnellschreiben, tap to tool"
+  },
+  "schema": {
+    "app_name": "Schreibtest",
+    "app_description": "Kostenloses Online-Tool zum Testen von Tippgeschwindigkeit und Genauigkeit direkt im Browser.",
+    "howto_name": "Wie man den Schreibtest macht",
+    "howto_description": "Schritt-für-Schritt-Anleitung zur Messung deiner Tippgeschwindigkeit in WPM.",
+    "breadcrumb_home": "Startseite",
+    "breadcrumb_current": "Schreibtest"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_ferramenta": "Schreibtest",
+    "rotulo_tempo": "Dauer:",
+    "tempo_15s": "15 Sekunden",
+    "tempo_30s": "30 Sekunden",
+    "tempo_60s": "1 Minute",
+    "tempo_120s": "2 Minuten",
+    "tempo_180s": "3 Minuten",
+    "placeholder_entrada": "Beginne hier zu tippen...",
+    "botao_reiniciar": "Test neu starten",
+    "rotulo_ppm": "WPM",
+    "rotulo_precisao": "Genauigkeit",
+    "rotulo_tempo_restante": "Zeit",
+    "resultado_titulo": "Test beendet!",
+    "resultado_ppm": "Deine Geschwindigkeit (WPM):",
+    "resultado_precisao": "Deine Genauigkeit:",
+    "botao_tentar_novamente": "Erneut versuchen"
+  },
+  "content": {
+    "h1_seo": "Online Schreibtest",
+    "intro_text": "Messe deine Tippgeschwindigkeit mit diesem schnellen, kostenlosen und direkten Browsertest. Ohne Registrierung oder Downloads.",
+    "usage_title": "Wie man den Schreibtest benutzt",
+    "step_1": "Wähle die gewünschte Zeit im Dauer-Auswahlmenü.",
+    "step_2": "Beginne im Feld unten den auf dem Bildschirm angezeigten Text zu tippen. Der Timer startet beim ersten Zeichen.",
+    "why_use_title": "Warum deine Tippgeschwindigkeit testen?",
+    "why_use_intro": "Das Üben des Tippens verbessert deine Produktivität bei Arbeit und Studium und trainiert deine Fingerfertigkeit auf der Tastatur.",
+    "benefit_1_title": "100% Kostenlos",
+    "benefit_1_text": "Nutze das Tool so oft du möchtest, ohne etwas zu bezahlen.",
+    "benefit_2_title": "Keine Registrierung",
+    "benefit_2_text": "Öffnen und sofort drauflos tippen.",
+    "benefit_3_title": "Volle Privatsphäre",
+    "benefit_3_text": "Es werden keine Tippdaten an externe Server gesendet.",
+    "benefit_4_title": "Präzise Ergebnisse",
+    "benefit_4_text": "Verfolge deine Wörter pro Minute (WPM), Zeichenrate und Trefferquote in Echtzeit.",
+    "footer_text": "Tool läuft zu 100% im Browser von Tap to Tool."
+  }
+}

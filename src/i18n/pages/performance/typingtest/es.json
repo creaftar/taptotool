@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "Test de Mecanografía Online Gratis - Tap to Tool",
+    "description": "Prueba tu velocidad y precisión al escribir. Descubre tus Palabras por Minuto (PPM) y palabras por segundo (p/s) al instante directamente en el navegador.",
+    "keywords": "test de mecanografía, prueba de velocidad de escritura, ppm, palabras por segundo, probar teclado, cuantas palabras por minuto, tap to tool"
+  },
+  "schema": {
+    "app_name": "Test de Mecanografía",
+    "app_description": "Herramienta online gratuita para probar la velocidad y precisión de escritura directamente en el navegador.",
+    "howto_name": "Cómo hacer el Test de Mecanografía",
+    "howto_description": "Paso a paso para medir tu velocidad de escritura en PPM y p/s.",
+    "breadcrumb_home": "Inicio",
+    "breadcrumb_current": "Test de Mecanografía"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_ferramenta": "Test de Mecanografía",
+    "rotulo_tempo": "Duración:",
+    "tempo_15s": "15 segundos",
+    "tempo_30s": "30 segundos",
+    "tempo_60s": "1 minuto",
+    "tempo_120s": "2 minutos",
+    "tempo_180s": "3 minutos",
+    "placeholder_entrada": "Empieza a escribir aquí...",
+    "botao_reiniciar": "Reiniciar Test",
+    "rotulo_ppm": "PPM (p/s)",
+    "rotulo_precisao": "Precisión",
+    "rotulo_tempo_restante": "Tiempo",
+    "resultado_titulo": "¡Fin del Test!",
+    "resultado_ppm": "Tu velocidad (p/s):",
+    "resultado_precisao": "Tu precisión:",
+    "botao_tentar_novamente": "Intentar de Nuevo"
+  },
+  "content": {
+    "h1_seo": "Test de Mecanografía Online",
+    "intro_text": "Mide tu velocidad de escritura con esta prueba rápida, gratuita y directamente en el navegador. Sin registros ni descargas.",
+    "usage_title": "Cómo usar el test de mecanografía",
+    "step_1": "Elige el tiempo deseado en el selector de duración.",
+    "step_2": "Empieza a escribir el texto mostrado en la pantalla en el campo de abajo. El cronómetro iniciará con el primer carácter.",
+    "why_use_title": "¿Por qué probar tu mecanografía?",
+    "why_use_intro": "Practicar la escritura mejora tu productividad en el trabajo y los estudios, permitiéndote entrenar tu agilidad en el teclado.",
+    "benefit_1_title": "100% Gratuito",
+    "benefit_1_text": "Úsalo tantas veces como quieras sin pagar nada.",
+    "benefit_2_title": "Sin Registro",
+    "benefit_2_text": "Ábrelo y empieza a escribir inmediatamente.",
+    "benefit_3_title": "Privacidad Total",
+    "benefit_3_text": "Ningún dato de escritura se envía a servidores externos.",
+    "benefit_4_title": "Resultados Precisos",
+    "benefit_4_text": "Sigue tus Palabras por Minuto (PPM), tasa por segundo (p/s) y porcentaje de aciertos en tiempo real.",
+    "footer_text": "Herramienta ejecutándose 100% en el navegador Tap to Tool."
+  }
+}

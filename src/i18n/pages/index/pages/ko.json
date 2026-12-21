@@ -45,7 +45,8 @@
       "click_counter": "클릭 카운터",
       "reactiontimetest": "반응 속도 테스트",
       "contadordecps": "CPS 테스트",
-      "errorandsuccesscounter": "점수 카운터"
+      "errorandsuccesscounter": "점수 카운터",
+      "typingtest": "타이핑 테스트"
     },
     "assets_tools": {
       "icons": "아이콘 라이브러리"

@@ -45,7 +45,8 @@
       "click_counter": "Contador de clics",
       "reactiontimetest": "Test de Reacción",
       "contadordecps": "Test de CPS",
-      "errorandsuccesscounter": "Contador de Aciertos y Errores"
+      "errorandsuccesscounter": "Contador de Aciertos y Errores",
+      "typingtest": "Test de Mecanografía"
     },
     "assets_tools": {
       "icons": "Biblioteca de Íconos"

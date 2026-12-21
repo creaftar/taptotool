@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "免费在线打字测试 - Tap to Tool",
+    "description": "测试您的打字速度和准确率。在浏览器中即时了解您的每分钟字数 (WPM) 和每秒字数。",
+    "keywords": "打字测试, 打字速度, wpm, 每分钟字数, 键盘测试, 测打字速度, tap to tool"
+  },
+  "schema": {
+    "app_name": "打字测试",
+    "app_description": "免费的在线工具，用于直接在浏览器中测试打字速度和准确率。",
+    "howto_name": "如何进行打字测试",
+    "howto_description": "逐步测量您以 WPM 和每秒字数计算的打字速度。",
+    "breadcrumb_home": "首页",
+    "breadcrumb_current": "打字测试"
+  },
+  "ui": {
+    "price_currency": "CNY",
+    "titulo_ferramenta": "打字测试",
+    "rotulo_tempo": "时长：",
+    "tempo_15s": "15 秒",
+    "tempo_30s": "30 秒",
+    "tempo_60s": "1 分钟",
+    "tempo_120s": "2 分钟",
+    "tempo_180s": "3 分钟",
+    "placeholder_entrada": "在此开始打字...",
+    "botao_reiniciar": "重新测试",
+    "rotulo_ppm": "WPM (字/秒)",
+    "rotulo_precisao": "准确率",
+    "rotulo_tempo_restante": "时间",
+    "resultado_titulo": "测试结束！",
+    "resultado_ppm": "您的速度 (字/秒)：",
+    "resultado_precisao": "您的准确率：",
+    "botao_tentar_novamente": "再试一次"
+  },
+  "content": {
+    "h1_seo": "在线打字测试",
+    "intro_text": "通过这个快速、免费且直接在浏览器中运行的测试来衡量您的打字速度。无需注册或下载。",
+    "usage_title": "如何使用打字测试",
+    "step_1": "在时长选择器中选择您需要的时间。",
+    "step_2": "在下方的输入框中开始键入屏幕上显示的文本。计时器将在输入第一个字符时启动。",
+    "why_use_title": "为什么要测试您的打字速度？",
+    "why_use_intro": "练习打字可以提高您在工作和学习中的生产力，让您训练键盘敏捷度。",
+    "benefit_1_title": "100% 免费",
+    "benefit_1_text": "无限次免费使用，无需支付任何费用。",
+    "benefit_2_title": "免注册",
+    "benefit_2_text": "打开网页即可立即开始打字。",
+    "benefit_3_title": "绝对隐私",
+    "benefit_3_text": "没有任何打字数据会被发送到外部服务器。",
+    "benefit_4_title": "精确结果",
+    "benefit_4_text": "实时追踪您的每分钟字数 (WPM)、每秒字数和正确率百分比。",
+    "footer_text": "由 Tap to Tool 提供支持，100% 在浏览器中运行。"
+  }
+}

@@ -45,7 +45,8 @@
       "click_counter": "Счетчик кликов",
       "reactiontimetest": "Тест на реакцию",
       "contadordecps": "CPS Тест",
-      "errorandsuccesscounter": "Счетчик побед и ошибок"
+      "errorandsuccesscounter": "Счетчик побед и ошибок",
+      "typingtest": "Тест печати"
     },
     "assets_tools": {
       "icons": "Библиотека иконок"

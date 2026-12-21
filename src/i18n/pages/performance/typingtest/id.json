@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "Tes Kecepatan Mengetik Online Gratis - Tap to Tool",
+    "description": "Uji kecepatan dan akurasi mengetik Anda. Ketahui Kata Per Menit (KPM) dan kata per detik (k/d) Anda secara instan langsung di browser.",
+    "keywords": "tes mengetik, kecepatan mengetik, kpm, kata per detik, tes keyboard, berapa kata per menit, tap to tool"
+  },
+  "schema": {
+    "app_name": "Tes Kecepatan Mengetik",
+    "app_description": "Alat online gratis untuk menguji kecepatan dan akurasi mengetik langsung di browser.",
+    "howto_name": "Cara Melakukan Tes Mengetik",
+    "howto_description": "Langkah demi langkah untuk mengukur kecepatan mengetik Anda dalam KPM dan k/d.",
+    "breadcrumb_home": "Beranda",
+    "breadcrumb_current": "Tes Kecepatan Mengetik"
+  },
+  "ui": {
+    "price_currency": "IDR",
+    "titulo_ferramenta": "Tes Kecepatan Mengetik",
+    "rotulo_tempo": "Durasi:",
+    "tempo_15s": "15 detik",
+    "tempo_30s": "30 detik",
+    "tempo_60s": "1 menit",
+    "tempo_120s": "2 menit",
+    "tempo_180s": "3 menit",
+    "placeholder_entrada": "Mulai mengetik di sini...",
+    "botao_reiniciar": "Mulai Ulang Tes",
+    "rotulo_ppm": "KPM (k/d)",
+    "rotulo_precisao": "Akurasi",
+    "rotulo_tempo_restante": "Waktu",
+    "resultado_titulo": "Tes Selesai!",
+    "resultado_ppm": "Kecepatan Anda (k/d):",
+    "resultado_precisao": "Akurasi Anda:",
+    "botao_tentar_novamente": "Coba Lagi"
+  },
+  "content": {
+    "h1_seo": "Tes Kecepatan Mengetik Online",
+    "intro_text": "Ukur kecepatan mengetik Anda dengan tes cepat dan gratis ini langsung di browser. Tanpa pendaftaran atau unduhan.",
+    "usage_title": "Cara menggunakan tes mengetik",
+    "step_1": "Pilih waktu yang diinginkan pada pengatur durasi.",
+    "step_2": "Mulai mengetik teks yang ditampilkan di layar pada kolom di bawah. Penghitung waktu akan dimulai pada karakter pertama.",
+    "why_use_title": "Mengapa menguji kemampuan mengetik Anda?",
+    "why_use_intro": "Melatih mengetik meningkatkan produktivitas Anda dalam bekerja dan belajar, serta melatih ketangkasan Anda menggunakan keyboard.",
+    "benefit_1_title": "100% Gratis",
+    "benefit_1_text": "Gunakan sepuasnya tanpa biaya apa pun.",
+    "benefit_2_title": "Tanpa Pendaftaran",
+    "benefit_2_text": "Buka dan langsung mulai mengetik.",
+    "benefit_3_title": "Privasi Penuh",
+    "benefit_3_text": "Tidak ada data pengetikan yang dikirim ke server eksternal.",
+    "benefit_4_title": "Hasil Akurat",
+    "benefit_4_text": "Pantau Kata Per Menit (KPM), tingkat per detik (k/d), dan persentase akurasi Anda secara real-time.",
+    "footer_text": "Alat yang berjalan 100% di browser oleh Tap to Tool."
+  }
+}

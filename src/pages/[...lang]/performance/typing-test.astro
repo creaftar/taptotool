@@ -1,0 +1,240 @@
+---
+import ToolLayout from "@/layout/ToolLayout.astro";
+import '@/assets/styles/pages/performance/typing-test.css';
+
+export async function getStaticPaths() {
+  return [
+    { params: { lang: undefined } }, // /performance/typing-test (en, padrão)
+    { params: { lang: 'pt' } },
+    { params: { lang: 'es' } },
+    { params: { lang: 'fr' } },
+    { params: { lang: 'it' } },
+    { params: { lang: 'de' } },
+    { params: { lang: 'ru' } },
+    { params: { lang: 'id' } },
+    { params: { lang: 'hi' } },
+    { params: { lang: 'zh' } },
+    { params: { lang: 'ko' } },
+  ];
+}
+
+import pt from "@/i18n/pages/performance/typingtest/pt.json";
+import en from "@/i18n/pages/performance/typingtest/en.json";
+import es from "@/i18n/pages/performance/typingtest/es.json";
+import fr from "@/i18n/pages/performance/typingtest/fr.json";
+import it from "@/i18n/pages/performance/typingtest/it.json";
+import de from "@/i18n/pages/performance/typingtest/de.json";
+import ru from "@/i18n/pages/performance/typingtest/ru.json";
+import id from "@/i18n/pages/performance/typingtest/id.json";
+import hi from "@/i18n/pages/performance/typingtest/hi.json";
+import zh from "@/i18n/pages/performance/typingtest/zh.json";
+import ko from "@/i18n/pages/performance/typingtest/ko.json";
+
+const locales = { pt, en, es, fr, it, de, ru, id, hi, zh, ko };
+
+const { lang: paramLang } = Astro.params;
+const lang = (paramLang === 'en' || !paramLang) ? 'en' : paramLang;
+
+const d = locales[lang as keyof typeof locales] || locales.en;
+
+const urlPath = lang === 'en' ? '' : `/${lang}`;
+const currentUrl = `https://taptotool.com${urlPath}/performance/typing-test/`;
+---
+
+<ToolLayout
+  title={d.seo.title}
+  description={d.seo.description}
+  keywords={d.seo.keywords}
+  lang={lang}
+  canonical={currentUrl}
+>
+<script type="application/ld+json" slot="ld-json" set:html={JSON.stringify({
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": `${currentUrl}#software`,
+      "name": d.schema.app_name,
+      "alternateName": en.schema.app_name,
+      "url": currentUrl,
+      "applicationCategory": "UtilityApplication",
+      "operatingSystem": "Any",
+      "inLanguage": lang,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": d.ui.price_currency || "USD",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": { "@id": "https://taptotool.com/#organization" },
+      "description": d.schema.app_description
+    },
+    {
+      "@type": "HowTo",
+      "@id": `${currentUrl}#howto`,
+      "name": d.schema.howto_name,
+      "description": d.schema.howto_description,
+      "mainEntityOfPage": { "@id": `${currentUrl}#webpage` },
+      "totalTime": "PT1M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": d.content.step_1,
+          "text": d.content.step_1
+        },
+        {
+          "@type": "HowToStep",
+          "name": d.content.step_2,
+          "text": d.content.step_2
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": `${currentUrl}#webpage`,
+      "url": currentUrl,
+      "name": d.seo.title,
+      "isPartOf": { "@id": "https://taptotool.com/#website" },
+      "description": d.seo.description,
+      "breadcrumb": { "@id": `${currentUrl}#breadcrumb` },
+      "inLanguage": lang,
+      "mainEntity": { "@id": `${currentUrl}#software` }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": `${currentUrl}#breadcrumb`,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": d.schema.breadcrumb_home,
+          "item": "https://taptotool.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": d.schema.breadcrumb_current,
+          "item": currentUrl
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://taptotool.com/#website",
+      "url": "https://taptotool.com/",
+      "name": "Tap to Tool",
+      "publisher": { "@id": "https://taptotool.com/#organization" },
+      "inLanguage": lang
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://taptotool.com/#organization",
+      "name": "Tap to Tool",
+      "url": "https://taptotool.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://taptotool.com/web-app-manifest-512x512.png",
+        "width": "512",
+        "height": "512"
+      },
+      "sameAs": [
+        "https://www.youtube.com/@TaptoTool",
+        "https://www.youtube.com/@TaptoTool-English"
+      ]
+    }
+  ]
+})}>
+</script>
+
+  <div id="tt-app" data-i18n={JSON.stringify(d.ui)}>
+    <div class="tt-topo-painel">
+      <div class="tt-grupo-controle">
+        <label for="tt-tempo-select">{d.ui.rotulo_tempo}</label>
+        <select id="tt-tempo-select">
+          <option value="15">{d.ui.tempo_15s}</option>
+          <option value="30">{d.ui.tempo_30s}</option>
+          <option value="60" selected>{d.ui.tempo_60s}</option>
+          <option value="120">{d.ui.tempo_120s}</option>
+          <option value="180">{d.ui.tempo_180s}</option>
+        </select>
+      </div>
+      <div class="tt-estatisticas-painel">
+        <div class="tt-stat-item">
+          <span class="tt-stat-rotulo">{d.ui.rotulo_ppm}</span>
+          <span id="tt-ppm-saida" class="tt-stat-valor">0</span>
+        </div>
+        <div class="tt-stat-item">
+          <span class="tt-stat-rotulo">{d.ui.rotulo_precisao}</span>
+          <span id="tt-precisao-saida" class="tt-stat-valor">100%</span>
+        </div>
+        <div class="tt-stat-item">
+          <span class="tt-stat-rotulo">{d.ui.rotulo_tempo_restante}</span>
+          <span id="tt-tempo-saida" class="tt-stat-valor">60</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="tt-area-jogo">
+      <div id="tt-texto-area" class="tt-texto-container"></div>
+      <input id="tt-entrada-input" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder={d.ui.placeholder_entrada} aria-label={d.ui.placeholder_entrada}>
+    </div>
+
+    <div class="tt-acoes-painel">
+      <button id="tt-reiniciar-btn" type="button">
+        <i class="fa-solid fa-rotate-right" aria-hidden="true"></i>
+        {d.ui.botao_reiniciar}
+      </button>
+    </div>
+
+    <div id="tt-resultado-modal" class="tt-modal" hidden aria-live="polite">
+      <div class="tt-modal-conteudo">
+        <h2 class="tt-titulo-modal">{d.ui.titulo_ferramenta} - {d.ui.resultado_titulo}</h2>
+        <div class="tt-resultado-linha">
+          <span>{d.ui.resultado_ppm}</span>
+          <strong id="tt-resultado-ppm-valor">0</strong>
+        </div>
+        <div class="tt-resultado-linha">
+          <span>{d.ui.resultado_precisao}</span>
+          <strong id="tt-resultado-precisao-valor">0%</strong>
+        </div>
+        <button id="tt-tentar-novamente-btn" type="button" class="tt-botao-principal">
+          {d.ui.botao_tentar_novamente}
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <article id="description-area" slot="SEO">
+      <header>
+          <h1>{d.content.h1_seo}</h1>
+          <p>{d.content.intro_text}</p>
+      </header>
+      <section>
+          <h2>{d.content.usage_title}</h2>
+          <ol>
+              <li>{d.content.step_1}</li>
+              <li>{d.content.step_2}</li>
+          </ol>
+      </section>
+      <section>
+          <h2>{d.content.why_use_title}</h2>
+          <p>{d.content.why_use_intro}</p>
+          <ul>
+              <li><span class="title-list">{d.content.benefit_1_title}</span><p>- {d.content.benefit_1_text}</p></li>
+              <li><span class="title-list">{d.content.benefit_2_title}</span><p>- {d.content.benefit_2_text}</p></li>
+              <li><span class="title-list">{d.content.benefit_3_title}</span><p>- {d.content.benefit_3_text}</p></li>
+              <li><span class="title-list">{d.content.benefit_4_title}</span><p>- {d.content.benefit_4_text}</p></li>
+          </ul>
+      </section>
+      <footer>
+          <div class="share-buttons">
+              <p>{d.content.footer_text}</p>
+          </div>
+      </footer>
+  </article>
+
+  <script>
+    import '@/assets/scripts/imports/typingtest.js';
+  </script>
+</ToolLayout>

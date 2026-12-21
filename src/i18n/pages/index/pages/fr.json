@@ -45,7 +45,8 @@
       "click_counter": "Compteur de clics",
       "reactiontimetest": "Test de Réaction",
       "contadordecps": "Test CPS",
-      "errorandsuccesscounter": "Compteur de Bonnes et Mauvaises Réponses"
+      "errorandsuccesscounter": "Compteur de Bonnes et Mauvaises Réponses",
+      "typingtest": "Test de Dactylographie"
     },
     "assets_tools": {
       "icons": "Bibliothèque d'icônes"

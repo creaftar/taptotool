@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "무료 온라인 타이핑 테스트 - Tap to Tool",
+    "description": "타이핑 속도와 정확도를 테스트해보세요. 브라우저에서 바로 분당 타수(WPM)와 초당 단어 수를 즉시 확인할 수 있습니다.",
+    "keywords": "타이핑 테스트, 타자 속도 측정, wpm, 분당 타수, 키보드 테스트, 타자 연습, tap to tool"
+  },
+  "schema": {
+    "app_name": "타이핑 테스트",
+    "app_description": "브라우저에서 바로 타이핑 속도와 정확도를 측정할 수 있는 무료 온라인 도구입니다.",
+    "howto_name": "타이핑 테스트 이용 방법",
+    "howto_description": "WPM 및 초당 단어 수로 타이핑 속도를 측정하는 단계별 가이드.",
+    "breadcrumb_home": "홈",
+    "breadcrumb_current": "타이핑 테스트"
+  },
+  "ui": {
+    "price_currency": "KRW",
+    "titulo_ferramenta": "타이핑 테스트",
+    "rotulo_tempo": "시간:",
+    "tempo_15s": "15초",
+    "tempo_30s": "30초",
+    "tempo_60s": "1분",
+    "tempo_120s": "2분",
+    "tempo_180s": "3분",
+    "placeholder_entrada": "여기에 타이핑을 시작하세요...",
+    "botao_reiniciar": "테스트 다시 시작",
+    "rotulo_ppm": "WPM (타/초)",
+    "rotulo_precisao": "정확도",
+    "rotulo_tempo_restante": "남은 시간",
+    "resultado_titulo": "테스트 종료!",
+    "resultado_ppm": "나의 속도 (타/초):",
+    "resultado_precisao": "나의 정확도:",
+    "botao_tentar_novamente": "다시 시도하기"
+  },
+  "content": {
+    "h1_seo": "온라인 타이핑 테스트",
+    "intro_text": "브라우저에서 직접 빠르고 무료로 타이핑 속도를 측정해 보세요. 회원가입이나 다운로드가 필요 없습니다.",
+    "usage_title": "타이핑 테스트 이용 방법",
+    "step_1": "시간 선택기에서 원하는 테스트 시간을 선택합니다.",
+    "step_2": "화면에 표시되는 텍스트를 아래 입력창에 타이핑하기 시작하세요. 첫 글자를 입력하는 순간 타이머가 시작됩니다.",
+    "why_use_title": "왜 타이핑 테스트를 해야 할까요?",
+    "why_use_intro": "타이핑 연습은 업무와 학업의 생산성을 높여주며, 키보드 조작 민첩성을 기르는 데 도움을 줍니다.",
+    "benefit_1_title": "100% 무료",
+    "benefit_1_text": "비용 부담 없이 원하시는 만큼 이용하세요.",
+    "benefit_2_title": "회원가입 없음",
+    "benefit_2_text": "열자마자 바로 타이핑을 시작할 수 있습니다.",
+    "benefit_3_title": "완벽한 프라이버시",
+    "benefit_3_text": "입력한 타이핑 데이터는 외부 서버로 전송되지 않습니다.",
+    "benefit_4_title": "정확한 결과",
+    "benefit_4_text": "실시간으로 분당 타수(WPM), 초당 속도, 정확도 백분율을 확인하세요.",
+    "footer_text": "Tap to Tool 브라우저에서 100% 실행되는 도구입니다."
+  }
+}

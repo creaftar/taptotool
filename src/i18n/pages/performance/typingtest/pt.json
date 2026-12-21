@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "Teste de Digitação Online Grátis - Tap to Tool",
+    "description": "Teste sua velocidade e precisão de digitação. Descubra suas Palavras por Minuto (PPM) e palavras por segundo (p/s) instantaneamente direto no navegador.",
+    "keywords": "teste de digitação, velocidade de digitação, ppm, palavras por segundo, testar teclado, quantas palavras por minuto, tap to tool"
+  },
+  "schema": {
+    "app_name": "Teste de Digitação",
+    "app_description": "Ferramenta online gratuita para testar a velocidade e precisão de digitação diretamente no navegador.",
+    "howto_name": "Como fazer o Teste de Digitação",
+    "howto_description": "Passo a passo para medir sua velocidade de digitação em PPM e p/s.",
+    "breadcrumb_home": "Página Inicial",
+    "breadcrumb_current": "Teste de Digitação"
+  },
+  "ui": {
+    "price_currency": "BRL",
+    "titulo_ferramenta": "Teste de Digitação",
+    "rotulo_tempo": "Duração:",
+    "tempo_15s": "15 segundos",
+    "tempo_30s": "30 segundos",
+    "tempo_60s": "1 minuto",
+    "tempo_120s": "2 minutos",
+    "tempo_180s": "3 minutos",
+    "placeholder_entrada": "Comece a digitar aqui...",
+    "botao_reiniciar": "Reiniciar Teste",
+    "rotulo_ppm": "PPM (p/s)",
+    "rotulo_precisao": "Precisão",
+    "rotulo_tempo_restante": "Tempo",
+    "resultado_titulo": "Fim do Teste!",
+    "resultado_ppm": "Sua velocidade (p/s):",
+    "resultado_precisao": "Sua precisão:",
+    "botao_tentar_novamente": "Tentar Novamente"
+  },
+  "content": {
+    "h1_seo": "Teste de Digitação Online",
+    "intro_text": "Meça sua velocidade de digitação com este teste rápido, gratuito e direto no navegador. Sem cadastros ou downloads.",
+    "usage_title": "Como usar o teste de digitação",
+    "step_1": "Escolha o tempo desejado no seletor de duração.",
+    "step_2": "Comece a digitar o texto exibido na tela no campo abaixo. O cronômetro iniciará no primeiro caractere.",
+    "why_use_title": "Por que testar sua digitação?",
+    "why_use_intro": "Praticar a digitação melhora sua produtividade no trabalho e estudos, permitindo treinar sua agilidade ao teclado.",
+    "benefit_1_title": "100% Gratuito",
+    "benefit_1_text": "Use quantas vezes quiser sem pagar nada.",
+    "benefit_2_title": "Sem Cadastro",
+    "benefit_2_text": "Abra e comece a digitar imediatamente.",
+    "benefit_3_title": "Privacidade Total",
+    "benefit_3_text": "Nenhum dado de digitação é enviado para servidores externos.",
+    "benefit_4_title": "Resultados Precisos",
+    "benefit_4_text": "Acompanhe suas Palavras por Minuto (PPM), taxa por segundo (p/s) e porcentagem de acertos em tempo real.",
+    "footer_text": "Ferramenta rodando 100% no navegador Tap to Tool."
+  }
+}

@@ -45,7 +45,8 @@
       "click_counter": "Click counter",
       "reactiontimetest": "Reaction Test",
       "contadordecps": "CPS Test",
-      "errorandsuccesscounter": "Score Counter"
+      "errorandsuccesscounter": "Score Counter",
+      "typingtest": "Typing Test"
     },
     "assets_tools": {
       "icons": "Icons Library"

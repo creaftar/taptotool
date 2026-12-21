@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "Test de Dactylographie en Ligne Gratuit - Tap to Tool",
+    "description": "Testez votre vitesse et votre précision de frappe. Découvrez vos mots par minute (Mpm) et mots par seconde instantanément directement dans le navigateur.",
+    "keywords": "test de dactylographie, vitesse de frappe, mpm, mots par minute, tester son clavier, rapidité clavier, tap to tool"
+  },
+  "schema": {
+    "app_name": "Test de Dactylographie",
+    "app_description": "Outil en ligne gratuit pour tester la vitesse et la précision de frappe directement dans le navigateur.",
+    "howto_name": "Comment faire le test de dactylographie",
+    "howto_description": "Guide étape par étape pour mesurer votre vitesse de frappe en Mpm.",
+    "breadcrumb_home": "Accueil",
+    "breadcrumb_current": "Test de Dactylographie"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_ferramenta": "Test de Dactylographie",
+    "rotulo_tempo": "Durée :",
+    "tempo_15s": "15 secondes",
+    "tempo_30s": "30 secondes",
+    "tempo_60s": "1 minute",
+    "tempo_120s": "2 minutes",
+    "tempo_180s": "3 minutes",
+    "placeholder_entrada": "Commencez à taper ici...",
+    "botao_reiniciar": "Recommencer le Test",
+    "rotulo_ppm": "Mpm (m/s)",
+    "rotulo_precisao": "Précision",
+    "rotulo_tempo_restante": "Temps",
+    "resultado_titulo": "Fin du Test !",
+    "resultado_ppm": "Votre vitesse (m/s) :",
+    "resultado_precisao": "Votre précision :",
+    "botao_tentar_novamente": "Réessayer"
+  },
+  "content": {
+    "h1_seo": "Test de Dactylographie en Ligne",
+    "intro_text": "Mesurez votre vitesse de frappe avec ce test rapide, gratuit et directement dans le navigateur. Sans inscription ni téléchargement.",
+    "usage_title": "Comment utiliser le test de dactylographie",
+    "step_1": "Choisissez la durée souhaitée dans le sélecteur.",
+    "step_2": "Commencez à taper le texte affiché à l'écran dans le champ ci-dessous. Le chronomètre démarre dès le premier caractère.",
+    "why_use_title": "Pourquoi tester votre frappe ?",
+    "why_use_intro": "Pratiquer la dactylographie améliore votre productivité au travail et dans vos études en vous entraînant à être plus agile au clavier.",
+    "benefit_1_title": "100% Gratuit",
+    "benefit_1_text": "Utilisez-le autant de fois que vous voulez sans rien payer.",
+    "benefit_2_title": "Sans Inscription",
+    "benefit_2_text": "Ouvrez la page et commencez à taper immédiatement.",
+    "benefit_3_title": "Confidentialité Totale",
+    "benefit_3_text": "Aucune donnée de frappe n'est envoyée à des serveurs externes.",
+    "benefit_4_title": "Résultats Précis",
+    "benefit_4_text": "Suivez vos Mots par Minute (Mpm), votre cadence par seconde (m/s) et votre pourcentage de réussite en temps réel.",
+    "footer_text": "Outil exécuté à 100% dans le navigateur par Tap to Tool."
+  }
+}

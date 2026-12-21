@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "Test di Digitazione Online Gratuito - Tap to Tool",
+    "description": "Testa la tua velocità e precisione di digitazione. Scopri le tue Parole al Minuto (WPM) e parole al secondo (p/s) all'istante direttamente nel browser.",
+    "keywords": "test di digitazione, velocità di digitazione, wpm, parole al minuto, testare tastiera, quante parole al minuto, tap to tool"
+  },
+  "schema": {
+    "app_name": "Test di Digitazione",
+    "app_description": "Strumento online gratuito per testare la velocità e la precisione di digitazione direttamente nel browser.",
+    "howto_name": "Come eseguire il Test di Digitazione",
+    "howto_description": "Guida passo dopo passo per misurare la tua velocità di digitazione in WPM e p/s.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Test di Digitazione"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_ferramenta": "Test di Digitazione",
+    "rotulo_tempo": "Durata:",
+    "tempo_15s": "15 secondi",
+    "tempo_30s": "30 secondi",
+    "tempo_60s": "1 minuto",
+    "tempo_120s": "2 minuti",
+    "tempo_180s": "3 minuti",
+    "placeholder_entrada": "Inizia a digitare qui...",
+    "botao_reiniciar": "Riavvia Test",
+    "rotulo_ppm": "WPM (p/s)",
+    "rotulo_precisao": "Precisione",
+    "rotulo_tempo_restante": "Tempo",
+    "resultado_titulo": "Test Terminato!",
+    "resultado_ppm": "La tua velocità (p/s):",
+    "resultado_precisao": "La tua precisione:",
+    "botao_tentar_novamente": "Riprova"
+  },
+  "content": {
+    "h1_seo": "Test di Digitazione Online",
+    "intro_text": "Misura la tua velocità di digitazione con questo test rapido, gratuito e direttamente nel browser. Senza registrazioni o download.",
+    "usage_title": "Come usare il test di digitazione",
+    "step_1": "Scegli il tempo desiderato nel selettore della durata.",
+    "step_2": "Inizia a digitare il testo visualizzato sullo schermo nel campo sottostante. Il timer si avvierà al primo carattere.",
+    "why_use_title": "Perché testare la tua digitazione?",
+    "why_use_intro": "Praticare la digitazione migliora la tua produttività nel lavoro e nello studio, permettendoti di allenare la tua agilità sulla tastiera.",
+    "benefit_1_title": "100% Gratuito",
+    "benefit_1_text": "Usalo quante volte vuoi senza pagare nulla.",
+    "benefit_2_title": "Senza Registrazione",
+    "benefit_2_text": "Apri e inizia a digitare immediatamente.",
+    "benefit_3_title": "Privacy Totale",
+    "benefit_3_text": "Nessun dato di digitazione viene inviato a server esterni.",
+    "benefit_4_title": "Risultati Precisi",
+    "benefit_4_text": "Tieni traccia delle tue Parole al Minuto (WPM), della frequenza al secondo (p/s) e della percentuale di precisione in tempo reale.",
+    "footer_text": "Strumento eseguito al 100% nel browser da Tap to Tool."
+  }
+}
