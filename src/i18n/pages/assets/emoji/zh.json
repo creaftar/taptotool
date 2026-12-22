@@ -1,0 +1,51 @@
+{
+  "seo": {
+    "title": "复制 Emoji - 完整且修正的 Emoji 列表 - Tap to Tool",
+    "description": "快速查找并复制数千个整洁的 Emoji，可通过滑动按钮按分类浏览。100% 免费的在线工具。",
+    "keywords": "emoji, 复制emoji, emoji列表, 表情符号, 符号, tap to tool"
+  },
+  "schema": {
+    "app_name": "Emoji",
+    "app_description": "生成并列出数千个修正的 Emoji，供您在浏览器中快速且免费地复制粘贴。",
+    "howto_name": "如何使用 Emoji 工具",
+    "howto_description": "在滑动按钮中搜索或选择分类，点击任意 Emoji 即可立即复制。",
+    "breadcrumb_home": "首页",
+    "breadcrumb_current": "Emoji"
+  },
+  "ui": {
+    "price_currency": "CNY",
+    "titulo_ferramenta": "复制并粘贴 Emoji",
+    "rotulo_busca": "搜索 Emoji：",
+    "placeholder_busca": "搜索...（例如：高兴、火、猫、心）",
+    "limpar_busca": "清除搜索",
+    "todas_categorias": "全部",
+    "categoria_smileys_people": "笑脸与人物",
+    "categoria_animals_nature": "动物与自然",
+    "categoria_food_drink": "食物与饮料",
+    "categoria_travel_places": "旅游与地点",
+    "categoria_activities": "活动",
+    "categoria_objects": "物品",
+    "categoria_symbols": "符号",
+    "categoria_flags": "旗帜",
+    "copiado_sucesso": "Emoji 已复制！",
+    "nenhum_resultado": "未找到相关的 Emoji。"
+  },
+  "content": {
+    "h1_seo": "用于复制和粘贴的 Emoji 列表",
+    "intro_text": "为您的消息、社交媒体或文档找到完美的 Emoji，完全无显示错误。使用搜索功能或通过滑动按钮浏览分类，点击即可瞬间复制。",
+    "usage_title": "如何使用",
+    "step_1": "在搜索栏中输入关键词，或使用滑动按钮和侧边箭头浏览分类。",
+    "step_2": "点击所需的 Emoji，即可自动将其复制到剪贴板。",
+    "why_use_title": "为什么使用我们的 Emoji 列表？",
+    "why_use_intro": "我们的工具旨在快速、全面且与您的浏览器完全兼容。",
+    "benefit_1_title": "100% 免费",
+    "benefit_1_text": "免费访问所有 Emoji，无任何费用或限制。",
+    "benefit_2_title": "即时搜索",
+    "benefit_2_text": "输入您寻找的内容，在几分之一秒内找到理想的符号。",
+    "benefit_3_title": "无需安装",
+    "benefit_3_text": "直接在浏览器中运行，无需下载应用程序或扩展程序。",
+    "benefit_4_title": "隐私保障",
+    "benefit_4_text": "没有任何搜索或使用数据被发送到外部服务器。",
+    "footer_text": "该工具完全在您的浏览器中运行。没有任何数据被保存或传输。"
+  }
+}

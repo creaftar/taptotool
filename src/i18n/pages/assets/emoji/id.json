@@ -1,0 +1,51 @@
+{
+  "seo": {
+    "title": "Salin Emoji - Daftar Lengkap dan Rapi - Tap to Tool",
+    "description": "Temukan dan salin ribuan emoji bersih yang diatur berdasarkan kategori. Alat 100% gratis untuk Anda.",
+    "keywords": "emoji, salin emoji, daftar emoji, emosi, simbol, tap to tool"
+  },
+  "schema": {
+    "app_name": "Emoji",
+    "app_description": "Menghasilkan dan mencantumkan ribuan emoji untuk disalin dan ditempel dengan cepat dan gratis langsung di peramban.",
+    "howto_name": "Cara Menggunakan Alat Emoji",
+    "howto_description": "Cari atau pilih kategori melalui tombol geser, lalu klik emoji apa saja untuk langsung menyalinnya.",
+    "breadcrumb_home": "Beranda",
+    "breadcrumb_current": "Emoji"
+  },
+  "ui": {
+    "price_currency": "IDR",
+    "titulo_ferramenta": "Emoji untuk Disalin dan Ditempel",
+    "rotulo_busca": "Cari emoji:",
+    "placeholder_busca": "Cari... (mis: senang, api, kucing, hati)",
+    "limpar_busca": "Hapus pencarian",
+    "todas_categorias": "Semua",
+    "categoria_smileys_people": "Wajah & Orang",
+    "categoria_animals_nature": "Hewan & Alam",
+    "categoria_food_drink": "Makanan & Minuman",
+    "categoria_travel_places": "Perjalanan & Tempat",
+    "categoria_activities": "Aktivitas",
+    "categoria_objects": "Objek",
+    "categoria_symbols": "Simbol",
+    "categoria_flags": "Bendera",
+    "copiado_sucesso": "Emoji disalin!",
+    "nenhum_resultado": "Tidak ada emoji yang ditemukan."
+  },
+  "content": {
+    "h1_seo": "Daftar Emoji untuk Salin dan Tempel",
+    "intro_text": "Temukan emoji yang sempurna untuk pesan, media sosial, atau dokumen Anda, sepenuhnya bebas dari kesalahan tampilan. Gunakan pencarian atau jelajahi kategori menggunakan tombol geser dan klik untuk langsung menyalin.",
+    "usage_title": "Cara Penggunaan",
+    "step_1": "Ketik kata kunci di kolom pencarian atau jelajahi kategori menggunakan tombol geser dan panah samping.",
+    "step_2": "Klik emoji yang diinginkan agar otomatis tersalin ke papan klip.",
+    "why_use_title": "Mengapa menggunakan daftar emoji kami?",
+    "why_use_intro": "Alat kami dirancang agar cepat, lengkap, dan sepenuhnya kompatibel dengan peramban Anda.",
+    "benefit_1_title": "100% Gratis",
+    "benefit_1_text": "Akses bebas ke semua emoji tanpa biaya atau batasan apa pun.",
+    "benefit_2_title": "Pencarian Instan",
+    "benefit_2_text": "Temukan simbol ideal dalam hitungan detik dengan mengetik apa yang Anda cari.",
+    "benefit_3_title": "Tanpa Instalasi",
+    "benefit_3_text": "Berfungsi langsung di peramban Anda tanpa perlu mengunduh aplikasi atau ekstensi.",
+    "benefit_4_title": "Privasi Terjamin",
+    "benefit_4_text": "Tidak ada data pencarian atau penggunaan yang dikirim ke server eksternal.",
+    "footer_text": "Alat ini berjalan sepenuhnya di peramban Anda. Tidak ada data yang disimpan atau ditransmisikan."
+  }
+}

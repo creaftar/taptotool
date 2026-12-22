@@ -1,0 +1,51 @@
+{
+  "seo": {
+    "title": "Copia Emoji - Lista Completa e Corretta - Tap to Tool",
+    "description": "Trova e copia rapidamente migliaia di emoji pulite e organizzate per categoria. Strumento 100% gratuito.",
+    "keywords": "emoji, copia emoji, elenco emoji, emoticon, simboli, tap to tool"
+  },
+  "schema": {
+    "app_name": "Emoji",
+    "app_description": "Genera ed elenca migliaia di emoji corrette da copiare e incollare in modo rapido e gratuito nel browser.",
+    "howto_name": "Come usare lo strumento Emoji",
+    "howto_description": "Cerca o seleziona una categoria e clicca su qualsiasi emoji per copiarla all'istante.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Emoji"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_ferramenta": "Emoji da Copiare e Incollare",
+    "rotulo_busca": "Cerca emoji:",
+    "placeholder_busca": "Cerca... (es: felice, fuoco, gatto, cuore)",
+    "limpar_busca": "Cancella ricerca",
+    "todas_categorias": "Tutte",
+    "categoria_smileys_people": "Faccine e Persone",
+    "categoria_animals_nature": "Animali e Natura",
+    "categoria_food_drink": "Cibo e Bevande",
+    "categoria_travel_places": "Viaggi e Luoghi",
+    "categoria_activities": "Attività",
+    "categoria_objects": "Oggetti",
+    "categoria_symbols": "Simboli",
+    "categoria_flags": "Bandiere",
+    "copiado_sucesso": "Emoji copiata!",
+    "nenhum_resultado": "Nessuna emoji trovata."
+  },
+  "content": {
+    "h1_seo": "Elenco di Emoji da Copiare e Incollare",
+    "intro_text": "Trova l'emoji perfetta per i tuoi messaggi, social network o documenti, completamente priva di errori di visualizzazione. Usa la ricerca o naviga tra le categorie e clicca per copiare all'istante.",
+    "usage_title": "Come si usa",
+    "step_1": "Digita una parola chiave nel campo di ricerca o naviga tra le categorie utilizzando i pulsanti.",
+    "step_2": "Clicca sull'emoji desiderata per copiarla automaticamente negli appunti.",
+    "why_use_title": "Perché usare il nostro elenco di emoji?",
+    "why_use_intro": "Il nostro strumento è progettato per essere rapido, completo e perfettamente compatibile con il tuo browser.",
+    "benefit_1_title": "100% Gratuito",
+    "benefit_1_text": "Accesso libero a tutte le emoji senza alcun costo o restrizione.",
+    "benefit_2_title": "Ricerca Istantanea",
+    "benefit_2_text": "Trova il simbolo ideale in una frazione di secondo digitando ciò che cerchi.",
+    "benefit_3_title": "Nessuna Installazione",
+    "benefit_3_text": "Funziona direttamente nel tuo browser, senza bisogno di scaricare app o estensioni.",
+    "benefit_4_title": "Privacy Garantita",
+    "benefit_4_text": "Nessun dato di ricerca o utilizzo viene inviato a server esterni.",
+    "footer_text": "Strumento eseguito interamente nel tuo browser. Nessun dato viene salvato o trasmesso."
+  }
+}

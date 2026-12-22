@@ -49,7 +49,8 @@
       "typingtest": "打字测试"
     },
     "assets_tools": {
-      "icons": "图标资源库"
+      "icons": "图标资源库",
+      "emoji": "Emoji"
     },
     "converter_tools": {
       "pngtopdf": "PNG 转 PDF",

@@ -49,7 +49,8 @@
       "typingtest": "Typing Test"
     },
     "assets_tools": {
-      "icons": "Icons Library"
+      "icons": "Icons Library",
+      "emoji": "Emojis"
     },
     "converter_tools": {
       "pngtopdf": "PNG to PDF",

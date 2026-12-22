@@ -49,7 +49,8 @@
       "typingtest": "Test de Mecanografía"
     },
     "assets_tools": {
-      "icons": "Biblioteca de Íconos"
+      "icons": "Biblioteca de Íconos",
+      "emoji": "Emojis"
     },
     "converter_tools": {
       "pngtopdf": "PNG a PDF",

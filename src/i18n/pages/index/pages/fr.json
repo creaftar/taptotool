@@ -49,7 +49,8 @@
       "typingtest": "Test de Dactylographie"
     },
     "assets_tools": {
-      "icons": "Bibliothèque d'icônes"
+      "icons": "Bibliothèque d'icônes",
+      "emoji": "Emojis"
     },
     "converter_tools": {
       "pngtopdf": "PNG en PDF",

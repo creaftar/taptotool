@@ -49,7 +49,8 @@
       "typingtest": "Teste de Digitação"
     },
     "assets_tools": {
-      "icons": "Biblioteca de Ícones"
+      "icons": "Biblioteca de Ícones",
+      "emoji": "Emojis"
     },
     "converter_tools": {
       "pngtopdf": "PNG para PDF",

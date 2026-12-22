@@ -49,7 +49,8 @@
       "typingtest": "타이핑 테스트"
     },
     "assets_tools": {
-      "icons": "아이콘 라이브러리"
+      "icons": "아이콘 라이브러리",
+      "emoji": "이모지"
     },
     "converter_tools": {
       "pngtopdf": "PNG를 PDF로",

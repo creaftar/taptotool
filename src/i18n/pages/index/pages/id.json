@@ -49,7 +49,8 @@
       "typingtest": "Tes Kecepatan Mengetik"
     },
     "assets_tools": {
-      "icons": "Perpustakaan Ikon"
+      "icons": "Perpustakaan Ikon",
+      "emoji": "Emoji"
     },
     "converter_tools": {
       "pngtopdf": "PNG ke PDF",
