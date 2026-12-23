@@ -1,22 +1,22 @@
 {
   "seo": {
-    "title": "Copier des Emojis - Liste Complète et Mise à Jour - Tap to Tool",
-    "description": "Trouvez et copiez rapidement des milliers d'emojis propres et organisés par catégories avec des boutons coulissants. Outil 100% gratuit.",
-    "keywords": "emojis, copier emojis, liste d'emojis, émoticônes, symboles, tap to tool"
+    "title": "Copier des Émojis - Liste Complète et Prête à l'Emploi - Tap to Tool",
+    "description": "Trouvez et copiez rapidement des milliers d'émojis propres et organisés par catégories grâce à des boutons coulissants. Outil 100% gratuit.",
+    "keywords": "émojis, copier des émojis, liste d'émojis, émoticônes, symboles, tap to tool"
   },
   "schema": {
     "app_name": "Emojis",
-    "app_description": "Génère et liste des milliers d'emojis corrigés à copier et coller rapidement et gratuitement dans le navigateur.",
-    "howto_name": "Comment utiliser l'outil Emojis",
-    "howto_description": "Recherchez ou sélectionnez une catégorie via les boutons coulissants et cliquez sur n'importe quel emoji pour le copier instantanément.",
+    "app_description": "Génère et liste des milliers d'émojis prêts à être copiés et collés rapidement et gratuitement dans le navigateur.",
+    "howto_name": "Comment utiliser l'outil Émojis",
+    "howto_description": "Recherchez ou sélectionnez une catégorie parmi les boutons coulissants et cliquez sur n'importe quel émoji pour le copier instantanément.",
     "breadcrumb_home": "Accueil",
     "breadcrumb_current": "Emojis"
   },
   "ui": {
     "price_currency": "EUR",
-    "titulo_ferramenta": "Emojis à Copier et Coller",
-    "rotulo_busca": "Rechercher un emoji :",
-    "placeholder_busca": "Rechercher... (ex: heureux, feu, chat, cœur)",
+    "titulo_ferramenta": "Émojis à Copier et Coller",
+    "rotulo_busca": "Rechercher un émoji :",
+    "placeholder_busca": "Rechercher... (ex : heureux, feu, chat, cœur)",
     "limpar_busca": "Effacer la recherche",
     "todas_categorias": "Tous",
     "categoria_smileys_people": "Visages et Personnes",
@@ -27,22 +27,22 @@
     "categoria_objects": "Objets",
     "categoria_symbols": "Symboles",
     "categoria_flags": "Drapeaux",
-    "copiado_sucesso": "Emoji copié !",
-    "nenhum_resultado": "Aucun emoji trouvé."
+    "copiado_sucesso": "Émoji copié !",
+    "nenhum_resultado": "Aucun émoji trouvé."
   },
   "content": {
-    "h1_seo": "Liste d'Emojis à Copier et Coller",
-    "intro_text": "Trouvez l'emoji parfait pour vos messages, réseaux sociaux ou documents, totalement exempt d'erreurs d'affichage. Utilisez la recherche ou parcourez les catégories avec les boutons coulissants et cliquez pour copier instantanément.",
+    "h1_seo": "Liste d'Émojis à Copier et Coller",
+    "intro_text": "Trouvez l'émoji parfait pour vos messages, réseaux sociaux ou documents, entièrement sans erreurs d'affichage. Utilisez la recherche ou parcourez les catégories à l'aide des boutons coulissants et cliquez pour copier instantanément.",
     "usage_title": "Comment l'utiliser",
     "step_1": "Tapez un mot-clé dans le champ de recherche ou parcourez les catégories à l'aide des boutons coulissants et des flèches latérales.",
-    "step_2": "Cliquez sur l'emoji souhaité pour le copier automatiquement dans le presse-papiers.",
-    "why_use_title": "Pourquoi utiliser notre liste d'emojis ?",
+    "step_2": "Cliquez sur l'émoji souhaité pour le copier automatiquement dans le presse-papiers.",
+    "why_use_title": "Pourquoi utiliser notre liste d'émojis ?",
     "why_use_intro": "Notre outil a été conçu pour être rapide, complet et entièrement compatible avec votre navigateur.",
     "benefit_1_title": "100% Gratuit",
-    "benefit_1_text": "Accès libre à tous les emojis sans aucun coût ni restriction.",
+    "benefit_1_text": "Accès libre à tous les émojis sans aucun coût ni restriction.",
     "benefit_2_title": "Recherche Instantanée",
     "benefit_2_text": "Trouvez le symbole idéal en une fraction de seconde en tapant ce que vous cherchez.",
-    "benefit_3_title": "Aucune Installation",
+    "benefit_3_title": "Sans Installation",
     "benefit_3_text": "Fonctionne directement dans votre navigateur, sans avoir à télécharger d'applications ou d'extensions.",
     "benefit_4_title": "Confidentialité Garantie",
     "benefit_4_text": "Aucune donnée de recherche ou d'utilisation n'est envoyée à des serveurs externes.",

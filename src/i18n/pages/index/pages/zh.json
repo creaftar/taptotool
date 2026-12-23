@@ -56,7 +56,8 @@
       "pngtopdf": "PNG 转 PDF",
       "pdftojpg": "PDF 转 PNG",
       "pdftopng": "PDF 转 PNG",
-      "pngtojpg": "PNG转JPG"
+      "pngtojpg": "PNG转JPG",
+      "splitpdf": "分割 PDF"
     },
     "date_tools": {
       "daycounter": "天数计算器",

@@ -52,6 +52,8 @@ function AbrirMenu() {
         hrAside.forEach(hr => hr.style.visibility = "visible");
         menuLateralEl.style.visibility = "visible";
         placeholderAsideEl.style.visibility = "visible";
+        // Registra o clique fora apenas enquanto o menu está aberto
+        document.addEventListener("click", fecharAoClicarFora);
     }
     menuLateralEl.style.width = "250px";
     menuLateral.style.zIndex = "99999";
@@ -60,13 +62,9 @@ function AbrirMenu() {
     HabilitarTextIcons();
     //pesquisarFerramentaInp.focus();
 
-    // Registra o clique fora apenas enquanto o menu está aberto
-    document.addEventListener("click", fecharAoClicarFora);
 }
 
 function FecharMenu() {
-    // Remove o listener assim que o menu fecha
-    document.removeEventListener("click", fecharAoClicarFora);
 
     menuLateralEl.style.width = "64px";
     menuLateral.style.zIndex = "0";
@@ -78,6 +76,8 @@ function FecharMenu() {
         hrAside.forEach(hr => hr.style.visibility = "hidden");
         menuLateralEl.style.visibility = "hidden";
         placeholderAsideEl.style.visibility = "hidden";
+        // Remove o listener assim que o menu fecha
+        document.removeEventListener("click", fecharAoClicarFora);
     }
 }
 

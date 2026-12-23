@@ -1,16 +1,16 @@
 {
   "seo": {
     "title": "Copia Emoji - Lista Completa e Corretta - Tap to Tool",
-    "description": "Trova e copia rapidamente migliaia di emoji pulite e organizzate per categoria. Strumento 100% gratuito.",
+    "description": "Trova e copia rapidamente migliaia di emoji pulite e organizzate per categorie in pulsanti scorrevoli. Strumento gratuito al 100%.",
     "keywords": "emoji, copia emoji, elenco emoji, emoticon, simboli, tap to tool"
   },
   "schema": {
-    "app_name": "Emoji",
+    "app_name": "Emojis",
     "app_description": "Genera ed elenca migliaia di emoji corrette da copiare e incollare in modo rapido e gratuito nel browser.",
     "howto_name": "Come usare lo strumento Emoji",
-    "howto_description": "Cerca o seleziona una categoria e clicca su qualsiasi emoji per copiarla all'istante.",
+    "howto_description": "Cerca o seleziona una categoria nei pulsanti scorrevoli e clicca su qualsiasi emoji per copiarla istantaneamente.",
     "breadcrumb_home": "Home",
-    "breadcrumb_current": "Emoji"
+    "breadcrumb_current": "Emojis"
   },
   "ui": {
     "price_currency": "EUR",
@@ -32,13 +32,13 @@
   },
   "content": {
     "h1_seo": "Elenco di Emoji da Copiare e Incollare",
-    "intro_text": "Trova l'emoji perfetta per i tuoi messaggi, social network o documenti, completamente priva di errori di visualizzazione. Usa la ricerca o naviga tra le categorie e clicca per copiare all'istante.",
+    "intro_text": "Trova l'emoji perfetta per i tuoi messaggi, social network o documenti, totalmente priva di errori di visualizzazione. Usa la ricerca o naviga tra le categorie nei pulsanti scorrevoli e clicca per copiare all'istante.",
     "usage_title": "Come si usa",
-    "step_1": "Digita una parola chiave nel campo di ricerca o naviga tra le categorie utilizzando i pulsanti.",
+    "step_1": "Digita una parola chiave nel campo di ricerca o naviga tra le categorie usando i pulsanti scorrevoli e le frecce laterali.",
     "step_2": "Clicca sull'emoji desiderata per copiarla automaticamente negli appunti.",
     "why_use_title": "Perché usare il nostro elenco di emoji?",
-    "why_use_intro": "Il nostro strumento è progettato per essere rapido, completo e perfettamente compatibile con il tuo browser.",
-    "benefit_1_title": "100% Gratuito",
+    "why_use_intro": "Il nostro strumento è stato progettato per essere veloce, completo e totalmente compatibile con il tuo browser.",
+    "benefit_1_title": "Gratuito al 100%",
     "benefit_1_text": "Accesso libero a tutte le emoji senza alcun costo o restrizione.",
     "benefit_2_title": "Ricerca Istantanea",
     "benefit_2_text": "Trova il simbolo ideale in una frazione di secondo digitando ciò che cerchi.",

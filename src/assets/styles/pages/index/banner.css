@@ -79,7 +79,6 @@ pointer-events: none;
 
 .container-abs-footer-banner{
     z-index: 3;
-    gap: 32px;
     overflow: auto;
     width: 100%;
 }
@@ -89,7 +88,6 @@ pointer-events: none;
     align-items: center;
     justify-content: center;
     width: 100%;
-    gap: 32px;
 }
 
 .container-footer-banner a{

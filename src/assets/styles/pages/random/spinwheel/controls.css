@@ -25,6 +25,8 @@
     overflow: auto;
     align-items: flex-end;
     z-index: 888;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(var(--padrao), var(--opacidade-media)) transparent;
 }
 
 #paginacao li{

@@ -11,6 +11,7 @@ const notificacao = document.getElementById('emo-notificacao');
 
 let categoriaSelecionada = '';
 
+// Base estendida e limpa de emojis compatíveis com a maioria dos navegadores
 const listaEmojis = [
   { emoji: "😀", nome: "grinning face", categoria: t.categoria_smileys_people },
   { emoji: "😁", nome: "grinning face with smiling eyes", categoria: t.categoria_smileys_people },
@@ -2066,7 +2067,7 @@ const listaEmojis = [
   { emoji: "🇿🇲", nome: "flag: Zambia", categoria: t.categoria_flags },
   { emoji: "🇿🇼", nome: "flag: Zimbabwe", categoria: t.categoria_flags },
   { emoji: "🏳️‍🌈", nome: "rainbow flag", categoria: t.categoria_flags },
-  { emoji: "🏳️‍⚧️", nome: "transgender flag", categoria: t.categoria_flags },
+  { emoji: "🏳️‍", nome: "white flag", categoria: t.categoria_flags },
   { emoji: "🏴‍☠️", nome: "pirate flag", categoria: t.categoria_flags },
   { emoji: "🏴󠁧󠁢󠁥󠁮󠁧󠁿", nome: "flag: England", categoria: t.categoria_flags },
   { emoji: "🏴󠁧󠁢󠁳󠁣󠁴󠁿", nome: "flag: Scotland", categoria: t.categoria_flags },
@@ -2075,8 +2076,10 @@ const listaEmojis = [
 
 
 
+
 let temporizadorNotificacao = null;
 
+// Controla a exibição das setas de rolagem lateral nas categorias
 function atualizarVisibilidadeSetas() {
   const temOverflow = containerChips.scrollWidth > containerChips.clientWidth;
   const scrollNoInicio = containerChips.scrollLeft <= 2;
@@ -2100,6 +2103,7 @@ function atualizarVisibilidadeSetas() {
   }
 }
 
+// Exibe o botão "X" de limpar busca apenas quando houver 1 ou mais caracteres
 function atualizarBotaoLimpar() {
   if (inputBusca.value.length > 0) {
     botaoLimparBusca.hidden = false;
@@ -2108,6 +2112,7 @@ function atualizarBotaoLimpar() {
   }
 }
 
+// Constrói os botões arredondados de categorias dinamicamente
 function inicializarCategorias() {
   containerChips.textContent = '';
 
@@ -2141,6 +2146,7 @@ function inicializarCategorias() {
   requestAnimationFrame(atualizarVisibilidadeSetas);
 }
 
+// Atualiza o destaque visual da categoria selecionada
 function atualizarChipsAtivos() {
   const chips = containerChips.querySelectorAll('.emo-chip');
   chips.forEach(chip => {
@@ -2152,6 +2158,7 @@ function atualizarChipsAtivos() {
   });
 }
 
+// Renderiza os emojis filtrados por busca e/ou categoria na grade
 function renderizarEmojis() {
   const termoBusca = (inputBusca.value || '').toLowerCase().trim();
   atualizarBotaoLimpar();
@@ -2167,6 +2174,7 @@ function renderizarEmojis() {
     return correspondeBusca && correspondeCategoria;
   });
 
+  // Caso de borda: busca sem resultados
   if (emojisFiltrados.length === 0) {
     const mensagemVazia = document.createElement('div');
     mensagemVazia.className = 'emo-vazio';
@@ -2175,6 +2183,7 @@ function renderizarEmojis() {
     return;
   }
 
+  // Agrupa por títulos de categoria quando estiver no modo "Todas" sem busca digitada
   if (categoriaSelecionada === '' && termoBusca === '') {
     const categoriasUnicas = [...new Set(emojisFiltrados.map(item => item.categoria))];
     
@@ -2211,6 +2220,7 @@ function renderizarEmojis() {
       gradeEmojis.appendChild(secaoCat);
     });
   } else {
+    // Exibição direta em grade quando houver filtro ativo
     const gradeSimples = document.createElement('div');
     gradeSimples.className = 'emo-grade-cat';
 
@@ -2234,6 +2244,7 @@ function renderizarEmojis() {
   }
 }
 
+// Copia o emoji via Clipboard API ou fallback com execCommand
 function copiarEmoji(texto) {
   if (navigator.clipboard && navigator.clipboard.writeText) {
     navigator.clipboard.writeText(texto).then(() => {
@@ -2246,12 +2257,13 @@ function copiarEmoji(texto) {
   }
 }
 
+// Fallback de cópia caso a API Clipboard falhe ou esteja desativada
 function copiarAlternativo(texto) {
   const textareaTemporario = document.createElement('textarea');
   textareaTemporario.value = texto;
-  textareaTemporario.style.position = 'fixed';
-  textareaTemporario.style.opacity = '0';
-  document.body.appendChild(textareaTemporario);
+  textareaTemporario.setAttribute('aria-hidden', 'true');
+  textareaTemporario.className = 'emo-textarea-oculto';
+  raiz.appendChild(textareaTemporario);
   textareaTemporario.focus();
   textareaTemporario.select();
   
@@ -2261,12 +2273,13 @@ function copiarAlternativo(texto) {
       mostrarNotificacao();
     }
   } catch (err) {
-    // Caso de borda silencioso
+    // Trata erro de cópia de forma silenciosa sem quebrar a aplicação
   }
   
-  document.body.removeChild(textareaTemporario);
+  raiz.removeChild(textareaTemporario);
 }
 
+// Notificação flutuante temporária de sucesso ao copiar
 function mostrarNotificacao() {
   notificacao.hidden = false;
   if (temporizadorNotificacao) {
@@ -2277,6 +2290,7 @@ function mostrarNotificacao() {
   }, 2000);
 }
 
+// Eventos de rolagem horizontal pelas setas laterais
 botaoEsq.addEventListener('click', () => {
   containerChips.scrollBy({ left: -200, behavior: 'smooth' });
 });
@@ -2288,13 +2302,16 @@ botaoDir.addEventListener('click', () => {
 containerChips.addEventListener('scroll', atualizarVisibilidadeSetas);
 window.addEventListener('resize', atualizarVisibilidadeSetas);
 
+// Evento de digitação na busca em tempo real
 inputBusca.addEventListener('input', renderizarEmojis);
 
+// Ação do botão de limpar texto da busca
 botaoLimparBusca.addEventListener('click', () => {
   inputBusca.value = '';
   renderizarEmojis();
   inputBusca.focus();
 });
 
+// Inicialização da ferramenta
 inicializarCategorias();
 renderizarEmojis();

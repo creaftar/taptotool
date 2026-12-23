@@ -1,0 +1,295 @@
+#dpdf-app {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  color: rgba(var(--padrao), 1);
+  font-family: "texto", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+#dpdf-app .dpdf-dropzone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 36px 16px;
+  background-color: var(--fundo-card);
+  border: 2px dashed rgba(var(--padrao), var(--opacidade-media));
+  border-radius: 8px;
+  text-align: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+#dpdf-app .dpdf-dropzone i {
+  font-size: 42px;
+}
+
+#dpdf-app .dpdf-dropzone small {
+  opacity: 0.7;
+  font-size: 0.85rem;
+}
+
+#dpdf-app .dpdf-preview-secao {
+  display: none;
+  border-radius: 8px;
+  padding: 16px;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#dpdf-app .dpdf-resultados {
+  display: none;
+  border-radius: 8px;
+  padding: 16px;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.dpdf-item-arquivo{
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+}
+
+#dpdf-app .dpdf-grupo-interno {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-top: 4px;
+  border-top: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+}
+
+#dpdf-app .dpdf-info-unificada {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px;
+  background-color: rgba(var(--padrao), 0.03);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+#dpdf-app .dpdf-info-detalhes {
+  display: flex;
+  gap: 16px;
+  opacity: 0.85;
+  font-size: 0.85rem;
+}
+
+#dpdf-app .dpdf-modo-grupo {
+  display: flex;
+  gap: 8px;
+}
+
+#dpdf-app .dpdf-btn-modo {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 6px;
+  color: inherit;
+  cursor: pointer;
+  min-height: 40px;
+  font-size: 1.1rem;
+  transition: all 0.2s;
+}
+
+#dpdf-app .dpdf-btn-modo.ativo {
+  background-color: rgba(var(--padrao), 1);
+  color: var(--fundo-card);
+  border-color: transparent;
+}
+
+#dpdf-app .dpdf-preview-grid {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding: 8px 4px 14px 4px;
+  scrollbar-width: thin;
+}
+
+#dpdf-app .dpdf-preview-card {
+  flex: 0 0 156px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  opacity: 0.4;
+  transition: opacity 0.2s;
+}
+
+#dpdf-app .dpdf-preview-card.destacado {
+  opacity: 1;
+}
+
+#dpdf-app .dpdf-preview-thumb {
+  width: 156px;
+  height: 214px;
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-media));
+  border-radius: 6px;
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.1);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  box-sizing: border-box;
+}
+
+#dpdf-app .dpdf-preview-thumb canvas {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+#dpdf-app .dpdf-preview-card > span {
+  font-size: 0.8rem;
+  font-weight: 600;
+  background-color: var(--fundo-card);
+  color: rgba(var(--padrao), 1);
+  border: solid 1px rgba(var(--padrao), var(--opacidade-fraca));
+  padding: 3px 10px;
+  border-radius: 4px;
+}
+
+#dpdf-app label {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+#dpdf-app input[type="text"],
+#dpdf-app input[type="number"],
+#dpdf-app select {
+  padding: 10px;
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 6px;
+  color: inherit;
+  font-family: inherit;
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 40px;
+}
+
+#dpdf-app input:focus-visible,
+#dpdf-app select:focus-visible {
+  outline: none;
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.1);
+}
+
+#dpdf-app .dpdf-linha-tamanho {
+  display: flex;
+  gap: 8px;
+}
+
+#dpdf-app .dpdf-checkbox-grupo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+#dpdf-app button {
+  padding: 10px 16px;
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 6px;
+  background-color: var(--fundo-card);
+  color: inherit;
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  min-height: 40px;
+  transition: opacity 0.2s;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+#dpdf-app button:hover {
+  opacity: 0.85;
+}
+
+#dpdf-app button:focus-visible {
+  outline: none;
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.1);
+}
+
+#dpdf-app .dpdf-btn-primario {
+  background-color: rgba(var(--padrao), 1);
+  color: var(--fundo-card);
+  border-color: transparent;
+}
+
+#dpdf-app .dpdf-erro {
+  color: rgba(var(--padrao), 1);
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-media));
+  border-radius: 6px;
+  padding: 10px;
+  font-weight: 600;
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+#dpdf-app .dpdf-item-arquivo {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 50px 8px 12px;
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 6px;
+  margin-bottom: 8px;
+  gap: 8px;
+  min-height: 44px;
+}
+
+#dpdf-app .dpdf-info-texto {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1;
+}
+
+#dpdf-app .dpdf-btn-download {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 32px;
+  height: 32px;
+  background-color: rgba(var(--padrao), 1);
+  color: var(--fundo-card);
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+}
+
+#dpdf-app .dpdf-botoes-acao {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 800px) {
+  #dpdf-app {
+    padding: 8px;
+  }
+}

@@ -199,8 +199,6 @@
   padding: 16px;
   border-radius: 9px;
   box-sizing: border-box;
-  
-  /* Scrollbar moderna estilo YouTube compatível com múltiplos navegadores */
   scrollbar-width: thin;
   scrollbar-color: rgba(var(--padrao), var(--opacidade-media)) transparent;
 }
@@ -261,7 +259,9 @@
 }
 
 #emo-app .emo-item:hover {
-  background-color: rgba(var(--padrao), var(--opacidade-fraca));
+  background-color: var(--fundo-card);
+  color: rgba(var(--padrao), 1);
+  box-shadow: 0 0 9px rgba(0, 0, 0, 0.3);
   transform: scale(1.08);
 }
 
@@ -283,13 +283,21 @@
   bottom: 20px;
   left: 50%;
   transform: translateX(-50%);
-  background-color: var(--destaque);
+  background-color: var(--fundo-card);
   color: rgba(var(--padrao), 1);
+  box-shadow: 0 0 9px rgba(0, 0, 0, 0.3);
   padding: 10px 20px;
   border-radius: 7px;
   font-size: 0.95rem;
-  box-shadow: 0 0 9px rgba(var(--padrao), 0.1);
   z-index: 1000;
   pointer-events: none;
   text-align: center;
+}
+
+#emo-app .emo-textarea-oculto {
+  position: fixed;
+  top: -9999px;
+  left: -9999px;
+  opacity: 0;
+  pointer-events: none;
 }

@@ -253,3 +253,12 @@
 .fa-qrcode:before {
     content: "\f029";
 }
+.fa-scissors:before {
+    content: "\f0c4";
+}
+.fa-weight-scale:before {
+    content: "\f496";
+}
+.fa-folder-open:before {
+    content: "\f07c";
+}

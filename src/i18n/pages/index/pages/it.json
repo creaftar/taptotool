@@ -50,13 +50,14 @@
     },
     "assets_tools": {
       "icons": "Libreria di Icone",
-      "emoji": "Emoji"
+      "emoji": "Emojis"
     },
     "converter_tools": {
       "pngtopdf": "Da PNG a PDF",
       "pdftojpg": "Da PDF a PNG",
       "pdftopng": "Da PDF a PNG",
-      "pngtojpg": "PNG in JPG"
+      "pngtojpg": "PNG in JPG",
+      "splitpdf": "Dividi PDF"
     },
     "date_tools": {
       "daycounter": "Contatore di Giorni",

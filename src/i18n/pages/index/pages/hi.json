@@ -50,13 +50,14 @@
     },
     "assets_tools": {
       "icons": "आइकन लाइब्रेरी",
-      "emoji": "इmojis"
+      "emoji": "Emojis"
     },
     "converter_tools": {
       "pngtopdf": "PNG से PDF",
       "pdftojpg": "PDF से PNG",
       "pdftopng": "PDF से PNG",
-      "pngtojpg": "PNG से JPG"
+      "pngtojpg": "PNG से JPG",
+      "splitpdf": "PDF विभाजित करें"
     },
     "date_tools": {
       "daycounter": "दिन काउंटर",

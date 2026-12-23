@@ -1,12 +1,12 @@
 {
   "seo": {
-    "title": "Copiar Emojis - Lista Completa y Corregida - Tap to Tool",
-    "description": "Encuentra y copia rápidamente miles de emojis limpios y organizados por categorías en botones deslizantes. Herramienta 100% gratuita.",
-    "keywords": "emojis, copiar emojis, lista de emojis, emoticons, símbolos, tap to tool"
+    "title": "Copiar Emojis - Lista Completa - Tap to Tool",
+    "description": "Encuentra y copia rápidamente miles de emojis organizados por categorías. Herramienta 100% gratuita para copiar y pegar.",
+    "keywords": "emojis, copiar emojis, lista de emojis, emoticonos, símbolos, tap to tool"
   },
   "schema": {
     "app_name": "Emojis",
-    "app_description": "Genera y lista miles de emojis corregidos para copiar y pegar de forma rápida y gratuita en el navegador.",
+    "app_description": "Genera y lista miles de emojis para copiar y pegar de forma rápida y gratuita en el navegador.",
     "howto_name": "Cómo usar la herramienta de Emojis",
     "howto_description": "Busca o selecciona una categoría en los botones deslizantes y haz clic en cualquier emoji para copiarlo al instante.",
     "breadcrumb_home": "Inicio",
@@ -17,7 +17,7 @@
     "titulo_ferramenta": "Emojis para Copiar y Pegar",
     "rotulo_busca": "Buscar emoji:",
     "placeholder_busca": "Buscar... (ej: feliz, fuego, gato, corazón)",
-    "limpar_busca": "Limpiar búsqueda",
+    "limpar_busca": "Borrar búsqueda",
     "todas_categorias": "Todas",
     "categoria_smileys_people": "Caras y Personas",
     "categoria_animals_nature": "Animales y Naturaleza",
@@ -28,11 +28,11 @@
     "categoria_symbols": "Símbolos",
     "categoria_flags": "Banderas",
     "copiado_sucesso": "¡Emoji copiado!",
-    "nenhum_resultado": "No se encontraron emojis."
+    "nenhum_resultado": "No se encontró ningún emoji."
   },
   "content": {
     "h1_seo": "Lista de Emojis para Copiar y Pegar",
-    "intro_text": "Encuentra el emoji perfecto para tus mensajes, redes sociales o documentos, totalmente libre de errores de visualización. Usa la búsqueda o navega por las categorías en los botones deslizantes y haz clic para copiar al instante.",
+    "intro_text": "Encuentra el emoji perfecto para tus mensajes, redes sociales o documentos, totalmente libre de errores de visualización. Usa la barra de búsqueda o navega por las categorías con los botones deslizantes y haz clic para copiar al instante.",
     "usage_title": "Cómo usar",
     "step_1": "Escribe una palabra clave en el campo de búsqueda o navega por las categorías usando los botones deslizantes y las flechas laterales.",
     "step_2": "Haz clic en el emoji deseado para copiarlo automáticamente al portapapeles.",
@@ -41,11 +41,11 @@
     "benefit_1_title": "100% Gratuito",
     "benefit_1_text": "Acceso libre a todos los emojis sin ningún costo ni restricción.",
     "benefit_2_title": "Búsqueda Instantánea",
-    "benefit_2_text": "Encuentra el símbolo ideal en una fracción de segundo escribiendo lo que buscas.",
+    "benefit_2_text": "Encuentra el símbolo ideal en fracciones de segundo escribiendo lo que buscas.",
     "benefit_3_title": "Sin Instalación",
     "benefit_3_text": "Funciona directamente en tu navegador, sin necesidad de descargar aplicaciones o extensiones.",
     "benefit_4_title": "Privacidad Garantizada",
-    "benefit_4_text": "Ningún dato de búsqueda o uso es enviado a servidores externos.",
-    "footer_text": "Herramienta ejecutada enteramente en tu navegador. Ningún dato es guardado o transmitido."
+    "benefit_4_text": "Ningún dato de búsqueda o uso se envía a servidores externos.",
+    "footer_text": "Herramienta ejecutada enteramente en tu navegador. Ningún dato se guarda ni se transmite."
   }
 }

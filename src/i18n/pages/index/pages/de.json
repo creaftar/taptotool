@@ -56,7 +56,8 @@
       "pngtopdf": "PNG zu PDF",
       "pdftojpg": "PDF zu PNG",
       "pdftopng": "PDF in PNG",
-      "pngtojpg": "PNG in JPG"
+      "pngtojpg": "PNG in JPG",
+      "splitpdf": "PDF teilen"
     },
     "date_tools": {
       "daycounter": "Tagezähler",
