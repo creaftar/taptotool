@@ -103,6 +103,13 @@ const getActiveId = (idPagina: string) => (paginaCerta === idPagina ? "opcaoAtiv
       </a>
     </div>
 
+    <div class="opcaoAside" data-pagina="christmas-message-generator" id={getActiveId("christmas-message-generator")}>
+      <a href={`${urlPrefix}/text/christmas-message-generator/`} aria-label={d.aside.christmasmessagegenerator}>
+        <i class="fa-solid fa-gift aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.christmasmessagegenerator}</p>
+      </a>
+    </div>
+
     <hr class="hr-aside">
 
     <div class="opcaoAside" data-pagina="alarm-clock" id={getActiveId("alarm-clock")}>

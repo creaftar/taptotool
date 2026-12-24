@@ -9,7 +9,8 @@
       "case_converter": "대소문자 변환기",
       "alphabetical_order": "가나다순 정렬",
       "resumebuilder": "이력서 생성기",
-      "textformatter": "텍스트 포맷터"
+      "textformatter": "텍스트 포맷터",
+      "christmasmessagegenerator": "크리스마스 생성기"
     },
     "math_tools": {},
     "random_tools": {

@@ -1,0 +1,186 @@
+#gmn-app {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  color: rgba(var(--padrao), 1);
+  font-family: "texto", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+#gmn-app .gmn-grupo-campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+#gmn-app label,
+#gmn-app .gmn-rotulo-bloco {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+#gmn-app select,
+#gmn-app input[type="text"] {
+  padding: 12px;
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 7px;
+  color: inherit;
+  font-family: inherit;
+  font-size: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 40px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#gmn-app .gmn-grupo-botoes-tom {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+#gmn-app .gmn-botao-tom {
+  padding: 10px 12px;
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 7px;
+  color: inherit;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#gmn-app .gmn-botao-tom:hover {
+  background-color: rgba(var(--padrao), 0.05);
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+}
+
+#gmn-app .gmn-botao-tom.gmn-ativo {
+  background-color: rgba(var(--padrao), 1);
+  color: var(--fundo-card);
+  box-shadow: 0 0 5px rgba(var(--padrao), 0.1);
+  font-weight: 600;
+}
+
+#gmn-app select:focus-visible,
+#gmn-app input[type="text"]:focus-visible,
+#gmn-app textarea:focus-visible,
+#gmn-app button:focus-visible {
+  outline: none;
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.15);
+}
+
+#gmn-app button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border-radius: 7px;
+  border: none;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  min-height: 44px;
+  transition: opacity 0.2s ease, transform 0.1s ease, background-color 0.2s ease;
+}
+
+#gmn-app #gmn-botao-gerar {
+  background-color: rgba(var(--padrao), 1);
+  color: var(--fundo-card);
+  width: 100%;
+}
+
+#gmn-app #gmn-botao-gerar:hover {
+  opacity: 0.9;
+}
+
+#gmn-app #gmn-botao-gerar:active {
+  transform: scale(0.99);
+}
+
+#gmn-app .gmn-container-resultado {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+#gmn-app textarea {
+  width: 100%;
+  min-height: 140px;
+  padding: 12px;
+  padding-top: 46px;
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 7px;
+  color: inherit;
+  font-family: inherit;
+  font-size: 1rem;
+  resize: vertical;
+  box-sizing: border-box;
+}
+
+#gmn-app #gmn-botao-copiar {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background-color: var(--fundo-card);
+  color: rgba(var(--padrao), 1);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  padding: 6px 12px;
+  min-height: 32px;
+  font-size: 0.85rem;
+  border-radius: 5px;
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.1);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s ease, visibility 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+#gmn-app .gmn-container-resultado:hover #gmn-botao-copiar,
+#gmn-app #gmn-botao-copiar.gmn-copiado {
+  opacity: 1;
+  visibility: visible;
+}
+
+#gmn-app #gmn-botao-copiar:hover {
+  background-color: rgba(var(--padrao), 0.1);
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+}
+
+/*#gmn-app #gmn-botao-copiar.gmn-copiado {
+  background-color: var(--destaque);
+  border-color: var(--destaque);
+}*/
+
+@media (min-width: 500px) {
+  #gmn-app .gmn-grupo-botoes-tom {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (min-width: 800px) {
+  #gmn-app {
+    gap: 20px;
+  }
+  
+  #gmn-app textarea {
+    min-height: 130px;
+  }
+}

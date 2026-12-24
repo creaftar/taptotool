@@ -262,3 +262,15 @@
 .fa-folder-open:before {
     content: "\f07c";
 }
+.fa-briefcase:before {
+    content: "\f0b1";
+}
+.fa-church:before {
+    content: "\f51d";
+}
+.fa-face-smile:before {
+    content: "\f118";
+}
+.fa-heart:before {
+    content: "\f004";
+}

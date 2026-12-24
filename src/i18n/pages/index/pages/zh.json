@@ -9,7 +9,8 @@
       "case_converter": "大小写转换器",
       "alphabetical_order": "按字母顺序排序",
       "resumebuilder": "简历生成器",
-      "textformatter": "文本格式化工具"
+      "textformatter": "文本格式化工具",
+      "christmasmessagegenerator": "圣诞生成器"
     },
     "math_tools": {},
     "random_tools": {
