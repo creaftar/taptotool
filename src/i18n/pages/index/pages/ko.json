@@ -27,7 +27,8 @@
       "stopwatch": "온라인 스톱워치",
       "timer": "온라인 타이머",
       "studytimer": "공부 타이머",
-      "pomodorotimer": "포모도로 기법"
+      "pomodorotimer": "포모도로 기법",
+      "daysuntilnewyear": "새해까지 남은 일수"
     },
     "encrypt_tools": {
       "qrcode": "QR 코드 생성기",

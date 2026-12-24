@@ -27,7 +27,8 @@
       "stopwatch": "Онлайн-секундомер",
       "timer": "Онлайн-таймер",
       "studytimer": "Учет учебы",
-      "pomodorotimer": "Метод Помодоро"
+      "pomodorotimer": "Метод Помодоро",
+      "daysuntilnewyear": "Дней до Нового года"
     },
     "encrypt_tools": {
       "qrcode": "Генератор QR-кода",

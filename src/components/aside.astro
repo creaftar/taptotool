@@ -147,6 +147,13 @@ const getActiveId = (idPagina: string) => (paginaCerta === idPagina ? "opcaoAtiv
       </a>
     </div>
 
+    <div class="opcaoAside" data-pagina="days-until-new-year" id={getActiveId("days-until-new-year")}>
+      <a href={`${urlPrefix}/time/days-until-new-year/`} aria-label={d.aside.daysuntilnewyear}>
+        <i class="fa-solid fa-champagne-glasses aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.daysuntilnewyear}</p>
+      </a>
+    </div>
+
     <hr class="hr-aside">
 
     <div class="opcaoAside" data-pagina="random-number" id={getActiveId("random-number")}>

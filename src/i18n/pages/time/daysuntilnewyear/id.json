@@ -1,0 +1,43 @@
+{
+  "seo": {
+    "title": "Hari Menuju Tahun Baru: Hitung Mundur Real-Time - Tap to Tool",
+    "description": "Lihat berapa hari, jam, menit, dan detik lagi hingga pergantian tahun. Hitung mundur gratis, real-time, dan langsung di browser.",
+    "keywords": "hari menuju tahun baru, hitung mundur tahun baru, berapa lama lagi tahun baru, jam pergantian tahun, tap to tool"
+  },
+  "schema": {
+    "app_name": "Hari Menuju Tahun Baru",
+    "app_description": "Alat online gratis yang menghitung secara real-time hari, jam, menit, dan detik yang tersisa hingga kedatangan Tahun Baru berikutnya.",
+    "howto_name": "Cara melihat waktu tersisa menuju Tahun Baru",
+    "howto_description": "Cukup buka alat ini untuk langsung melihat hitungan mundur yang diperbarui setiap detik untuk pergantian tahun.",
+    "breadcrumb_home": "Beranda",
+    "breadcrumb_current": "Hari Menuju Tahun Baru"
+  },
+  "ui": {
+    "price_currency": "IDR",
+    "titulo_principal": "Hitung Mundur Tahun Baru",
+    "rotulo_dias": "Hari",
+    "rotulo_horas": "Jam",
+    "rotulo_minutos": "Menit",
+    "rotulo_segundos": "Detik",
+    "texto_alvo": "Menuju Tahun Baru ",
+    "mensagem_feliz_ano_novo": "Selamat Tahun Baru!"
+  },
+  "content": {
+    "h1_seo": "Hari Menuju Tahun Baru",
+    "intro_text": "Ingin tahu persis berapa banyak waktu yang tersisa hingga perayaan pergantian tahun? Ikuti hitung mundur real-time kami dan bersiaplah untuk merayakan Tahun Baru berikutnya.",
+    "usage_title": "Bagaimana cara kerja penghitung ini?",
+    "step_1": "Akses halaman alat di Tap to Tool.",
+    "step_2": "Lihat secara otomatis berapa hari, jam, menit, and detik yang tersisa hingga detik pertama tahun berikutnya, tanpa perlu mengatur apa pun.",
+    "why_use_title": "Mengapa menggunakan hitung mundur ini?",
+    "why_use_intro": "Alat kami dikembangkan agar cepat, ringan, dan dapat diakses di perangkat apa pun.",
+    "benefit_1_title": "100% Gratis dan Tanpa Pendaftaran",
+    "benefit_1_text": "Gunakan sepuasnya tanpa perlu membuat akun, masuk, atau membayar apa pun.",
+    "benefit_2_title": "Real-Time yang Akurat",
+    "benefit_2_text": "Jam disinkronkan dengan waktu perangkat Anda dan diperbarui setiap detik.",
+    "benefit_3_title": "Privasi Terjamin",
+    "benefit_3_text": "Berjalan sepenuhnya di browser Anda. Tidak ada data waktu atau akses yang dikirim ke server eksternal.",
+    "benefit_4_title": "Siap Digunakan",
+    "benefit_4_text": "Buka halaman dan penghitung langsung berfungsi, tanpa tombol rumit atau layar pemuatan.",
+    "footer_text": "Tap to Tool — Alat cepat, gratis, dan aman langsung di browser Anda."
+  }
+}

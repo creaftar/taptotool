@@ -27,7 +27,8 @@
       "stopwatch": "Cronómetro online",
       "timer": "Temporizador online",
       "studytimer": "Contador de Estudio",
-      "pomodorotimer": "Técnica Pomodoro"
+      "pomodorotimer": "Técnica Pomodoro",
+      "daysuntilnewyear": "Días hasta Año Nuevo"
     },
     "encrypt_tools": {
       "qrcode": "Generador de código QR",

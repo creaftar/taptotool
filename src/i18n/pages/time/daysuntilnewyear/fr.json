@@ -1,0 +1,43 @@
+{
+  "seo": {
+    "title": "Jours avant le Nouvel An : Compte à rebours en temps réel - Tap to Tool",
+    "description": "Découvrez le nombre de jours, d'heures, de minutes et de secondes qu'il reste avant le Nouvel An. Compte à rebours gratuit, en temps réel et directement dans votre navigateur.",
+    "keywords": "jours avant le nouvel an, compte a rebours nouvel an, temps restant nouvel an, horloge reveillon, tap to tool"
+  },
+  "schema": {
+    "app_name": "Jours avant le Nouvel An",
+    "app_description": "Outil en ligne gratuit qui calcule en temps réel les jours, heures, minutes et secondes restants avant l'arrivée du prochain Nouvel An.",
+    "howto_name": "Comment voir le temps restant avant le Nouvel An",
+    "howto_description": "Ouvrez simplement l'outil pour afficher instantanément le compte à rebours mis à jour seconde par seconde pour le Nouvel An.",
+    "breadcrumb_home": "Accueil",
+    "breadcrumb_current": "Jours avant le Nouvel An"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_principal": "Compte à rebours pour le Nouvel An",
+    "rotulo_dias": "Jours",
+    "rotulo_horas": "Heures",
+    "rotulo_minutos": "Minutes",
+    "rotulo_segundos": "Secondes",
+    "texto_alvo": "Restant avant le Nouvel An de ",
+    "mensagem_feliz_ano_novo": "Bonne Année !"
+  },
+  "content": {
+    "h1_seo": "Jours avant le Nouvel An",
+    "intro_text": "Vous voulez savoir exactement combien de temps il reste avant le grand réveillon ? Suivez notre compte à rebours en temps réel et préparez-vous à célébrer la nouvelle année.",
+    "usage_title": "Comment fonctionne le compteur ?",
+    "step_1": "Accédez à la page de l'outil sur Tap to Tool.",
+    "step_2": "Visualisez automatiquement le nombre de jours, d'heures, de minutes et de secondes restants jusqu'à la première seconde de la nouvelle année, sans rien configurer.",
+    "why_use_title": "Pourquoi utiliser ce compte à rebours ?",
+    "why_use_intro": "Notre outil a été conçu pour être rapide, léger et accessible sur n'importe quel appareil.",
+    "benefit_1_title": "100 % Gratuit et Sans Inscription",
+    "benefit_1_text": "Utilisez-le autant de fois que vous le souhaitez sans avoir à créer de compte, vous connecter ou payer quoi que ce soit.",
+    "benefit_2_title": "Temps réel précis",
+    "benefit_2_text": "L'horloge est synchronisée avec l'heure de votre appareil et mise à jour seconde par seconde.",
+    "benefit_3_title": "Confidentialité garantie",
+    "benefit_3_text": "Fonctionne entièrement dans votre navigateur. Aucune donnée d'heure ou d'accès n'est envoyée à des serveurs externes.",
+    "benefit_4_title": "Prêt à l'emploi",
+    "benefit_4_text": "Ouvrez la page, le compteur fonctionne déjà, sans boutons complexes ni écrans de chargement.",
+    "footer_text": "Tap to Tool — Outils rapides, gratuits et sécurisés directement dans votre navigateur."
+  }
+}

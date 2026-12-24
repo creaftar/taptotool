@@ -27,7 +27,8 @@
       "stopwatch": "Online stopwatch",
       "timer": "Online timer",
       "studytimer": "Study Timer",
-      "pomodorotimer": "Pomodoro Technique"
+      "pomodorotimer": "Pomodoro Technique",
+      "daysuntilnewyear": "Days Until New Year"
     },
     "encrypt_tools": {
       "qrcode": "QR Code Generator",

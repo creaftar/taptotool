@@ -1,0 +1,43 @@
+{
+  "seo": {
+    "title": "距离新年倒计时：实时倒计时工具 - Tap to Tool",
+    "description": "查看距离新年到来还剩多少天、小时、分钟和秒。免费、实时的网页端新年倒计时工具。",
+    "keywords": "距离新年天数, 新年倒计时, 跨年还有多久, 新年钟声, tap to tool"
+  },
+  "schema": {
+    "app_name": "距离新年天数",
+    "app_description": "免费的在线工具，实时计算距离下一个新年到来所剩余的天数、小时、分钟和秒。",
+    "howto_name": "如何查看距离新年还有多久",
+    "howto_description": "只需打开工具即可立即查看精确到秒的跨年实时倒计时。",
+    "breadcrumb_home": "首页",
+    "breadcrumb_current": "距离新年天数"
+  },
+  "ui": {
+    "price_currency": "CNY",
+    "titulo_principal": "新年倒计时",
+    "rotulo_dias": "天",
+    "rotulo_horas": "小时",
+    "rotulo_minutos": "分钟",
+    "rotulo_segundos": "秒",
+    "texto_alvo": "距离 ",
+    "mensagem_feliz_ano_novo": "新年快乐！"
+  },
+  "content": {
+    "h1_seo": "距离新年天数",
+    "intro_text": "想知道距离激动人心的跨年夜还有多长时间吗？通过我们的实时倒计时，做好准备迎接新年的到来。",
+    "usage_title": "倒计时如何运作？",
+    "step_1": "访问 Tap to Tool 上的此工具页面。",
+    "step_2": "无需任何设置，自动查看距离新年第一秒还剩多少天、小时、分钟和秒。",
+    "why_use_title": "为什么使用这个倒计时工具？",
+    "why_use_intro": "我们的工具旨在快速、轻量且可在任何设备上访问。",
+    "benefit_1_title": "100% 免费且无需注册",
+    "benefit_1_text": "无需创建账户、登录或支付任何费用，即可随心使用。",
+    "benefit_2_title": "精准实时",
+    "benefit_2_text": "时钟与您的设备时间同步，并以秒为单位不断更新。",
+    "benefit_3_title": "隐私安全保障",
+    "benefit_3_text": "完全在您的浏览器中运行。没有任何时间或访问数据被发送到外部服务器。",
+    "benefit_4_title": "随时可用",
+    "benefit_4_text": "打开页面即可使用，无需复杂的按钮或加载页面。",
+    "footer_text": "Tap to Tool — 快捷、免费、安全的浏览器在线工具。"
+  }
+}

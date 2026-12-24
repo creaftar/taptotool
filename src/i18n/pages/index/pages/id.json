@@ -27,7 +27,8 @@
       "stopwatch": "Stopwatch online",
       "timer": "Timer online",
       "studytimer": "Penghitung Studi",
-      "pomodorotimer": "Teknik Pomodoro"
+      "pomodorotimer": "Teknik Pomodoro",
+      "daysuntilnewyear": "Hari Menuju Tahun Baru"
     },
     "encrypt_tools": {
       "qrcode": "Generator Kode QR",

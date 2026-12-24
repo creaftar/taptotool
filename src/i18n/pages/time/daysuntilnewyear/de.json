@@ -1,0 +1,43 @@
+{
+  "seo": {
+    "title": "Tage bis Neujahr: Echtzeit-Countdown - Tap to Tool",
+    "description": "Sehen Sie, wie viele Tage, Stunden, Minuten und Sekunden bis zum Jahreswechsel fehlen. Kostenloser Echtzeit-Countdown direkt im Browser.",
+    "keywords": "tage bis neujahr, silvester countdown, wie lange bis neujahr, neujahrs-timer, tap to tool"
+  },
+  "schema": {
+    "app_name": "Tage bis Neujahr",
+    "app_description": "Kostenloses Online-Tool zur sekundengenauen Berechnung der verbleibenden Tage, Stunden, Minuten und Sekunden bis zum nächsten Neujahr.",
+    "howto_name": "Wie man sieht, wie lange es bis Neujahr dauert",
+    "howto_description": "Öffnen Sie einfach das Tool, um sofort den sekundengenau aktualisierten Countdown für den Jahreswechsel zu sehen.",
+    "breadcrumb_home": "Startseite",
+    "breadcrumb_current": "Tage bis Neujahr"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_principal": "Countdown bis Neujahr",
+    "rotulo_dias": "Tage",
+    "rotulo_horas": "Stunden",
+    "rotulo_minutos": "Minuten",
+    "rotulo_segundos": "Sekunden",
+    "texto_alvo": "Verbleibende Zeit bis zum Neujahr von ",
+    "mensagem_feliz_ano_novo": "Frohes Neues Jahr!"
+  },
+  "content": {
+    "h1_seo": "Tage bis Neujahr",
+    "intro_text": "Möchten Sie genau wissen, wie viel Zeit bis zum großen Jahreswechsel noch bleibt? Verfolgen Sie unseren Echtzeit-Countdown und bereiten Sie sich darauf vor, das neue Jahr zu begrüßen.",
+    "usage_title": "Wie funktioniert der Zähler?",
+    "step_1": "Besuchen Sie die Tool-Seite auf Tap to Tool.",
+    "step_2": "Sehen Sie automatisch, wie viele Tage, Stunden, Minuten und Sekunden bis zur ersten Sekunde des neuen Jahres verbleiben, ganz ohne Einrichtung.",
+    "why_use_title": "Warum diesen Countdown nutzen?",
+    "why_use_intro": "Unser Tool wurde entwickelt, um schnell, leicht und auf jedem Gerät zugänglich zu sein.",
+    "benefit_1_title": "100% Kostenlos und Ohne Registrierung",
+    "benefit_1_text": "Nutzen Sie es so oft Sie wollen, ohne Konten erstellen, sich anmelden oder etwas bezahlen zu müssen.",
+    "benefit_2_title": "Präzise Echtzeit",
+    "benefit_2_text": "Die Uhr ist mit der Zeit Ihres Geräts synchronisiert und wird sekundengenau aktualisiert.",
+    "benefit_3_title": "Garantierte Privatsphäre",
+    "benefit_3_text": "Läuft vollständig in Ihrem Browser. Es werden keine Zeit- oder Zugriffsdaten an externe Server gesendet.",
+    "benefit_4_title": "Sofort einsatzbereit",
+    "benefit_4_text": "Seite öffnen und der Zähler läuft sofort, ohne komplizierte Buttons oder Ladebildschirme.",
+    "footer_text": "Tap to Tool — Schnelle, kostenlose und sichere Tools direkt in Ihrem Browser."
+  }
+}

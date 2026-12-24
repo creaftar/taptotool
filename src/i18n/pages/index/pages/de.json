@@ -27,7 +27,8 @@
       "stopwatch": "Online-Stoppuhr",
       "timer": "Online-Timer",
       "studytimer": "Lernzeitzähler",
-      "pomodorotimer": "Pomodoro-Technik"
+      "pomodorotimer": "Pomodoro-Technik",
+      "daysuntilnewyear": "Tage bis Neujahr"
     },
     "encrypt_tools": {
       "qrcode": "QR-Code-Generator",

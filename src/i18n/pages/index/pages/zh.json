@@ -27,7 +27,8 @@
       "stopwatch": "在线秒表",
       "timer": "在线定时器",
       "studytimer": "学习计时器",
-      "pomodorotimer": "番茄工作法"
+      "pomodorotimer": "番茄工作法",
+      "daysuntilnewyear": "距离新年天数"
     },
     "encrypt_tools": {
       "qrcode": "二维码生成器",

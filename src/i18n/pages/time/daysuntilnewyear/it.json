@@ -1,0 +1,43 @@
+{
+  "seo": {
+    "title": "Giorni a Capodanno: Conto alla Rovescia in Tempo Reale - Tap to Tool",
+    "description": "Scopri quanti giorni, ore, minuti e secondi mancano a Capodanno. Conto alla rovescia gratuito, in tempo reale e direttamente nel browser.",
+    "keywords": "giorni a capodanno, conto alla rovescia capodanno, quanto manca a capodanno, orologio mezzanotte capodanno, tap to tool"
+  },
+  "schema": {
+    "app_name": "Giorni a Capodanno",
+    "app_description": "Strumento online gratuito che calcola in tempo reale i giorni, le ore, i minuti e i secondi rimanenti per l'arrivo del prossimo Capodanno.",
+    "howto_name": "Come vedere quanto manca a Capodanno",
+    "howto_description": "Basta aprire lo strumento per visualizzare immediatamente il conto alla rovescia aggiornato secondo per secondo per la fine dell'anno.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Giorni a Capodanno"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_principal": "Conto alla Rovescia per Capodanno",
+    "rotulo_dias": "Giorni",
+    "rotulo_horas": "Ore",
+    "rotulo_minutos": "Minuti",
+    "rotulo_segundos": "Secondi",
+    "texto_alvo": "Mancano a Capodanno del ",
+    "mensagem_feliz_ano_novo": "Buon Anno!"
+  },
+  "content": {
+    "h1_seo": "Giorni a Capodanno",
+    "intro_text": "Vuoi sapere esattamente quanto tempo manca al grande capodanno? Segui il nostro conto alla rovescia in tempo reale e preparati a festeggiare il prossimo anno.",
+    "usage_title": "Come funziona il contatore?",
+    "step_1": "Accedi alla pagina dello strumento su Tap to Tool.",
+    "step_2": "Visualizza automaticamente quanti giorni, ore, minuti e secondi mancano al primo secondo del prossimo anno, senza bisogno di configurare nulla.",
+    "why_use_title": "Perché usare questo conto alla rovescia?",
+    "why_use_intro": "Il nostro strumento è stato sviluppato per essere veloce, leggero e accessibile da qualsiasi dispositivo.",
+    "benefit_1_title": "100% Gratuito e Senza Registrazione",
+    "benefit_1_text": "Utilizzalo tutte le volte che vuoi senza dover creare account, fare login o pagare nulla.",
+    "benefit_2_title": "Tempo Reale Preciso",
+    "benefit_2_text": "L'orologio è sincronizzato con l'ora del tuo dispositivo e aggiornato secondo per secondo.",
+    "benefit_3_title": "Privacy Garantita",
+    "benefit_3_text": "Funziona interamente nel tuo browser. Nessun dato sull'ora o sull'accesso viene inviato a server esterni.",
+    "benefit_4_title": "Pronto all'Uso",
+    "benefit_4_text": "Apri la pagina e il contatore è già in funzione, senza pulsanti complessi o schermate di caricamento.",
+    "footer_text": "Tap to Tool — Strumenti veloci, gratuiti e sicuri direttamente nel tuo browser."
+  }
+}

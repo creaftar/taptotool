@@ -1,0 +1,43 @@
+{
+  "seo": {
+    "title": "Days Until New Year: Real-Time Countdown - Tap to Tool",
+    "description": "See how many days, hours, minutes, and seconds are left until New Year's Eve. Free, real-time countdown clock right in your browser.",
+    "keywords": "days until new year, new year countdown, how long until new year, new year's eve clock, tap to tool"
+  },
+  "schema": {
+    "app_name": "Days Until New Year",
+    "app_description": "Free online tool that calculates in real time the days, hours, minutes, and seconds remaining until the arrival of the next New Year.",
+    "howto_name": "How to check how long is left until the New Year",
+    "howto_description": "Simply open the tool to instantly view the countdown, updated second by second for New Year's Eve.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Days Until New Year"
+  },
+  "ui": {
+    "price_currency": "USD",
+    "titulo_principal": "New Year Countdown",
+    "rotulo_dias": "Days",
+    "rotulo_horas": "Hours",
+    "rotulo_minutos": "Minutes",
+    "rotulo_segundos": "Seconds",
+    "texto_alvo": "Remaining until the New Year of ",
+    "mensagem_feliz_ano_novo": "Happy New Year!"
+  },
+  "content": {
+    "h1_seo": "Days Until New Year",
+    "intro_text": "Want to know exactly how much time is left until the big countdown? Follow our real-time countdown and get ready to celebrate the upcoming New Year.",
+    "usage_title": "How does the counter work?",
+    "step_1": "Access the tool page on Tap to Tool.",
+    "step_2": "Automatically view how many days, hours, minutes, and seconds remain until the first second of next year, with no setup required.",
+    "why_use_title": "Why use this countdown timer?",
+    "why_use_intro": "Our tool was designed to be fast, lightweight, and accessible on any device.",
+    "benefit_1_title": "100% Free and No Sign-Up",
+    "benefit_1_text": "Use as many times as you like without needing to create accounts, log in, or pay anything.",
+    "benefit_2_title": "Precise Real-Time",
+    "benefit_2_text": "The clock is synchronized with your device's time and updates second by second.",
+    "benefit_3_title": "Guaranteed Privacy",
+    "benefit_3_text": "Runs entirely within your browser. No time or access data is sent to external servers.",
+    "benefit_4_title": "Ready to Use",
+    "benefit_4_text": "Open the page and the counter is already running, with no complex buttons or loading screens.",
+    "footer_text": "Tap to Tool — Fast, free, and secure tools right in your browser."
+  }
+}

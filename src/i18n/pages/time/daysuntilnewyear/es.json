@@ -1,0 +1,43 @@
+{
+  "seo": {
+    "title": "Días hasta Año Nuevo: Cuenta Regresiva en Tiempo Real - Tap to Tool",
+    "description": "Descubre cuántos días, horas, minutos y segundos faltan para recibir el Año Nuevo. Contador regresivo gratis, en tiempo real y directo en tu navegador.",
+    "keywords": "días hasta año nuevo, cuenta regresiva año nuevo, cuánto falta para año nuevo, reloj fin de año, tap to tool"
+  },
+  "schema": {
+    "app_name": "Días hasta Año Nuevo",
+    "app_description": "Herramienta online gratuita que calcula en tiempo real los días, horas, minutos y segundos restantes para la llegada del próximo Año Nuevo.",
+    "howto_name": "Cómo ver cuánto falta para el Año Nuevo",
+    "howto_description": "Simplemente abre la herramienta para visualizar al instante la cuenta regresiva actualizada segundo a segundo para el cambio de año.",
+    "breadcrumb_home": "Inicio",
+    "breadcrumb_current": "Días hasta Año Nuevo"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_principal": "Cuenta Regresiva para Año Nuevo",
+    "rotulo_dias": "Días",
+    "rotulo_horas": "Horas",
+    "rotulo_minutos": "Minutos",
+    "rotulo_segundos": "Segundos",
+    "texto_alvo": "Faltan para el Año Nuevo de ",
+    "mensagem_feliz_ano_novo": "¡Feliz Año Nuevo!"
+  },
+  "content": {
+    "h1_seo": "Días hasta Año Nuevo",
+    "intro_text": "¿Quieres saber exactamente cuánto tiempo falta para la gran celebración? Sigue nuestra cuenta regresiva en tiempo real y prepárate para recibir el próximo Año Nuevo.",
+    "usage_title": "¿Cómo funciona el contador?",
+    "step_1": "Accede a la página de la herramienta en Tap to Tool.",
+    "step_2": "Visualiza automáticamente cuántos días, horas, minutos y segundos restan hasta el primer segundo del próximo año, sin necesidad de configurar nada.",
+    "why_use_title": "¿Por qué usar este contador regresivo?",
+    "why_use_intro": "Nuestra herramienta fue desarrollada para ser rápida, ligera y accesible en cualquier dispositivo.",
+    "benefit_1_title": "100% Gratuito y Sin Registro",
+    "benefit_1_text": "Utilízalo cuantas veces quieras sin necesidad de crear cuentas, iniciar sesión o pagar nada.",
+    "benefit_2_title": "Tiempo Real Preciso",
+    "benefit_2_text": "El reloj está sincronizado con la hora de tu dispositivo y se actualiza segundo a segundo.",
+    "benefit_3_title": "Privacidad Garantizada",
+    "benefit_3_text": "Funciona enteramente en tu navegador. Ningún dato de hora o acceso es enviado a servidores externos.",
+    "benefit_4_title": "Listo para Usar",
+    "benefit_4_text": "Abres la página y el contador ya está funcionando, sin botones complejos ni pantallas de carga.",
+    "footer_text": "Tap to Tool — Herramientas rápidas, gratuitas y seguras directo en tu navegador."
+  }
+}
