@@ -1,0 +1,352 @@
+#jpdf-app {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  color: rgba(var(--padrao), 1);
+  font-family: "texto", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 700px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+#jpdf-app .jpdf-grupo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+#jpdf-app .jpdf-conteudo-dinamico {
+  display: none;
+  flex-direction: column;
+  gap: 16px;
+}
+
+#jpdf-app label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+#jpdf-app .jpdf-dropzone {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 32px 24px;
+  background-color: var(--fundo-card);
+  border: 2px dashed rgba(var(--padrao), var(--opacidade-media));
+  border-radius: 8px;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+  min-height: 140px;
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.05);
+}
+
+#jpdf-app .jpdf-dropzone.jpdf-ativo,
+#jpdf-app .jpdf-dropzone:hover {
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+  background-color: rgba(var(--padrao), 0.03);
+}
+
+#jpdf-app .jpdf-dropzone input[type="file"] {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+  z-index: 3;
+}
+
+#jpdf-app .jpdf-dropzone > i {
+  font-size: 2.5rem;
+  color: rgba(var(--padrao), 1);
+  margin-bottom: 2px;
+}
+
+#jpdf-app .jpdf-dropzone-texto-principal {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: rgba(var(--padrao), 1);
+}
+
+#jpdf-app .jpdf-dropzone-texto-secundario {
+  font-size: 0.9rem;
+  color: rgba(var(--padrao), 0.8);
+  margin-bottom: 4px;
+}
+
+#jpdf-app .jpdf-botao-upload {
+  background-color: var(--fundo-card);
+  color: rgba(var(--padrao), 1);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-media));
+  padding: 10px 20px;
+  border-radius: 7px;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+  z-index: 2;
+  box-shadow: 0 0 5px rgba(var(--padrao), 0.05);
+}
+
+#jpdf-app .jpdf-dropzone:hover .jpdf-botao-upload {
+  background-color: rgba(var(--padrao), 0.08);
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+}
+
+#jpdf-app .jpdf-lista {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 12px;
+  max-height: 480px;
+  overflow-y: auto;
+  padding: 8px;
+  background-color: rgba(var(--padrao), 0.01);
+  border: none;
+  border-radius: 8px;
+}
+
+#jpdf-app .jpdf-lista::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+#jpdf-app .jpdf-lista::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+#jpdf-app .jpdf-lista::-webkit-scrollbar-thumb {
+  background-color: rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 3px;
+}
+
+#jpdf-app .jpdf-lista::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(var(--padrao), var(--opacidade-media));
+}
+
+#jpdf-app .jpdf-selection-box {
+  position: absolute;
+  background-color: rgba(var(--padrao), 0.1);
+  border: 1px dashed rgba(var(--padrao), 1);
+  pointer-events: none;
+  z-index: 10;
+  border-radius: 3px;
+}
+
+#jpdf-app .jpdf-item-preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  border-radius: 8px;
+  gap: 8px;
+  cursor: grab;
+  user-select: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+  position: relative;
+  box-sizing: border-box;
+}
+
+#jpdf-app .jpdf-item-preview.jpdf-selecionado {
+  border: solid 1px rgba(var(--padrao), var(--opacidade-fraca));
+  background-color: rgba(var(--padrao), 0.08);
+  box-shadow: 0 0 12px rgba(var(--padrao), 0.1);
+}
+
+#jpdf-app .jpdf-item-preview:active {
+  cursor: grabbing;
+}
+
+#jpdf-app .jpdf-item-preview.jpdf-arrastando {
+  opacity: 0.4;
+}
+
+#jpdf-app .jpdf-item-preview.jpdf-drag-over {
+  border-color: rgba(var(--padrao), 1);
+  transform: scale(1.02);
+}
+
+#jpdf-app .jpdf-preview-icone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 120px;
+  border-radius: 5px;
+  padding: 6px;
+  color: rgba(var(--padrao), var(--opacidade-media));
+  font-size: 1.5rem;
+}
+
+#jpdf-app .jpdf-pagina-mini {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#jpdf-app .jpdf-preview-icone canvas {
+  max-width: 90px;
+  height: auto;
+  border-radius: 3px;
+  box-shadow: 0 0 4px rgba(var(--padrao), 0.15);
+}
+
+#jpdf-app .jpdf-preview-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 2px;
+  width: 100%;
+  overflow: hidden;
+}
+
+#jpdf-app .jpdf-nome-arquivo {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  width: 100%;
+  font-size: 0.85rem;
+}
+
+#jpdf-app .jpdf-numero-pagina {
+  font-size: 0.75rem;
+  opacity: 0.7;
+}
+
+#jpdf-app .jpdf-botao-remover {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  background: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  color: inherit;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+  z-index: 2;
+}
+
+#jpdf-app .jpdf-botao-remover:hover {
+  background-color: rgba(var(--padrao), 0.15);
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+}
+
+#jpdf-app .jpdf-checkbox-grupo label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-weight: normal;
+}
+
+#jpdf-app .jpdf-checkbox-grupo input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: rgba(var(--padrao), 1);
+  cursor: pointer;
+}
+
+#jpdf-app #jpdf-botao-processar {
+  background-color: rgba(var(--padrao), 1);
+  color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  padding: 12px 20px;
+  border-radius: 7px;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+  min-height: 44px;
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.1);
+  transition: opacity 0.2s ease, border-color 0.2s ease;
+}
+
+#jpdf-app #jpdf-botao-processar:hover {
+  opacity: 0.95;
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+}
+
+#jpdf-app #jpdf-botao-processar:focus-visible {
+  outline: 2px solid rgba(var(--padrao), 1);
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+}
+
+#jpdf-app .jpdf-erro {
+  color: rgba(var(--padrao), 1);
+  background-color: rgba(var(--padrao), 0.08);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-media));
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+#jpdf-app .jpdf-info-geral {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+#jpdf-app .jpdf-info-titulo {
+  font-family: "titulo", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1.1rem;
+  margin: 0;
+  color: rgba(var(--padrao), 1);
+}
+
+#jpdf-app .jpdf-info-detalhes {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 10px;
+    background-color: rgba(var(--padrao), 0.03);
+    border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+    border-radius: 6px;
+    font-size: 0.9rem;
+}
+
+.jpdf-info-item-nome{
+  font-weight: bold;
+}
+
+#jpdf-app .jpdf-info-bloco-secundario {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 800px) {
+  #jpdf-app {
+    padding: 0 8px;
+  }
+  
+  #jpdf-app .jpdf-lista {
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  }
+}

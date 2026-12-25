@@ -59,7 +59,8 @@
       "pdftojpg": "PDF से PNG",
       "pdftopng": "PDF से PNG",
       "pngtojpg": "PNG से JPG",
-      "splitpdf": "PDF विभाजित करें"
+      "splitpdf": "PDF विभाजित करें",
+      "mergepdf": "PDF मर्ज करें"
     },
     "date_tools": {
       "daycounter": "दिन काउंटर",

@@ -50,6 +50,7 @@
     "emoji": "Emojis",
     "splitpdf": "Split PDF",
     "christmasmessagegenerator": "Christmas Generator",
-    "daysuntilnewyear": "Days Until New Year"
+    "daysuntilnewyear": "Days Until New Year",
+    "mergepdf": "Merge PDF"
   }
 }

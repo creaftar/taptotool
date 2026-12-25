@@ -1,0 +1,48 @@
+{
+  "seo": {
+    "title": "무료 온라인 PDF 합하기 - Tap to Tool",
+    "description": "압축 및 페이지별 미리보기 옵션을 사용하여 브라우저에서 직접 여러 PDF 파일이나 페이지를 하나로 합치세요. 100% 무료, 안전하며 회원가입이 필요 없습니다.",
+    "keywords": "PDF 합치기, PDF 결합, PDF 병합, PDF 파일 하나로, 무료 PDF 조합"
+  },
+  "schema": {
+    "app_name": "PDF 합하기",
+    "app_description": "브라우저에서 안전하고 비공개로 여러 PDF 파일과 페이지를 결합, 정리 및 병합할 수 있는 무료 도구입니다.",
+    "howto_name": "온라인에서 PDF 파일 합치는 방법",
+    "howto_description": "프로그램 설치 없이 여러 PDF와 페이지를 하나의 문서로 간단하게 결합하는 단계별 가이드입니다.",
+    "breadcrumb_home": "홈",
+    "breadcrumb_current": "PDF 합하기"
+  },
+  "ui": {
+    "price_currency": "KRW",
+    "titulo_ferramenta": "PDF 합하기",
+    "dropzone_texto_principal": "PDF 파일을 여기에 끌어다 놓거나 클릭하여 선택하세요",
+    "dropzone_texto_secundario": "브라우저 메모리 한도 내의 표준 PDF 문서",
+    "rotulo_arquivos": "컴퓨터에서 업로드",
+    "rotulo_compressao": "최종 파일 압축 허용",
+    "botao_processar": "합치기 및 PDF 다운로드",
+    "titulo_preview_info": "정보 및 미리보기",
+    "rotulo_nome_arquivo": "파일명:",
+    "rotulo_total_paginas": "총 페이지 수:",
+    "rotulo_tamanho_original": "원본 크기:",
+    "erro_sem_arquivos": "PDF 파일을 하나 이상 추가해 주세요.",
+    "erro_arquivo_invalido": "업로드된 파일 중 하나 이상이 유효한 PDF가 아닙니다."
+  },
+  "content": {
+    "h1_seo": "온라인 무료 PDF 합치기",
+    "intro_text": "여러 문서를 병합하거나 페이지를 하나로 재정렬해야 하나요? 당사의 PDF 합치기 도구는 브라우저에서 100% 작동하며, 각 페이지를 개별적으로 표시하여 완전한 개인 보호 속에서 손쉽게 조작할 수 있습니다.",
+    "usage_title": "PDF 합치기 도구 사용법",
+    "step_1": "'컴퓨터에서 업로드'를 클릭하거나 PDF 파일을 지정된 영역에 끌어다 놓으세요.",
+    "step_2": "개별 페이지를 원하는 대로 미리보고 재정렬하고, 압축 허용 여부를 선택한 후 '합치기 및 PDF 다운로드'를 클릭하세요.",
+    "why_use_title": "왜 Tap to Tool PDF 합치기를 사용해야 할까요?",
+    "why_use_intro": "저희의 목표는 빠르고 안전하며 귀하의 데이터를 존중하는 유틸리티를 제공하는 것입니다.",
+    "benefit_1_title": "100% 브라우저 처리",
+    "benefit_1_text": "파일이 컴퓨터 외부로 유출되지 않습니다. 모든 처리가 사용자의 기기에서 이루어집니다.",
+    "benefit_2_title": "회원가입 없음",
+    "benefit_2_text": "계정 생성, 로그인, 이메일 입력이 필요 없습니다. 열어서 바로 사용하세요.",
+    "benefit_3_title": "완전 무료",
+    "benefit_3_text": "숨겨진 수수료, 강제 워터마크, 인위적인 사용 제한이 없습니다.",
+    "benefit_4_title": "페이지별 제어",
+    "benefit_4_text": "PDF의 각 페이지를 개별적으로 확인하고 순서를 바꾸어 정확한 문서를 만드세요.",
+    "footer_text": "Tap to Tool — 브라우저에서 바로 사용하는 빠르고 무료인 프라이빗 도구."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "seo": {
+    "title": "Merge PDF Online & Free - Tap to Tool",
+    "description": "Combine multiple PDF files or pages into one directly in your browser with compression options and page previews. 100% free, secure, and no registration required.",
+    "keywords": "merge pdf, combine pdf online, join pdf files, merge pdf pages free, pdf merger"
+  },
+  "schema": {
+    "app_name": "Merge PDF",
+    "app_description": "Free tool to merge, organize, and combine multiple PDF files and pages directly in your browser safely and privately.",
+    "howto_name": "How to merge PDF files online",
+    "howto_description": "Simple step-by-step guide to combine multiple PDFs and pages into a single document without installing anything.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Merge PDF"
+  },
+  "ui": {
+    "price_currency": "USD",
+    "titulo_ferramenta": "Merge PDF",
+    "dropzone_texto_principal": "Drag and drop your PDF file here or click to browse",
+    "dropzone_texto_secundario": "Standard PDF documents up to your browser's memory limit",
+    "rotulo_arquivos": "Upload from computer",
+    "rotulo_compressao": "Allow compression of the final file",
+    "botao_processar": "Merge & Download PDF",
+    "titulo_preview_info": "Information & Preview",
+    "rotulo_nome_arquivo": "File name:",
+    "rotulo_total_paginas": "Total pages:",
+    "rotulo_tamanho_original": "Original size:",
+    "erro_sem_arquivos": "Please add at least one PDF file.",
+    "erro_arquivo_invalido": "One or more uploaded files are not valid PDFs."
+  },
+  "content": {
+    "h1_seo": "Merge PDF Online for Free",
+    "intro_text": "Need to merge multiple documents or rearrange pages into one? Our PDF merger tool works 100% in your browser, displaying each page individually so you can easily manage everything with total privacy.",
+    "usage_title": "How to Use the PDF Merger",
+    "step_1": "Click upload from computer or drag your PDF files into the designated area.",
+    "step_2": "Preview and rearrange individual pages as desired, choose whether to allow compression, and click 'Merge & Download PDF'.",
+    "why_use_title": "Why Use Tap to Tool to Merge PDFs?",
+    "why_use_intro": "Our mission is to provide fast, secure utilities that respect your data.",
+    "benefit_1_title": "100% in Browser",
+    "benefit_1_text": "Your files never leave your computer. Processing is done entirely on your machine.",
+    "benefit_2_title": "No Registration",
+    "benefit_2_text": "Forget creating accounts, logging in, or providing emails. Open and use instantly.",
+    "benefit_3_title": "Completely Free",
+    "benefit_3_text": "No hidden fees, no mandatory watermarks, and no artificial usage limits.",
+    "benefit_4_title": "Page-Level Control",
+    "benefit_4_text": "View each page of your PDFs separately, reorder them, and build the exact document you need.",
+    "footer_text": "Tap to Tool — Fast, free, and private tools right in your browser."
+  }
+}

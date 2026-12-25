@@ -289,6 +289,13 @@ const getActiveId = (idPagina: string) => (paginaCerta === idPagina ? "opcaoAtiv
       </a>
     </div>
 
+    <div class="opcaoAside" data-pagina="merge-pdf" id={getActiveId("merge-pdf")}>
+      <a href={`${urlPrefix}/converter/merge-pdf/`} aria-label={d.aside.mergepdf}>
+        <i class="fa-solid fa-file-pdf aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.mergepdf}</p>
+      </a>
+    </div>
+
     <hr class="hr-aside">
 
     <div class="opcaoAside" data-pagina="day-counter" id={getActiveId("day-counter")}>

@@ -50,6 +50,7 @@
     "emoji": "Emoji",
     "splitpdf": "分割 PDF",
     "christmasmessagegenerator": "圣诞生成器",
-    "daysuntilnewyear": "距离新年天数"
+    "daysuntilnewyear": "距离新年天数",
+    "mergepdf": "合并 PDF"
   }
 }

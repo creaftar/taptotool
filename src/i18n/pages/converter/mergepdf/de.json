@@ -1,0 +1,48 @@
+{
+  "seo": {
+    "title": "PDF zusammenfügen Online & Kostenlos - Tap to Tool",
+    "description": "Mehrere PDF-Dateien oder Seiten direkt im Browser zusammenfügen – mit Komprimierungsoption und Seitenvorschau. 100% kostenlos, sicher und ohne Registrierung.",
+    "keywords": "pdf zusammenfügen, pdfs verbinden, pdf online kombinieren, pdf dateien zusammenlegen, pdfs mergen kostenlos"
+  },
+  "schema": {
+    "app_name": "PDF zusammenfügen",
+    "app_description": "Kostenloses Tool zum sicheren und privaten Zusammenfügen, Organisieren und Kombinieren mehrerer PDF-Dateien und -Seiten direkt im Browser.",
+    "howto_name": "Wie man PDF-Dateien online zusammenfügt",
+    "howto_description": "Einfache Schritt-für-Schritt-Anleitung, um mehrere PDFs und Seiten ohne Installation in einem Dokument zu kombinieren.",
+    "breadcrumb_home": "Startseite",
+    "breadcrumb_current": "PDF zusammenfügen"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_ferramenta": "PDF zusammenfügen",
+    "dropzone_texto_principal": "Ziehen Sie Ihre PDF-Datei hierher oder klicken Sie zum Auswählen",
+    "dropzone_texto_secundario": "Standard-PDF-Dokumente bis zum Speicherlimit Ihres Browsers",
+    "rotulo_arquivos": "Vom Computer hochladen",
+    "rotulo_compressao": "Komprimierung der Enddatei zulassen",
+    "botao_processar": "PDF zusammenfügen & herunterladen",
+    "titulo_preview_info": "Informationen & Vorschau",
+    "rotulo_nome_arquivo": "Dateiname:",
+    "rotulo_total_paginas": "Seiten gesamt:",
+    "rotulo_tamanho_original": "Originalgröße:",
+    "erro_sem_arquivos": "Bitte fügen Sie mindestens eine PDF-Datei hinzu.",
+    "erro_arquivo_invalido": "Eine oder mehrere hochgeladene Dateien sind keine gültigen PDFs."
+  },
+  "content": {
+    "h1_seo": "PDFs online und kostenlos zusammenfügen",
+    "intro_text": "Müssen Sie mehrere Dokumente zusammenführen oder Seiten in einem einzigen neu anordnen? Unser PDF-Zusammenfügungstool funktioniert zu 100 % in Ihrem Browser und zeigt jede Seite einzeln an, damit Sie alles einfach und mit voller Privatsphäre bearbeiten können.",
+    "usage_title": "So verwenden Sie den PDF-Merger",
+    "step_1": "Klicken Sie auf „Vom Computer hochladen“ oder ziehen Sie Ihre PDF-Dateien in den markierten Bereich.",
+    "step_2": "Zeigen Sie die einzelnen Seiten an, ordnen Sie sie nach Wunsch neu an, entscheiden Sie, ob Sie eine Komprimierung zulassen möchten, und klicken Sie auf „PDF zusammenfügen & herunterladen“.",
+    "why_use_title": "Warum Tap to Tool zum Zusammenfügen von PDFs nutzen?",
+    "why_use_intro": "Unsere Mission ist es, schnelle, sichere und datenschutzfreundliche Werkzeuge anzubieten.",
+    "benefit_1_title": "100% im Browser",
+    "benefit_1_text": "Ihre Dateien verlassen niemals Ihren Computer. Die Verarbeitung erfolgt vollständig auf Ihrem Gerät.",
+    "benefit_2_title": "Keine Registrierung",
+    "benefit_2_text": "Vergessen Sie Kontoerstellung, Login oder E-Mail-Angabe. Einfach öffnen und sofort nutzen.",
+    "benefit_3_title": "Vollkommen kostenlos",
+    "benefit_3_text": "Keine versteckten Gebühren, keine erzwungenen Wasserzeichen und keine künstlichen Nutzungslimits.",
+    "benefit_4_title": "Seitenbasierte Steuerung",
+    "benefit_4_text": "Betrachten Sie jede Seite Ihrer PDFs separat, ordnen Sie sie neu an und erstellen Sie genau das Dokument, das Sie benötigen.",
+    "footer_text": "Tap to Tool — Schnelle, kostenlose und private Tools direkt in Ihrem Browser."
+  }
+}

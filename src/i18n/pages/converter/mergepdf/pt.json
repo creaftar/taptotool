@@ -1,0 +1,48 @@
+{
+  "seo": {
+    "title": "Juntar PDF Online e Grátis - Tap to Tool",
+    "description": "Una vários arquivos ou páginas de PDF em um só direto no navegador com opção de compressão e prévia por página. 100% gratuito, seguro e sem cadastro.",
+    "keywords": "juntar pdf, mesclar pdf, unir pdf online, separar paginas pdf, combinar pdf gratis"
+  },
+  "schema": {
+    "app_name": "Juntar PDF",
+    "app_description": "Ferramenta gratuita para unir, organizar e combinar múltiplos arquivos e páginas de PDF diretamente no navegador de forma segura e privada.",
+    "howto_name": "Como juntar arquivos PDF online",
+    "howto_description": "Passo a passo simples para combinar vários PDFs e páginas em um só documento sem instalar nada.",
+    "breadcrumb_home": "Página Inicial",
+    "breadcrumb_current": "Juntar PDF"
+  },
+  "ui": {
+    "price_currency": "BRL",
+    "titulo_ferramenta": "Juntar PDF",
+    "dropzone_texto_principal": "Arraste e solte seu arquivo PDF aqui ou clique para selecionar",
+    "dropzone_texto_secundario": "Documentos PDF padrão até o limite de memória do seu navegador",
+    "rotulo_arquivos": "Carregar do computador",
+    "rotulo_compressao": "Permitir compressão do arquivo final",
+    "botao_processar": "Juntar e Baixar PDF",
+    "titulo_preview_info": "Informações e Prévia",
+    "rotulo_nome_arquivo": "Nome do arquivo:",
+    "rotulo_total_paginas": "Total de páginas:",
+    "rotulo_tamanho_original": "Tamanho original:",
+    "erro_sem_arquivos": "Por favor, adicione pelo menos um arquivo PDF.",
+    "erro_arquivo_invalido": "Um ou mais arquivos enviados não são PDFs válidos."
+  },
+  "content": {
+    "h1_seo": "Juntar PDF Online e Gratuitamente",
+    "intro_text": "Precisa juntar vários documentos ou reorganizar páginas em um só? Nossa ferramenta de união de PDF funciona 100% no seu navegador, exibindo cada página individualmente para você manipular tudo com facilidade e total privacidade.",
+    "usage_title": "Como usar o Juntador de PDF",
+    "step_1": "Clique em carregar do computador ou arraste seus arquivos PDF para a área indicada.",
+    "step_2": "Visualize e reorganize as páginas individuais conforme desejar, escolha se prefere permitir compressão e clique em 'Juntar e Baixar PDF'.",
+    "why_use_title": "Por que usar o Tap to Tool para Juntar PDF?",
+    "why_use_intro": "Nossa missão é oferecer utilitários rápidos, seguros e que respeitam seus dados.",
+    "benefit_1_title": "100% no Navegador",
+    "benefit_1_text": "Seus arquivos nunca saem do seu computador. O processamento é feito inteiramente na sua máquina.",
+    "benefit_2_title": "Sem Cadastro",
+    "benefit_2_text": "Esqueça criação de contas, login ou fornecimento de e-mail. Abra e use imediatamente.",
+    "benefit_3_title": "Totalmente Gratuito",
+    "benefit_3_text": "Sem taxas ocultas, sem marcas d'água obrigatórias e sem limites artificiais de uso.",
+    "benefit_4_title": "Controle por Página",
+    "benefit_4_text": "Visualize cada página de seus PDFs separadamente, reordene e monte o documento exato que você precisa.",
+    "footer_text": "Tap to Tool — Ferramentas rápidas, gratuitas e privadas direto no seu navegador."
+  }
+}

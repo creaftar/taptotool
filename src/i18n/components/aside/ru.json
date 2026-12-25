@@ -50,6 +50,7 @@
     "emoji": "Эмодзи",
     "splitpdf": "Разделить PDF",
     "christmasmessagegenerator": "Генератор Рождества",
-    "daysuntilnewyear": "Дней до Нового года"
+    "daysuntilnewyear": "Дней до Нового года",
+    "mergepdf": "Объединить PDF"
   }
 }

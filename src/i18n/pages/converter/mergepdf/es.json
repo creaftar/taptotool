@@ -1,0 +1,48 @@
+{
+  "seo": {
+    "title": "Unir PDF Online y Gratis - Tap to Tool",
+    "description": "Une varios archivos o páginas de PDF en uno solo directamente en el navegador con opción de compresión y vista previa por página. 100% gratuito, seguro y sin registro.",
+    "keywords": "unir pdf, fusionar pdf, juntar pdf online, combinar pdf gratis, unificar pdf"
+  },
+  "schema": {
+    "app_name": "Unir PDF",
+    "app_description": "Herramienta gratuita para unir, organizar y combinar múltiples archivos y páginas de PDF directamente en el navegador de forma segura y privada.",
+    "howto_name": "Cómo unir archivos PDF online",
+    "howto_description": "Paso a paso sencillo para combinar varios PDF y páginas en un solo documento sin instalar nada.",
+    "breadcrumb_home": "Inicio",
+    "breadcrumb_current": "Unir PDF"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_ferramenta": "Unir PDF",
+    "dropzone_texto_principal": "Arrastra y suelta tu archivo PDF aquí o haz clic para seleccionar",
+    "dropzone_texto_secundario": "Documentos PDF estándar hasta el límite de memoria de tu navegador",
+    "rotulo_arquivos": "Cargar desde el ordenador",
+    "rotulo_compressao": "Permitir la compresión del archivo final",
+    "botao_processar": "Unir y Descargar PDF",
+    "titulo_preview_info": "Información y Vista Previa",
+    "rotulo_nome_arquivo": "Nombre del archivo:",
+    "rotulo_total_paginas": "Total de páginas:",
+    "rotulo_tamanho_original": "Tamaño original:",
+    "erro_sem_arquivos": "Por favor, añade al menos un archivo PDF.",
+    "erro_arquivo_invalido": "Uno o más archivos enviados no son PDF válidos."
+  },
+  "content": {
+    "h1_seo": "Unir PDF Online y Gratuitamente",
+    "intro_text": "¿Necesitas unir varios documentos o reorganizar páginas en uno solo? nuestra herramienta para unir PDF funciona 100% en tu navegador, mostrando cada página individualmente para que puedas manipular todo con facilidad y total privacidad.",
+    "usage_title": "Cómo usar el Unidor de PDF",
+    "step_1": "Haz clic en cargar desde el ordenador o arrastra tus archivos PDF al área indicada.",
+    "step_2": "Visualiza y reorganiza las páginas individuales como desees, elige si prefieres permitir la compresión y haz clic en 'Unir y Descargar PDF'.",
+    "why_use_title": "¿Por qué usar Tap to Tool para Unir PDF?",
+    "why_use_intro": "Nuestra misión es ofrecer utilidades rápidas, seguras y que respetan tus datos.",
+    "benefit_1_title": "100% en el Navegador",
+    "benefit_1_text": "Tus archivos nunca salen de tu ordenador. El procesamiento se realiza enteramente en tu máquina.",
+    "benefit_2_title": "Sin Registro",
+    "benefit_2_text": "Olvídate de la creación de cuentas, inicio de sesión o proporcionar correo electrónico. Ábrelo y úsalo de inmediato.",
+    "benefit_3_title": "Totalmente Gratuito",
+    "benefit_3_text": "Sin tarifas ocultas, sin marcas de agua obligatorias y sin límites artificiales de uso.",
+    "benefit_4_title": "Control por Página",
+    "benefit_4_text": "Visualiza cada página de tus PDF por separado, reordena y arma el documento exacto que necesitas.",
+    "footer_text": "Tap to Tool — Herramientas rápidas, gratuitas y privadas directamente en tu navegador."
+  }
+}

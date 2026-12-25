@@ -1,0 +1,48 @@
+{
+  "seo": {
+    "title": "Gabung PDF Online & Gratis - Tap to Tool",
+    "description": "Gabungkan beberapa file atau halaman PDF menjadi satu langsung di browser dengan opsi kompresi dan pratinjau halaman. 100% gratis, aman, dan tanpa registrasi.",
+    "keywords": "gabung pdf, satukan pdf, merge pdf online, kombinasikan pdf gratis, gabungkan file pdf"
+  },
+  "schema": {
+    "app_name": "Gabung PDF",
+    "app_description": "Alat gratis untuk menggabungkan, mengatur, dan mengombinasikan beberapa file dan halaman PDF langsung di browser secara aman dan privat.",
+    "howto_name": "Cara menggabungkan file PDF secara online",
+    "howto_description": "Panduan langkah demi langkah yang mudah untuk menggabungkan beberapa PDF dan halaman menjadi satu dokumen tanpa perlu instalasi.",
+    "breadcrumb_home": "Beranda",
+    "breadcrumb_current": "Gabung PDF"
+  },
+  "ui": {
+    "price_currency": "IDR",
+    "titulo_ferramenta": "Gabung PDF",
+    "dropzone_texto_principal": "Seret dan letakkan file PDF Anda di sini atau klik untuk memilih",
+    "dropzone_texto_secundario": "Dokumen PDF standar hingga batas memori browser Anda",
+    "rotulo_arquivos": "Unggah dari komputer",
+    "rotulo_compressao": "Izinkan kompresi file akhir",
+    "botao_processar": "Gabung dan Unduh PDF",
+    "titulo_preview_info": "Informasi dan Pratinjau",
+    "rotulo_nome_arquivo": "Nama file:",
+    "rotulo_total_paginas": "Total halaman:",
+    "rotulo_tamanho_original": "Ukuran asli:",
+    "erro_sem_arquivos": "Harap tambahkan setidaknya satu file PDF.",
+    "erro_arquivo_invalido": "Satu atau beberapa file yang diunggah bukan PDF yang valid."
+  },
+  "content": {
+    "h1_seo": "Gabung PDF Online dan Gratis",
+    "intro_text": "Perlu menggabungkan beberapa dokumen atau menyusun ulang halaman menjadi satu? Alat penggabung PDF kami bekerja 100% di browser Anda, menampilkan setiap halaman secara individual agar Anda dapat mengaturnya dengan mudah dan privasi penuh.",
+    "usage_title": "Cara Menggunakan Penggabung PDF",
+    "step_1": "Klik unggah dari komputer atau seret file PDF Anda ke area yang disediakan.",
+    "step_2": "Pratinjau dan susun ulang masing-masing halaman sesuai keinginan, pilih apakah Anda ingin mengizinkan kompresi, lalu klik 'Gabung dan Unduh PDF'.",
+    "why_use_title": "Mengapa Menggunakan Tap to Tool untuk Gabung PDF?",
+    "why_use_intro": "Misi kami adalah menyediakan utilitas yang cepat, aman, dan menghargai data Anda.",
+    "benefit_1_title": "100% di Browser",
+    "benefit_1_text": "File Anda tidak pernah meninggalkan komputer Anda. Pemrosesan dilakukan sepenuhnya di perangkat Anda.",
+    "benefit_2_title": "Tanpa Registrasi",
+    "benefit_2_text": "Lupakan pembuatan akun, login, atau pemberian email. Buka dan gunakan seketika.",
+    "benefit_3_title": "Sepenuhnya Gratis",
+    "benefit_3_text": "Tanpa biaya tersembunyi, tanpa watermark wajib, dan tanpa batasan penggunaan yang artifisial.",
+    "benefit_4_title": "Kontrol Per Halaman",
+    "benefit_4_text": "Pratinjau setiap halaman PDF secara terpisah, susun ulang, dan buat dokumen yang tepat sesuai kebutuhan Anda.",
+    "footer_text": "Tap to Tool — Alat yang cepat, gratis, dan privat langsung di browser Anda."
+  }
+}

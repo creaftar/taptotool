@@ -1,0 +1,48 @@
+{
+  "seo": {
+    "title": "Fusionner des PDF en Ligne Gratuitement - Tap to Tool",
+    "description": "Combinez plusieurs fichiers PDF ou pages en un seul directement dans votre navigateur avec option de compression et aperçu. 100% gratuit, sécurisé et sans inscription.",
+    "keywords": "fusionner pdf, combiner pdf, assembler pdf en ligne, joindre pdf gratuit, regrouper pdf"
+  },
+  "schema": {
+    "app_name": "Fusionner PDF",
+    "app_description": "Outil gratuit pour fusionner, organiser et combiner plusieurs fichiers et pages PDF directement dans votre navigateur de manière sécurisée et privée.",
+    "howto_name": "Comment fusionner des fichiers PDF en ligne",
+    "howto_description": "Guide simple étape par étape pour combiner plusieurs PDF et pages en un seul document sans rien installer.",
+    "breadcrumb_home": "Accueil",
+    "breadcrumb_current": "Fusionner PDF"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_ferramenta": "Fusionner PDF",
+    "dropzone_texto_principal": "Glissez-déposez votre fichier PDF ici ou cliquez pour sélectionner",
+    "dropzone_texto_secundario": "Documents PDF standard jusqu'à la limite de mémoire de votre navigateur",
+    "rotulo_arquivos": "Charger depuis l'ordinateur",
+    "rotulo_compressao": "Autoriser la compression du fichier final",
+    "botao_processar": "Fusionner et Télécharger le PDF",
+    "titulo_preview_info": "Informations et Aperçu",
+    "rotulo_nome_arquivo": "Nom du fichier :",
+    "rotulo_total_paginas": "Total des pages :",
+    "rotulo_tamanho_original": "Taille d'origine :",
+    "erro_sem_arquivos": "Veuillez ajouter au moins un fichier PDF.",
+    "erro_arquivo_invalido": "Un ou plusieurs fichiers téléchargés ne sont pas des PDF valides."
+  },
+  "content": {
+    "h1_seo": "Fusionner des PDF en Ligne et Gratuitement",
+    "intro_text": "Besoin de regrouper plusieurs documents ou de réorganiser des pages en un seul ? Notre outil de fusion de PDF fonctionne à 100 % dans votre navigateur, affichant chaque page individuellement pour vous permettre de tout manipuler facilement et en toute confidentialité.",
+    "usage_title": "Comment utiliser l'outil de fusion PDF",
+    "step_1": "Cliquez sur charger depuis l'ordinateur ou glissez vos fichiers PDF dans la zone indiquée.",
+    "step_2": "Apercevez et réorganisez les pages individuelles selon vos envies, choisissez d'autoriser ou non la compression et cliquez sur 'Fusionner et Télécharger le PDF'.",
+    "why_use_title": "Pourquoi utiliser Tap to Tool pour fusionner vos PDF ?",
+    "why_use_intro": "Notre mission est de proposer des utilitaires rapides, sécurisés et respectueux de vos données.",
+    "benefit_1_title": "100 % dans le Navigateur",
+    "benefit_1_text": "Vos fichiers ne quittent jamais votre ordinateur. Le traitement est effectué entièrement sur votre machine.",
+    "benefit_2_title": "Sans Inscription",
+    "benefit_2_text": "Oubliez la création de compte, la connexion ou la fourniture d'e-mail. Ouvrez et utilisez immédiatement.",
+    "benefit_3_title": "Totalement Gratuit",
+    "benefit_3_text": "Pas de frais cachés, pas de filigrane obligatoire et pas de limites artificielles d'utilisation.",
+    "benefit_4_title": "Contrôle par Page",
+    "benefit_4_text": "Visualisez chaque page de vos PDF séparément, réordonnez-les et créez exactement le document dont vous avez besoin.",
+    "footer_text": "Tap to Tool — Des outils rapides, gratuits et privés directement dans votre navigateur."
+  }
+}

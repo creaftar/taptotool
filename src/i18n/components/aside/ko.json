@@ -50,6 +50,7 @@
     "emoji": "이모지",
     "splitpdf": "PDF 나누기",
     "christmasmessagegenerator": "크리스마스 생성기",
-    "daysuntilnewyear": "새해까지 남은 일수"
+    "daysuntilnewyear": "새해까지 남은 일수",
+    "mergepdf": "PDF 합하기"
   }
 }

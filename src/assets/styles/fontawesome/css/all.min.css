@@ -274,3 +274,12 @@
 .fa-heart:before {
     content: "\f004";
 }
+.fa-arrow-down:before {
+    content: "\f063";
+}
+.fa-arrow-up:before {
+    content: "\f062";
+}
+.fa-spinner:before {
+    content: "\f110";
+}

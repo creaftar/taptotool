@@ -59,7 +59,8 @@
       "pdftojpg": "PDF PNG 변환",
       "pdftopng": "PDF PNG 변환",
       "pngtojpg": "PNG를 JPG로",
-      "splitpdf": "PDF 나누기"
+      "splitpdf": "PDF 나누기",
+      "mergepdf": "PDF 합하기"
     },
     "date_tools": {
       "daycounter": "날짜 계산기",

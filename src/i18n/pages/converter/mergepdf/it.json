@@ -1,0 +1,48 @@
+{
+  "seo": {
+    "title": "Unisci PDF Online e Gratis - Tap to Tool",
+    "description": "Unisci più file o pagine PDF in uno solo direttamente nel browser, con opzione di compressione e anteprima per pagina. 100% gratuito, sicuro e senza registrazione.",
+    "keywords": "unisci pdf, fondere pdf, unire pdf online, combinare pdf gratis, unire file pdf"
+  },
+  "schema": {
+    "app_name": "Unisci PDF",
+    "app_description": "Strumento gratuito per unire, organizzare e combinare più file e pagine PDF direttamente nel browser in modo sicuro e privato.",
+    "howto_name": "Come unire file PDF online",
+    "howto_description": "Semplice guida passo-passo per combinare più PDF e pagine in un unico documento senza installare nulla.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Unisci PDF"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_ferramenta": "Unisci PDF",
+    "dropzone_texto_principal": "Trascina e rilascia il tuo file PDF qui o clicca per selezionare",
+    "dropzone_texto_secundario": "Documenti PDF standard fino al limite di memoria del tuo browser",
+    "rotulo_arquivos": "Carica dal computer",
+    "rotulo_compressao": "Consenti la compressione del file finale",
+    "botao_processar": "Unisci e Scarica PDF",
+    "titulo_preview_info": "Informazioni e Anteprima",
+    "rotulo_nome_arquivo": "Nome del file:",
+    "rotulo_total_paginas": "Pagine totali:",
+    "rotulo_tamanho_original": "Dimensione originale:",
+    "erro_sem_arquivos": "Aggiungi almeno un file PDF.",
+    "erro_arquivo_invalido": "Uno o più file caricati non sono PDF validi."
+  },
+  "content": {
+    "h1_seo": "Unisci PDF Online e Gratuitamente",
+    "intro_text": "Hai bisogno di unire più documenti o riorganizzare le pagine in uno solo? Il nostro strumento di unione PDF funziona al 100% nel tuo browser, mostrando ogni pagina singolarmente per permetterti di gestire tutto con facilità e totale privacy.",
+    "usage_title": "Come usare l'Unificatore PDF",
+    "step_1": "Clicca su carica dal computer o trascina i tuoi file PDF nell'area indicata.",
+    "step_2": "Visualizza e riorganizza le singole pagine come desideri, scegli se consentire la compressione e clicca su 'Unisci e Scarica PDF'.",
+    "why_use_title": "Perché usare Tap to Tool per Unire PDF?",
+    "why_use_intro": "La nostra missione è offrire utility veloci, sicure e che rispettano i tuoi dati.",
+    "benefit_1_title": "100% nel Browser",
+    "benefit_1_text": "I tuoi file non lasciano mai il tuo computer. L'elaborazione viene eseguita interamente sulla tua macchina.",
+    "benefit_2_title": "Senza Registrazione",
+    "benefit_2_text": "Dimentica la creazione di account, il login o l'inserimento dell'e-mail. Apri e usa immediatamente.",
+    "benefit_3_title": "Completamente Gratuito",
+    "benefit_3_text": "Nessun costo nascosto, nessuna filigrana obbligatoria e nessun limite di utilizzo artificiale.",
+    "benefit_4_title": "Controllo per Pagina",
+    "benefit_4_text": "Visualizza ogni pagina dei tuoi PDF separatamente, riordinala e assembla il documento esatto di cui hai bisogno.",
+    "footer_text": "Tap to Tool — Strumenti veloci, gratuiti e privati direttamente nel tuo browser."
+  }
+}

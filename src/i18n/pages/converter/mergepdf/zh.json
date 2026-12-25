@@ -1,0 +1,48 @@
+{
+  "seo": {
+    "title": "在线免费合并 PDF - Tap to Tool",
+    "description": "直接在浏览器中将多个 PDF 文件或页面合并为一个，支持压缩和按页预览选项。100% 免费、安全且无需注册。",
+    "keywords": "合并 pdf, 整合 pdf, 网页端合并 pdf, 组合 pdf 免费"
+  },
+  "schema": {
+    "app_name": "合并 PDF",
+    "app_description": "免费工具，可直接在浏览器中安全、私密地合并、整理和组合多个 PDF 文件及页面。",
+    "howto_name": "如何在线合并 PDF 文件",
+    "howto_description": "简单步骤，无需安装任何软件，即可将多个 PDF 和页面合并为一个文档。",
+    "breadcrumb_home": "首页",
+    "breadcrumb_current": "合并 PDF"
+  },
+  "ui": {
+    "price_currency": "CNY",
+    "titulo_ferramenta": "合并 PDF",
+    "dropzone_texto_principal": "将 PDF 文件拖放到此处或点击选择",
+    "dropzone_texto_secundario": "标准 PDF 文档，受浏览器内存限制",
+    "rotulo_arquivos": "从电脑上传",
+    "rotulo_compressao": "允许压缩最终文件",
+    "botao_processar": "合并并下载 PDF",
+    "titulo_preview_info": "信息与预览",
+    "rotulo_nome_arquivo": "文件名：",
+    "rotulo_total_paginas": "总页数：",
+    "rotulo_tamanho_original": "原始大小：",
+    "erro_sem_arquivos": "请至少添加一个 PDF 文件。",
+    "erro_arquivo_invalido": "上传的一个或多个文件不是有效的 PDF。"
+  },
+  "content": {
+    "h1_seo": "在线免费合并 PDF",
+    "intro_text": "需要合并多个文档或将页面重新排列为一个？我们的 PDF 合并工具 100% 在您的浏览器中运行，可单独显示每个页面，让您轻松操作，完全保护隐私。",
+    "usage_title": "如何使用 PDF 合并工具",
+    "step_1": "点击从电脑上传或将您的 PDF 文件拖放到指定区域。",
+    "step_2": "根据需要预览和重新排列各个页面，选择是否允许压缩，然后点击“合并并下载 PDF”。",
+    "why_use_title": "为什么要使用 Tap to Tool 合并 PDF？",
+    "why_use_intro": "我们的使命是提供快捷、安全且尊重您数据的实用工具。",
+    "benefit_1_title": "100% 在浏览器中运行",
+    "benefit_1_text": "您的文件永远不会离开您的电脑。处理过程完全在您的机器上完成。",
+    "benefit_2_title": "无需注册",
+    "benefit_2_text": "无需创建账户、登录或提供电子邮件。打开即可立即使用。",
+    "benefit_3_title": "完全免费",
+    "benefit_3_text": "没有隐藏费用，没有强制水印，也没有任何人造使用限制。",
+    "benefit_4_title": "按页面控制",
+    "benefit_4_text": "单独查看 PDF 的每一页，重新排序并组装出您精确需要的文档。",
+    "footer_text": "Tap to Tool — 直接在浏览器中使用的快捷、免费且私密的工具。"
+  }
+}

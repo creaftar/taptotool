@@ -59,7 +59,8 @@
       "pdftojpg": "PDF a PNG",
       "pdftopng": "PDF a PNG",
       "pngtojpg": "PNG a JPG",
-      "splitpdf": "Dividir PDF"
+      "splitpdf": "Dividir PDF",
+      "mergepdf": "Unir PDF"
     },
     "date_tools": {
       "daycounter": "Contador de Días",
