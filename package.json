@@ -30,9 +30,12 @@
     "fontmin": "^1.1.1",
     "jsdom": "^29.1.1",
     "json-minify": "^1.0.0",
+    "pathkit-wasm": "^1.0.0",
     "puppeteer": "^25.19.0",
     "svg-path-bounding-box": "^1.0.4",
     "svgo": "^4.0.2",
+    "svgpath": "^2.8.0",
+    "svgson": "^5.3.1",
     "typescript": "^7.0.2"
   },
   "scripts": {
@@ -41,7 +44,8 @@
     "build": "astro build && node update/sitemapfix.mjs && node ping-bing.mjs",
     "publish": "npm login && node update/build-icons/publishicons.mjs --publish",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "push": "git push origin fabrica:master && npm run publish"
   },
   "overrides": {
     "fantasticon": {

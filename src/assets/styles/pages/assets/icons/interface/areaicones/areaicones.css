@@ -49,5 +49,9 @@
 }
 
 .btn-icon > p {
+  text-wrap: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
   transform: translateY(6px);
+  width: calc(100% - 12px);
 }
