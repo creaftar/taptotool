@@ -1,0 +1,209 @@
+#rld-app {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  color: rgba(var(--padrao), 1);
+  font-family: "texto", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  width: 100%;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
+}
+
+#rld-app .rld-grupo-campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+}
+
+#rld-app label {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+#rld-app textarea {
+  width: 100%;
+  min-height: 300px;
+  padding: 12px;
+  background-color: var(--fundo-card);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 7px;
+  color: inherit;
+  font-family: inherit;
+  font-size: 0.95rem;
+  resize: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Estilização personalizada da barra de rolagem estilo YouTube para os textareas */
+#rld-app textarea::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+#rld-app textarea::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+#rld-app textarea::-webkit-scrollbar-thumb {
+  background-color: rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 4px;
+}
+
+#rld-app textarea::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(var(--padrao), var(--opacidade-media));
+}
+
+#rld-app textarea:focus-visible {
+  outline: none;
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+  box-shadow: 0 0 9px rgba(var(--padrao), 0.1);
+}
+
+#rld-app .rld-grupo-opcoes {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: var(--fundo-card);
+  padding: 12px;
+  border-radius: 7px;
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+}
+
+#rld-app .rld-checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-weight: normal;
+  min-height: 40px;
+}
+
+#rld-app input[type="checkbox"] {
+  accent-color: rgba(var(--padrao), 1);
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+#rld-app button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 18px;
+  border-radius: 7px;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, opacity 0.2s ease;
+  border: none;
+}
+
+#rld-app #rld-botao-processar {
+  background-color: rgba(var(--padrao), 1);
+  color: var(--fundo-card);
+  width: 100%;
+}
+
+#rld-app #rld-botao-processar:hover {
+  opacity: 0.9;
+}
+
+#rld-app .rld-acoes-inferiores {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: stretch;
+}
+
+/* Classes para controle de ocultação e transição suave otimizada e ágil (0.22s) */
+#rld-app .rld-grupo-campo.rld-oculto,
+#rld-app .rld-acoes-inferiores.rld-oculto {
+  opacity: 0;
+  visibility: hidden;
+  max-height: 0;
+  overflow: hidden;
+  margin: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+  transform: translateY(6px);
+  transition: opacity 0.22s ease, transform 0.22s ease, max-height 0.22s ease, visibility 0.22s ease, margin 0.22s ease, padding 0.22s ease;
+}
+
+#rld-app .rld-grupo-campo.rld-visivel,
+#rld-app .rld-acoes-inferiores.rld-visivel {
+  opacity: 1;
+  visibility: visible;
+  max-height: 500px;
+  transform: translateY(0);
+  transition: opacity 0.22s ease, transform 0.22s ease, max-height 0.22s ease, visibility 0.22s ease, margin 0.22s ease, padding 0.22s ease;
+}
+
+#rld-app #rld-grupo-saida {
+  display: flex;
+}
+
+#rld-app .rld-acoes-inferiores {
+  display: flex;
+}
+
+#rld-app #rld-botao-copiar {
+  background-color: var(--fundo-card);
+  color: rgba(var(--padrao), 1);
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  width: 100%;
+  font-size: 0.9rem;
+  font-weight: normal;
+}
+
+#rld-app #rld-botao-copiar:hover {
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+  background-color: rgba(var(--padrao), 0.05);
+}
+
+#rld-app button:focus-visible,
+#rld-app input[type="checkbox"]:focus-visible {
+  outline: 2px solid rgba(var(--padrao), 1);
+  outline-offset: 2px;
+}
+
+#rld-app #rld-contador {
+  font-size: 0.9rem;
+  opacity: 0.85;
+  text-align: center;
+  padding: 4px 0;
+}
+
+@media (min-width: 800px) {
+  #rld-app .rld-grupo-opcoes {
+    flex-direction: row;
+    justify-content: space-around;
+  }
+
+  #rld-app .rld-acoes-inferiores.rld-visivel {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  #rld-app #rld-botao-copiar {
+    width: auto;
+    min-width: 200px;
+  }
+
+  #rld-app #rld-contador {
+    text-align: right;
+  }
+}
+
+/* Tap to Tool: moldura do gadget de colar/copiar/apagar do textarea (o visual do gadget vem de addons/copytext.css) */
+.tt-area-wrap { position: relative; width: 100%; }
+.tt-area-wrap > textarea { display: block; width: 100%; box-sizing: border-box; min-height: 160px; padding-right: 48px !important; }
+.tt-area-wrap .container-icones-text { overflow: hidden; }
+.tt-area-wrap [data-tt-erro] { pointer-events: none; }

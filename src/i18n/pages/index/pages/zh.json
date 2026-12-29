@@ -10,7 +10,9 @@
       "alphabetical_order": "按字母顺序排序",
       "resumebuilder": "简历生成器",
       "textformatter": "文本格式化工具",
-      "christmasmessagegenerator": "圣诞生成器"
+      "christmasmessagegenerator": "圣诞生成器",
+      "removeduplicatelines": "去除重复项",
+      "textdiffchecker": "文本对比"
     },
     "math_tools": {},
     "random_tools": {

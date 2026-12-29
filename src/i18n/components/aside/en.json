@@ -36,7 +36,7 @@
     "textformatter": "Text Formatter",
     "htmlformatter": "HTML Formatter",
     "cssformater": "CSS Formatter",
-    "pdftojpg": "PDF to PNG",
+    "pdftojpg": "PDF to JPG",
     "pdftopng": "PDF to PNG",
     "pomodorotimer": "Pomodoro Technique",
     "javascriptformatter": "JS Beautifier",
@@ -51,6 +51,8 @@
     "splitpdf": "Split PDF",
     "christmasmessagegenerator": "Christmas Generator",
     "daysuntilnewyear": "Days Until New Year",
-    "mergepdf": "Merge PDF"
+    "mergepdf": "Merge PDF",
+    "removeduplicatelines": "Remove Duplicates",
+    "textdiffchecker": "Compare Texts"
   }
 }

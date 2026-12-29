@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "Compare Two Texts Online Free - Tap to Tool",
+    "description": "Compare two versions of a text side by side and see what changed. Automatic highlights for additions and removals directly in your browser, no signup required.",
+    "keywords": "compare two texts, online text diff, compare different texts, text comparison tool, find differences between texts"
+  },
+  "schema": {
+    "app_name": "Compare Two Texts",
+    "app_description": "Free online tool to compare two versions of text and highlight changes side by side.",
+    "howto_name": "How to Compare Two Texts Online",
+    "howto_description": "Simple step-by-step guide to find differences between two text versions using your browser.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Compare Two Texts"
+  },
+  "ui": {
+    "price_currency": "USD",
+    "titulo_original": "Original Text",
+    "titulo_modificado": "Modified Text",
+    "placeholder_original": "Paste original text here...",
+    "placeholder_modificado": "Paste modified text here...",
+    "botao_comparar": "Compare Texts",
+    "botao_limpar": "Clear",
+    "resultado_titulo": "Comparison Result",
+    "mensagem_vazio": "Please enter text in both fields to perform the comparison.",
+    "mensagem_sem_alteracoes": "Both texts are exactly the same. No changes found.",
+    "paste_text": "Click to Paste Text",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Try pasting with CTRL + V or check if clipboard access is allowed",
+    "tooltip_copy": "Copy Text",
+    "tooltip_delete": "Clear Text"
+  },
+  "content": {
+    "h1_seo": "Online Text Comparator",
+    "intro_text": "Paste two different versions of content to quickly find all modifications, additions, and deletions between them.",
+    "usage_title": "How to use the text comparator",
+    "step_1": "Paste the original text or first version into the first field.",
+    "step_2": "Paste the modified text or second version into the second field and click compare to see highlighted differences.",
+    "why_use_title": "Why use this tool?",
+    "why_use_intro": "Our text comparison tool offers convenience and complete privacy for your daily tasks.",
+    "benefit_1_title": "100% in Browser",
+    "benefit_1_text": "Processing is done entirely on your device, ensuring complete confidentiality of your data.",
+    "benefit_2_title": "No Registration",
+    "benefit_2_text": "Open the page and use it immediately, with no need to create accounts or log in.",
+    "benefit_3_title": "Visual Highlights",
+    "benefit_3_text": "Clearly identify additions and removals with color-coded markings.",
+    "benefit_4_title": "Totally Free",
+    "benefit_4_text": "Use as often as you need, with no usage limits or hidden charges.",
+    "footer_text": "Your texts never leave your computer. Security and privacy guaranteed by Tap to Tool."
+  }
+}

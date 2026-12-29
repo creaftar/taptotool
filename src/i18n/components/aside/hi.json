@@ -36,7 +36,7 @@
     "textformatter": "टेक्स्ट फ़ॉर्मatter",
     "htmlformatter": "HTML फ़อร์मैट",
     "cssformater": "CSS formatter",
-    "pdftojpg": "PDF से PNG",
+    "pdftojpg": "PDF से JPG",
     "pdftopng": "PDF से PNG",
     "pomodorotimer": "पोमोडोरो तकनीक",
     "javascriptformatter": "JS फ़ॉर्मatters",
@@ -51,6 +51,8 @@
     "splitpdf": "PDF विभाजित करें",
     "christmasmessagegenerator": "क्रिसमस जेनरेटर",
     "daysuntilnewyear": "नए साल में कितने दिन",
-    "mergepdf": "PDF मर्ज करें"
+    "mergepdf": "PDF मर्ज करें",
+    "removeduplicatelines": "डुplicate हटाएं",
+    "textdiffchecker": "टेक्स्ट तुलना"
   }
 }

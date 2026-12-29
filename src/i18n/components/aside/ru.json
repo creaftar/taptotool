@@ -36,7 +36,7 @@
     "textformatter": "Форматирование текста",
     "htmlformatter": "HTML Форматтер",
     "cssformater": "CSS Форматтер",
-    "pdftojpg": "PDF в PNG",
+    "pdftojpg": "PDF в JPG",
     "pdftopng": "PDF в PNG",
     "pomodorotimer": "Метод Помодоро",
     "javascriptformatter": "JS Форматтер",
@@ -51,6 +51,8 @@
     "splitpdf": "Разделить PDF",
     "christmasmessagegenerator": "Генератор Рождества",
     "daysuntilnewyear": "Дней до Нового года",
-    "mergepdf": "Объединить PDF"
+    "mergepdf": "Объединить PDF",
+    "removeduplicatelines": "Удалить дубликаты",
+    "textdiffchecker": "Сравнить текст"
   }
 }

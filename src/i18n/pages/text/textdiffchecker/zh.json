@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "在线免费对比两个文本 - Tap to Tool",
+    "description": "并排对比两个版本的文本并查看更改。直接在浏览器中自动高亮显示添加和删除的内容，无需注册。",
+    "keywords": "文本对比, 在线文本Diff, 比较不同文本, 查看文本差异, 文本修改对比"
+  },
+  "schema": {
+    "app_name": "文本对比",
+    "app_description": "免费的在线工具，用于并排对比两个版本的文本并高亮显示更改。",
+    "howto_name": "如何在线对比两个文本",
+    "howto_description": "使用浏览器查找两个文本版本之间差异的简单步骤。",
+    "breadcrumb_home": "首页",
+    "breadcrumb_current": "文本对比"
+  },
+  "ui": {
+    "price_currency": "CNY",
+    "titulo_original": "原始内容",
+    "titulo_modificado": "修改后的内容",
+    "placeholder_original": "在此粘贴原始内容...",
+    "placeholder_modificado": "在此粘贴修改后的内容...",
+    "botao_comparar": "对比文本",
+    "botao_limpar": "清空",
+    "resultado_titulo": "对比结果",
+    "mensagem_vazio": "请在两个字段中都输入文本以执行对比。",
+    "mensagem_sem_alteracoes": "两个文本完全相同，未发现任何更改。",
+    "paste_text": "点击以粘贴您的文本",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "请尝试使用 CTRL + V 粘贴，或检查是否已允许我们查看您的剪贴板",
+    "tooltip_copy": "复制文本",
+    "tooltip_delete": "清空文本"
+  },
+  "content": {
+    "h1_seo": "在线文本对比工具",
+    "intro_text": "粘贴内容的两个不同版本，以快速查找它们之间的所有修改、添加和删除内容。",
+    "usage_title": "如何使用文本对比工具",
+    "step_1": "在第一个字段中粘贴原始内容或第一个版本。",
+    "step_2": "在第二个字段中粘贴修改后的文本或第二个版本，然后点击对比以查看高亮显示的差异。",
+    "why_use_title": "为什么使用此工具？",
+    "why_use_intro": "我们的文本对比工具为您的日常工作提供便利和完全的隐私保护。",
+    "benefit_1_title": "100% 在浏览器中运行",
+    "benefit_1_text": "处理过程完全在您的设备上完成，确保数据的绝对机密性。",
+    "benefit_2_title": "无需注册",
+    "benefit_2_text": "打开页面即可立即使用，无需创建账号或登录。",
+    "benefit_3_title": "视觉高亮",
+    "benefit_3_text": "通过彩色标记清晰识别添加和删除的内容。",
+    "benefit_4_title": "完全免费",
+    "benefit_4_text": "无限次使用，无使用限制或隐藏费用。",
+    "footer_text": "您的文本永远不会离开您的电脑。安全与隐私由 Tap to Tool 保证。"
+  }
+}

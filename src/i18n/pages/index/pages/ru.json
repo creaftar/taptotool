@@ -10,7 +10,9 @@
       "alphabetical_order": "Сортировка по алфавиту",
       "resumebuilder": "Генератор резюме",
       "textformatter": "Форматирование текста",
-      "christmasmessagegenerator": "Генератор Рождества"
+      "christmasmessagegenerator": "Генератор Рождества",
+      "removeduplicatelines": "Удалить дубликаты",
+      "textdiffchecker": "Сравнить текст"
     },
     "math_tools": {},
     "random_tools": {

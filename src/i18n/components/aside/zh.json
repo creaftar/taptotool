@@ -36,7 +36,7 @@
     "textformatter": "文本格式化工具",
     "htmlformatter": "HTML 格式化",
     "cssformater": "CSS格式化工具",
-    "pdftojpg": "PDF 转 PNG",
+    "pdftojpg": "PDF 转 JPG",
     "pdftopng": "PDF 转 PNG",
     "pomodorotimer": "番茄工作法",
     "javascriptformatter": "JS 格式化工具",
@@ -51,6 +51,8 @@
     "splitpdf": "分割 PDF",
     "christmasmessagegenerator": "圣诞生成器",
     "daysuntilnewyear": "距离新年天数",
-    "mergepdf": "合并 PDF"
+    "mergepdf": "合并 PDF",
+    "removeduplicatelines": "去除重复项",
+    "textdiffchecker": "文本对比"
   }
 }

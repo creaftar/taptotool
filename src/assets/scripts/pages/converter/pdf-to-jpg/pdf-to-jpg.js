@@ -464,8 +464,8 @@ botaoConverter.addEventListener('click', async () => {
       divProgresso.hidden = false;
 
       const canvas = await renderizarPagina(paginas[i], parser, scale);
-      const dataUrl = canvas.toDataURL('image/png');
-      const nomeFinal = `${nomeBase}-pagina-${i + 1}.png`;
+      const dataUrl = canvas.toDataURL('image/jpeg', 0.92);
+      const nomeFinal = `${nomeBase}-pagina-${i + 1}.jpg`;
 
       const byteString = atob(dataUrl.split(',')[1]);
       const pngBytes = new Uint8Array(byteString.length);

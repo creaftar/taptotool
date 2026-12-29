@@ -10,7 +10,9 @@
       "alphabetical_order": "가나다순 정렬",
       "resumebuilder": "이력서 생성기",
       "textformatter": "텍스트 포맷터",
-      "christmasmessagegenerator": "크리스마스 생성기"
+      "christmasmessagegenerator": "크리스마스 생성기",
+      "removeduplicatelines": "중복 제거",
+      "textdiffchecker": "텍스트 비교"
     },
     "math_tools": {},
     "random_tools": {

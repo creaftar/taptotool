@@ -36,7 +36,7 @@
     "textformatter": "Formattatore di Testo",
     "htmlformatter": "Formatto HTML",
     "cssformater": "Formatte CSS",
-    "pdftojpg": "Da PDF a PNG",
+    "pdftojpg": "Da PDF a JPG",
     "pdftopng": "Da PDF a PNG",
     "pomodorotimer": "Tecnica del Pomodoro",
     "javascriptformatter": "Formatte JS",
@@ -51,6 +51,8 @@
     "splitpdf": "Dividi PDF",
     "christmasmessagegenerator": "Generatore di Natale",
     "daysuntilnewyear": "Giorni a Capodanno",
-    "mergepdf": "Unisci PDF"
+    "mergepdf": "Unisci PDF",
+    "removeduplicatelines": "Rimuovi Duplicati",
+    "textdiffchecker": "Confronta Testi"
   }
 }

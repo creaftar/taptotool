@@ -10,7 +10,9 @@
       "alphabetical_order": "Urutkan abjad",
       "resumebuilder": "Pembuat CV",
       "textformatter": "Penyusun Teks",
-      "christmasmessagegenerator": "Pembuat Natal"
+      "christmasmessagegenerator": "Pembuat Natal",
+      "removeduplicatelines": "Hapus Duplikat",
+      "textdiffchecker": "Bandingkan Teks"
     },
     "math_tools": {},
     "random_tools": {

@@ -36,7 +36,7 @@
     "textformatter": "Penyusun Teks",
     "htmlformatter": "Pewarna HTML",
     "cssformater": "Pewarna CSS",
-    "pdftojpg": "PDF ke PNG",
+    "pdftojpg": "PDF ke JPG",
     "pdftopng": "PDF ke PNG",
     "pomodorotimer": "Teknik Pomodoro",
     "javascriptformatter": "Formatter JS",
@@ -51,6 +51,8 @@
     "splitpdf": "Bagi PDF",
     "christmasmessagegenerator": "Pembuat Natal",
     "daysuntilnewyear": "Hari Menuju Tahun Baru",
-    "mergepdf": "Gabung PDF"
+    "mergepdf": "Gabung PDF",
+    "removeduplicatelines": "Hapus Duplikat",
+    "textdiffchecker": "Bandingkan Teks"
   }
 }

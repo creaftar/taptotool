@@ -1,0 +1,51 @@
+{
+  "seo": {
+    "title": "Rimuovi Duplicati da Testi e Liste Online - Tap to Tool",
+    "description": "Elimina righe, frammenti e testi ripetuti all'istante nel browser. 100% gratuito, senza registrazione e senza inviare dati ai server.",
+    "keywords": "rimuovi righe duplicate, rimuovi testi duplicati, elimina ripetuti, pulisci lista di testo, duplicati, organizza testo online"
+  },
+  "schema": {
+    "app_name": "Rimuovi Duplicati",
+    "app_description": "Strumento online e gratuito per rimuovere righe e testi ripetuti da elenchi e blocchi di contenuto direttamente nel browser.",
+    "howto_name": "Come rimuovere i duplicati da un testo o da un elenco",
+    "howto_description": "Segui questi semplici passaggi per pulire frammenti e righe ripetute dal tuo contenuto in pochi secondi.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Rimuovi Duplicati"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "rotulo_entrada": "Incolla qui il tuo testo o elenco:",
+    "placeholder_entrada": "Digita o incolla il tuo elenco o testo continuo con elementi ripetuti...",
+    "rotulo_sensivel_maiusculas": "Distingui maiuscole e minuscole",
+    "rotulo_aparar_espacos": "Ignora spazi extra alle estremità",
+    "botao_processar": "Rimuovi Duplicati",
+    "rotulo_saida": "Risultato senza duplicati:",
+    "placeholder_saida": "Il risultato apparirà qui...",
+    "botao_copiar": "Copia Risultato",
+    "mensagem_copiado": "Copiato con successo!",
+    "contador_linhas": "Righe originali: {total} | Duplicati rimossi: {removidas} | Rimasti: {restantes}",
+    "paste_text": "Clicca per incollare il tuo testo",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Prova a incollare con CTRL + V oppure verifica se è consentito che visualizziamo la tua area di trasferimento",
+    "tooltip_copy": "Copia il testo",
+    "tooltip_delete": "Cancella il testo"
+  },
+  "content": {
+    "h1_seo": "Rimuovi Duplicati da Testi ed Elenchi",
+    "intro_text": "Incolla il tuo testo o elenco qui sotto per filtrare ed eliminare tutte le ripetizioni in modo rapido e sicuro. Tutto viene elaborato direttamente nel tuo browser, garantendo la totale privacy.",
+    "usage_title": "Come usare lo strumento di rimozione dei duplicati",
+    "step_1": "Incolla o digita il tuo elenco o blocco di testo continuo nella casella di input.",
+    "step_2": "Scegli le opzioni di formattazione desiderate e fai clic sul pulsante per rimuovere i duplicati all'istante.",
+    "why_use_title": "Perché usare questo strumento?",
+    "why_use_intro": "Il nostro strumento è stato sviluppato per offrire la massima praticità e sicurezza nell'organizzazione dei contenuti.",
+    "benefit_1_title": "100% nel Browser",
+    "benefit_1_text": "Il tuo testo non viene mai inviato ad alcun server. I tuoi dati rimangono esclusivamente sul tuo computer.",
+    "benefit_2_title": "Completamente Gratuito",
+    "benefit_2_text": "Senza limiti di utilizzo, senza necessità di registrazione, abbonamenti o installazione di programmi.",
+    "benefit_3_title": "Rapido e Pratico",
+    "benefit_3_text": "Elabora elenchi e testi lunghi in una frazione di secondo con un solo clic.",
+    "benefit_4_title": "Conserva l'Ordine",
+    "benefit_4_text": "Mantiene la prima occorrenza di ciascun elemento esattamente nell'ordine in cui sono apparsi originariamente.",
+    "footer_text": "Tap to Tool - Strumenti online veloci, gratuiti e privati per la tua vita quotidiana."
+  }
+}

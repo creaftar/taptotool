@@ -36,7 +36,7 @@
     "textformatter": "텍스트 포맷터",
     "htmlformatter": "HTML 포맷터",
     "cssformater": "CSS 포맷터",
-    "pdftojpg": "PDF PNG 변환",
+    "pdftojpg": "PDF JPG 변환",
     "pdftopng": "PDF PNG 변환",
     "pomodorotimer": "포모도로 기법",
     "javascriptformatter": "JS 포맷터",
@@ -51,6 +51,8 @@
     "splitpdf": "PDF 나누기",
     "christmasmessagegenerator": "크리스마스 생성기",
     "daysuntilnewyear": "새해까지 남은 일수",
-    "mergepdf": "PDF 합하기"
+    "mergepdf": "PDF 합하기",
+    "removeduplicatelines": "중복 제거",
+    "textdiffchecker": "텍스트 비교"
   }
 }

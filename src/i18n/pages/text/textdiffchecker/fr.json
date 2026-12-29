@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "Comparer deux textes en ligne gratuitement - Tap to Tool",
+    "description": "Comparez deux versions d'un texte côte à côte et visualisez les modifications. Mise en évidence automatique des ajouts et suppressions directement dans le navigateur.",
+    "keywords": "comparer deux textes, diff texte en ligne, comparer des textes différents, voir les différences entre deux textes, comparer modification texte"
+  },
+  "schema": {
+    "app_name": "Comparer deux textes",
+    "app_description": "Outil en ligne gratuit pour comparer deux versions de textes et mettre en évidence les modifications côte à côte.",
+    "howto_name": "Comment comparer deux textes en ligne",
+    "howto_description": "Guide simple pour trouver les différences entre deux versions de texte à l'aide de votre navigateur.",
+    "breadcrumb_home": "Accueil",
+    "breadcrumb_current": "Comparer deux textes"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_original": "Texte d'origine",
+    "titulo_modificado": "Texte modifié",
+    "placeholder_original": "Collez le texte d'origine ici...",
+    "placeholder_modificado": "Collez le texte modifié ici...",
+    "botao_comparar": "Comparer les textes",
+    "botao_limpar": "Effacer",
+    "resultado_titulo": "Résultat de la comparaison",
+    "mensagem_vazio": "Veuillez saisir du texte dans les deux champs pour effectuer la comparaison.",
+    "mensagem_sem_alteracoes": "Les deux textes sont strictement identiques. Aucune modification trouvée.",
+    "paste_text": "Cliquez pour coller votre texte",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Essayez de coller avec CTRL + V ou vérifiez si l'accès au presse-papiers est autorisé",
+    "tooltip_copy": "Copier le texte",
+    "tooltip_delete": "Effacer le texte"
+  },
+  "content": {
+    "h1_seo": "Comparateur de texte en ligne",
+    "intro_text": "Collez deux versions différentes d'un contenu pour repérer rapidement toutes les modifications, ajouts et suppressions entre les deux.",
+    "usage_title": "Comment utiliser le comparateur de texte",
+    "step_1": "Collez le texte d'origine ou la première version dans le premier champ.",
+    "step_2": "Collez le texte modifié ou la seconde version dans le deuxième champ, puis cliquez sur comparer pour afficher les différences surlignées.",
+    "why_use_title": "Pourquoi utiliser cet outil ?",
+    "why_use_intro": "Notre outil de comparaison de texte vous offre simplicité et confidentialité totale au quotidien.",
+    "benefit_1_title": "100% dans le navigateur",
+    "benefit_1_text": "Le traitement est effectué entièrement sur votre appareil, garantissant une confidentialité absolue de vos données.",
+    "benefit_2_title": "Sans inscription",
+    "benefit_2_text": "Ouvrez la page et utilisez l'outil immédiatement, sans avoir à créer de compte ni à vous connecter.",
+    "benefit_3_title": "Mise en valeur visuelle",
+    "benefit_3_text": "Identifiez clairement les ajouts et les suppressions grâce à un code couleur intuitif.",
+    "benefit_4_title": "Entièrement gratuit",
+    "benefit_4_text": "Utilisez-le autant de fois que vous le souhaitez, sans limites ni frais cachés.",
+    "footer_text": "Vos textes ne quittent jamais votre ordinateur. Sécurité et confidentialité garanties par Tap to Tool."
+  }
+}

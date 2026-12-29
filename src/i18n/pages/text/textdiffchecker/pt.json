@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "Comparar dois textos online e grátis - Tap to Tool",
+    "description": "Compare duas versões de um texto lado a lado e veja o que mudou. Destaques automáticos de adições e remoções direto no navegador, sem cadastro.",
+    "keywords": "comparar dois textos, diff de texto online, comparar textos diferentes, ver diferenças entre textos, comparar alteração de texto"
+  },
+  "schema": {
+    "app_name": "Comparar dois textos",
+    "app_description": "Ferramenta online gratuita para comparar duas versões de textos e destacar alterações lado a lado.",
+    "howto_name": "Como comparar dois textos online",
+    "howto_description": "Passo a passo simples para encontrar diferenças entre duas versões de textos usando o navegador.",
+    "breadcrumb_home": "Página Inicial",
+    "breadcrumb_current": "Comparar dois textos"
+  },
+  "ui": {
+    "price_currency": "BRL",
+    "titulo_original": "Texto Original",
+    "titulo_modificado": "Texto Modificado",
+    "placeholder_original": "Cole o texto original aqui...",
+    "placeholder_modificado": "Cole o texto modificado aqui...",
+    "botao_comparar": "Comparar Textos",
+    "botao_limpar": "Limpar",
+    "resultado_titulo": "Resultado da Comparação",
+    "mensagem_vazio": "Insira textos em ambos os campos para realizar a comparação.",
+    "mensagem_sem_alteracoes": "Os dois textos são exatamente iguais. Nenhuma alteração encontrada.",
+    "paste_text": "Clique para colar seu texto",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Tente colar com CTRL + V ou veja se está permitido que vejamos sua área de transferência",
+    "tooltip_copy": "Copiar o texto",
+    "tooltip_delete": "Limpar texto"
+  },
+  "content": {
+    "h1_seo": "Comparador de Textos Online",
+    "intro_text": "Cole duas versões diferentes de um conteúdo para encontrar rapidamente todas as modificações, adições e exclusões entre eles.",
+    "usage_title": "Como usar o comparador de textos",
+    "step_1": "Cole o texto original ou a primeira versão no primeiro campo.",
+    "step_2": "Cole o texto alterado ou a segunda versão no segundo campo e clique em comparar para ver as diferenças destacadas.",
+    "why_use_title": "Por que usar esta ferramenta?",
+    "why_use_intro": "Nossa ferramenta de comparação de textos oferece praticidade e total privacidade para o seu dia a dia.",
+    "benefit_1_title": "100% no Navegador",
+    "benefit_1_text": "O processamento é feito inteiramente no seu dispositivo, garantindo total sigilo dos seus dados.",
+    "benefit_2_title": "Sem Cadastro",
+    "benefit_2_text": "Abra a página e use imediatamente, sem precisar criar contas ou fazer login.",
+    "benefit_3_title": "Destaques Visuais",
+    "benefit_3_text": "Identifique adições e remoções de forma clara com marcações coloridas.",
+    "benefit_4_title": "Totalmente Gratuito",
+    "benefit_4_text": "Use quantas vezes precisar, sem limites de uso ou cobranças ocultas.",
+    "footer_text": "Seus textos nunca saem do seu computador. Segurança e privacidade garantidas pelo Tap to Tool."
+  }
+}

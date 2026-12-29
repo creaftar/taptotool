@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "Zwei Texte online kostenlos vergleichen - Tap to Tool",
+    "description": "Vergleichen Sie zwei Textversionen nebeneinander und sehen Sie sofort, was sich geändert hat. Automatische Hervorhebung von Ergänzungen und Löschungen im Browser.",
+    "keywords": "texte vergleichen, text diff online, textunterschiede anzeigen, textänderungen vergleichen, textvergleich tool"
+  },
+  "schema": {
+    "app_name": "Zwei Texte vergleichen",
+    "app_description": "Kostenloses Online-Tool zum Vergleichen von zwei Textversionen und Hervorheben von Änderungen nebeneinander.",
+    "howto_name": "Wie man zwei Texte online vergleicht",
+    "howto_description": "Einfache Schritt-für-Schritt-Anleitung, um Unterschiede zwischen zwei Textversionen im Browser zu finden.",
+    "breadcrumb_home": "Startseite",
+    "breadcrumb_current": "Texte vergleichen"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_original": "Originaltext",
+    "titulo_modificado": "Geänderter Text",
+    "placeholder_original": "Originaltext hier einfügen...",
+    "placeholder_modificado": "Geänderten Text hier einfügen...",
+    "botao_comparar": "Texte vergleichen",
+    "botao_limpar": "Löschen",
+    "resultado_titulo": "Ergebnis des Vergleichs",
+    "mensagem_vazio": "Bitte geben Sie in beide Felder Text ein, um den Vergleich durchzuführen.",
+    "mensagem_sem_alteracoes": "Die beiden Texte sind absolut identisch. Keine Änderungen gefunden.",
+    "paste_text": "Zum Einfügen klicken",
+    "paste_shortcut": "Strg + V",
+    "error_clipboard": "Versuchen Sie es mit STRG + V oder überprüfen Sie, ob die Anzeige Ihrer Zwischenablage erlaubt ist.",
+    "tooltip_copy": "Text kopieren",
+    "tooltip_delete": "Text löschen"
+  },
+  "content": {
+    "h1_seo": "Online-Textvergleicher",
+    "intro_text": "Fügen Sie zwei verschiedene Versionen eines Inhalts ein, um schnell alle Änderungen, Ergänzungen und Löschungen dazwischen zu finden.",
+    "usage_title": "So verwenden Sie den Textvergleicher",
+    "step_1": "Fügen Sie den Originaltext oder die erste Version in das erste Feld ein.",
+    "step_2": "Fügen Sie den geänderten Text oder die zweite Version in das zweite Feld ein und klicken Sie auf Vergleichen, um die hervorgehobenen Unterschiede zu sehen.",
+    "why_use_title": "Warum dieses Tool nutzen?",
+    "why_use_intro": "Unser Textvergleichs-Tool bietet Zweckmäßigkeit und absolute Privatsphäre für Ihren Alltag.",
+    "benefit_1_title": "100% im Browser",
+    "benefit_1_text": "Die Verarbeitung erfolgt vollständig auf Ihrem Gerät, was absolute Vertraulichkeit Ihrer Daten garantiert.",
+    "benefit_2_title": "Keine Registrierung",
+    "benefit_2_text": "Öffnen Sie die Seite und nutzen Sie sie sofort, ohne Konten erstellen oder sich anmelden zu müssen.",
+    "benefit_3_title": "Visuelle Hervorhebungen",
+    "benefit_3_text": "Erkennen Sie Ergänzungen und Löschungen klar durch farbige Markierungen.",
+    "benefit_4_title": "Völlig kostenlos",
+    "benefit_4_text": "Nutzen Sie es so oft Sie möchten, ohne Nutzungslimits oder versteckte Gebühren.",
+    "footer_text": "Ihre Texte verlassen niemals Ihren Computer. Sicherheit und Datenschutz garantiert durch Tap to Tool."
+  }
+}

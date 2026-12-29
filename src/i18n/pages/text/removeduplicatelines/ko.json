@@ -1,0 +1,51 @@
+{
+  "seo": {
+    "title": "온라인 텍스트 및 목록 중복 제거 - Tap to Tool",
+    "description": "브라우저에서 중복된 줄, 구문, 텍스트를 즉시 제거하세요. 100% 무료, 회원가입 없음, 서버로 데이터 전송 없음.",
+    "keywords": "중복 줄 제거, 텍스트 중복 제거, 반복 내용 삭제, 텍스트 목록 정리, 중복 항목 제거, 온라인 텍스트 정리"
+  },
+  "schema": {
+    "app_name": "중복 제거",
+    "app_description": "브라우저에서 직접 목록과 콘텐츠 블록의 반복되는 줄과 텍스트를 제거할 수 있는 무료 온라인 도구입니다.",
+    "howto_name": "텍스트나 목록에서 중복을 제거하는 방법",
+    "howto_description": "몇 초 만에 콘텐츠에서 반복되는 구문과 줄을 정리하려면 다음 간단한 단계를 따르세요.",
+    "breadcrumb_home": "홈",
+    "breadcrumb_current": "중복 제거"
+  },
+  "ui": {
+    "price_currency": "KRW",
+    "rotulo_entrada": "텍스트나 목록을 여기에 붙여넣으세요:",
+    "placeholder_entrada": "중복된 항목이 포함된 목록이나 연속된 텍스트를 입력하거나 붙여넣으세요...",
+    "rotulo_sensivel_maiusculas": "대소문자 구분",
+    "rotulo_aparar_espacos": "양끝 공백 무시",
+    "botao_processar": "중복 제거",
+    "rotulo_saida": "중복이 제거된 결과:",
+    "placeholder_saida": "결과가 여기에 표시됩니다...",
+    "botao_copiar": "결과 복사",
+    "mensagem_copiado": "성공적으로 복사되었습니다!",
+    "contador_linhas": "원본 줄: {total} | 제거된 중복: {removidas} | 남은 줄: {restantes}",
+    "paste_text": "텍스트 붙여넣기 클릭",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "CTRL + V를 사용하여 붙여넣거나 클립보드 접근 권한이 허용되어 있는지 확인하세요.",
+    "tooltip_copy": "텍스트 복사",
+    "tooltip_delete": "텍스트 지우기"
+  },
+  "content": {
+    "h1_seo": "텍스트 및 목록 중복 제거",
+    "intro_text": "아래에 텍스트나 목록을 붙여넣고 빠르고 안전하게 모든 반복 내용을 필터링하여 삭제하세요. 모든 처리가 브라우저에서 직접 이루어지므로 완벽한 프라이버시가 보장됩니다.",
+    "usage_title": "중복 제거 도구 사용법",
+    "step_1": "입력 상자에 목록이나 연속된 텍스트 블록을 붙여넣거나 입력합니다.",
+    "step_2": "원하는 서식 옵션을 선택하고 버튼을 클릭하여 즉시 중복을 제거합니다.",
+    "why_use_title": "이 도구를 사용해야 하는 이유",
+    "why_use_intro": "저희 도구는 콘텐츠를 정리할 때 최고의 편리함과 보안을 제공하도록 개발되었습니다.",
+    "benefit_1_title": "100% 브라우저 처리",
+    "benefit_1_text": "텍스트가 어떠한 서버로도 전송되지 않습니다. 데이터는 오직 사용자의 컴퓨터에만 유지됩니다.",
+    "benefit_2_title": "완전 무료",
+    "benefit_2_text": "사용량 제한이 없으며 회원가입, 구독, 프로그램 설치가 필요하지 않습니다.",
+    "benefit_3_title": "빠르고 실용적",
+    "benefit_3_text": "클릭 한 번으로 찰나의 순간에 대용량 목록과 텍스트를 처리합니다.",
+    "benefit_4_title": "순서 유지",
+    "benefit_4_text": "각 항목의 첫 번째 등장을 원래 나타난 순서 그대로 유지합니다.",
+    "footer_text": "Tap to Tool - 일상을 위한 빠르고 무료이며 프라이버시가 보호되는 온라인 도구 모음."
+  }
+}

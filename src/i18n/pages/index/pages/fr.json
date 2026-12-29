@@ -10,7 +10,9 @@
       "alphabetical_order": "Ordre alphabétique",
       "resumebuilder": "Générateur de CV",
       "textformatter": "Formateur de Texte",
-      "christmasmessagegenerator": "Générateur de Noël"
+      "christmasmessagegenerator": "Générateur de Noël",
+      "removeduplicatelines": "Supprimer les doublons",
+      "textdiffchecker": "Comparer des textes"
     },
     "math_tools": {},
     "random_tools": {

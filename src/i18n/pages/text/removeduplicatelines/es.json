@@ -1,0 +1,51 @@
+{
+  "seo": {
+    "title": "Eliminar Duplicadas de Texto y Listas Online - Tap to Tool",
+    "description": "Elimina líneas, fragmentos y textos repetidos al instante en el navegador. 100% gratis, sin registro y sin enviar datos a servidores.",
+    "keywords": "eliminar líneas duplicadas, quitar textos duplicados, borrar repetidas, limpiar lista de texto, duplicados, organizar texto online"
+  },
+  "schema": {
+    "app_name": "Eliminar Duplicadas",
+    "app_description": "Herramienta online y gratuita para eliminar líneas y textos repetidos de listas y bloques de contenido directamente en el navegador.",
+    "howto_name": "Cómo eliminar duplicadas de un texto o lista",
+    "howto_description": "Sigue estos sencillos pasos para limpiar fragmentos y líneas repetidas de tu contenido en segundos.",
+    "breadcrumb_home": "Inicio",
+    "breadcrumb_current": "Eliminar Duplicadas"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "rotulo_entrada": "Pega tu texto o lista aquí:",
+    "placeholder_entrada": "Escribe o pega tu lista o texto continuo con elementos repetidos...",
+    "rotulo_sensivel_maiusculas": "Distinguir mayúsculas y minúsculas",
+    "rotulo_aparar_espacos": "Ignorar espacios adicionales en los extremos",
+    "botao_processar": "Eliminar Duplicadas",
+    "rotulo_saida": "Resultado sin duplicados:",
+    "placeholder_saida": "El resultado aparecerá aquí...",
+    "botao_copiar": "Copiar Resultado",
+    "mensagem_copiado": "¡Copiado con éxito!",
+    "contador_linhas": "Líneas originales: {total} | Duplicadas eliminadas: {removidas} | Restantes: {restantes}",
+    "paste_text": "Haz clic para pegar tu texto",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Intenta pegar con CTRL + V o verifica si se permite que veamos tu área de transferencia",
+    "tooltip_copy": "Copiar el texto",
+    "tooltip_delete": "Borrar texto"
+  },
+  "content": {
+    "h1_seo": "Eliminar Duplicadas de Textos y Listas",
+    "intro_text": "Pega tu texto o lista abajo para filtrar y borrar todas las repeticiones de forma rápida y segura. Todo se procesa directamente en tu navegador, garantizando total privacidad.",
+    "usage_title": "Cómo usar el eliminador de duplicadas",
+    "step_1": "Pega o escribe tu lista o bloque de texto continuo en el cuadro de entrada.",
+    "step_2": "Elige las opciones de formato deseadas y haz clic en el botón para eliminar las duplicadas al instante.",
+    "why_use_title": "¿Por qué usar esta herramienta?",
+    "why_use_intro": "Nuestra herramienta fue desarrollada para ofrecer la máxima practicidad y seguridad a la hora de organizar contenidos.",
+    "benefit_1_title": "100% en el Navegador",
+    "benefit_1_text": "Tu texto nunca se envía a ningún servidor. Tus datos se quedan únicamente en tu ordenador.",
+    "benefit_2_title": "Totalmente Gratuito",
+    "benefit_2_text": "Sin límites de uso, sin necesidad de registro, suscripciones o instalación de programas.",
+    "benefit_3_title": "Rápido y Práctico",
+    "benefit_3_text": "Procesa listas y textos grandes en fracciones de segundo con un solo clic.",
+    "benefit_4_title": "Preserva el Orden",
+    "benefit_4_text": "Conserva la primera aparición de cada elemento exactamente en el orden en que aparecieron originalmente.",
+    "footer_text": "Tap to Tool - Herramientas online rápidas, gratuitas y privadas para tu día a día."
+  }
+}

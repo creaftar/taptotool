@@ -1,27 +1,27 @@
 {
   "seo": {
-    "title": "PDF से PNG - मुफ्त में PDF को इमेज में बदलें - Tap to Tool",
-    "description": "अपने PDF पेजों को ऑनलाइन और मुफ्त में PNG इमेज में बदलें। 100% ब्राउज़र में, बिना किसी इंस्टॉल के और पूरी गोपनीयता के साथ।",
-    "keywords": "pdf se png, pdf ko image me badle, pdf ko png me convert kare, online pdf converter"
+    "title": "PDF से JPG - मुफ्त में PDF को इमेज में बदलें - Tap to Tool",
+    "description": "अपने PDF पेजों को ऑनलाइन और मुफ्त में JPG इमेज में बदलें। 100% ब्राउज़र में, बिना किसी इंस्टॉल के और पूरी गोपनीयता के साथ।",
+    "keywords": "pdf se jpg, pdf ko image me badle, pdf ko jpg me convert kare, online pdf converter"
   },
   "schema": {
-    "app_name": "PDF से PNG",
-    "app_description": "ब्राउज़र में सीधे PDF फाइलों के पेजों को PNG इमेज में बदलने के लिए मुफ्त ऑनलाइन टूल।",
-    "howto_name": "PDF को PNG में कैसे बदलें",
-    "howto_description": "किसी भी PDF दस्तावेज़ को तेज़ी से और सुरक्षित रूप से PNG इमेज फ़ाइलों में बदलने के चरण।",
+    "app_name": "PDF से JPG",
+    "app_description": "ब्राउज़र में सीधे PDF फाइलों के पेजों को JPG इमेज में बदलने के लिए मुफ्त ऑनलाइन टूल।",
+    "howto_name": "PDF को JPG में कैसे बदलें",
+    "howto_description": "किसी भी PDF दस्तावेज़ को तेज़ी से और सुरक्षित रूप से JPG इमेज फ़ाइलों में बदलने के चरण।",
     "breadcrumb_home": "होम",
-    "breadcrumb_current": "PDF से PNG"
+    "breadcrumb_current": "PDF से JPG"
   },
   "ui": {
     "price_currency": "INR",
-    "titulo_pagina": "PDF से PNG कन्वर्टर",
+    "titulo_pagina": "PDF से JPG कन्वर्टर",
     "rotulo_instrucao": "अपनी PDF फ़ाइल यहाँ खींचकर छोड़ें या चुनने के लिए क्लिक करें",
     "rotulo_qualidade": "इमेज रेज़ोल्यूशन:",
     "opcao_qualidade_1": "सामान्य (1x)",
     "opcao_qualidade_2": "उच्च (2x)",
     "opcao_qualidade_3": "बहुत उच्च (3x)",
-    "botao_converter": "PNG में बदलें",
-    "botao_baixar_individual": "PNG डाउनलोड करें",
+    "botao_converter": "JPG में बदलें",
+    "botao_baixar_individual": "JPG डाउनलोड करें",
     "botao_baixar_todos": "सभी इमेज डाउनलोड करें (ZIP)",
     "mensagem_processando": "{total} में से पृष्ठ {atual} बदला जा रहा है...",
     "mensagem_sucesso": "रूपांतरण सफलतापूर्वक पूरा हुआ!",
@@ -29,9 +29,9 @@
     "erro_leitura": "PDF फ़ाइल को पढ़ा नहीं जा सका। यह दूषित या सुरक्षित हो सकती है।"
   },
   "content": {
-    "h1_seo": "ऑनलाइन PDF से PNG कन्वर्टर",
-    "intro_text": "क्या आपको PDF दस्तावेज़ से पेज निकालकर उन्हें इमेज में बदलने की आवश्यकता है? हमारा टूल विजुअल क्वालिटी बनाए रखते हुए और यह सुनिश्चित करते हुए कि आपका डेटा हमेशा सुरक्षित रहे, आपकी फ़ाइल को तुरंत PNG में बदल देता है।",
-    "usage_title": "PDF से PNG कन्वर्टर का उपयोग कैसे करें",
+    "h1_seo": "ऑनलाइन PDF से JPG कन्वर्टर",
+    "intro_text": "क्या आपको PDF दस्तावेज़ से पेज निकालकर उन्हें इमेज में बदलने की आवश्यकता है? हमारा टूल विजुअल क्वालिटी बनाए रखते हुए और यह सुनिश्चित करते हुए कि आपका डेटा हमेशा सुरक्षित रहे, आपकी फ़ाइल को तुरंत JPG में बदल देता है।",
+    "usage_title": "PDF से JPG कन्वर्टर का उपयोग कैसे करें",
     "step_1": "अपने कंप्यूटर से PDF फ़ाइल चुनें या इसे निर्दिष्ट क्षेत्र में खींचकर छोड़ें।",
     "step_2": "वांछित रेज़ोल्यूशन चुनें और प्रत्येक पृष्ठ की इमेज जनरेट करने के लिए कन्वर्ट पर क्लिक करें।",
     "why_use_title": "हमारे टूल का उपयोग करने के लाभ",

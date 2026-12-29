@@ -1,0 +1,51 @@
+{
+  "seo": {
+    "title": "在线文本与列表去重工具 - Tap to Tool",
+    "description": "在浏览器中即时清除重复的行、片段和文本。100%免费，无需注册，无需将数据发送至服务器。",
+    "keywords": "去除重复行, 删除重复文本, 清除重复项, 文本列表清理, 重复项过滤, 在线整理文本"
+  },
+  "schema": {
+    "app_name": "去除重复项",
+    "app_description": "免费的在线工具，可直接在浏览器中从列表和内容块中删除重复的行和文本。",
+    "howto_name": "如何从文本或列表中去除重复项",
+    "howto_description": "按照以下简单步骤，在几秒钟内清理内容中重复的片段和行。",
+    "breadcrumb_home": "首页",
+    "breadcrumb_current": "去除重复项"
+  },
+  "ui": {
+    "price_currency": "CNY",
+    "rotulo_entrada": "在此处粘贴您的文本或列表：",
+    "placeholder_entrada": "输入或粘贴包含重复项的列表或连续文本...",
+    "rotulo_sensivel_maiusculas": "区分大小写",
+    "rotulo_aparar_espacos": "忽略首尾多余空格",
+    "botao_processar": "去除重复项",
+    "rotulo_saida": "去重后的结果：",
+    "placeholder_saida": "结果将显示在此处...",
+    "botao_copiar": "复制结果",
+    "mensagem_copiado": "复制成功！",
+    "contador_linhas": "原始行数：{total} | 已移除重复项：{removidas} | 剩余行数：{restantes}",
+    "paste_text": "点击以粘贴您的文本",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "请尝试使用 CTRL + V 粘贴，或检查是否已允许我们查看您的剪贴板",
+    "tooltip_copy": "复制文本",
+    "tooltip_delete": "清空文本"
+  },
+  "content": {
+    "h1_seo": "文本与列表去重工具",
+    "intro_text": "在下方粘贴您的文本或列表，以快速安全地筛选并删除所有重复项。所有处理均直接在您的浏览器中完成，确保绝对隐私。",
+    "usage_title": "如何使用去重工具",
+    "step_1": "在输入框中粘贴或键入您的列表或文本块。",
+    "step_2": "选择所需的格式化选项，然后点击按钮即时去除重复项。",
+    "why_use_title": "为什么使用本工具？",
+    "why_use_intro": "我们的工具旨在为您整理内容时提供最大的便利与安全保障。",
+    "benefit_1_title": "100%基于浏览器",
+    "benefit_1_text": "您的文本绝不会发送到任何服务器。您的数据仅保留在您的计算机上。",
+    "benefit_2_title": "完全免费",
+    "benefit_2_text": "无使用限制，无需注册、订阅或安装任何软件。",
+    "benefit_3_title": "快速便捷",
+    "benefit_3_text": "只需点击一下，即可在几分之一秒内处理大型列表和文本。",
+    "benefit_4_title": "保留顺序",
+    "benefit_4_text": "保留每个项目的第一次出现，并完全按照它们最初出现的顺序排列。",
+    "footer_text": "Tap to Tool - 为您的日常生活提供快速、免费且私密的在线工具。"
+  }
+}

@@ -10,7 +10,9 @@
       "alphabetical_order": "वर्णानुक्रम में रखें",
       "resumebuilder": "रिज्यूमे जनरेटर",
       "textformatter": "टेक्स्ट फ़ॉर्मatter",
-      "christmasmessagegenerator": "क्रिसमस जेनरेटर"
+      "christmasmessagegenerator": "क्रिसमस जेनरेटर",
+      "removeduplicatelines": "डुplicate हटाएं",
+      "textdiffchecker": "टेक्स्ट तुलना"
     },
     "math_tools": {},
     "random_tools": {

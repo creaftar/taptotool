@@ -283,3 +283,12 @@
 .fa-spinner:before {
     content: "\f110";
 }
+.fa-filter:before {
+    content: "\f0b0";
+}
+.fa-circle-check:before {
+    content: "\f058";
+}
+.fa-code-compare:before {
+    content: "\e13a";
+}

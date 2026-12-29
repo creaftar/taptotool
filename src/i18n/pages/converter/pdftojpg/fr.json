@@ -1,27 +1,27 @@
 {
   "seo": {
-    "title": "PDF en PNG - Convertir PDF en Image Gratuit - Tap to Tool",
-    "description": "Transformez les pages de votre PDF en images PNG en ligne et gratuitement. 100% dans le navigateur, sans installation et en toute confidentialité.",
-    "keywords": "pdf en png, convertir pdf en image, transformer pdf en png, convertisseur pdf en ligne"
+    "title": "PDF en JPG - Convertir PDF en Image Gratuit - Tap to Tool",
+    "description": "Transformez les pages de votre PDF en images JPG en ligne et gratuitement. 100% dans le navigateur, sans installation et en toute confidentialité.",
+    "keywords": "pdf en jpg, convertir pdf en image, transformer pdf en jpg, convertisseur pdf en ligne"
   },
   "schema": {
-    "app_name": "PDF en PNG",
-    "app_description": "Outil en ligne et gratuit pour convertir des pages de fichiers PDF en images PNG directement dans le navigateur.",
-    "howto_name": "Comment convertir un PDF en PNG",
-    "howto_description": "Guide étape par étape pour transformer n'importe quel document PDF en fichiers image PNG rapidement et en toute sécurité.",
+    "app_name": "PDF en JPG",
+    "app_description": "Outil en ligne et gratuit pour convertir des pages de fichiers PDF en images JPG directement dans le navigateur.",
+    "howto_name": "Comment convertir un PDF en JPG",
+    "howto_description": "Guide étape par étape pour transformer n'importe quel document PDF en fichiers image JPG rapidement et en toute sécurité.",
     "breadcrumb_home": "Accueil",
-    "breadcrumb_current": "PDF en PNG"
+    "breadcrumb_current": "PDF en JPG"
   },
   "ui": {
     "price_currency": "EUR",
-    "titulo_pagina": "Convertisseur de PDF en PNG",
+    "titulo_pagina": "Convertisseur de PDF en JPG",
     "rotulo_instrucao": "Glissez-déposez votre fichier PDF ici ou cliquez pour le sélectionner",
     "rotulo_qualidade": "Résolution de l'image :",
     "opcao_qualidade_1": "Normale (1x)",
     "opcao_qualidade_2": "Haute (2x)",
     "opcao_qualidade_3": "Très haute (3x)",
-    "botao_converter": "Convertir en PNG",
-    "botao_baixar_individual": "Télécharger le PNG",
+    "botao_converter": "Convertir en JPG",
+    "botao_baixar_individual": "Télécharger le JPG",
     "botao_baixar_todos": "Télécharger toutes les images (ZIP)",
     "mensagem_processando": "Conversion de la page {atual} sur {total}...",
     "mensagem_sucesso": "Conversion terminée avec succès !",
@@ -29,9 +29,9 @@
     "erro_leitura": "Impossible de lire le fichier PDF. Il est peut-être corrompu ou protégé."
   },
   "content": {
-    "h1_seo": "Convertisseur de PDF en PNG en Ligne",
-    "intro_text": "Besoin d'extraire des pages d'un document PDF et de les transformer en images ? Notre outil convertit votre fichier en PNG instantanément, tout en conservant la qualité visuelle et en garantissant la sécurité de vos données.",
-    "usage_title": "Comment utiliser le convertisseur de PDF en PNG",
+    "h1_seo": "Convertisseur de PDF en JPG en Ligne",
+    "intro_text": "Besoin d'extraire des pages d'un document PDF et de les transformer en images ? Notre outil convertit votre fichier en JPG instantanément, tout en conservant la qualité visuelle et en garantissant la sécurité de vos données.",
+    "usage_title": "Comment utiliser le convertisseur de PDF en JPG",
     "step_1": "Sélectionnez le fichier PDF sur votre ordinateur ou glissez-le dans la zone indiquée.",
     "step_2": "Choisissez la résolution souhaitée et cliquez sur convertir pour générer les images de chaque page.",
     "why_use_title": "Avantages de l'utilisation de notre outil",

@@ -1,0 +1,51 @@
+{
+  "seo": {
+    "title": "Supprimer les doublons de texte et de listes en ligne - Tap to Tool",
+    "description": "Éliminez instantanément les lignes et textes répétés dans votre navigateur. 100 % gratuit, sans inscription et sans envoi de données.",
+    "keywords": "supprimer lignes en double, enlever textes dupliqués, effacer répétitions, nettoyer liste de texte, doublons, organiser texte en ligne"
+  },
+  "schema": {
+    "app_name": "Supprimer les doublons",
+    "app_description": "Outil en ligne gratuit pour supprimer les lignes et textes répétés de listes directement dans votre navigateur.",
+    "howto_name": "Comment supprimer les doublons d'un texte ou d'une liste",
+    "howto_description": "Suivez ces étapes simples pour nettoyer les lignes répétées de votre contenu en quelques secondes.",
+    "breadcrumb_home": "Accueil",
+    "breadcrumb_current": "Supprimer les doublons"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "rotulo_entrada": "Collez votre texte ou votre liste ici :",
+    "placeholder_entrada": "Tapez ou collez votre liste ou texte avec des éléments répétés...",
+    "rotulo_sensivel_maiusculas": "Sensible à la casse (majuscules/minuscules)",
+    "rotulo_aparar_espacos": "Ignorer les espaces superflus aux extrémités",
+    "botao_processar": "Supprimer les doublons",
+    "rotulo_saida": "Résultat sans doublons :",
+    "placeholder_saida": "Le résultat apparaîtra ici...",
+    "botao_copiar": "Copier le résultat",
+    "mensagem_copiado": "Copié avec succès !",
+    "contador_linhas": "Lignes d'origine : {total} | Doublons supprimés : {removidas} | Restantes : {restantes}",
+    "paste_text": "Cliquez pour coller votre texte",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Essayez de coller avec CTRL + V ou vérifiez si l'accès au presse-papiers est autorisé",
+    "tooltip_copy": "Copier le texte",
+    "tooltip_delete": "Effacer le texte"
+  },
+  "content": {
+    "h1_seo": "Supprimer les doublons de textes et de listes",
+    "intro_text": "Collez votre texte ou votre liste ci-dessous pour filtrer et effacer toutes les répétitions rapidement et en toute sécurité. Tout est traité directement dans votre navigateur pour une confidentialité totale.",
+    "usage_title": "Comment utiliser le supprimeur de doublons",
+    "step_1": "Collez ou tapez votre liste ou bloc de texte dans la zone de saisie.",
+    "step_2": "Choisissez les options souhaitées et cliquez sur le bouton pour supprimer les doublons instantanément.",
+    "why_use_title": "Pourquoi utiliser cet outil ?",
+    "why_use_intro": "Notre outil a été conçu pour offrir un maximum de praticité et de sécurité lors du nettoyage de vos contenus.",
+    "benefit_1_title": "100 % dans le navigateur",
+    "benefit_1_text": "Vos textes ne sont jamais envoyés sur un serveur. Vos données restent uniquement sur votre ordinateur.",
+    "benefit_2_title": "Totalement gratuit",
+    "benefit_2_text": "Sans limite d'utilisation, sans inscription, sans abonnement ni installation de logiciel.",
+    "benefit_3_title": "Rapide et pratique",
+    "benefit_3_text": "Traitez de grandes listes et des textes volumineux en une fraction de seconde et en un seul clic.",
+    "benefit_4_title": "Préserve l'ordre",
+    "benefit_4_text": "Conserve la première occurrence de chaque élément exactement dans l'ordre d'origine.",
+    "footer_text": "Tap to Tool - Outils en ligne rapides, gratuits et privés pour votre quotidien."
+  }
+}

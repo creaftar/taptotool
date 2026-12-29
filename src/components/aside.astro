@@ -110,6 +110,20 @@ const getActiveId = (idPagina: string) => (paginaCerta === idPagina ? "opcaoAtiv
       </a>
     </div>
 
+    <div class="opcaoAside" data-pagina="remove-duplicate-lines" id={getActiveId("remove-duplicate-lines")}>
+      <a href={`${urlPrefix}/text/remove-duplicate-lines/`} aria-label={d.aside.removeduplicatelines}>
+        <i class="fa-solid fa-clone aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.removeduplicatelines}</p>
+      </a>
+    </div>
+
+    <div class="opcaoAside" data-pagina="text-diff-checker" id={getActiveId("text-diff-checker")}>
+      <a href={`${urlPrefix}/text/text-diff-checker/`} aria-label={d.aside.textdiffchecker}>
+        <i class="fa-solid fa-code-compare aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.textdiffchecker}</p>
+      </a>
+    </div>
+
     <hr class="hr-aside">
 
     <div class="opcaoAside" data-pagina="alarm-clock" id={getActiveId("alarm-clock")}>

@@ -10,7 +10,9 @@
       "alphabetical_order": "Alphabetisch sortieren",
       "resumebuilder": "Lebenslauf-Generator",
       "textformatter": "Text-Formatierer",
-      "christmasmessagegenerator": "Weihnachtsgenerator"
+      "christmasmessagegenerator": "Weihnachtsgenerator",
+      "removeduplicatelines": "Duplikate entfernen",
+      "textdiffchecker": "Texte vergleichen"
     },
     "math_tools": {},
     "random_tools": {

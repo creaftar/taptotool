@@ -1,0 +1,51 @@
+{
+  "seo": {
+    "title": "Duplikate aus Text und Listen online entfernen - Tap to Tool",
+    "description": "Löschen Sie wiederholte Zeilen, Abschnitte und Texte sofort im Browser. 100% kostenlos, ohne Registrierung und ohne Daten an Server zu senden.",
+    "keywords": "doppelte zeilen entfernen, text duplikate löschen, doppelte einträge löschen, liste bereinigen, duplikate finden, text online ordnen"
+  },
+  "schema": {
+    "app_name": "Duplikate entfernen",
+    "app_description": "Kostenloses Online-Tool zum Entfernen wiederholter Zeilen und Texte aus Listen und Inhaltsblöcken direkt im Browser.",
+    "howto_name": "So entfernen Sie Duplikate aus einem Text oder einer Liste",
+    "howto_description": "Befolgen Sie diese einfachen Schritte, um wiederholte Abschnitte und Zeilen in Sekundenschnelle aus Ihrem Inhalt zu bereinigen.",
+    "breadcrumb_home": "Startseite",
+    "breadcrumb_current": "Duplikate entfernen"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "rotulo_entrada": "Fügen Sie Ihren Text oder Ihre Liste hier ein:",
+    "placeholder_entrada": "Geben Sie Ihre Liste oder Ihren Fließtext mit doppelten Elementen ein oder fügen Sie ihn ein...",
+    "rotulo_sensivel_maiusculas": "Groß- und Kleinschreibung beachten",
+    "rotulo_aparar_espacos": "Leerzeichen an den Rändern ignorieren",
+    "botao_processar": "Duplikate entfernen",
+    "rotulo_saida": "Ergebnis ohne Duplikate:",
+    "placeholder_saida": "Das Ergebnis wird hier angezeigt...",
+    "botao_copiar": "Ergebnis kopieren",
+    "mensagem_copiado": "Erfolgreich kopiert!",
+    "contador_linhas": "Ursprüngliche Zeilen: {total} | Entfernte Duplikate: {removidas} | Verbleibend: {restantes}",
+    "paste_text": "Zum Einfügen klicken",
+    "paste_shortcut": "Strg + V",
+    "error_clipboard": "Versuchen Sie es mit STRG + V oder überprüfen Sie, ob die Anzeige Ihrer Zwischenablage erlaubt ist.",
+    "tooltip_copy": "Text kopieren",
+    "tooltip_delete": "Text löschen"
+  },
+  "content": {
+    "h1_seo": "Duplikate aus Texten und Listen entfernen",
+    "intro_text": "Fügen Sie Ihren Text oder Ihre Liste unten ein, um alle Wiederholungen schnell und sicher zu filtern und zu löschen. Alles wird direkt in Ihrem Browser verarbeitet, was absolute Privatsphäre garantiert.",
+    "usage_title": "So verwenden Sie den Duplikatentferner",
+    "step_1": "Fügen Sie Ihre Liste oder Ihren Fließtext in das Eingabefeld ein oder tippen Sie sie ein.",
+    "step_2": "Wählen Sie die gewünschten Formatierungsoptionen und klicken Sie auf die Schaltfläche, um Duplikate sofort zu entfernen.",
+    "why_use_title": "Warum dieses Tool verwenden?",
+    "why_use_intro": "Unser Tool wurde entwickelt, um maximale Benutzerfreundlichkeit und Sicherheit bei der Organisation von Inhalten zu bieten.",
+    "benefit_1_title": "100% im Browser",
+    "benefit_1_text": "Ihr Text wird niemals an einen Server gesendet. Ihre Daten verbleiben ausschließlich auf Ihrem Computer.",
+    "benefit_2_title": "Vollkommen kostenlos",
+    "benefit_2_text": "Keine Nutzungsbeschränkungen, keine Registrierung, keine Abonnements oder Programminstallationen erforderlich.",
+    "benefit_3_title": "Schnell und praktisch",
+    "benefit_3_text": "Verarbeiten Sie große Listen und Texte in Bruchteilen einer Sekunde mit nur einem Klick.",
+    "benefit_4_title": "Reihenfolge wird beibehalten",
+    "benefit_4_text": "Behält das erste Vorkommen jedes Elements genau in der Reihenfolge bei, in der sie ursprünglich erschienen sind.",
+    "footer_text": "Tap to Tool - Schnelle, kostenlose und private Online-Tools für Ihren Alltag."
+  }
+}

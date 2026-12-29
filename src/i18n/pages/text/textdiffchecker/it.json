@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "Confronta due testi online e gratis - Tap to Tool",
+    "description": "Confronta due versioni di un testo fianco a fianco e vedi cosa è cambiato. Evidenziatore automatico di aggiunte e rimozioni direttamente nel browser, senza registrazione.",
+    "keywords": "confronta due testi, diff testo online, confrontare testi diversi, vedere differenze tra testi, comparatore di testi"
+  },
+  "schema": {
+    "app_name": "Confronta due testi",
+    "app_description": "Strumento online gratuito per confrontare due versioni di testi ed evidenziare le modifiche fianco a fianco.",
+    "howto_name": "Come confrontare due testi online",
+    "howto_description": "Semplice guida passo dopo passo per trovare le differenze tra due versioni di testo usando il browser.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Confronta due testi"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_original": "Testo Originale",
+    "titulo_modificado": "Testo Modificato",
+    "placeholder_original": "Incolla qui il testo originale...",
+    "placeholder_modificado": "Incolla qui il testo modificato...",
+    "botao_comparar": "Confronta Testi",
+    "botao_limpar": "Pulisci",
+    "resultado_titulo": "Risultato del Confronto",
+    "mensagem_vazio": "Inserisci del testo in entrambi i campi per eseguire il confronto.",
+    "mensagem_sem_alteracoes": "I due testi sono esattamente identici. Nessuna modifica trovata.",
+    "paste_text": "Clicca per incollare il tuo testo",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Prova a incollare con CTRL + V oppure verifica se è consentito che visualizziamo la tua area di trasferimento",
+    "tooltip_copy": "Copia il testo",
+    "tooltip_delete": "Cancella il testo"
+  },
+  "content": {
+    "h1_seo": "Comparatore di Testi Online",
+    "intro_text": "Incolla due versioni differenti di un contenuto per trovare rapidamente tutte le modifiche, aggiunte ed eliminazioni tra di esse.",
+    "usage_title": "Come usare il comparatore di testi",
+    "step_1": "Incolla il testo originale o la prima versione nel primo campo.",
+    "step_2": "Incolla il testo modificato o la seconda versione nel secondo campo e clicca su confronta per vedere le differenze evidenziate.",
+    "why_use_title": "Perché usare questo strumento?",
+    "why_use_intro": "Il nostro strumento di confronto testi offre praticità e totale privacy per le tue attività quotidiane.",
+    "benefit_1_title": "100% nel Browser",
+    "benefit_1_text": "L'elaborazione viene eseguita interamente sul tuo dispositivo, garantendo la totale riservatezza dei tuoi dati.",
+    "benefit_2_title": "Senza Registrazione",
+    "benefit_2_text": "Apri la pagina e usala subito, senza bisogno di creare account o effettuare il login.",
+    "benefit_3_title": "Evidenziazione Visiva",
+    "benefit_3_text": "Identifica aggiunte e rimozioni in modo chiaro grazie alle marcature colorate.",
+    "benefit_4_title": "Completamente Gratuito",
+    "benefit_4_text": "Usalo tutte le volte che ti serve, senza limiti d'uso o costi nascosti.",
+    "footer_text": "I tuoi testi non lasciano mai il tuo computer. Sicurezza e privacy garantite da Tap to Tool."
+  }
+}
