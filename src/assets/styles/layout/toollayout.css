@@ -68,3 +68,9 @@ input, select{
         width: 100%;
     }
 }
+
+#ad-SEO ins.adsbygoogle,
+#ad-Tool ins.adsbygoogle {
+  display: block;
+  width: 100%;
+}
