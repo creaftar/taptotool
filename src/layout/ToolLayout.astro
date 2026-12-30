@@ -6,38 +6,160 @@ import Gadget from '@/components/gadgets/feedback.astro';
 import '@/assets/styles/global/description.css';
 import '@/assets/styles/layout/toollayout.css';
 
-const { 
-  title = "Tap to Tool", 
-  description = "Encontre o que quiser em uma coleção de ferramentas online, gratuitas e rápidas para o seu dia a dia", 
-  keywords = "contador de letras, contador de palavras, contador de frases, contador de paragrafos, contador de linhas, contador de caracteres sem espaço, contador de caracteres, contador de caracteres no word, contador de caracteres online, contador de caracteres de texto, contador de caracteres escritos, contador de palavras e caracteres, contador de caracteres em um texto, contador de palavras e caracteres, contador de caracteres online gratis, contador de caracteres sem espaco",
+const {
+  title = "Tap to Tool",
+  description = "Encontre o que quiser em uma coleção de ferramentas online, gratuitas e rápidas para o seu dia a dia",
+  keywords = "",
   lang = "en",
-  canonical = "https://taptotool.com/" 
+  canonical = "https://taptotool.com/"
 } = Astro.props;
+
+const isRussian = (lang || "en").toLowerCase().startsWith("ru");
 ---
 
 <BaseLayout
   {title}
-  {description} 
+  {description}
   {keywords}
   {lang}
   {canonical}
 >
-    <slot name="ld-json" slot="ld-json" />
-    <div class="adArea" id="adLeft" slot="adLeft"></div>
-    
+  <slot name="ld-json" slot="ld-json" />
+
+  <div class="container-ad-layout">
     <div id="toollayout">
-      <Aside lang={lang}/>
-      <div id="container-conteudo">          
+      <Aside lang={lang} />
+      <div id="container-conteudo">
         <div id="container-content">
           <slot />
         </div>
         <hr class="hr-content">
+        <div id="ad-SEO"></div>
         <slot name="SEO" />
       </div>
-      <Gadget lang={lang}/>
+      <Gadget lang={lang} />
     </div>
-    
-    <Footer lang={lang} />
-    <div class="adArea" id="adRight" slot="adRight"></div>
-    <slot name="scripts" slot="scripts" />
+    <div id="ad-Tool"></div>
+  </div>
+
+  <Footer lang={lang} />
+  <slot name="scripts" slot="scripts" />
+
+  {isRussian ? (
+    <>
+      <script is:inline>
+        window.yaContextCb = window.yaContextCb || [];
+      </script>
+      <script is:inline src="https://yandex.ru/ads/system/context.js" async></script>
+    </>
+  ) : (
+    <script
+      is:inline
+      async
+      src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3201959726673479"
+      crossorigin="anonymous"
+    ></script>
+  )}
+
+  <script is:inline define:vars={{ isRussian }}>
+    const AD_CONFIG = {
+      adsenseClient: 'ca-pub-3201959726673479',
+      slots: {
+        tool: '2099465861',
+        seo: '9412502182',
+      },
+      yandexBlocks: {
+        tool: {
+          blockId: 'R-A-20611129-1',
+          renderTo: 'yandex_rtb_R-A-20611129-1',
+        },
+        seo: {
+          blockId: 'R-A-20611129-2',
+          renderTo: 'yandex_rtb_R-A-20611129-2',
+        },
+      },
+    };
+
+    const mediaQuery = window.matchMedia('(max-width: 1279px)');
+    const isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || mediaQuery.matches;
+    const adTool = document.querySelector('#ad-Tool');
+    const adSEO = document.querySelector('#ad-SEO');
+
+    function pushAdSense() {
+      setTimeout(() => {
+        try {
+          (window.adsbygoogle = window.adsbygoogle || []).push({});
+        } catch (err) {
+          console.error('Erro no push do AdSense:', err);
+        }
+      }, 100);
+    }
+
+    function renderYandex(container, { blockId, renderTo }) {
+      if (!container) return;
+      container.innerHTML = `<div id="${renderTo}"></div>`;
+      window.yaContextCb = window.yaContextCb || [];
+      window.yaContextCb.push(() => {
+        Ya.Context.AdvManager.render({
+          blockId,
+          renderTo,
+        });
+      });
+    }
+
+    function renderAdSense(container, slotId) {
+      if (!container) return;
+      container.innerHTML = `
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="${AD_CONFIG.adsenseClient}"
+             data-ad-slot="${slotId}"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+      `;
+      pushAdSense();
+    }
+
+    function initToolAd() {
+      if (!adTool || isMobile) return;
+
+      if (isRussian) {
+        renderYandex(adTool, AD_CONFIG.yandexBlocks.tool);
+      } else {
+        renderAdSense(adTool, AD_CONFIG.slots.tool);
+      }
+    }
+
+    function initSeoAd() {
+      if (!adSEO) return;
+
+      let hasLoaded = false;
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting || hasLoaded) return;
+            hasLoaded = true;
+
+            if (isRussian) {
+              renderYandex(adSEO, AD_CONFIG.yandexBlocks.seo);
+            } else {
+              renderAdSense(adSEO, AD_CONFIG.slots.seo);
+            }
+
+            observer.unobserve(entry.target);
+          });
+        },
+        {
+          rootMargin: '100px 0px',
+          threshold: 0.01,
+        }
+      );
+
+      observer.observe(adSEO);
+    }
+
+    initToolAd();
+    initSeoAd();
+  </script>
 </BaseLayout>

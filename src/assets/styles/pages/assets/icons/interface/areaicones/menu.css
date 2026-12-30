@@ -37,6 +37,7 @@
     font-size: large;
     display: flex;
     list-style: none;
+    user-select: none;
 }
 .container-navegacao-icones i{
     z-index: 2;

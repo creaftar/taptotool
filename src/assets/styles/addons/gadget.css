@@ -38,7 +38,7 @@
 
 #container-gadget-container:hover > #gadget-container {
     color: rgba(var(--padrao), 0.8);
-    transform: translateY(-20px);
+    transform: translateY(-12px);
 
     transition: transform 0.4s 0s cubic-bezier(0.175, 0.6, 0.2, 1.5), color 0.2s;
 }
