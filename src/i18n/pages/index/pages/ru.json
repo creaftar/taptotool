@@ -76,7 +76,8 @@
       "htmlformatter": "HTML Форматтер",
       "cssformater": "CSS Форматтер",
       "javascriptformatter": "JS Форматтер",
-      "bytescounter": "Счетчик байтов"
+      "bytescounter": "Счетчик байтов",
+      "jsonminifier": "Минифицировать JSON"
     },
     "art_tools": {
       "colorpalettegenerator": "Палитра цветов",

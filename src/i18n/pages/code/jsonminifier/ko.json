@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "온라인 JSON Minifier - Tap to Tool",
+    "description": "브라우저에서 빠르고 안전하게 JSON 코드의 공백과 줄바꿈을 제거하세요. 100% 무료이며 회원가입이 필요 없습니다.",
+    "keywords": "JSON 축소, 온라인 JSON Minifier, JSON 압축, JSON 공백 제거, JSON 압축기"
+  },
+  "schema": {
+    "app_name": "JSON Minifier",
+    "app_description": "브라우저에서 직접 JSON 코드를 압축하고 축소할 수 있는 무료 온라인 도구입니다.",
+    "howto_name": "온라인에서 JSON을 축소하는 방법",
+    "howto_description": "몇 초 만에 JSON 코드에서 공백과 줄바꿈을 제거하는 단계별 가이드입니다.",
+    "breadcrumb_home": "홈",
+    "breadcrumb_current": "JSON 축소"
+  },
+  "ui": {
+    "price_currency": "KRW",
+    "label_entrada": "JSON 코드를 여기에 붙여넣으세요:",
+    "placeholder_entrada": "코드를 여기에 붙여넣으세요...",
+    "botao_minificar": "JSON 축소",
+    "botao_copiar": "결과 복사",
+    "botao_limpar": "지우기",
+    "label_saida": "축소된 JSON:",
+    "placeholder_saida": "압축된 결과가 여기에 표시됩니다...",
+    "mensagem_sucesso_copia": "클립보드에 복사되었습니다!",
+    "mensagem_erro_json": "오류: 입력된 JSON이 유효하지 않습니다. 구문을 확인하세요.",
+    "paste_text": "텍스트 붙여넣기 클릭",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "CTRL + V를 사용하여 붙여넣거나 클립보드 접근 권한이 허용되어 있는지 확인하세요.",
+    "tooltip_copy": "텍스트 복사",
+    "tooltip_delete": "텍스트 지우기"
+  },
+  "content": {
+    "h1_seo": "무료 온라인 JSON Minifier",
+    "intro_text": "서버로 데이터를 전송하지 않고 아래에 포맷된 JSON 코드를 붙여넣어 모든 공백과 줄바꿈을 즉시 제거하고 파일 크기를 줄이세요.",
+    "usage_title": "JSON Minifier 사용 방법",
+    "step_1": "입력 상자에 JSON 코드를 붙여넣습니다.",
+    "step_2": "'JSON 축소'를 클릭하여 압축된 코드를 얻고 복사 버튼을 사용하여 프로젝트에 가져갑니다.",
+    "why_use_title": "저희 JSON Minifier를 사용해야 하는 이유",
+    "why_use_intro": "이 도구는 개발 워크플로우에서 속도와 완전한 개인 정보를 제공하도록 설계되었습니다.",
+    "benefit_1_title": "100% 프라이버시 보장",
+    "benefit_1_text": "데이터는 컴퓨터 외부로 유출되지 않습니다. 모든 처리가 브라우저 내에서 이루어집니다.",
+    "benefit_2_title": "빠르고 가입 불필요",
+    "benefit_2_text": "페이지를 열고 즉시 사용하세요. 계정을 만들거나 로그인할 필요가 없습니다.",
+    "benefit_3_title": "구문 유효성 검사",
+    "benefit_3_text": "시스템이 자동으로 JSON의 유효성을 검사하여 결과 코드가 올바른지 확인합니다.",
+    "benefit_4_title": "완전 무료",
+    "benefit_4_text": "사용량 제한, 구독, 숨겨진 비용이 없습니다.",
+    "footer_text": "편의성과 보안을 추구하는 개발자를 위해 만들어진 도구입니다."
+  }
+}

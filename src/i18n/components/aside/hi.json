@@ -53,6 +53,7 @@
     "daysuntilnewyear": "नए साल में कितने दिन",
     "mergepdf": "PDF मर्ज करें",
     "removeduplicatelines": "डुplicate हटाएं",
-    "textdiffchecker": "टेक्स्ट तुलना"
+    "textdiffchecker": "टेक्स्ट तुलना",
+    "jsonminifier": "JSON छोटा करें"
   }
 }

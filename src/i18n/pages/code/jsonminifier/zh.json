@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "在线 JSON 压缩工具 - Tap to Tool",
+    "description": "快速、安全地直接在浏览器中移除 JSON 代码的空格和换行符。100% 免费且无需注册。",
+    "keywords": "json 压缩, 在线 json 压缩器, 压缩 json, json minifier, 减少 json 体积"
+  },
+  "schema": {
+    "app_name": "JSON 压缩器",
+    "app_description": "免费的在线工具，可直接在浏览器中压缩和精简 JSON 代码。",
+    "howto_name": "如何在线压缩 JSON",
+    "howto_description": "几秒钟内移除 JSON 代码中的空格和换行符的分步指南。",
+    "breadcrumb_home": "首页",
+    "breadcrumb_current": "JSON 压缩"
+  },
+  "ui": {
+    "price_currency": "CNY",
+    "label_entrada": "在此粘贴您的 JSON：",
+    "placeholder_entrada": "在此处粘贴您的代码...",
+    "botao_minificar": "压缩 JSON",
+    "botao_copiar": "复制结果",
+    "botao_limpar": "清空",
+    "label_saida": "压缩后的 JSON：",
+    "placeholder_saida": "压缩后的结果将显示在这里...",
+    "mensagem_sucesso_copia": "已复制到剪贴板！",
+    "mensagem_erro_json": "错误：输入的 JSON 无效。请检查语法。",
+    "paste_text": "点击以粘贴您的文本",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "请尝试使用 CTRL + V 粘贴，或检查是否已允许我们查看您的剪贴板",
+    "tooltip_copy": "复制文本",
+    "tooltip_delete": "清空文本"
+  },
+  "content": {
+    "h1_seo": "免费在线 JSON 压缩工具",
+    "intro_text": "在下方粘贴您格式化的 JSON 代码，即可立即去除所有空格、换行符并减小文件大小，且不会将任何数据发送到服务器。",
+    "usage_title": "如何使用 JSON 压缩工具",
+    "step_1": "将您的 JSON 代码粘贴到输入框中。",
+    "step_2": "点击“压缩 JSON”获取压缩后的代码，然后使用复制按钮将其带入您的项目。",
+    "why_use_title": "为什么要使用我们的 JSON 压缩工具？",
+    "why_use_intro": "我们的工具旨在为您的开发工作流程提供敏捷性和完全的隐私保护。",
+    "benefit_1_title": "100% 隐私保护",
+    "benefit_1_text": "您的数据永远不会离开您的电脑。所有处理均在您的浏览器中进行。",
+    "benefit_2_title": "快速且无需注册",
+    "benefit_2_text": "打开页面即可立即使用。无需创建账户或登录。",
+    "benefit_3_title": "语法验证",
+    "benefit_3_text": "系统会自动验证您的 JSON，以确保生成的代码正确无误。",
+    "benefit_4_title": "完全免费",
+    "benefit_4_text": "没有使用限制，没有订阅，也没有隐藏费用。",
+    "footer_text": "为追求实用性和安全性的开发者而打造的工具。"
+  }
+}

@@ -76,7 +76,8 @@
       "htmlformatter": "Pewarna HTML",
       "cssformater": "Pewarna CSS",
       "javascriptformatter": "Formatter JS",
-      "bytescounter": "Penghitung Byte"
+      "bytescounter": "Penghitung Byte",
+      "jsonminifier": "Minifikasi JSON"
     },
     "art_tools": {
       "colorpalettegenerator": "Generator Palet",

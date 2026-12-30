@@ -372,6 +372,13 @@ const getActiveId = (idPagina: string) => (paginaCerta === idPagina ? "opcaoAtiv
       </a>
     </div>
 
+    <div class="opcaoAside" data-pagina="json-minifier" id={getActiveId("json-minifier")}>
+      <a href={`${urlPrefix}/code/json-minifier/`} aria-label={d.aside.jsonminifier}>
+        <i class="fa-solid fa-compress aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.jsonminifier}</p>
+      </a>
+    </div>
+
     <hr class="hr-aside">
 
     <div class="opcaoAside" data-pagina="color-palette-generator" id={getActiveId("color-palette-generator")}>

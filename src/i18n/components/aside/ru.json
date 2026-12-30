@@ -53,6 +53,7 @@
     "daysuntilnewyear": "Дней до Нового года",
     "mergepdf": "Объединить PDF",
     "removeduplicatelines": "Удалить дубликаты",
-    "textdiffchecker": "Сравнить текст"
+    "textdiffchecker": "Сравнить текст",
+    "jsonminifier": "Минифицировать JSON"
   }
 }

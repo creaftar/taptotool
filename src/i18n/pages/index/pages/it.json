@@ -76,7 +76,8 @@
       "htmlformatter": "Formatto HTML",
       "cssformater": "Formatte CSS",
       "javascriptformatter": "Formatte JS",
-      "bytescounter": "Contatore di Byte"
+      "bytescounter": "Contatore di Byte",
+      "jsonminifier": "Minifica JSON"
     },
     "art_tools": {
       "colorpalettegenerator": "Generatore di Palette",

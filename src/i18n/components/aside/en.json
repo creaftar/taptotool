@@ -53,6 +53,7 @@
     "daysuntilnewyear": "Days Until New Year",
     "mergepdf": "Merge PDF",
     "removeduplicatelines": "Remove Duplicates",
-    "textdiffchecker": "Compare Texts"
+    "textdiffchecker": "Compare Texts",
+    "jsonminifier": "Minify JSON"
   }
 }

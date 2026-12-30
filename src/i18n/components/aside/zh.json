@@ -53,6 +53,7 @@
     "daysuntilnewyear": "距离新年天数",
     "mergepdf": "合并 PDF",
     "removeduplicatelines": "去除重复项",
-    "textdiffchecker": "文本对比"
+    "textdiffchecker": "文本对比",
+    "jsonminifier": "JSON 压缩"
   }
 }

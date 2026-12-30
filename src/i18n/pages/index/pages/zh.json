@@ -76,7 +76,8 @@
       "htmlformatter": "HTML 格式化",
       "cssformater": "CSS格式化工具",
       "javascriptformatter": "JS 格式化工具",
-      "bytescounter": "字节计数器"
+      "bytescounter": "字节计数器",
+      "jsonminifier": "JSON 压缩"
     },
     "art_tools": {
       "colorpalettegenerator": "调色板生成器",

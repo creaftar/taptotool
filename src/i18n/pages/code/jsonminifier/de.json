@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "JSON Online Minifizierer - Tap to Tool",
+    "description": "Entfernen Sie Leerzeichen und Zeilenumbrüche aus JSON-Code schnell, sicher und direkt im Browser. 100% kostenlos und ohne Registrierung.",
+    "keywords": "json minifizieren, json minifier online, json komprimieren, json verkleinern, json code minifizierer"
+  },
+  "schema": {
+    "app_name": "JSON Minifizierer",
+    "app_description": "Kostenloses Online-Tool zum Komprimieren und Minifizieren von JSON-Code direkt im Browser.",
+    "howto_name": "Wie man JSON online minifiziert",
+    "howto_description": "Schritt-für-Schritt-Anleitung, um Leerzeichen und Zeilenumbrüche in Sekundenschnelle aus Ihrem JSON-Code zu entfernen.",
+    "breadcrumb_home": "Startseite",
+    "breadcrumb_current": "JSON minimieren"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "label_entrada": "Fügen Sie Ihr JSON hier ein:",
+    "placeholder_entrada": "Fügen Sie Ihren Code hier ein...",
+    "botao_minificar": "JSON minifizieren",
+    "botao_copiar": "Ergebnis kopieren",
+    "botao_limpar": "Löschen",
+    "label_saida": "Minifiziertes JSON:",
+    "placeholder_saida": "Das komprimierte Ergebnis wird hier angezeigt...",
+    "mensagem_sucesso_copia": "In die Zwischenablage kopiert!",
+    "mensagem_erro_json": "Fehler: Das eingegebene JSON ist ungültig. Bitte überprüfen Sie die Syntax.",
+    "paste_text": "Zum Einfügen klicken",
+    "paste_shortcut": "Strg + V",
+    "error_clipboard": "Versuchen Sie es mit STRG + V oder überprüfen Sie, ob die Anzeige Ihrer Zwischenablage erlaubt ist.",
+    "tooltip_copy": "Text kopieren",
+    "tooltip_delete": "Text löschen"
+  },
+  "content": {
+    "h1_seo": "Kostenloser Online JSON Minifizierer",
+    "intro_text": "Fügen Sie Ihren formatierten JSON-Code unten ein, um sofort alle Leerzeichen und Zeilenumbrüche zu entfernen und die Dateigröße zu reduzieren, ohne Daten an einen Server zu senden.",
+    "usage_title": "So verwenden Sie den JSON-Minifizierer",
+    "step_1": "Fügen Sie Ihren JSON-Code in das Eingabefeld ein.",
+    "step_2": "Klicken Sie auf JSON minifizieren, um den komprimierten Code zu erhalten, und verwenden Sie die Kopierschaltfläche, um ihn in Ihr Projekt zu übernehmen.",
+    "why_use_title": "Warum unseren JSON-Minifizierer verwenden?",
+    "why_use_intro": "Unser Tool wurde entwickelt, um Ihnen Schnelligkeit und vollständige Privatsphäre in Ihrem Entwicklungsworkflow zu bieten.",
+    "benefit_1_title": "100% Privat",
+    "benefit_1_text": "Ihre Daten verlassen niemals Ihren Computer. Die gesamte Verarbeitung findet in Ihrem Browser statt.",
+    "benefit_2_title": "Schnell und ohne Registrierung",
+    "benefit_2_text": "Öffnen Sie die Seite und verwenden Sie sie sofort. Keine Kontoerstellung oder Anmeldung erforderlich.",
+    "benefit_3_title": "Syntaxprüfung",
+    "benefit_3_text": "Das System validiert Ihr JSON automatisch, um sicherzustellen, dass der resultierende Code korrekt ist.",
+    "benefit_4_title": "Vollständig kostenlos",
+    "benefit_4_text": "Keine Nutzungsbeschränkungen, keine Abonnements und keine versteckten Gebühren.",
+    "footer_text": "Tool für Entwickler, die Wert auf Praktikabilität und Sicherheit legen."
+  }
+}

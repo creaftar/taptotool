@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "Minifikator JSON Online - Tap to Tool",
+    "description": "Hapus spasi dan baris baru dari kode JSON dengan cepat, aman, dan langsung di browser Anda. 100% gratis dan tanpa registrasi.",
+    "keywords": "minifikasi json, minifikator json online, kompres json, perkecil json, JSON minifier"
+  },
+  "schema": {
+    "app_name": "Minifikator JSON",
+    "app_description": "Alat online gratis untuk mengompres dan meminifikasi kode JSON langsung di browser Anda.",
+    "howto_name": "Cara meminifikasi JSON online",
+    "howto_description": "Panduan langkah demi langkah untuk menghapus spasi dan baris baru dari kode JSON Anda dalam hitungan detik.",
+    "breadcrumb_home": "Beranda",
+    "breadcrumb_current": "Minifikasi JSON"
+  },
+  "ui": {
+    "price_currency": "IDR",
+    "label_entrada": "Tempel JSON Anda di sini:",
+    "placeholder_entrada": "Tempel kode Anda di sini...",
+    "botao_minificar": "Minifikasi JSON",
+    "botao_copiar": "Salin Hasil",
+    "botao_limpar": "Hapus",
+    "label_saida": "JSON Terdminifikasi:",
+    "placeholder_saida": "Hasil yang dikompres akan muncul di sini...",
+    "mensagem_sucesso_copia": "Berhasil disalin ke papan klip!",
+    "mensagem_erro_json": "Kesalahan: JSON yang dimasukkan tidak valid. Periksa sintaksisnya.",
+    "paste_text": "Klik untuk menempelkan teks",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Gagal menempel. Gunakan Ctrl + V atau periksa izin clipboard browser Anda.",
+    "tooltip_copy": "Salin teks",
+    "tooltip_delete": "Hapus semua"
+  },
+  "content": {
+    "h1_seo": "Minifikator JSON Online dan Gratis",
+    "intro_text": "Tempel kode JSON terformat Anda di bawah ini untuk langsung menghapus semua spasi, baris baru, dan mengurangi ukuran file tanpa mengirim data ke server mana pun.",
+    "usage_title": "Cara menggunakan minifikator JSON",
+    "step_1": "Tempel kode JSON Anda ke dalam kotak masukan.",
+    "step_2": "Klik Minifikasi JSON untuk mendapatkan kode terkompresi dan gunakan tombol salin untuk membawanya ke proyek Anda.",
+    "why_use_title": "Mengapa menggunakan minifikator JSON kami?",
+    "why_use_intro": "Alat kami dikembangkan untuk menawarkan kelincahan dan privasi total dalam alur kerja pengembangan Anda.",
+    "benefit_1_title": "100% Pribadi",
+    "benefit_1_text": "Data Anda tidak pernah meninggalkan komputer Anda. Semua pemrosesan terjadi langsung di browser Anda.",
+    "benefit_2_title": "Cepat dan Tanpa Registrasi",
+    "benefit_2_text": "Buka halaman dan langsung gunakan. Tidak perlu membuat akun atau masuk.",
+    "benefit_3_title": "Validasi Sintaksis",
+    "benefit_3_text": "Sistem secara otomatis memvalidasi JSON Anda untuk memastikan kode yang dihasilkan benar.",
+    "benefit_4_title": "Sepenuhnya Gratis",
+    "benefit_4_text": "Tanpa batas penggunaan, tanpa langganan, dan tanpa biaya tersembunyi.",
+    "footer_text": "Alat yang dibuat untuk pengembang yang mencari kepraktisan dan keamanan."
+  }
+}

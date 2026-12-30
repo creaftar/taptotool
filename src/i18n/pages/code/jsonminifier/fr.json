@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "Minificateur JSON en ligne - Tap to Tool",
+    "description": "Supprimez les espaces et sauts de ligne de vos codes JSON rapidement et en toute sécurité directement dans le navigateur. 100% gratuit et sans inscription.",
+    "keywords": "minifier json, minificateur json en ligne, compresser json, réduire json, JSON minifier"
+  },
+  "schema": {
+    "app_name": "Minificateur JSON",
+    "app_description": "Outil en ligne gratuit pour compresser et minifier du code JSON directement dans votre navigateur.",
+    "howto_name": "Comment minifier du JSON en ligne",
+    "howto_description": "Guide étape par étape pour supprimer les espaces et les sauts de ligne de votre code JSON en quelques secondes.",
+    "breadcrumb_home": "Accueil",
+    "breadcrumb_current": "Minifier JSON"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "label_entrada": "Collez votre JSON ici :",
+    "placeholder_entrada": "Collez votre code ici...",
+    "botao_minificar": "Minifier le JSON",
+    "botao_copiar": "Copier le résultat",
+    "botao_limpar": "Effacer",
+    "label_saida": "JSON minifié :",
+    "placeholder_saida": "Le résultat compressé apparaîtra ici...",
+    "mensagem_sucesso_copia": "Copié dans le presse-papiers !",
+    "mensagem_erro_json": "Erreur : Le JSON saisi est invalide. Veuillez vérifier la syntaxe.",
+    "paste_text": "Cliquez pour coller votre texte",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Essayez de coller avec CTRL + V ou vérifiez si l'accès au presse-papiers est autorisé",
+    "tooltip_copy": "Copier le texte",
+    "tooltip_delete": "Effacer le texte"
+  },
+  "content": {
+    "h1_seo": "Minificateur JSON en ligne et gratuit",
+    "intro_text": "Collez votre code JSON formaté ci-dessous pour supprimer instantanément tous les espaces blancs et sauts de ligne, et ainsi réduire la taille du fichier sans envoyer de données vers un serveur.",
+    "usage_title": "Comment utiliser le minificateur JSON",
+    "step_1": "Collez votre code JSON dans la zone de saisie.",
+    "step_2": "Cliquez sur Minifier le JSON pour obtenir le code compressé, puis utilisez le bouton de copie pour l'intégrer à votre projet.",
+    "why_use_title": "Pourquoi utiliser notre minificateur JSON ?",
+    "why_use_intro": "Notre outil a été conçu pour offrir rapidité et confidentialité totale dans votre flux de développement.",
+    "benefit_1_title": "100% Privé",
+    "benefit_1_text": "Vos données ne quittent jamais votre ordinateur. Tout le traitement est effectué dans votre navigateur.",
+    "benefit_2_title": "Rapide et sans inscription",
+    "benefit_2_text": "Ouvrez la page et utilisez-la immédiatement. Aucun compte ni connexion requis.",
+    "benefit_3_title": "Validation de syntaxe",
+    "benefit_3_text": "Le système valide automatiquement votre JSON pour garantir que le code résultant est correct.",
+    "benefit_4_title": "Totalement gratuit",
+    "benefit_4_text": "Aucune limite d'utilisation, aucun abonnement et aucun frais caché.",
+    "footer_text": "Outil créé pour les développeurs à la recherche de praticité et de sécurité."
+  }
+}

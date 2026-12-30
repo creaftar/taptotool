@@ -53,6 +53,7 @@
     "daysuntilnewyear": "새해까지 남은 일수",
     "mergepdf": "PDF 합하기",
     "removeduplicatelines": "중복 제거",
-    "textdiffchecker": "텍스트 비교"
+    "textdiffchecker": "텍스트 비교",
+    "jsonminifier": "JSON 축소"
   }
 }

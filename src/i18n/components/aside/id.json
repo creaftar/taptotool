@@ -53,6 +53,7 @@
     "daysuntilnewyear": "Hari Menuju Tahun Baru",
     "mergepdf": "Gabung PDF",
     "removeduplicatelines": "Hapus Duplikat",
-    "textdiffchecker": "Bandingkan Teks"
+    "textdiffchecker": "Bandingkan Teks",
+    "jsonminifier": "Minifikasi JSON"
   }
 }

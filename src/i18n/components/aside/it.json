@@ -53,6 +53,7 @@
     "daysuntilnewyear": "Giorni a Capodanno",
     "mergepdf": "Unisci PDF",
     "removeduplicatelines": "Rimuovi Duplicati",
-    "textdiffchecker": "Confronta Testi"
+    "textdiffchecker": "Confronta Testi",
+    "jsonminifier": "Minifica JSON"
   }
 }

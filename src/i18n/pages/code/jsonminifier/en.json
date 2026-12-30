@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "Online JSON Minifier - Tap to Tool",
+    "description": "Remove spaces and line breaks from JSON code quickly, securely, and directly in your browser. 100% free and no registration required.",
+    "keywords": "minify json, online json minifier, compact json, compress json, JSON minifier"
+  },
+  "schema": {
+    "app_name": "JSON Minifier",
+    "app_description": "Free online tool to compress and minify JSON code directly in your browser.",
+    "howto_name": "How to minify JSON online",
+    "howto_description": "Step-by-step guide to removing spaces and line breaks from your JSON code in seconds.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Minify JSON"
+  },
+  "ui": {
+    "price_currency": "USD",
+    "label_entrada": "Paste your JSON here:",
+    "placeholder_entrada": "Paste your code here...",
+    "botao_minificar": "Minify JSON",
+    "botao_copiar": "Copy Result",
+    "botao_limpar": "Clear",
+    "label_saida": "Minified JSON:",
+    "placeholder_saida": "The compressed result will appear here...",
+    "mensagem_sucesso_copia": "Copied to clipboard!",
+    "mensagem_erro_json": "Error: The entered JSON is invalid. Please check the syntax.",
+    "paste_text": "Click to Paste Text",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Try pasting with CTRL + V or check if clipboard access is allowed",
+    "tooltip_copy": "Copy Text",
+    "tooltip_delete": "Clear Text"
+  },
+  "content": {
+    "h1_seo": "Free Online JSON Minifier",
+    "intro_text": "Paste your formatted JSON code below to instantly remove all whitespace, line breaks, and reduce file size without sending data to any server.",
+    "usage_title": "How to use the JSON minifier",
+    "step_1": "Paste your JSON code into the input box.",
+    "step_2": "Click Minify JSON to get the compressed code and use the copy button to take it to your project.",
+    "why_use_title": "Why use our JSON minifier?",
+    "why_use_intro": "Our tool was designed to offer speed and complete privacy in your development workflow.",
+    "benefit_1_title": "100% Private",
+    "benefit_1_text": "Your data never leaves your computer. All processing happens right in your browser.",
+    "benefit_2_title": "Fast and No Registration",
+    "benefit_2_text": "Open the page and use it immediately. No need to create accounts or log in.",
+    "benefit_3_title": "Syntax Validation",
+    "benefit_3_text": "The system automatically validates your JSON to ensure the resulting code is correct.",
+    "benefit_4_title": "Completely Free",
+    "benefit_4_text": "No usage limits, no subscriptions, and no hidden fees.",
+    "footer_text": "Tool created for developers looking for practicality and security."
+  }
+}
