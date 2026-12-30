@@ -36,32 +36,16 @@ const isRussian = (lang || "en").toLowerCase().startsWith("ru");
         <hr class="hr-content">
         <div id="ad-SEO">
           {isRussian ? (
-            <>
-              <div id="yandex_rtb_R-A-20611129-2"></div>
-              <script is:inline>
-                window.yaContextCb = window.yaContextCb || [];
-                window.yaContextCb.push(() => {
-                  Ya.Context.AdvManager.render({
-                    "blockId": "R-A-20611129-2",
-                    "renderTo": "yandex_rtb_R-A-20611129-2"
-                  });
-                });
-              </script>
-            </>
+            <div id="yandex_rtb_R-A-20611129-2"></div>
           ) : (
-            <>
-              <ins
-                class="adsbygoogle"
-                style="display:block"
-                data-ad-client="ca-pub-3201959726673479"
-                data-ad-slot="9412502182"
-                data-ad-format="auto"
-                data-full-width-responsive="true"
-              ></ins>
-              <script is:inline>
-                (adsbygoogle = window.adsbygoogle || []).push({});
-              </script>
-            </>
+            <ins
+              class="adsbygoogle"
+              style="display:block"
+              data-ad-client="ca-pub-3201959726673479"
+              data-ad-slot="9412502182"
+              data-ad-format="auto"
+              data-full-width-responsive="true"
+            ></ins>
           )}
         </div>
         <slot name="SEO" />
@@ -71,32 +55,16 @@ const isRussian = (lang || "en").toLowerCase().startsWith("ru");
 
     <div id="ad-Tool">
       {isRussian ? (
-        <>
-          <div id="yandex_rtb_R-A-20611129-1"></div>
-          <script is:inline>
-            window.yaContextCb = window.yaContextCb || [];
-            window.yaContextCb.push(() => {
-              Ya.Context.AdvManager.render({
-                "blockId": "R-A-20611129-1",
-                "renderTo": "yandex_rtb_R-A-20611129-1"
-              });
-            });
-          </script>
-        </>
+        <div id="yandex_rtb_R-A-20611129-1"></div>
       ) : (
-        <>
-          <ins
-            class="adsbygoogle"
-            style="display:block"
-            data-ad-client="ca-pub-3201959726673479"
-            data-ad-slot="2099465861"
-            data-ad-format="auto"
-            data-full-width-responsive="true"
-          ></ins>
-          <script is:inline>
-            (adsbygoogle = window.adsbygoogle || []).push({});
-          </script>
-        </>
+        <ins
+          class="adsbygoogle"
+          style="display:block"
+          data-ad-client="ca-pub-3201959726673479"
+          data-ad-slot="2099465861"
+          data-ad-format="auto"
+          data-full-width-responsive="true"
+        ></ins>
       )}
     </div>
   </div>
@@ -119,4 +87,50 @@ const isRussian = (lang || "en").toLowerCase().startsWith("ru");
       crossorigin="anonymous"
     ></script>
   )}
+
+  <script is:inline define:vars={{ isRussian }}>
+    function initAdsWhenReady() {
+      requestAnimationFrame(() => {
+        if (isRussian) {
+          window.yaContextCb = window.yaContextCb || [];
+
+          if (document.querySelector('#yandex_rtb_R-A-20611129-1')) {
+            window.yaContextCb.push(() => {
+              Ya.Context.AdvManager.render({
+                blockId: 'R-A-206111129-1'.replace('R-A-206111129-1', 'R-A-20611129-1'),
+                renderTo: 'yandex_rtb_R-A-20611129-1',
+              });
+            });
+          }
+
+          if (document.querySelector('#yandex_rtb_R-A-20611129-2')) {
+            window.yaContextCb.push(() => {
+              Ya.Context.AdvManager.render({
+                blockId: 'R-A-20611129-2',
+                renderTo: 'yandex_rtb_R-A-20611129-2',
+              });
+            });
+          }
+        } else {
+          window.adsbygoogle = window.adsbygoogle || [];
+          document.querySelectorAll('#ad-Tool ins.adsbygoogle, #ad-SEO ins.adsbygoogle').forEach((ins) => {
+            const width = ins.parentElement?.getBoundingClientRect().width || 0;
+            if (width > 0) {
+              try {
+                window.adsbygoogle.push({});
+              } catch (err) {
+                console.error('Erro no push do AdSense:', err);
+              }
+            }
+          });
+        }
+      });
+    }
+
+    if (document.readyState === 'complete') {
+      initAdsWhenReady();
+    } else {
+      window.addEventListener('load', initAdsWhenReady, { once: true });
+    }
+  </script>
 </BaseLayout>
