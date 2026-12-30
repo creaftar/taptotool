@@ -15,8 +15,12 @@ const {
 } = Astro.props;
 
 const isRussian = (lang || "en").toLowerCase().startsWith("ru");
-// Para ativar os anúncios apenas em produção no futuro, troque `true` por `import.meta.env.PROD`:
 const shouldLoadAds = import.meta.env.PROD;
+
+const YANDEX_BLOCKS = [
+  { blockId: 'R-A-20611129-1', renderTo: 'yandex_rtb_R-A-20611129-1', containerId: 'ad-Tool' },
+  { blockId: 'R-A-20611129-2', renderTo: 'yandex_rtb_R-A-20611129-2', containerId: 'ad-SEO' },
+];
 ---
 
 <BaseLayout
@@ -95,11 +99,24 @@ const shouldLoadAds = import.meta.env.PROD;
   )}
 
   {shouldLoadAds && (
-    <script is:inline define:vars={{ isRussian }}>
+    <script is:inline define:vars={{ isRussian, YANDEX_BLOCKS }}>
       function getElementWidth(el) {
         if (!el) return 0;
         const rectWidth = el.getBoundingClientRect().width;
         return rectWidth > 0 ? rectWidth : el.clientWidth;
+      }
+
+      function queueYandexRender({ blockId, renderTo }) {
+        const target = document.getElementById(renderTo);
+        if (!target) return;
+
+        window.yaContextCb = window.yaContextCb || [];
+        window.yaContextCb.push(() => {
+          if (!window.Ya?.Context?.AdvManager?.render) return;
+          try {
+            window.Ya.Context.AdvManager.render({ blockId, renderTo });
+          } catch {}
+        });
       }
 
       function pushAdSenseWhenSized(ins) {
@@ -110,9 +127,10 @@ const shouldLoadAds = import.meta.env.PROD;
 
         const tryPush = () => {
           if (pushed || ins.getAttribute('data-adsbygoogle-status')) return;
+
           const containerWidth = getElementWidth(container);
           const insWidth = getElementWidth(ins);
-          const width = Math.min(containerWidth || insWidth, insWidth || containerWidth);
+          const width = insWidth > 0 && containerWidth > 0 ? Math.min(insWidth, containerWidth) : 0;
 
           if (width > 0) {
             pushed = true;
@@ -144,25 +162,7 @@ const shouldLoadAds = import.meta.env.PROD;
 
       function initAds() {
         if (isRussian) {
-          window.yaContextCb = window.yaContextCb || [];
-
-          if (document.querySelector('#yandex_rtb_R-A-20611129-1')) {
-            window.yaContextCb.push(() => {
-              Ya.Context.AdvManager.render({
-                blockId: 'R-A-20611129-1',
-                renderTo: 'yandex_rtb_R-A-20611129-1',
-              });
-            });
-          }
-
-          if (document.querySelector('#yandex_rtb_R-A-20611129-2')) {
-            window.yaContextCb.push(() => {
-              Ya.Context.AdvManager.render({
-                blockId: 'R-A-20611129-2',
-                renderTo: 'yandex_rtb_R-A-20611129-2',
-              });
-            });
-          }
+          YANDEX_BLOCKS.forEach(queueYandexRender);
           return;
         }
 
@@ -179,3 +179,11 @@ const shouldLoadAds = import.meta.env.PROD;
     </script>
   )}
 </BaseLayout>
+
+<style>
+  #ad-SEO ins.adsbygoogle,
+  #ad-Tool ins.adsbygoogle {
+    display: block;
+    width: 100%;
+  }
+</style>

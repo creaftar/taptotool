@@ -70,7 +70,10 @@ input, select{
 }
 
 #ad-SEO ins.adsbygoogle,
-#ad-Tool ins.adsbygoogle {
+#ad-Tool ins.adsbygoogle,
+#ad-SEO div,
+#ad-Tool div {
   display: block;
   width: 100%;
+  height:100%;
 }
