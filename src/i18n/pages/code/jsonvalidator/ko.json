@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "온라인 JSON 코드 검증 - Tap to Tool",
+    "description": "서버로 데이터를 전송하지 않고 브라우저에서 안전하게 온라인으로 JSON 코드의 구문 오류를 확인하세요. 빠르고 무료입니다.",
+    "keywords": "온라인 json 코드 검증, json 검증, json 검증기, json 구문 확인, 온라인 json 파서"
+  },
+  "schema": {
+    "app_name": "JSON 구문 검증",
+    "app_description": "브라우저에서 직접 JSON 코드의 구문을 검증하는 무료 온라인 도구입니다.",
+    "howto_name": "온라인으로 JSON 코드를 검증하는 방법",
+    "howto_description": "JSON의 구문 오류를 확인하는 간단한 단계별 가이드입니다.",
+    "breadcrumb_home": "홈",
+    "breadcrumb_current": "JSON 구문 검증"
+  },
+  "ui": {
+    "price_currency": "KRW",
+    "titulo_principal": "JSON 구문 검증",
+    "rotulo_entrada": "여기에 JSON 코드를 붙여넣으세요:",
+    "placeholder_entrada": "여기에 JSON을 붙여넣으세요...",
+    "botao_validar": "JSON 검증",
+    "botao_limpar": "지우기",
+    "status_valido": "유효한 JSON입니다!",
+    "status_invalido": "유효하지 않은 JSON",
+    "erro_detalhe": "발견된 오류:",
+    "template_erro_posicao": " (줄 {linha}, 열 {coluna})",
+    "paste_text": "텍스트 붙여넣기 클릭",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "CTRL + V를 사용하여 붙여넣거나 클립보드 접근 권한이 허용되어 있는지 확인하세요.",
+    "tooltip_copy": "텍스트 복사",
+    "tooltip_delete": "텍스트 지우기"
+  },
+  "content": {
+    "h1_seo": "온라인 JSON 코드 검증",
+    "intro_text": "아래에 JSON 코드를 붙여넣어 구문 오류, 누락된 괄호 또는 형식 문제가 있는지 즉시 확인하세요.",
+    "usage_title": "JSON 검증기 사용 방법",
+    "step_1": "텍스트 상자에 JSON 코드를 붙여넣거나 입력합니다.",
+    "step_2": "검증 버튼을 클릭하여 구조가 올바른지 확인하거나 정확한 오류 위치를 확인합니다.",
+    "why_use_title": "저희 JSON 검증기를 사용해야 하는 이유",
+    "why_use_intro": "개발자와 분석가를 위한 실용적이고 안전한 도구입니다.",
+    "benefit_1_title": "100% 브라우저 내 실행",
+    "benefit_1_text": "코드가 컴퓨터를 벗어나지 않으므로 완벽한 개인 정보 보호와 보안이 보장됩니다.",
+    "benefit_2_title": "회원가입 없음",
+    "benefit_2_text": "계정을 만들거나 로그인할 필요 없이 페이지를 열고 즉시 사용할 수 있습니다.",
+    "benefit_3_title": "오류 감지",
+    "benefit_3_text": "파일의 구문 오류와 구조적 문제를 신속하게 식별합니다.",
+    "benefit_4_title": "완전 무료",
+    "benefit_4_text": "사용 제한, 구독 또는 숨겨진 비용이 없습니다.",
+    "footer_text": "Tap to Tool 생태계의 일부인 도구입니다."
+  }
+}

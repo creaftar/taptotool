@@ -77,7 +77,8 @@
       "cssformater": "CSS Форматтер",
       "javascriptformatter": "JS Форматтер",
       "bytescounter": "Счетчик байтов",
-      "jsonminifier": "Минифицировать JSON"
+      "jsonminifier": "Минифицировать JSON",
+      "jsonvalidator": "Валидатор JSON"
     },
     "art_tools": {
       "colorpalettegenerator": "Палитра цветов",

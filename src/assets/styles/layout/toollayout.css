@@ -77,3 +77,8 @@ input, select{
   width: 100%;
   height:100%;
 }
+
+#ad-SEO ins.adsbygoogle[data-ad-status="unfilled"],
+#ad-Tool ins.adsbygoogle[data-ad-status="unfilled"] {
+  display: none !important;
+}

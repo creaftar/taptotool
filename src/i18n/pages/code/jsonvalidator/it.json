@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "Valida codice JSON online - Tap to Tool",
+    "description": "Verifica gli errori di sintassi nei codici JSON online direttamente nel browser, in modo sicuro e senza inviare dati ai server. Veloce e gratuito.",
+    "keywords": "valida codice json online, valida json, validatore json, controlla sintassi json, json parser online"
+  },
+  "schema": {
+    "app_name": "Valida sintassi JSON",
+    "app_description": "Strumento online gratuito per convalidare la sintassi dei codici JSON direttamente nel browser.",
+    "howto_name": "Come validare un codice JSON online",
+    "howto_description": "Semplice guida passo dopo passo per controllare gli errori di sintassi nel tuo JSON.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Valida sintassi JSON"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_principal": "Valida sintassi JSON",
+    "rotulo_entrada": "Incolla il tuo codice JSON qui:",
+    "placeholder_entrada": "Incolla il tuo JSON qui...",
+    "botao_validar": "Valida JSON",
+    "botao_limpar": "Pulisci",
+    "status_valido": "JSON Valido!",
+    "status_invalido": "JSON Non Valido",
+    "erro_detalhe": "Errore riscontrato:",
+    "template_erro_posicao": " (Riga {linha}, Colonna {coluna})",
+    "paste_text": "Clicca per incollare il tuo testo",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Prova a incollare con CTRL + V oppure verifica se è consentito che visualizziamo la tua area di trasferimento",
+    "tooltip_copy": "Copia il testo",
+    "tooltip_delete": "Cancella il testo"
+  },
+  "content": {
+    "h1_seo": "Valida codice JSON online",
+    "intro_text": "Incolla il tuo codice JSON qui sotto per verificare istantaneamente la presenza di errori di sintassi, parentesi graffe mancanti o problemi di formattazione.",
+    "usage_title": "Come usare il validatore JSON",
+    "step_1": "Incolla o digita il tuo codice JSON nella casella di testo.",
+    "step_2": "Clicca sul pulsante Valida per verificare se la struttura è corretta o per visualizzare la posizione esatta dell'errore.",
+    "why_use_title": "Perché usare il nostro validatore JSON?",
+    "why_use_intro": "Uno strumento pratico e sicuro per sviluppatori e analisti.",
+    "benefit_1_title": "100% nel browser",
+    "benefit_1_text": "Il tuo codice non lascia mai il tuo computer, garantendo totale privacy e sicurezza.",
+    "benefit_2_title": "Senza registrazione",
+    "benefit_2_text": "Apri la pagina e usala subito, senza bisogno di creare account o effettuare l'accesso.",
+    "benefit_3_title": "Rilevamento degli errori",
+    "benefit_3_text": "Identifica rapidamente difetti di sintassi e problemi strutturali nel tuo file.",
+    "benefit_4_title": "Completamente gratuito",
+    "benefit_4_text": "Nessun limite di utilizzo, abbonamento o costi nascosti.",
+    "footer_text": "Strumento parte dell'ecosistema Tap to Tool."
+  }
+}

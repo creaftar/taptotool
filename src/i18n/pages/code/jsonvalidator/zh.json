@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "在线JSON代码校验工具 - Tap to Tool",
+    "description": "在浏览器中直接在线检查JSON代码的语法错误，安全且无需将数据发送到服务器。快速且完全免费。",
+    "keywords": "在线json校验, json校验工具, json验证器, 检查json语法, json解析器在线"
+  },
+  "schema": {
+    "app_name": "JSON语法校验",
+    "app_description": "免费的在线工具，用于直接在浏览器中验证JSON代码的语法。",
+    "howto_name": "如何在网上校验JSON代码",
+    "howto_description": "检查JSON语法错误的简单步骤。",
+    "breadcrumb_home": "首页",
+    "breadcrumb_current": "JSON语法校验"
+  },
+  "ui": {
+    "price_currency": "CNY",
+    "titulo_principal": "JSON语法校验",
+    "rotulo_entrada": "在此粘贴您的JSON代码：",
+    "placeholder_entrada": "在此粘贴您的JSON...",
+    "botao_validar": "校验JSON",
+    "botao_limpar": "清空",
+    "status_valido": "JSON有效！",
+    "status_invalido": "JSON无效",
+    "erro_detalhe": "发现错误：",
+    "template_erro_posicao": " (第 {linha} 行，第 {coluna} 列)",
+    "paste_text": "点击以粘贴您的文本",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "请尝试使用 CTRL + V 粘贴，或检查是否已允许我们查看您的剪贴板",
+    "tooltip_copy": "复制文本",
+    "tooltip_delete": "清空文本"
+  },
+  "content": {
+    "h1_seo": "在线JSON代码校验",
+    "intro_text": "在下方粘贴您的JSON代码，立即检查是否存在语法错误、缺少大括号或格式问题。",
+    "usage_title": "如何使用JSON校验器",
+    "step_1": "在文本框中粘贴或输入您的JSON代码。",
+    "step_2": "点击“校验JSON”按钮来检查结构是否正确，或者查看错误的具体位置。",
+    "why_use_title": "为什么使用我们的JSON校验器？",
+    "why_use_intro": "为开发者和分析人员打造的实用且安全的工具。",
+    "benefit_1_title": "100%在浏览器中运行",
+    "benefit_1_text": "您的代码绝不会离开您的电脑，确保完全的隐私和安全。",
+    "benefit_2_title": "无需注册",
+    "benefit_2_text": "打开网页即可直接使用，无需创建账户或登录。",
+    "benefit_3_title": "精准错误检测",
+    "benefit_3_text": "快速识别文件中的语法故障和结构问题。",
+    "benefit_4_title": "完全免费",
+    "benefit_4_text": "无使用限制、无订阅费用、无隐藏收费。",
+    "footer_text": "本工具是 Tap to Tool 生态系统的一部分。"
+  }
+}

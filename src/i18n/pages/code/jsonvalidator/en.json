@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "Validate JSON Code Online - Tap to Tool",
+    "description": "Check JSON code for syntax errors online directly in your browser, securely and without sending data to servers. Fast and free.",
+    "keywords": "validate json online, json validator, check json syntax, json parser online, verify json"
+  },
+  "schema": {
+    "app_name": "Validate JSON Syntax",
+    "app_description": "Free online tool to validate JSON code syntax directly in your browser.",
+    "howto_name": "How to validate JSON code online",
+    "howto_description": "Simple step-by-step guide to check for syntax errors in your JSON.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Validate JSON Syntax"
+  },
+  "ui": {
+    "price_currency": "USD",
+    "titulo_principal": "Validate JSON Syntax",
+    "rotulo_entrada": "Paste your JSON code here:",
+    "placeholder_entrada": "Paste your JSON here...",
+    "botao_validar": "Validate JSON",
+    "botao_limpar": "Clear",
+    "status_valido": "Valid JSON!",
+    "status_invalido": "Invalid JSON",
+    "erro_detalhe": "Error found:",
+    "template_erro_posicao": " (Line {linha}, Column {coluna})",
+    "paste_text": "Click to Paste Text",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Try pasting with CTRL + V or check if clipboard access is allowed",
+    "tooltip_copy": "Copy Text",
+    "tooltip_delete": "Clear Text"
+  },
+  "content": {
+    "h1_seo": "Validate JSON Code Online",
+    "intro_text": "Paste your JSON code below to instantly check for syntax errors, missing brackets, or formatting issues.",
+    "usage_title": "How to use the JSON validator",
+    "step_1": "Paste or type your JSON code into the text box.",
+    "step_2": "Click the Validate button to check if the structure is correct or view the exact error position.",
+    "why_use_title": "Why use our JSON validator?",
+    "why_use_intro": "A practical and secure tool for developers and analysts.",
+    "benefit_1_title": "100% in-browser",
+    "benefit_1_text": "Your code never leaves your computer, ensuring complete privacy and security.",
+    "benefit_2_title": "No registration",
+    "benefit_2_text": "Open the page and use it immediately, with no need to create accounts or log in.",
+    "benefit_3_title": "Error detection",
+    "benefit_3_text": "Quickly identify syntax failures and structural issues in your file.",
+    "benefit_4_title": "Completely free",
+    "benefit_4_text": "No usage limits, subscriptions, or hidden fees.",
+    "footer_text": "Tool part of the Tap to Tool ecosystem."
+  }
+}

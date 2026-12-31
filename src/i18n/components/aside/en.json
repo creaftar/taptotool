@@ -54,6 +54,7 @@
     "mergepdf": "Merge PDF",
     "removeduplicatelines": "Remove Duplicates",
     "textdiffchecker": "Compare Texts",
-    "jsonminifier": "Minify JSON"
+    "jsonminifier": "Minify JSON",
+    "jsonvalidator": "Validate JSON"
   }
 }

@@ -54,6 +54,7 @@
     "mergepdf": "Gabung PDF",
     "removeduplicatelines": "Hapus Duplikat",
     "textdiffchecker": "Bandingkan Teks",
-    "jsonminifier": "Minifikasi JSON"
+    "jsonminifier": "Minifikasi JSON",
+    "jsonvalidator": "Validasi JSON"
   }
 }

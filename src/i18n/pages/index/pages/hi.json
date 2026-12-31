@@ -77,7 +77,8 @@
       "cssformater": "CSS formatter",
       "javascriptformatter": "JS फ़ॉर्मatters",
       "bytescounter": "बाइट्स काउंटर",
-      "jsonminifier": "JSON छोटा करें"
+      "jsonminifier": "JSON छोटा करें",
+      "jsonvalidator": "JSON सत्यापित करें"
     },
     "art_tools": {
       "colorpalettegenerator": "कलर पैलेट जेनरेटर",

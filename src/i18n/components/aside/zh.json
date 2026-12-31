@@ -54,6 +54,7 @@
     "mergepdf": "合并 PDF",
     "removeduplicatelines": "去除重复项",
     "textdiffchecker": "文本对比",
-    "jsonminifier": "JSON 压缩"
+    "jsonminifier": "JSON 压缩",
+    "jsonvalidator": "JSON校验"
   }
 }

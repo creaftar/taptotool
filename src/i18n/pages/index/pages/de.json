@@ -77,7 +77,8 @@
       "cssformater": "CSS Formatter",
       "javascriptformatter": "JS-Formatierer",
       "bytescounter": "Byte-Zähler",
-      "jsonminifier": "JSON minimieren"
+      "jsonminifier": "JSON minimieren",
+      "jsonvalidator": "JSON validieren"
     },
     "art_tools": {
       "colorpalettegenerator": "Farben-Generator",

@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "Validar código JSON online - Tap to Tool",
+    "description": "Verifique erros de sintaxe em códigos JSON online direto no navegador, com segurança e sem enviar dados para servidores. Rápido e gratuito.",
+    "keywords": "validar codigo json online, validar json, validador json, checar sintaxe json, json parser online"
+  },
+  "schema": {
+    "app_name": "Validar sintaxe JSON",
+    "app_description": "Ferramenta online gratuita para validar sintaxe de códigos JSON diretamente no navegador.",
+    "howto_name": "Como validar um código JSON online",
+    "howto_description": "Passo a passo simples para checar erros de sintaxe em seu JSON.",
+    "breadcrumb_home": "Página Inicial",
+    "breadcrumb_current": "Validar sintaxe JSON"
+  },
+  "ui": {
+    "price_currency": "BRL",
+    "titulo_principal": "Validar sintaxe JSON",
+    "rotulo_entrada": "Cole seu código JSON aqui:",
+    "placeholder_entrada": "Cole seu JSON aqui...",
+    "botao_validar": "Validar JSON",
+    "botao_limpar": "Limpar",
+    "status_valido": "JSON Válido!",
+    "status_invalido": "JSON Inválido",
+    "erro_detalhe": "Erro encontrado:",
+    "template_erro_posicao": " (Linha {linha}, Coluna {coluna})",
+    "paste_text": "Clique para colar seu texto",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Tente colar com CTRL + V ou veja se está permitido que vejamos sua área de transferência",
+    "tooltip_copy": "Copiar o texto",
+    "tooltip_delete": "Limpar texto"
+  },
+  "content": {
+    "h1_seo": "Validar código JSON online",
+    "intro_text": "Cole seu código JSON abaixo para verificar se há erros de sintaxe, chaves ausentes ou problemas de formatação instantaneamente.",
+    "usage_title": "Como usar o validador de JSON",
+    "step_1": "Cole ou digite o seu código JSON na caixa de texto.",
+    "step_2": "Clique no botão Validar para verificar se a estrutura está correta ou visualizar a posição exata do erro.",
+    "why_use_title": "Por que usar nosso validador de JSON?",
+    "why_use_intro": "Uma ferramenta prática e segura para desenvolvedores e analistas.",
+    "benefit_1_title": "100% no navegador",
+    "benefit_1_text": "Seu código nunca sai do seu computador, garantindo total privacidade e segurança.",
+    "benefit_2_title": "Sem cadastro",
+    "benefit_2_text": "Abra a página e use imediatamente, sem precisar criar contas ou fazer login.",
+    "benefit_3_title": "Detecção de erros",
+    "benefit_3_text": "Identifique rapidamente falhas de sintaxe e problemas estruturais no seu arquivo.",
+    "benefit_4_title": "Totalmente gratuito",
+    "benefit_4_text": "Sem limites de uso, assinaturas ou taxas ocultas.",
+    "footer_text": "Ferramenta parte do ecossistema Tap to Tool."
+  }
+}

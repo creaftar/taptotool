@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "Validasi Kode JSON Online - Tap to Tool",
+    "description": "Periksa kesalahan sintaksis pada kode JSON secara online langsung di peramban, aman dan tanpa mengirim data ke server. Cepat dan gratis.",
+    "keywords": "validasi kode json online, validasi json, validator json, cek sintaksis json, json parser online"
+  },
+  "schema": {
+    "app_name": "Validasi sintaksis JSON",
+    "app_description": "Alat online gratis untuk memvalidasi sintaksis kode JSON langsung di peramban.",
+    "howto_name": "Cara memvalidasi kode JSON online",
+    "howto_description": "Langkah-langkah sederhana untuk memeriksa kesalahan sintaksis pada JSON Anda.",
+    "breadcrumb_home": "Beranda",
+    "breadcrumb_current": "Validasi sintaksis JSON"
+  },
+  "ui": {
+    "price_currency": "IDR",
+    "titulo_principal": "Validasi sintaksis JSON",
+    "rotulo_entrada": "Tempel kode JSON Anda di sini:",
+    "placeholder_entrada": "Tempel JSON Anda di sini...",
+    "botao_validar": "Validasi JSON",
+    "botao_limpar": "Hapus",
+    "status_valido": "JSON Valid!",
+    "status_invalido": "JSON Tidak Valid",
+    "erro_detalhe": "Kesalahan ditemukan:",
+    "template_erro_posicao": " (Baris {linha}, Kolom {coluna})",
+    "paste_text": "Klik untuk menempelkan teks",
+    "paste_shortcut": "Ctrl + V",
+    "error_clipboard": "Gagal menempel. Gunakan Ctrl + V atau periksa izin clipboard browser Anda.",
+    "tooltip_copy": "Salin teks",
+    "tooltip_delete": "Hapus semua"
+  },
+  "content": {
+    "h1_seo": "Validasi kode JSON online",
+    "intro_text": "Tempel kode JSON Anda di bawah ini untuk memeriksa kesalahan sintaksis, kurung kurawal yang hilang, atau masalah pemformatan secara instan.",
+    "usage_title": "Cara menggunakan validator JSON",
+    "step_1": "Tempel atau ketik kode JSON Anda ke dalam kotak teks.",
+    "step_2": "Klik tombol Validasi untuk memeriksa apakah strukturnya benar atau melihat posisi pasti dari kesalahan tersebut.",
+    "why_use_title": "Mengapa menggunakan validator JSON kami?",
+    "why_use_intro": "Alat yang praktis dan aman untuk pengembang dan analis.",
+    "benefit_1_title": "100% di peramban",
+    "benefit_1_text": "Kode Anda tidak pernah meninggalkan komputer Anda, menjamin privasi dan keamanan total.",
+    "benefit_2_title": "Tanpa pendaftaran",
+    "benefit_2_text": "Buka halaman dan langsung gunakan tanpa perlu membuat akun atau masuk.",
+    "benefit_3_title": "Deteksi kesalahan",
+    "benefit_3_text": "Identifikasi dengan cepat kegagalan sintaksis dan masalah struktural pada file Anda.",
+    "benefit_4_title": "Sepenuhnya gratis",
+    "benefit_4_text": "Tanpa batas penggunaan, langganan, atau biaya tersembunyi.",
+    "footer_text": "Alat bagian dari ekosistem Tap to Tool."
+  }
+}

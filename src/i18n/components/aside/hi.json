@@ -54,6 +54,7 @@
     "mergepdf": "PDF मर्ज करें",
     "removeduplicatelines": "डुplicate हटाएं",
     "textdiffchecker": "टेक्स्ट तुलना",
-    "jsonminifier": "JSON छोटा करें"
+    "jsonminifier": "JSON छोटा करें",
+    "jsonvalidator": "JSON सत्यापित करें"
   }
 }

@@ -1,0 +1,218 @@
+#vj-app {
+  font-family: "texto", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: rgba(var(--padrao), 1);
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+#vj-app .vj-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+#vj-app .vj-grupo-campo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#vj-app label {
+  font-family: "titulo", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+#vj-app .vj-editor-wrapper {
+  display: flex;
+  position: relative;
+  width: 100%;
+  min-height: 180px;
+  max-height: 500px;
+  border: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 6px;
+  background-color: var(--fundo-card);
+  box-sizing: border-box;
+  overflow: hidden;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#vj-app .vj-editor-wrapper:focus-within {
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+  box-shadow: 0 0 5px rgba(var(--padrao), 0.2);
+}
+
+#vj-app #vj-numeros-linha {
+  width: 45px;
+  min-width: 45px;
+  padding: 12px 4px 12px 0;
+  background-color: rgba(var(--padrao), 0.03);
+  border-right: 1px solid rgba(var(--padrao), var(--opacidade-fraca));
+  font-family: monospace, inherit;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  text-align: right;
+  color: rgba(var(--padrao), 0.5);
+  user-select: none;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+#vj-app textarea {
+  flex: 1;
+  height: 100%;
+  min-height: 180px;
+  max-height: 500px;
+  padding: 12px;
+  background-color: transparent;
+  color: inherit;
+  border: none;
+  outline: none;
+  font-family: monospace, inherit;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  resize: vertical;
+  box-sizing: border-box;
+  white-space: pre;
+  overflow-wrap: normal;
+  overflow-x: auto;
+  
+  scrollbar-width: thin;
+  scrollbar-color: rgba(var(--padrao), var(--opacidade-fraca)) transparent;
+}
+
+#vj-app textarea::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+#vj-app textarea::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+#vj-app textarea::-webkit-scrollbar-thumb {
+  background-color: rgba(var(--padrao), var(--opacidade-fraca));
+  border-radius: 3px;
+}
+
+#vj-app textarea::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(var(--padrao), var(--opacidade-media));
+}
+
+#vj-app textarea:focus-visible {
+  outline: none;
+}
+
+#vj-app .vj-botoes {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+
+#vj-app button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 16px;
+  border-radius: 6px;
+  font-family: "titulo", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.1s ease;
+  min-width: calc(50% - 6px);
+}
+
+.vj-botoes button{
+  border: 1px solid rgba(var(--padrao), var(--opacidade-media));
+  background-color: rgba(var(--padrao), 1);
+  color: var(--fundo-card);
+}
+
+#vj-app button:hover {
+  opacity: 0.9;
+}
+
+#vj-app button:active {
+  transform: scale(0.98);
+}
+
+#vj-app button:focus-visible {
+  outline: 2px solid rgba(var(--padrao), 1);
+  outline-offset: 2px;
+}
+
+#vj-app .vj-btn-secundario {
+  background-color: var(--fundo-card);
+  color: rgba(var(--padrao), 1);
+}
+
+#vj-app .vj-alerta {
+  padding: 14px;
+  border-radius: 6px;
+  margin-top: 4px;
+  word-break: break-word;
+  box-sizing: border-box;
+}
+
+#vj-app .vj-alerta[hidden] {
+  display: none;
+}
+
+#vj-app .vj-status-cabecalho {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1rem;
+}
+
+#vj-app .vj-alerta-sucesso {
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+}
+
+#vj-app .vj-alerta-erro {
+  border-color: rgba(var(--padrao), var(--opacidade-media));
+}
+
+#vj-app .vj-alerta-info {
+  border-color: rgba(var(--padrao), var(--opacidade-fraca));
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#vj-app .vj-erro-texto {
+  margin: 0;
+  font-size: 0.9rem;
+  font-style: italic;
+  opacity: 0.9;
+}
+
+@media (max-width: 500px) {
+  #vj-app .vj-container {
+    padding: 12px;
+  }
+  
+  #vj-app .vj-botoes {
+    flex-direction: column;
+  }
+
+  #vj-app button {
+    width: 100%;
+  }
+}
+
+/* Tap to Tool: moldura do gadget de colar/copiar/apagar do textarea (o visual do gadget vem de addons/copytext.css) */
+.tt-area-wrap { position: relative; width: 100%; }
+.tt-area-wrap > textarea { display: block; width: 100%; box-sizing: border-box; min-height: 160px; padding-right: 48px !important; }
+.tt-area-wrap .container-icones-text { overflow: hidden; }
+.tt-area-wrap [data-tt-erro] { pointer-events: none; }

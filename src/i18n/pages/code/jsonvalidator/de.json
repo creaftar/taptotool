@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "JSON-Code online validieren - Tap to Tool",
+    "description": "Überprüfen Sie JSON-Code direkt im Browser online auf Syntaxfehler, sicher und ohne Daten an Server zu senden. Schnell und kostenlos.",
+    "keywords": "json code online validieren, json validieren, json validator, json syntax prüfen, json parser online"
+  },
+  "schema": {
+    "app_name": "JSON-Syntax validieren",
+    "app_description": "Kostenloses Online-Tool zur Validierung von JSON-Code-Syntax direkt im Browser.",
+    "howto_name": "Wie man JSON-Code online validiert",
+    "howto_description": "Einfache Schritt-für-Schritt-Anleitung zur Überprüfung von Syntaxfehlern in Ihrem JSON.",
+    "breadcrumb_home": "Startseite",
+    "breadcrumb_current": "JSON-Syntax validieren"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_principal": "JSON-Syntax validieren",
+    "rotulo_entrada": "Fügen Sie Ihren JSON-Code hier ein:",
+    "placeholder_entrada": "Fügen Sie Ihr JSON hier ein...",
+    "botao_validar": "JSON validieren",
+    "botao_limpar": "Löschen",
+    "status_valido": "Gültiges JSON!",
+    "status_invalido": "Ungültiges JSON",
+    "erro_detalhe": "Gefundener Fehler:",
+    "template_erro_posicao": " (Zeile {linha}, Spalte {coluna})",
+    "paste_text": "Zum Einfügen klicken",
+    "paste_shortcut": "Strg + V",
+    "error_clipboard": "Versuchen Sie es mit STRG + V oder überprüfen Sie, ob die Anzeige Ihrer Zwischenablage erlaubt ist.",
+    "tooltip_copy": "Text kopieren",
+    "tooltip_delete": "Text löschen"
+  },
+  "content": {
+    "h1_seo": "JSON-Code online validieren",
+    "intro_text": "Fügen Sie Ihren JSON-Code unten ein, um sofort nach Syntaxfehlern, fehlenden Klammern oder Formatierungsproblemen zu suchen.",
+    "usage_title": "So verwenden Sie den JSON-Validator",
+    "step_1": "Fügen Sie Ihren JSON-Code in das Textfeld ein oder geben Sie ihn ein.",
+    "step_2": "Klicken Sie auf die Schaltfläche Validieren, um zu überprüfen, ob die Struktur korrekt ist, oder um die genaue Position des Fehlers anzuzeigen.",
+    "why_use_title": "Warum unseren JSON-Validator verwenden?",
+    "why_use_intro": "Ein praktisches und sicheres Werkzeug für Entwickler und Analysten.",
+    "benefit_1_title": "100% im Browser",
+    "benefit_1_text": "Ihr Code verlässt niemals Ihren Computer und garantiert absolute Privatsphäre und Sicherheit.",
+    "benefit_2_title": "Keine Registrierung",
+    "benefit_2_text": "Öffnen Sie die Seite und nutzen Sie sie sofort, ohne Konten erstellen oder sich anmelden zu müssen.",
+    "benefit_3_title": "Fehlererkennung",
+    "benefit_3_text": "Identifizieren Sie schnell Syntaxfehler und Strukturprobleme in Ihrer Datei.",
+    "benefit_4_title": "Völlig kostenlos",
+    "benefit_4_text": "Keine Nutzungslimits, Abonnements oder versteckten Gebühren.",
+    "footer_text": "Tool als Teil des Ökosystems von Tap to Tool."
+  }
+}

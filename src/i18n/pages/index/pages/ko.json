@@ -77,7 +77,8 @@
       "cssformater": "CSS 포맷터",
       "javascriptformatter": "JS 포맷터",
       "bytescounter": "바이트 카운터",
-      "jsonminifier": "JSON 축소"
+      "jsonminifier": "JSON 축소",
+      "jsonvalidator": "JSON 검증"
     },
     "art_tools": {
       "colorpalettegenerator": "팔레트 생성기",
