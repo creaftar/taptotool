@@ -55,6 +55,7 @@
     "removeduplicatelines": "Eliminar Duplicadas",
     "textdiffchecker": "Comparar Textos",
     "jsonminifier": "Minificar JSON",
-    "jsonvalidator": "Validar JSON"
+    "jsonvalidator": "Validar JSON",
+    "coinflipsimulator": "Cara o Cruz"
   }
 }

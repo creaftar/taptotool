@@ -1,0 +1,46 @@
+{
+  "seo": {
+    "title": "Lanzar Moneda Cara o Cruz Online - Tap to Tool",
+    "description": "Simula el lanzamiento de una moneda justa online y gratis. Juega cara o cruz directamente en el navegador con contadores y estadísticas en tiempo real.",
+    "keywords": "lanzar moneda cara o cruz online, simulador de moneda, cara o cruz virtual, tirar moneda"
+  },
+  "schema": {
+    "app_name": "Simulador de Lanzamiento de Moneda",
+    "app_description": "Herramienta online y gratuita para simular el lanzamiento de una moneda justa de cara o cruz con estadísticas.",
+    "howto_name": "Cómo jugar cara o cruz online",
+    "howto_description": "Aprende a usar el simulador de moneda para tomar decisiones rápidas.",
+    "breadcrumb_home": "Inicio",
+    "breadcrumb_current": "Simulador de Lanzamiento de Moneda"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_pagina": "Simulador de Lanzamiento de Moneda",
+    "botao_lancar": "Lanzar Moneda",
+    "botao_resetar": "Reiniciar Estadísticas",
+    "rotulo_resultado": "Resultado:",
+    "rotulo_total": "Total de Lanzamientos:",
+    "rotulo_cara": "Cara:",
+    "rotulo_coroa": "Cruz:",
+    "rotulo_porcentagem_cara": "% de Caras:",
+    "rotulo_porcentagem_coroa": "% de Cruces:",
+    "aguardando_lancamento": "Haz clic en lanzar para tirar la moneda"
+  },
+  "content": {
+    "h1_seo": "Simulador de Lanzamiento de Moneda Cara o Cruz",
+    "intro_text": "¿Necesitas tomar una decisión rápida y no tienes ninguna moneda física cerca? Usa nuestro simulador online y gratuito para jugar cara o cruz directamente en el navegador.",
+    "usage_title": "Cómo usar el simulador de moneda",
+    "step_1": "Haz clic en el botón de lanzar para girar la moneda virtual.",
+    "step_2": "Ve el resultado instantáneo y sigue las estadísticas detalladas de cuántas veces salió cara o cruz.",
+    "why_use_title": "¿Por qué usar este simulador?",
+    "why_use_intro": "Nuestra herramienta fue diseñada para ser rápida, ligera y totalmente segura.",
+    "benefit_1_title": "100% Gratuito",
+    "benefit_1_text": "Sin costes, sin tarifas y sin necesidad de crear cuentas.",
+    "benefit_2_title": "Funciona en el Navegador",
+    "benefit_2_text": "Funciona directo en la web, sin necesidad de descargar ninguna aplicación.",
+    "benefit_3_title": "Privacidad Garantizada",
+    "benefit_3_text": "Ningún dato se envía a servidores externos; todo se ejecuta en tu dispositivo.",
+    "benefit_4_title": "Estadísticas en Tiempo Real",
+    "benefit_4_text": "Sigue el recuento exacto y los porcentajes de cada lado obtenido.",
+    "footer_text": "Tap to Tool - Herramientas rápidas y gratuitas para tu día a día."
+  }
+}

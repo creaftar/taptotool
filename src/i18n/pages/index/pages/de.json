@@ -22,7 +22,8 @@
       "sortlist": "Online-Zufallsgenerator",
       "wordbingogenerator": "Wort-Bingo-Generator",
       "cnpjgenerator": "CNPJ-Generator",
-      "namegenerator": "Namensgenerator"
+      "namegenerator": "Namensgenerator",
+      "coinflipsimulator": "Münzwurf"
     },
     "time_tools": {
       "alarm_clock": "Online-Wecker",

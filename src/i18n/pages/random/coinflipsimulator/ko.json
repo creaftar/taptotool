@@ -1,0 +1,46 @@
+{
+  "seo": {
+    "title": "온라인 동전 던지기 앞면 뒷면 - Tap to Tool",
+    "description": "온라인에서 무료로 공정한 동전 던지기를 시뮬레이션하세요. 실시간 통계와 카운터로 브라우저에서 바로 앞면 또는 뒷면을 확인하세요.",
+    "keywords": "온라인 동전 던지기, 동전 시뮬레이터, 가상 동전 던지기, 앞면 뒷면 뽑기"
+  },
+  "schema": {
+    "app_name": "동전 던지기 시뮬레이터",
+    "app_description": "통계 기능이 포함된 무료 온라인 동전 던지기(앞면/뒷면) 시뮬레이션 도구입니다.",
+    "howto_name": "온라인 동전 던지기를 사용하는 방법",
+    "howto_description": "동전 시뮬레이터를 사용하여 빠르게 결정을 내리는 방법을 알아보세요.",
+    "breadcrumb_home": "홈",
+    "breadcrumb_current": "동전 던지기 시뮬레이터"
+  },
+  "ui": {
+    "price_currency": "KRW",
+    "titulo_pagina": "동전 던지기 시뮬레이터",
+    "botao_lancar": "동전 던지기",
+    "botao_resetar": "통계 초기화",
+    "rotulo_resultado": "결과:",
+    "rotulo_total": "총 던진 횟수:",
+    "rotulo_cara": "앞면:",
+    "rotulo_coroa": "뒷면:",
+    "rotulo_porcentagem_cara": "앞면 비율 (%):",
+    "rotulo_porcentagem_coroa": "뒷면 비율 (%):",
+    "aguardando_lancamento": "동전을 던지려면 버튼을 클릭하세요"
+  },
+  "content": {
+    "h1_seo": "동전 던지기 앞면 뒷면 시뮬레이터",
+    "intro_text": "빠르게 결정을 내려야 하는데 주변에 동전이 없으신가요? 무료 온라인 시뮬레이터를 사용하여 브라우저에서 바로 앞면과 뒷면을 확인하세요.",
+    "usage_title": "동전 시뮬레이터 사용법",
+    "step_1": "던지기 버튼을 클릭하여 가상 동전을 회전시키세요.",
+    "step_2": "즉각적인 결과를 확인하고 앞면과 뒷면이 나온 횟수에 대한 상세한 통계를 추적하세요.",
+    "why_use_title": "이 시뮬레이터를 사용하는 이유",
+    "why_use_intro": "저희 도구는 빠르고 가벼우며 완벽하게 안전하도록 설계되었습니다.",
+    "benefit_1_title": "100% 무료",
+    "benefit_1_text": "비용이나 수수료가 없으며 계정을 만들 필요도 없습니다.",
+    "benefit_2_title": "브라우저에서 실행",
+    "benefit_2_text": "앱을 다운로드할 필요 없이 웹에서 바로 작동합니다.",
+    "benefit_3_title": "개인정보 보호",
+    "benefit_3_text": "외부 서버로 데이터가 전송되지 않으며 모든 것이 기기에서 실행됩니다.",
+    "benefit_4_title": "실시간 통계",
+    "benefit_4_text": "각 면이 나온 정확한 횟수와 백분율을 확인하세요.",
+    "footer_text": "Tap to Tool - 일상을 위한 빠르고 무료인 도구 모음."
+  }
+}

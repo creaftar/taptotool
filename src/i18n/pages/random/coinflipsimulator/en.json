@@ -1,0 +1,46 @@
+{
+  "seo": {
+    "title": "Online Coin Flip Simulator - Tap to Tool",
+    "description": "Simulate a fair coin toss online for free. Flip a coin virtually in your browser with real-time counters and statistics.",
+    "keywords": "online coin flip, coin toss simulator, virtual heads or tails, flip a coin online"
+  },
+  "schema": {
+    "app_name": "Coin Flip Simulator",
+    "app_description": "Free online tool to simulate a fair heads or tails coin toss with statistics.",
+    "howto_name": "How to flip a coin online",
+    "howto_description": "Learn how to use the coin flip simulator to make quick decisions.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Coin Flip Simulator"
+  },
+  "ui": {
+    "price_currency": "USD",
+    "titulo_pagina": "Coin Flip Simulator",
+    "botao_lancar": "Flip Coin",
+    "botao_resetar": "Reset Stats",
+    "rotulo_resultado": "Result:",
+    "rotulo_total": "Total Flips:",
+    "rotulo_cara": "Heads:",
+    "rotulo_coroa": "Tails:",
+    "rotulo_porcentagem_cara": "Heads %:",
+    "rotulo_porcentagem_coroa": "Tails %:",
+    "aguardando_lancamento": "Click flip to toss the coin"
+  },
+  "content": {
+    "h1_seo": "Heads or Tails Coin Flip Simulator",
+    "intro_text": "Need to make a quick decision and don't have a physical coin around? Use our free online simulator to flip a coin directly in your browser.",
+    "usage_title": "How to use the coin simulator",
+    "step_1": "Click the flip button to spin the virtual coin.",
+    "step_2": "See the instant result and track detailed statistics of how many times heads or tails came up.",
+    "why_use_title": "Why use this simulator?",
+    "why_use_intro": "Our tool is designed to be fast, lightweight, and completely secure.",
+    "benefit_1_title": "100% Free",
+    "benefit_1_text": "No costs, no fees, and no account creation required.",
+    "benefit_2_title": "Runs in Browser",
+    "benefit_2_text": "Works right on the web without needing to download any apps.",
+    "benefit_3_title": "Privacy Guaranteed",
+    "benefit_3_text": "No data is sent to external servers; everything runs on your device.",
+    "benefit_4_title": "Real-Time Statistics",
+    "benefit_4_text": "Track the exact count and percentages of each side drawn.",
+    "footer_text": "Tap to Tool - Fast and free tools for your everyday needs."
+  }
+}

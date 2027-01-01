@@ -22,7 +22,8 @@
       "sortlist": "Tirage au sort",
       "wordbingogenerator": "Bingo de mots",
       "cnpjgenerator": "Générateur de CNPJ",
-      "namegenerator": "Générateur de Noms"
+      "namegenerator": "Générateur de Noms",
+      "coinflipsimulator": "Pile ou Face"
     },
     "time_tools": {
       "alarm_clock": "Réveil en ligne",

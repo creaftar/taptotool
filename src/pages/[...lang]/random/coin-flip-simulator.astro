@@ -1,0 +1,257 @@
+---
+import ToolLayout from "@/layout/ToolLayout.astro";
+import '@/assets/styles/pages/random/coin-flip-simulator.css';
+
+export async function getStaticPaths() {
+  return [
+    { params: { lang: undefined } }, // /random/coin-flip-simulator (en, padrão)
+    { params: { lang: 'pt' } },
+    { params: { lang: 'es' } },
+    { params: { lang: 'fr' } },
+    { params: { lang: 'it' } },
+    { params: { lang: 'de' } },
+    { params: { lang: 'ru' } },
+    { params: { lang: 'id' } },
+    { params: { lang: 'hi' } },
+    { params: { lang: 'zh' } },
+    { params: { lang: 'ko' } },
+  ];
+}
+
+import pt from "@/i18n/pages/random/coinflipsimulator/pt.json";
+import en from "@/i18n/pages/random/coinflipsimulator/en.json";
+import es from "@/i18n/pages/random/coinflipsimulator/es.json";
+import fr from "@/i18n/pages/random/coinflipsimulator/fr.json";
+import it from "@/i18n/pages/random/coinflipsimulator/it.json";
+import de from "@/i18n/pages/random/coinflipsimulator/de.json";
+import ru from "@/i18n/pages/random/coinflipsimulator/ru.json";
+import id from "@/i18n/pages/random/coinflipsimulator/id.json";
+import hi from "@/i18n/pages/random/coinflipsimulator/hi.json";
+import zh from "@/i18n/pages/random/coinflipsimulator/zh.json";
+import ko from "@/i18n/pages/random/coinflipsimulator/ko.json";
+
+const locales = { pt, en, es, fr, it, de, ru, id, hi, zh, ko };
+
+const { lang: paramLang } = Astro.params;
+const lang = (paramLang === 'en' || !paramLang) ? 'en' : paramLang;
+
+const d = locales[lang as keyof typeof locales] || locales.en;
+
+const urlPath = lang === 'en' ? '' : `/${lang}`;
+const currentUrl = `https://taptotool.com${urlPath}/random/coin-flip-simulator/`;
+---
+
+<ToolLayout
+  title={d.seo.title}
+  description={d.seo.description}
+  keywords={d.seo.keywords}
+  lang={lang}
+  canonical={currentUrl}
+>
+<script type="application/ld+json" slot="ld-json" set:html={JSON.stringify({
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": `${currentUrl}#software`,
+      "name": d.schema.app_name,
+      "alternateName": en.schema.app_name,
+      "url": currentUrl,
+      "applicationCategory": "UtilityApplication",
+      "operatingSystem": "Any",
+      "inLanguage": lang,
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": d.ui.price_currency || "USD",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": { "@id": "https://taptotool.com/#organization" },
+      "description": d.schema.app_description
+    },
+    {
+      "@type": "HowTo",
+      "@id": `${currentUrl}#howto`,
+      "name": d.schema.howto_name,
+      "description": d.schema.howto_description,
+      "mainEntityOfPage": { "@id": `${currentUrl}#webpage` },
+      "totalTime": "PT1M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": d.content.step_1,
+          "text": d.content.step_1
+        },
+        {
+          "@type": "HowToStep",
+          "name": d.content.step_2,
+          "text": d.content.step_2
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": `${currentUrl}#webpage`,
+      "url": currentUrl,
+      "name": d.seo.title,
+      "isPartOf": { "@id": "https://taptotool.com/#website" },
+      "description": d.seo.description,
+      "breadcrumb": { "@id": `${currentUrl}#breadcrumb` },
+      "inLanguage": lang,
+      "mainEntity": { "@id": `${currentUrl}#software` }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": `${currentUrl}#breadcrumb`,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": d.schema.breadcrumb_home,
+          "item": "https://taptotool.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": d.schema.breadcrumb_current,
+          "item": currentUrl
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://taptotool.com/#website",
+      "url": "https://taptotool.com/",
+      "name": "Tap to Tool",
+      "publisher": { "@id": "https://taptotool.com/#organization" },
+      "inLanguage": lang
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://taptotool.com/#organization",
+      "name": "Tap to Tool",
+      "url": "https://taptotool.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://taptotool.com/web-app-manifest-512x512.png",
+        "width": "512",
+        "height": "512"
+      },
+      "sameAs": [
+        "https://www.youtube.com/@TaptoTool",
+        "https://www.youtube.com/@TaptoTool-English"
+      ]
+    }
+  ]
+})}>
+</script>
+
+  <div id="md-app" data-i18n={JSON.stringify(d.ui)}>
+    <div class="md-card md-coin-container">
+      <div class="md-titulo-pagina">{d.ui.titulo_pagina}</div>
+      <div id="md-resultado" class="md-coin-display" aria-live="polite">
+        <div class="md-coin-scene">
+          <div class="md-coin-object">
+            <div class="md-coin-edge-layers">
+              <div class="md-coin-edge-slice"></div>
+              <div class="md-coin-edge-slice"></div>
+              <div class="md-coin-edge-slice"></div>
+              <div class="md-coin-edge-slice"></div>
+              <div class="md-coin-edge-slice"></div>
+              <div class="md-coin-edge-slice"></div>
+              <div class="md-coin-edge-slice"></div>
+              <div class="md-coin-edge-slice"></div>
+              <div class="md-coin-edge-slice"></div>
+              <div class="md-coin-edge-slice"></div>
+              <div class="md-coin-edge-slice"></div>
+              <div class="md-coin-edge-slice"></div>
+              <div class="md-coin-edge-slice"></div>
+              <div class="md-coin-edge-slice"></div>
+              <div class="md-coin-edge-slice"></div>
+              <div class="md-coin-edge-slice"></div>
+            </div>
+            <div class="md-coin-face md-coin-front">
+              <div class="md-coin-rim-inner"></div>
+              <i class="fa-solid fa-coins" aria-hidden="true"></i>
+            </div>
+            <div class="md-coin-face md-coin-back">
+              <div class="md-coin-rim-inner"></div>
+              <i class="fa-solid fa-circle-dot" aria-hidden="true"></i>
+            </div>
+          </div>
+        </div>
+        <div class="md-coin-text-group">
+          <span class="md-rotulo-resultado">{d.ui.rotulo_resultado}</span> <span class="md-valor-texto">{d.ui.aguardando_lancamento}</span>
+        </div>
+      </div>
+      <div class="md-actions">
+        <button id="md-botao-lancar" type="button" class="md-btn md-btn-primary">
+          <i class="fa-solid fa-coins" aria-hidden="true"></i> {d.ui.botao_lancar}
+        </button>
+        <button id="md-botao-resetar" type="button" class="md-btn">
+          <i class="fa-solid fa-rotate-right" aria-hidden="true"></i> {d.ui.botao_resetar}
+        </button>
+      </div>
+    </div>
+
+    <div class="md-card md-stats-container">
+      <div class="md-stat-row">
+        <span class="md-stat-label">{d.ui.rotulo_total}</span>
+        <span id="md-total" class="md-stat-value">0</span>
+      </div>
+      
+      <div class="md-stats-grid">
+        <div class="md-stat-box">
+          <span class="md-stat-label">{d.ui.rotulo_cara}</span>
+          <span id="md-total-cara" class="md-stat-value">0</span>
+          <div class="md-stat-percent-group">
+            <span class="md-stat-percent-label">{d.ui.rotulo_porcentagem_cara}</span>
+            <span id="md-porcentagem-cara" class="md-stat-percent">0%</span>
+          </div>
+        </div>
+        <div class="md-stat-box">
+          <span class="md-stat-label">{d.ui.rotulo_coroa}</span>
+          <span id="md-total-coroa" class="md-stat-value">0</span>
+          <div class="md-stat-percent-group">
+            <span class="md-stat-percent-label">{d.ui.rotulo_porcentagem_coroa}</span>
+            <span id="md-porcentagem-coroa" class="md-stat-percent">0%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <article id="description-area" slot="SEO">
+      <header>
+          <h1>{d.content.h1_seo}</h1>
+          <p>{d.content.intro_text}</p>
+      </header>
+      <section>
+          <h2>{d.content.usage_title}</h2>
+          <ol>
+              <li>{d.content.step_1}</li>
+              <li>{d.content.step_2}</li>
+          </ol>
+      </section>
+      <section>
+          <h2>{d.content.why_use_title}</h2>
+          <p>{d.content.why_use_intro}</p>
+          <ul>
+              <li><span class="title-list">{d.content.benefit_1_title}</span><p>- {d.content.benefit_1_text}</p></li>
+              <li><span class="title-list">{d.content.benefit_2_title}</span><p>- {d.content.benefit_2_text}</p></li>
+              <li><span class="title-list">{d.content.benefit_3_title}</span><p>- {d.content.benefit_3_text}</p></li>
+              <li><span class="title-list">{d.content.benefit_4_title}</span><p>- {d.content.benefit_4_text}</p></li>
+          </ul>
+      </section>
+      <footer>
+          <div class="share-buttons">
+              <p>{d.content.footer_text}</p>
+          </div>
+      </footer>
+  </article>
+
+  <script>
+    import '@/assets/scripts/imports/coinflipsimulator.js';
+  </script>
+</ToolLayout>

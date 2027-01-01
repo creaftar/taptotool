@@ -1,0 +1,46 @@
+{
+  "seo": {
+    "title": "Münzwurf Online - Kopf oder Zahl - Tap to Tool",
+    "description": "Simulieren Sie online und kostenlos einen fairen Münzwurf. Werfen Sie Kopf oder Zahl direkt im Browser mit Live-Statistiken und Zählern.",
+    "keywords": "münzwurf online, kopf oder zahl simulator, virtuelle münze, münze werfen online"
+  },
+  "schema": {
+    "app_name": "Münzwurf-Simulator",
+    "app_description": "Kostenloses Online-Tool zur Simulation eines fairen Münzwurfs (Kopf oder Zahl) mit Statistiken.",
+    "howto_name": "Wie man online Kopf oder Zahl spielt",
+    "howto_description": "Erfahren Sie, wie Sie den Münzwurf-Simulator nutzen, um schnelle Entscheidungen zu treffen.",
+    "breadcrumb_home": "Startseite",
+    "breadcrumb_current": "Münzwurf-Simulator"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_pagina": "Münzwurf-Simulator",
+    "botao_lancar": "Münze werfen",
+    "botao_resetar": "Statistik zurücksetzen",
+    "rotulo_resultado": "Ergebnis:",
+    "rotulo_total": "Würfe gesamt:",
+    "rotulo_cara": "Kopf:",
+    "rotulo_coroa": "Zahl:",
+    "rotulo_porcentagem_cara": "% Kopf:",
+    "rotulo_porcentagem_coroa": "% Zahl:",
+    "aguardando_lancamento": "Klicken Sie auf Werfen, um die Münze zu werfen"
+  },
+  "content": {
+    "h1_seo": "Münzwurf-Simulator Kopf oder Zahl",
+    "intro_text": "Müssen Sie eine schnelle Entscheidung treffen und haben keine echte Münze zur Hand? Nutzen Sie unseren kostenlosen Online-Simulator, um direkt im Browser Kopf oder Zahl zu werfen.",
+    "usage_title": "So verwenden Sie den Münzsimulator",
+    "step_1": "Klicken Sie auf die Schaltfläche zum Werfen, um die virtuelle Münze zu drehen.",
+    "step_2": "Sehen Sie das sofortige Ergebnis und verfolgen Sie die detaillierten Statistiken, wie oft Kopf oder Zahl gefallen ist.",
+    "why_use_title": "Warum diesen Simulator nutzen?",
+    "why_use_intro": "Unser Tool wurde entwickelt, um schnell, unkompliziert und absolut sicher zu sein.",
+    "benefit_1_title": "100% Kostenlos",
+    "benefit_1_text": "Keine Kosten, keine Gebühren und keine Registrierung erforderlich.",
+    "benefit_2_title": "Läuft im Browser",
+    "benefit_2_text": "Funktioniert direkt im Web, ohne dass eine App heruntergeladen werden muss.",
+    "benefit_3_title": "Garantierte Privatsphäre",
+    "benefit_3_text": "Es werden keine Daten an externe Server gesendet; alles läuft auf Ihrem Gerät.",
+    "benefit_4_title": "Echtzeit-Statistiken",
+    "benefit_4_text": "Verfolgen Sie die genaue Anzahl und die Prozentsätze für jede Seite.",
+    "footer_text": "Tap to Tool - Schnelle und kostenlose Tools für Ihren Alltag."
+  }
+}

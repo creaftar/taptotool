@@ -1,0 +1,46 @@
+{
+  "seo": {
+    "title": "在线抛硬币模拟器 正面还是反面 - Tap to Tool",
+    "description": "免费在线模拟抛硬币。直接在浏览器中玩正反面游戏，享受实时统计和计数功能。",
+    "keywords": "在线抛硬币, 掷硬币模拟器, 虚拟正反面, 抛硬币决定"
+  },
+  "schema": {
+    "app_name": "抛硬币模拟器",
+    "app_description": "免费的在线工具，用于模拟公平的硬币正反面抛掷并提供统计数据。",
+    "howto_name": "如何在网上玩抛硬币",
+    "howto_description": "了解如何使用硬币模拟器快速做出决定。",
+    "breadcrumb_home": "首页",
+    "breadcrumb_current": "抛硬币模拟器"
+  },
+  "ui": {
+    "price_currency": "CNY",
+    "titulo_pagina": "抛硬币模拟器",
+    "botao_lancar": "抛硬币",
+    "botao_resetar": "重置统计",
+    "rotulo_resultado": "结果：",
+    "rotulo_total": "总抛掷次数：",
+    "rotulo_cara": "正面：",
+    "rotulo_coroa": "反面：",
+    "rotulo_porcentagem_cara": "正面百分比：",
+    "rotulo_porcentagem_coroa": "反面百分比：",
+    "aguardando_lancamento": "点击按钮开始抛硬币"
+  },
+  "content": {
+    "h1_seo": "正反面抛硬币模拟器",
+    "intro_text": "需要快速做决定却手头没有硬币？使用我们的免费在线模拟器，直接在浏览器中抛硬币。",
+    "usage_title": "如何使用硬币模拟器",
+    "step_1": "点击抛硬币按钮来翻转虚拟硬币。",
+    "step_2": "查看即时结果并跟踪正面和反面出现的详细统计数据。",
+    "why_use_title": "为什么使用此模拟器？",
+    "why_use_intro": "我们的工具旨在快速、轻量且完全安全。",
+    "benefit_1_title": "100% 免费",
+    "benefit_1_text": "无隐藏费用，无需注册账号。",
+    "benefit_2_title": "浏览器运行",
+    "benefit_2_text": "直接在网页上运行，无需下载任何应用程序。",
+    "benefit_3_title": "隐私保证",
+    "benefit_3_text": "数据不会发送到外部服务器，所有内容都在您的设备上运行。",
+    "benefit_4_title": "实时统计",
+    "benefit_4_text": "随时追踪每个结果的确切计数和百分比。",
+    "footer_text": "Tap to Tool - 为您的日常生活提供快速且免费的工具。"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "seo": {
+    "title": "Simulasi Lempar Koin Angka Gambar Online - Tap to Tool",
+    "description": "Simulasikan lemparan koin yang adil secara online dan gratis. Mainkan lempar koin langsung di browser dengan penghitung dan statistik real-time.",
+    "keywords": "lempar koin online, simulator koin, angka atau gambar, tos koin virtual"
+  },
+  "schema": {
+    "app_name": "Simulator Lemparan Koin",
+    "app_description": "Alat online dan gratis untuk mensimulasikan lemparan koin angka atau gambar yang adil lengkap dengan statistik.",
+    "howto_name": "Cara melempar koin online",
+    "howto_description": "Pelajari cara menggunakan simulator koin untuk membuat keputusan cepat.",
+    "breadcrumb_home": "Beranda",
+    "breadcrumb_current": "Simulator Lemparan Koin"
+  },
+  "ui": {
+    "price_currency": "IDR",
+    "titulo_pagina": "Simulator Lemparan Koin",
+    "botao_lancar": "Lempar Koin",
+    "botao_resetar": "Reset Statistik",
+    "rotulo_resultado": "Hasil:",
+    "rotulo_total": "Total Lemparan:",
+    "rotulo_cara": "Angka:",
+    "rotulo_coroa": "Gambar:",
+    "rotulo_porcentagem_cara": "% Angka:",
+    "rotulo_porcentagem_coroa": "% Gambar:",
+    "aguardando_lancamento": "Klik lempar untuk memulai koin"
+  },
+  "content": {
+    "h1_seo": "Simulator Lemparan Koin Angka atau Gambar",
+    "intro_text": "Perlu membuat keputusan cepat dan tidak punya koin fisik di dekat Anda? Gunakan simulator online gratis kami untuk melempar koin langsung di browser.",
+    "usage_title": "Cara menggunakan simulator koin",
+    "step_1": "Klik tombol lempar untuk memutar koin virtual.",
+    "step_2": "Lihat hasil instan dan lacak statistik detail berapa kali muncul angka atau gambar.",
+    "why_use_title": "Mengapa menggunakan simulator ini?",
+    "why_use_intro": "Alat kami dibuat agar cepat, ringan, dan sepenuhnya aman.",
+    "benefit_1_title": "100% Gratis",
+    "benefit_1_text": "Tanpa biaya, tanpa langganan, dan tidak perlu membuat akun.",
+    "benefit_2_title": "Berjalan di Browser",
+    "benefit_2_text": "Berfungsi langsung di web tanpa perlu mengunduh aplikasi apa pun.",
+    "benefit_3_title": "Privasi Terjamin",
+    "benefit_3_text": "Tidak ada data yang dikirim ke server eksternal; semuanya berjalan di perangkat Anda.",
+    "benefit_4_title": "Statistik Real-Time",
+    "benefit_4_text": "Pantau hitungan persis dan persentase dari setiap sisi yang keluar.",
+    "footer_text": "Tap to Tool - Alat cepat dan gratis untuk aktivitas sehari-hari Anda."
+  }
+}

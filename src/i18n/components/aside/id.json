@@ -55,6 +55,7 @@
     "removeduplicatelines": "Hapus Duplikat",
     "textdiffchecker": "Bandingkan Teks",
     "jsonminifier": "Minifikasi JSON",
-    "jsonvalidator": "Validasi JSON"
+    "jsonvalidator": "Validasi JSON",
+    "coinflipsimulator": "Lempar Koin"
   }
 }

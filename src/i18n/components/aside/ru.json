@@ -55,6 +55,7 @@
     "removeduplicatelines": "Удалить дубликаты",
     "textdiffchecker": "Сравнить текст",
     "jsonminifier": "Минифицировать JSON",
-    "jsonvalidator": "Валидатор JSON"
+    "jsonvalidator": "Валидатор JSON",
+    "coinflipsimulator": "Орел или Решка"
   }
 }

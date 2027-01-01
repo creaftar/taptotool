@@ -55,6 +55,7 @@
     "removeduplicatelines": "Duplikate entfernen",
     "textdiffchecker": "Texte vergleichen",
     "jsonminifier": "JSON minimieren",
-    "jsonvalidator": "JSON validieren"
+    "jsonvalidator": "JSON validieren",
+    "coinflipsimulator": "Münzwurf"
   }
 }

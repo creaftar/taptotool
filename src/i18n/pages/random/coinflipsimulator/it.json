@@ -1,0 +1,46 @@
+{
+  "seo": {
+    "title": "Lancia Moneta Testa o Croce Online - Tap to Tool",
+    "description": "Simula il lancio di una moneta equa online e gratis. Gioca a testa o croce direttamente nel browser con contatori e statistiche in tempo reale.",
+    "keywords": "lancia moneta testa o croce online, simulatore di moneta, testa o croce virtuale, lancia moneta"
+  },
+  "schema": {
+    "app_name": "Simulatore di Lancio della Moneta",
+    "app_description": "Strumento online e gratuito per simulare il lancio di una moneta equa a testa o croce con statistiche.",
+    "howto_name": "Come giocare a testa o croce online",
+    "howto_description": "Impara ad usare il simulatore di moneta per prendere decisioni rapide.",
+    "breadcrumb_home": "Home",
+    "breadcrumb_current": "Simulatore di Lancio della Moneta"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_pagina": "Simulatore di Lancio della Moneta",
+    "botao_lancar": "Lancia Moneta",
+    "botao_resetar": "Azzera Statistiche",
+    "rotulo_resultado": "Risultato:",
+    "rotulo_total": "Totale Lanci:",
+    "rotulo_cara": "Testa:",
+    "rotulo_coroa": "Croce:",
+    "rotulo_porcentagem_cara": "% di Teste:",
+    "rotulo_porcentagem_coroa": "% di Croci:",
+    "aguardando_lancamento": "Clicca su lancia per girare la moneta"
+  },
+  "content": {
+    "h1_seo": "Simulatore di Lancio Moneta Testa o Croce",
+    "intro_text": "Devi prendere una decisione rapida e non hai una moneta fisica a portata di mano? Usa il nostro simulatore online e gratuito per giocare a testa o croce direttamente nel browser.",
+    "usage_title": "Come usare il simulatore di moneta",
+    "step_1": "Clicca sul pulsante di lancio per girare la moneta virtuale.",
+    "step_2": "Guarda il risultato istantaneo e segui le statistiche dettagliate di quante volte è uscita testa o croce.",
+    "why_use_title": "Perché usare questo simulatore?",
+    "why_use_intro": "Il nostro strumento è stato progettato per essere veloce, leggero e totalmente sicuro.",
+    "benefit_1_title": "100% Gratuito",
+    "benefit_1_text": "Senza costi, senza commissioni e senza bisogno di creare account.",
+    "benefit_2_title": "Funziona nel Browser",
+    "benefit_2_text": "Funziona direttamente sul web, senza dover scaricare alcuna app.",
+    "benefit_3_title": "Privacy Garantita",
+    "benefit_3_text": "Nessun dato viene inviato a server esterni; tutto viene eseguito sul tuo dispositivo.",
+    "benefit_4_title": "Statistiche in Tempo Reale",
+    "benefit_4_text": "Segui il conteggio esatto e le percentuali di ogni lato estratto.",
+    "footer_text": "Tap to Tool - Strumenti rapidi e gratuiti per la tua vita quotidiana."
+  }
+}

@@ -22,7 +22,8 @@
       "sortlist": "在线抽奖器",
       "wordbingogenerator": "单词宾果生成器",
       "cnpjgenerator": "CNPJ 生成器",
-      "namegenerator": "姓名生成器"
+      "namegenerator": "姓名生成器",
+      "coinflipsimulator": "掷硬币"
     },
     "time_tools": {
       "alarm_clock": "在线闹钟",

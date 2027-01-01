@@ -1,0 +1,46 @@
+{
+  "seo": {
+    "title": "Jouer à Pile ou Face en Ligne - Tap to Tool",
+    "description": "Simulez le lancement d'une pièce équitable en ligne et gratuitement. Jouez à pile ou face directement dans le navigateur avec compteurs et statistiques en temps réel.",
+    "keywords": "pile ou face en ligne, simulateur de piece, pile ou face virtuel, lancer une piece"
+  },
+  "schema": {
+    "app_name": "Simulateur de Lancer de Pièce",
+    "app_description": "Outil en ligne et gratuit pour simuler le lancement d'une pièce pile ou face avec statistiques.",
+    "howto_name": "Comment jouer à pile ou face en ligne",
+    "howto_description": "Apprenez à utiliser le simulateur de pièce pour prendre des décisions rapides.",
+    "breadcrumb_home": "Accueil",
+    "breadcrumb_current": "Simulateur de Lancer de Pièce"
+  },
+  "ui": {
+    "price_currency": "EUR",
+    "titulo_pagina": "Simulateur de Lancer de Pièce",
+    "botao_lancar": "Lancer la Pièce",
+    "botao_resetar": "Réinitialiser les Statistiques",
+    "rotulo_resultado": "Résultat :",
+    "rotulo_total": "Total des Lancers :",
+    "rotulo_cara": "Pile :",
+    "rotulo_coroa": "Face :",
+    "rotulo_porcentagem_cara": "% de Pile :",
+    "rotulo_porcentagem_coroa": "% de Face :",
+    "aguardando_lancamento": "Cliquez sur lancer pour faire tourner la pièce"
+  },
+  "content": {
+    "h1_seo": "Simulateur de Lancer de Pièce Pile ou Face",
+    "intro_text": "Besoin de prendre une décision rapide sans avoir de pièce physique sous la main ? Utilisez notre simulateur en ligne gratuit pour jouer à pile ou face directement dans votre navigateur.",
+    "usage_title": "Comment utiliser le simulateur de pièce",
+    "step_1": "Cliquez sur le bouton de lancer pour faire tourner la pièce virtuelle.",
+    "step_2": "Visualisez le résultat instantané et suivez les statistiques détaillées du nombre de fois que pile ou face est sorti.",
+    "why_use_title": "Pourquoi utiliser ce simulateur ?",
+    "why_use_intro": "Notre outil a été conçu pour être rapide, léger et totalement sécurisé.",
+    "benefit_1_title": "100% Gratuit",
+    "benefit_1_text": "Sans frais, sans abonnement et sans création de compte nécessaire.",
+    "benefit_2_title": "Dans le Navigateur",
+    "benefit_2_text": "Fonctionne directement sur le Web, aucun téléchargement d'application requis.",
+    "benefit_3_title": "Confidentialité Garantie",
+    "benefit_3_text": "Aucune donnée n'est envoyée à des serveurs externes ; tout s'exécute sur votre appareil.",
+    "benefit_4_title": "Statistiques en Temps Réel",
+    "benefit_4_text": "Suivez le décompte exact et les pourcentages de chaque côté tiré.",
+    "footer_text": "Tap to Tool - Des outils rapides et gratuits pour votre quotidien."
+  }
+}

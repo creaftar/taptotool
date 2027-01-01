@@ -55,6 +55,7 @@
     "removeduplicatelines": "डुplicate हटाएं",
     "textdiffchecker": "टेक्स्ट तुलना",
     "jsonminifier": "JSON छोटा करें",
-    "jsonvalidator": "JSON सत्यापित करें"
+    "jsonvalidator": "JSON सत्यापित करें",
+    "coinflipsimulator": "हेड या टेल"
   }
 }

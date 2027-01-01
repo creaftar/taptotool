@@ -22,7 +22,8 @@
       "sortlist": "Online Random Picker",
       "wordbingogenerator": "Word Bingo",
       "cnpjgenerator": "CNPJ Generator",
-      "namegenerator": "Name Generator"
+      "namegenerator": "Name Generator",
+      "coinflipsimulator": "Coin Flip"
     },
     "time_tools": {
       "alarm_clock": "Online alarm clock",

@@ -1,0 +1,46 @@
+{
+  "seo": {
+    "title": "Jogar Moeda Cara ou Coroa Online - Tap to Tool",
+    "description": "Simule o lançamento de uma moeda honesta online e grátis. Jogue cara ou coroa diretamente no navegador com contadores e estatísticas em tempo real.",
+    "keywords": "jogar moeda cara ou coroa online, simulador de moeda, cara ou coroa virtual, atirar moeda"
+  },
+  "schema": {
+    "app_name": "Simulador de Lançamento de Moeda",
+    "app_description": "Ferramenta online e gratuita para simular o lançamento de uma moeda honesta de cara ou coroa com estatísticas.",
+    "howto_name": "Como jogar cara ou coroa online",
+    "howto_description": "Aprenda a usar o simulador de moeda para tomar decisões rápidas.",
+    "breadcrumb_home": "Página Inicial",
+    "breadcrumb_current": "Simulador de Lançamento de Moeda"
+  },
+  "ui": {
+    "price_currency": "BRL",
+    "titulo_pagina": "Simulador de Lançamento de Moeda",
+    "botao_lancar": "Jogar Moeda",
+    "botao_resetar": "Zerar Estatísticas",
+    "rotulo_resultado": "Resultado:",
+    "rotulo_total": "Total de Lançamentos:",
+    "rotulo_cara": "Cara:",
+    "rotulo_coroa": "Coroa:",
+    "rotulo_porcentagem_cara": "% de Caras:",
+    "rotulo_porcentagem_coroa": "% de Coroas:",
+    "aguardando_lancamento": "Clique em jogar para lançar a moeda"
+  },
+  "content": {
+    "h1_seo": "Simulador de Lançamento de Moeda Cara ou Coroa",
+    "intro_text": "Precisa tomar uma decisão rápida e não tem nenhuma moeda física por perto? Use nosso simulador online e gratuito para jogar cara ou coroa diretamente no navegador.",
+    "usage_title": "Como usar o simulador de moeda",
+    "step_1": "Clique no botão de lançar para girar a moeda virtual.",
+    "step_2": "Veja o resultado instantâneo e acompanhe as estatísticas detalhadas de quantas vezes saiu cara ou coroa.",
+    "why_use_title": "Por que usar este simulador?",
+    "why_use_intro": "Nossa ferramenta foi feita para ser rápida, leve e totalmente segura.",
+    "benefit_1_title": "100% Gratuito",
+    "benefit_1_text": "Sem custos, sem taxas e sem necessidade de criar contas.",
+    "benefit_2_title": "Roda no Navegador",
+    "benefit_2_text": "Funciona direto na web, sem precisar baixar nenhum aplicativo.",
+    "benefit_3_title": "Privacidade Garantida",
+    "benefit_3_text": "Nenhum dado é enviado para servidores externos; tudo roda no seu dispositivo.",
+    "benefit_4_title": "Estatísticas em Tempo Real",
+    "benefit_4_text": "Acompanhe a contagem exata e as porcentagens de cada lado sorteado.",
+    "footer_text": "Tap to Tool - Ferramentas rápidas e gratuitas para o seu dia a dia."
+  }
+}

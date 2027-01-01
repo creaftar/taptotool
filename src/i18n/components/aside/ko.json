@@ -55,6 +55,7 @@
     "removeduplicatelines": "중복 제거",
     "textdiffchecker": "텍스트 비교",
     "jsonminifier": "JSON 축소",
-    "jsonvalidator": "JSON 검증"
+    "jsonvalidator": "JSON 검증",
+    "coinflipsimulator": "동전 ən던지기"
   }
 }

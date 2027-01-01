@@ -218,6 +218,13 @@ const getActiveId = (idPagina: string) => (paginaCerta === idPagina ? "opcaoAtiv
         <p class="aside-text-icon">{d.aside.namegenerator}</p>
       </a>
     </div>
+
+    <div class="opcaoAside" data-pagina="coin-flip-simulator" id={getActiveId("coin-flip-simulator")}>
+      <a href={`${urlPrefix}/random/coin-flip-simulator/`} aria-label={d.aside.coinflipsimulator}>
+        <i class="fa-solid fa-coins aside-icon"></i>
+        <p class="aside-text-icon">{d.aside.coinflipsimulator}</p>
+      </a>
+    </div>
     
     <hr class="hr-aside">
     

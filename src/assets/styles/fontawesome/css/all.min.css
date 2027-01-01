@@ -298,3 +298,9 @@
 .fa-circle-info:before {
     content: "\f05a";
 }
+.fa-coins:before {
+    content: "\f51e";
+}
+.fa-circle-dot:before {
+    content: "\f192";
+}
